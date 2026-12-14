@@ -4,10 +4,16 @@ import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { ClerkLoading, SignIn, SignedIn, SignedOut, useUser, useClerk } from "@clerk/nextjs";
-import { ArchronLogomark, EditIcon, ArrowRightIcon, QuoteIcon, LogoutIcon } from "@/components/icons";
+import {
+  ArchronLogomark,
+  EditIcon,
+  ArrowRightIcon,
+  QuoteIcon,
+  LogoutIcon,
+  PersonIcon,
+} from "@/components/icons";
 import { roleFromMetadata, canWrite, isAdmin } from "@/lib/content/utils/roles";
 
-// หน้า Studio landing/login เฉพาะนักเขียน — ปรับโฉมเป็น 2 คอลัมน์พรีเมียมตามจิตวิทยาสีและการเล่าเรื่อง
 export default function StudioLandingPage() {
   const { user, isLoaded } = useUser();
   const clerk = useClerk();
@@ -24,37 +30,15 @@ export default function StudioLandingPage() {
 
   if (!isLoaded) {
     return (
-      <main className="relative flex min-h-[85vh] flex-col items-center justify-center overflow-hidden px-4 py-16">
-        <div className="mx-auto w-full max-w-5xl grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-16 items-center">
-          <div className="md:col-span-7 flex flex-col justify-center text-left opacity-30 animate-pulse">
-            <div className="h-8 w-48 bg-surface-3 rounded mb-6" />
-            <div className="h-4 w-28 bg-surface-3 rounded mb-4" />
-            <div className="h-12 w-96 bg-surface-3 rounded mb-4" />
-            <div className="h-20 w-full bg-surface-3 rounded" />
+      <main className="flex min-h-[85vh] flex-col items-center justify-center bg-[var(--color-paper)] px-5 py-16">
+        <div className="mx-auto grid w-full max-w-[1000px] grid-cols-1 items-center gap-10 md:grid-cols-12">
+          <div className="space-y-4 md:col-span-7">
+            <div className="h-6 w-40 rounded-[var(--radius-sm)] bg-[var(--color-line)]" />
+            <div className="h-10 w-72 rounded-[var(--radius-sm)] bg-[var(--color-line)]" />
+            <div className="h-20 w-full rounded-[var(--radius-sm)] bg-[var(--color-line)]" />
           </div>
-          <div className="md:col-span-5 flex flex-col justify-center md:items-end">
-            <div className="w-full max-w-lg overflow-hidden rounded-2xl border border-border/20 bg-bg/40">
-              <div className="h-1 w-full bg-surface-3" />
-              <div className="px-8 pt-8 pb-6 space-y-4">
-                <div className="flex items-start gap-5">
-                  <div className="h-20 w-20 shrink-0 animate-pulse rounded-xl bg-surface-3" />
-                  <div className="flex-1 space-y-3 pt-1">
-                    <div className="h-6 w-40 animate-pulse rounded bg-surface-3" />
-                    <div className="h-3 w-52 animate-pulse rounded bg-surface-3" />
-                    <div className="h-5 w-24 animate-pulse rounded-full bg-surface-3" />
-                  </div>
-                </div>
-              </div>
-              <div className="mx-8 h-px bg-surface-3/40" />
-              <div className="px-8 py-6 space-y-3">
-                <div className="h-12 w-full animate-pulse rounded-xl bg-surface-3" />
-                <div className="h-14 w-full animate-pulse rounded-xl bg-surface-3" />
-                <div className="flex gap-2.5">
-                  <div className="h-10 flex-1 animate-pulse rounded-xl bg-surface-3" />
-                  <div className="h-10 flex-1 animate-pulse rounded-xl bg-surface-3" />
-                </div>
-              </div>
-            </div>
+          <div className="md:col-span-5">
+            <div className="h-80 w-full rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6" />
           </div>
         </div>
       </main>
@@ -64,242 +48,190 @@ export default function StudioLandingPage() {
   if (user && writer) return null;
 
   return (
-    <>
-      <div className="px-4 pt-6 lg:hidden">
-        <Link href="/" className="text-sm text-text-secondary hover:text-accent">
+    <div className="min-h-screen bg-[var(--color-paper)] text-[var(--color-ink)]">
+      <div className="mx-auto max-w-[1000px] px-5 pt-6">
+        <Link href="/" className="text-[13px] text-[var(--color-graphite)] hover:text-[var(--color-ink)]">
           ← กลับหน้าแรก
         </Link>
       </div>
-      <main className="relative flex min-h-[85vh] flex-col items-center justify-center overflow-hidden px-4 py-16">
-        {/* แสงเรืองออร่าแบบ Cosmic (ทอง + น้ำลึก) ปรับปรุงตามจิตวิทยาสี */}
-        <div 
-          className="pointer-events-none absolute left-1/4 top-1/3 -z-10 h-[300px] w-[300px] sm:h-[450px] sm:w-[450px] rounded-full bg-concept/8 blur-[130px] animate-pulse" 
-          style={{ animationDuration: "12s" }} 
-        />
-        <div 
-          className="pointer-events-none absolute right-1/4 bottom-1/3 -z-10 h-[300px] w-[300px] sm:h-[450px] sm:w-[450px] rounded-full bg-accent/6 blur-[130px]" 
-        />
 
-        {/* กัน flash จอเปล่าระหว่าง Clerk โหลด — SignedIn/SignedOut ยังไม่เรนเดอร์จนกว่า SDK พร้อม */}
+      <main className="flex min-h-[85vh] flex-col items-center justify-center px-5 py-12">
         <ClerkLoading>
-        <div className="w-full max-w-md" role="status" aria-label="กำลังเตรียมห้องเขียน">
-          <div className="rounded-md border border-accent/20 bg-bg-elevated/80 p-8 text-center shadow-2xl backdrop-blur-md">
-            <div className="mx-auto h-20 w-20 animate-pulse rounded-full bg-surface-3" />
-            <div className="mx-auto mt-4 h-6 w-44 animate-pulse rounded bg-surface-3" />
-            <div className="mx-auto mt-3 h-4 w-56 animate-pulse rounded bg-surface-3" />
-            <div className="mx-auto mt-8 h-11 w-full animate-pulse rounded bg-surface-3" />
-            <p className="mt-4 text-xs text-text-secondary">กำลังเตรียมห้องเขียน…</p>
+          <div className="w-full max-w-md rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-8 text-center" role="status" aria-label="กำลังเตรียมห้องเขียน">
+            <div className="mx-auto h-14 w-14 rounded-full border border-[var(--color-line)] bg-[var(--color-paper)]" />
+            <div className="mx-auto mt-4 h-5 w-44 rounded-[var(--radius-sm)] bg-[var(--color-line)]" />
+            <p className="mt-4 text-[13px] text-[var(--color-stone)]">กำลังเตรียมห้องเขียน…</p>
           </div>
-        </div>
-      </ClerkLoading>
+        </ClerkLoading>
 
-      <SignedOut>
-        <div className="mx-auto grid w-full max-w-5xl grid-cols-1 md:grid-cols-12 gap-8 lg:gap-16 items-center">
-          {/* คอลัมน์ซ้าย: เล่าเรื่องราวและอุดมการณ์ของห้องเขียน (Storytelling Column) */}
-          <div className="md:col-span-7 flex flex-col justify-center text-left">
-            <div className="mb-6 flex items-center gap-3 text-accent">
-              <ArchronLogomark className="h-9 w-9" />
-              <span className="font-wordmark text-2xl font-semibold tracking-[0.25em]">ARCHRON</span>
+        <SignedOut>
+          <div className="mx-auto grid w-full max-w-[1000px] grid-cols-1 items-center gap-10 md:grid-cols-12">
+            {/* Editorial Intro Column */}
+            <div className="flex flex-col justify-center text-left md:col-span-7">
+              <div className="mb-6 flex items-center gap-2.5 text-[var(--color-ink)]">
+                <ArchronLogomark className="h-7 w-7" />
+                <span className="font-wordmark text-[18px] font-semibold tracking-[0.18em]">ARCHRON</span>
+              </div>
+
+              <p className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
+                Studio · ห้องเขียน
+              </p>
+
+              <h1 className="mt-3 font-serif text-[32px] font-semibold leading-[1.25] tracking-[-0.02em] text-[var(--color-ink)] md:text-[40px]">
+                พื้นที่สำหรับเรียบเรียงความรู้
+              </h1>
+
+              <p className="mt-4 max-w-xl font-serif text-[17px] leading-[1.8] text-[var(--color-graphite)]">
+                ห้องทำงานสำหรับผู้ดูแลและผู้ร่วมเขียน ใช้บันทึก ตรวจทาน และจัดระบบข้อมูลทางวิชาการ
+                ก่อนเผยแพร่ เราแยกข้อเท็จจริง แหล่งอ้างอิง และการตีความออกจากกันให้ชัดเจน
+              </p>
+
+              <div className="mt-6 border-l-2 border-[var(--color-bronze)] pl-4 text-[14px] text-[var(--color-graphite)]">
+                <p className="italic">งานเขียนที่ดีระบุแหล่งที่มาและขอบเขตของข้อสรุป</p>
+                <p className="mt-1 text-[12px] text-[var(--color-stone)]">หลักการทำงานของคลังความรู้ ARCHRON</p>
+              </div>
             </div>
-            
-            <span className="text-sm font-medium text-text-secondary/80">
-              Studio · ห้องเขียน
-            </span>
-            
-            <h1 className="mt-4 font-serif text-3xl md:text-4xl lg:text-5xl text-text-heading leading-tight font-medium">
-              พื้นที่สำหรับ <br className="hidden md:inline" />
-              <span className="relative inline-block">
-                เรียบเรียงความรู้
-                <span className="absolute bottom-1 left-0 h-1.5 w-full bg-accent/20 -z-10 rounded-sm" />
-              </span>
-            </h1>
-            
-            <p className="mt-6 max-w-xl text-base leading-[1.8] text-text-body/80">
-              ห้องทำงานสำหรับผู้ดูแลและผู้ร่วมเขียน ใช้บันทึก ตรวจทาน และจัดระบบข้อมูลทางวิชาการ
-              ก่อนเผยแพร่ เราแยกข้อเท็จจริง แหล่งอ้างอิง และการตีความออกจากกันให้ชัดเจน
-            </p>
-            
-            <div className="mt-8 flex flex-col gap-4 border-l border-accent/30 pl-5 text-sm italic text-text-secondary">
-              <p>งานเขียนที่ดีระบุแหล่งที่มาและขอบเขตของข้อสรุป</p>
-              <p className="text-sm font-medium text-text-secondary/80">หลักการทำงานของคลังความรู้ Archron</p>
+
+            {/* SignIn Column (Light Academic Card) */}
+            <div className="flex flex-col justify-center md:col-span-5 md:items-end">
+              <div className="w-full max-w-sm rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-2">
+                <SignIn
+                  routing="hash"
+                  signUpUrl="/th/register"
+                  fallbackRedirectUrl="/studio/editor"
+                  appearance={{
+                    variables: {
+                      colorPrimary: "#76613F",
+                      colorBackground: "#FFFFFF",
+                      colorInputBackground: "#F7F6F2",
+                      colorInputText: "#20201E",
+                      colorText: "#20201E",
+                      colorTextSecondary: "#454541",
+                      fontFamily: "var(--font-sans), sans-serif",
+                    },
+                    elements: {
+                      cardBox: "shadow-none border-0",
+                      card: "bg-transparent p-5 border-0 shadow-none",
+                      formButtonPrimary:
+                        "bg-[#20201E] hover:bg-[#454541] text-[#F7F6F2] font-medium py-2.5 rounded-[4px] border-0",
+                      footerActionLink: "text-[#76613F] hover:text-[#20201E]",
+                      headerTitle: "font-serif text-lg text-[#20201E] font-semibold",
+                      headerSubtitle: "text-[#8C8981] text-xs",
+                      formFieldLabel: "text-xs font-medium text-[#454541]",
+                      formFieldInput:
+                        "border-[#D8D5CD] bg-[#FFFFFF] text-[#20201E] focus:border-[#76613F] rounded-[4px] py-2 px-3",
+                      socialButtonsBlockButton:
+                        "border border-[#E4E1D9] bg-[#F7F6F2] text-[#20201E] hover:border-[#9A8057] rounded-[4px]",
+                      socialButtonsBlockButtonText: "text-[#20201E] font-medium",
+                      dividerLine: "bg-[#E4E1D9]",
+                      dividerText: "text-xs text-[#8C8981]",
+                      formFieldWarningText: "text-[#A77B35] text-xs",
+                      formFieldErrorText: "text-[#A34F4A] text-xs",
+                      alert: "bg-[#A34F4A]/10 border border-[#A34F4A]/30 text-[#A34F4A] rounded-[4px] text-xs",
+                    },
+                  }}
+                />
+              </div>
+              <p className="mt-4 w-full max-w-sm text-center text-[12px] text-[var(--color-stone)] md:text-right">
+                สำหรับการอ่านและเก็บบทความ ไปที่{" "}
+                <Link href="/th/login" className="font-medium text-[var(--color-bronze-dark)] hover:underline">
+                  บัญชีนักอ่าน
+                </Link>
+              </p>
             </div>
           </div>
+        </SignedOut>
 
-          {/* คอลัมน์ขวา: การ์ดล็อกอินแบบกระจกฝ้า (Premium Card Layout) */}
-          <div className="md:col-span-5 flex flex-col justify-center md:items-end">
-            <div className="w-full max-w-sm rounded-lg border border-accent/45 bg-bg-elevated p-1.5 shadow-xl ring-1 ring-accent/10 backdrop-blur-md">
-              <SignIn
-                routing="hash"
-                signUpUrl="/th/register"
-                fallbackRedirectUrl="/studio/editor"
-                appearance={{
-                  // ⚠️ Clerk คำนวณเฉดสีต่อยอดจากค่า hex → ใช้ var() ไม่ได้ อ้างอิงจาก colors.ts
-                  variables: {
-                    colorPrimary: "#C49B55", // --color-gold (Archron Gold)
-                    colorBackground: "#1C2335", // --color-paper-raised
-                    colorInputBackground: "rgba(255, 255, 255, 0.06)",
-                    colorInputText: "#F4F1EA", // --color-ivory
-                    colorText: "#DEDAD2", // --color-text-body
-                    colorTextSecondary: "#8A8F98", // --color-muted
-                    fontFamily: "var(--font-body), sans-serif", // ฟอนต์ใช้ var() ได้ (ไม่มีการคำนวณ)
-                  },
-                  elements: {
-                    cardBox: "shadow-none border-0",
-                    card: "bg-transparent p-5 border-0 shadow-none",
-                    formButtonPrimary:
-                      "bg-gradient-to-br from-accent to-accent hover:brightness-105 text-text-inverse font-semibold transition-all duration-300 py-2.5 rounded-sm border-0",
-                    footerActionLink: "text-accent-hover hover:text-concept transition-colors",
-                    headerTitle: "font-serif text-lg text-text-heading tracking-tight font-medium",
-                    headerSubtitle: "text-text-secondary/60 text-xs",
-                    formFieldLabel: "text-sm font-medium text-text-secondary/80",
-                    formFieldInput:
-                      "border-border/60 bg-text-heading/5 text-text-heading outline-none focus:border-accent/60 rounded-sm py-2 px-3",
-                    socialButtonsBlockButton:
-                      "border border-border/60 bg-text-heading/5 text-text-heading hover:bg-text-heading/10 hover:border-accent/40 rounded-sm",
-                    socialButtonsBlockButtonText: "text-text-heading font-medium",
-                    dividerLine: "bg-border/40",
-                    dividerText: "text-sm font-medium text-text-secondary/80",
-                    formFieldWarningText: "text-error text-xs",
-                    formFieldErrorText: "text-error text-xs",
-                    alert: "bg-error/10 border border-error/30 text-error rounded-sm text-xs",
-                  },
-                }}
-              />
-            </div>
-            <p className="mt-6 text-center md:text-right w-full max-w-sm text-xs text-text-secondary/50 px-2">
-              สำหรับการอ่านและเก็บบทความ ไปที่{" "}
-              <Link href="/th/login" className="text-accent-hover hover:text-concept font-medium">
-                บัญชีนักอ่าน
-              </Link>
-            </p>
-          </div>
-        </div>
-      </SignedOut>
-
-      <SignedIn>
-        <div className="w-full max-w-lg">
-          {/* การ์ดโปรไฟล์ — Premium Dashboard Card */}
-          <div className="group relative overflow-hidden rounded-2xl border border-border/30 bg-bg/60 shadow-2xl backdrop-blur-xl">
-            {/* Accent bar ด้านบน */}
-            <div className="h-1 w-full bg-accent" />
-
-            {/* Header section — Avatar + Identity */}
-            <div className="relative px-8 pt-8 pb-6">
-              {/* Background glow */}
-              <div
-                className="pointer-events-none absolute -right-20 -top-20 h-60 w-60 rounded-full opacity-30 blur-[80px] transition-opacity duration-700 group-hover:opacity-50"
-                style={{ background: "radial-gradient(circle, var(--color-accent), transparent 70%)" }}
-                aria-hidden="true"
-              />
-
-              <div className="relative z-10 flex items-start gap-5">
-                {/* Avatar */}
+        <SignedIn>
+          <div className="w-full max-w-[520px]">
+            <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 sm:p-8">
+              <div className="flex items-start gap-4 border-b border-[var(--color-line)] pb-6">
                 {user?.imageUrl ? (
-                  <div className="relative shrink-0">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={user.imageUrl}
-                      alt={user.fullName || "รูปภาพโปรไฟล์"}
-                      width="80"
-                      height="80"
-                      className="h-20 w-20 rounded-xl border-2 border-accent/30 object-cover shadow-lg transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                    {/* Online indicator */}
-                    <span className="absolute -bottom-1 -right-1 h-4 w-4 rounded-full border-2 border-bg bg-concept" />
-                  </div>
+                  /* eslint-disable-next-line @next/next/no-img-element */
+                  <img
+                    src={user.imageUrl}
+                    alt={user.fullName || "รูปภาพโปรไฟล์"}
+                    width={64}
+                    height={64}
+                    className="h-16 w-16 shrink-0 rounded-[var(--radius-md)] border border-[var(--color-line)] object-cover"
+                  />
                 ) : (
-                  <span className="inline-flex items-center justify-center w-[72px] h-[72px] text-[72px] text-text-secondary" aria-hidden="true">👤</span>
+                  <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] text-[var(--color-stone)]">
+                    <PersonIcon className="h-7 w-7" />
+                  </div>
                 )}
 
-                {/* Name + Email + Role */}
-                <div className="min-w-0 flex-1 pt-1">
-                  <h2 className="truncate font-serif text-2xl font-medium text-text-heading">
+                <div className="min-w-0 flex-1">
+                  <h2 className="truncate font-serif text-[22px] font-semibold text-[var(--color-ink)]">
                     {user?.fullName || user?.username || "ผู้ร่วมเขียน"}
                   </h2>
-                  <p className="mt-1 truncate font-mono text-xs text-text-secondary/60">
+                  <p className="mt-0.5 truncate font-mono text-[12px] text-[var(--color-stone)]">
                     {user?.primaryEmailAddress?.emailAddress}
                   </p>
-                  <span className="mt-2.5 inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-accent/8 px-3 py-0.5 text-sm font-medium text-text-secondary/80">
-                    <span className={`h-1.5 w-1.5 rounded-full ${admin ? "bg-concept" : "bg-accent"}`} />
+                  <span className="ds-num mt-2 inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] border border-[var(--color-bronze)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-bronze-dark)]">
                     {admin ? "ผู้ดูแลระบบ" : "นักเขียน"}
                   </span>
                 </div>
               </div>
-            </div>
 
-            {/* Divider */}
-            <div className="mx-8 h-px bg-gradient-to-r from-transparent via-border/40 to-transparent" />
+              <div className="mt-6 space-y-3">
+                <Link
+                  href="/studio/editor"
+                  className="flex h-11 w-full items-center justify-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-5 text-[14px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)]"
+                >
+                  <EditIcon className="h-4 w-4" />
+                  <span>เข้าสู่ห้องเขียน</span>
+                  <ArrowRightIcon className="h-4 w-4" />
+                </Link>
 
-            {/* Actions */}
-            <div className="px-8 py-6 space-y-3">
-              {/* Primary CTA — เข้าสู่ห้องเขียน */}
-              <Link
-                href="/studio/editor"
-                className="group/btn relative flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-xl bg-gradient-to-br from-accent to-accent px-6 py-3.5 text-sm font-semibold text-text-inverse shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/20 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
-              >
-                  <EditIcon className="h-5 w-5" />
-                เข้าสู่ห้องเขียน
-                <ArrowRightIcon className="h-[18px] w-[18px] transition-transform duration-300 group-hover/btn:translate-x-1" />
-              </Link>
+                {admin ? (
+                  <div className="grid grid-cols-2 gap-3">
+                    <Link
+                      href="/studio/users"
+                      className="flex h-10 items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] px-3 text-[13px] font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
+                    >
+                      <EditIcon className="h-4 w-4 text-[var(--color-bronze-dark)]" />
+                      <span>จัดการผู้ใช้</span>
+                    </Link>
+                    <Link
+                      href="/studio/comments"
+                      className="flex h-10 items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] px-3 text-[13px] font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
+                    >
+                      <QuoteIcon className="h-4 w-4 text-[var(--color-bronze-dark)]" />
+                      <span>ดูแลความเห็น</span>
+                    </Link>
+                  </div>
+                ) : null}
 
-              {/* Admin grid — จัดการผู้ใช้ / ดูแลความเห็น */}
-              {admin ? (
-                <div className="grid grid-cols-2 gap-2.5">
-                  <Link
-                    href="/studio/users"
-                    className="group/admin flex items-center gap-2.5 rounded-xl border border-border/30 bg-text-heading/[0.02] px-4 py-3 text-left text-xs font-medium text-text-heading transition-all duration-300 hover:-translate-y-0.5 hover:border-concept/40 hover:bg-concept/5 hover:shadow-lg hover:shadow-concept/5"
+                <div className="flex gap-3 pt-1">
+                  <button
+                    type="button"
+                    onClick={() => clerk.openUserProfile()}
+                    className="flex h-10 flex-1 items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 text-[13px] font-medium text-[var(--color-graphite)] transition-colors hover:border-[var(--color-bronze)] hover:text-[var(--color-ink)] cursor-pointer"
                   >
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-concept/20 bg-concept/10 text-concept transition-transform duration-300 group-hover/admin:scale-110">
-                      <EditIcon className="h-4 w-4" />
-                    </span>
-                    <div>
-                      <span className="block text-[11px] text-text-heading">จัดการผู้ใช้</span>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/studio/comments"
-                    className="group/admin flex items-center gap-2.5 rounded-xl border border-border/30 bg-text-heading/[0.02] px-4 py-3 text-left text-xs font-medium text-text-heading transition-all duration-300 hover:-translate-y-0.5 hover:border-thinker/40 hover:bg-thinker/5 hover:shadow-lg hover:shadow-thinker/5"
+                    จัดการบัญชี
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => clerk.signOut({ redirectUrl: "/studio" })}
+                    className="flex h-10 flex-1 items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 text-[13px] font-medium text-[var(--color-danger)] transition-colors hover:border-[var(--color-danger)] cursor-pointer"
                   >
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-thinker/20 bg-thinker/10 text-thinker transition-transform duration-300 group-hover/admin:scale-110">
-                      <QuoteIcon className="h-4 w-4" />
-                    </span>
-                    <div>
-                      <span className="block text-[11px] text-text-heading">ดูแลความเห็น</span>
-                    </div>
-                  </Link>
+                    <LogoutIcon className="h-4 w-4" />
+                    <span>ออกจากระบบ</span>
+                  </button>
                 </div>
-              ) : null}
-
-              {/* Secondary actions — จัดการบัญชี / ออกจากระบบ */}
-              <div className="flex gap-2.5 pt-1">
-                <button
-                  onClick={() => clerk.openUserProfile()}
-                  className="group/sec flex flex-1 items-center justify-center gap-2 rounded-xl border border-border/30 bg-text-heading/[0.015] px-4 py-2.5 text-[11px] font-medium text-text-secondary/70 transition-all duration-300 hover:border-accent/30 hover:text-text-heading hover:bg-text-heading/[0.04]"
-                >
-                  <EditIcon className="h-[15px] w-[15px] transition-transform duration-300 group-hover/sec:rotate-45" />
-                  จัดการบัญชี
-                </button>
-                <button
-                  onClick={() => clerk.signOut({ redirectUrl: "/studio" })}
-                  className="group/sec flex flex-1 items-center justify-center gap-2 rounded-xl border border-border/30 bg-text-heading/[0.015] px-4 py-2.5 text-[11px] font-medium text-text-secondary/70 transition-all duration-300 hover:border-error/30 hover:text-error hover:bg-error/5"
-                >
-                  <LogoutIcon className="h-[15px] w-[15px] transition-transform duration-300 group-hover/sec:-translate-x-0.5" />
-                  ออกจากระบบ
-                </button>
               </div>
             </div>
-          </div>
 
-          {/* Byline */}
-          <p className="mt-6 text-center text-[11px] text-text-secondary/40">
-            สำหรับการอ่านและเก็บบทความ ไปที่{" "}
-            <Link href="/th/login" className="text-accent/70 hover:text-accent font-medium transition-colors">
-              บัญชีนักอ่าน
-            </Link>
-          </p>
-        </div>
-      </SignedIn>
-    </main>
-    </>
+            <p className="mt-5 text-center text-[12px] text-[var(--color-stone)]">
+              สำหรับการอ่านและเก็บบทความ ไปที่{" "}
+              <Link href="/th/login" className="font-medium text-[var(--color-bronze-dark)] hover:underline">
+                บัญชีนักอ่าน
+              </Link>
+            </p>
+          </div>
+        </SignedIn>
+      </main>
+    </div>
   );
 }

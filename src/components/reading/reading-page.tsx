@@ -17,6 +17,7 @@ import {
   ArrowRightIcon,
   KnowledgeHubIcon,
   CloseIcon,
+  BookmarkIcon,
 } from "@/components/icons";
 import { Tooltip } from "@/components/tooltip";
 import { ContentCardList } from "@/components/content-card";
@@ -90,14 +91,13 @@ function readTime(entry: ContentEntry): string {
 
 function MetaCell({ label, value }: { label: string; value: ReactNode }) {
   return (
-    <div className="archron-panel p-4">
-      <dt className="text-xs tracking-[0.04em] text-text-secondary">{label}</dt>
-      <dd className="mt-1 text-sm leading-snug text-text-heading">{value}</dd>
+    <div className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] p-4">
+      <dt className="text-[12px] tracking-[0.04em] text-[var(--color-stone)]">{label}</dt>
+      <dd className="ds-num mt-1 text-[14px] leading-snug text-[var(--color-ink)]">{value}</dd>
     </div>
   );
 }
 
-// หัวข้อ Header 3 พร้อมไอคอนเส้นในกรอบ accent (สีตาม Cosmology ของหน้าผ่าน --accent)
 function SectionH3({
   icon: Icon,
   children,
@@ -108,17 +108,8 @@ function SectionH3({
   className?: string;
 }) {
   return (
-    <h2 className={`flex items-center gap-3 font-serif text-fluid-h3 text-text-heading ${className}`}>
-      <span
-        className="flex h-9 w-9 flex-none items-center justify-center rounded-lg border"
-        style={{
-          color: "var(--accent)",
-          borderColor: "color-mix(in srgb, var(--accent) 30%, transparent)",
-          backgroundColor: "color-mix(in srgb, var(--accent) 9%, transparent)",
-        }}
-      >
-        <Icon className="h-5 w-5" />
-      </span>
+    <h2 className={`flex items-center gap-2.5 border-b border-[var(--color-line)] pb-2.5 text-[21px] font-semibold text-[var(--color-ink)] ${className}`}>
+      <Icon className="h-5 w-5 shrink-0 text-[var(--color-bronze-dark)]" />
       <span>{children}</span>
     </h2>
   );
@@ -272,14 +263,6 @@ export async function ReadingPage({
       </aside>
 
       <main id="reading-article" className="relative z-10 w-full tpl-reading pb-24 pt-10 lg:mx-0">
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 top-0 h-[600px] -z-10"
-          style={{
-            background:
-              "radial-gradient(ellipse 70% 55% at 50% 0%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 100%)",
-          }}
-        />
         {/* Breadcrumb + Font Size */}
         <div className="scroll-reveal flex flex-wrap items-center justify-between gap-3">
           <nav aria-label="เส้นทางนำทาง" className="flex w-full flex-wrap items-center gap-x-1 gap-y-0.5 text-xs text-text-secondary sm:w-auto">
@@ -328,8 +311,8 @@ export async function ReadingPage({
           ) : null}
 
           {/* บันทึกไปยังหน้าการอ่าน */}
-          <div className="mt-4 flex items-center gap-1.5 text-xs text-accent font-medium">
-            <span className="inline-flex items-center justify-center w-4 h-4" aria-hidden="true">🔖</span>
+          <div className="mt-4 flex items-center gap-1.5 text-[12px] font-medium text-[var(--color-bronze-dark)]">
+            <BookmarkIcon className="h-4 w-4 shrink-0" />
             <span>บันทึกไปยังประวัติการอ่านแล้ว (สามารถอ่านต่อได้จากหน้าแรก)</span>
           </div>
 

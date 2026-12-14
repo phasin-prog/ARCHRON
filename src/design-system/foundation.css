@@ -1,0 +1,155 @@
+/* ============================================================================
+   ARCHRON Design Bible & Design System v1.0 — Scoped Global Foundation
+   ----------------------------------------------------------------------------
+   Entry point for Phase 1 Visual Foundation.
+   Element defaults are strictly scoped inside .ds-foundation / :where(.ds-foundation)
+   so Phase 2/3 opt-in routes never leak styles onto existing pages.
+   Note: Intentionally does NOT import tailwind-bridge.css.
+   ============================================================================ */
+
+@import "./tokens.css";
+@import "./themes.css";
+@import "./typography.css";
+@import "./grid.css";
+
+.ds-foundation {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--type-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:where(.ds-foundation) *,
+:where(.ds-foundation) *::before,
+:where(.ds-foundation) *::after {
+  box-sizing: border-box;
+  border-color: var(--color-line);
+}
+
+:where(.ds-foundation) h1 {
+  font-family: var(--font-serif);
+  font-size: var(--type-h1);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-h1);
+  letter-spacing: var(--tracking-h1);
+  color: var(--color-ink);
+  margin-block: 0;
+}
+
+:where(.ds-foundation) h2 {
+  font-family: var(--font-serif);
+  font-size: var(--type-h2);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-ink);
+  margin-block: 0;
+}
+
+:where(.ds-foundation) h3 {
+  font-family: var(--font-serif);
+  font-size: var(--type-h3);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-ink);
+  margin-block: 0;
+}
+
+:where(.ds-foundation) h4 {
+  font-family: var(--font-serif);
+  font-size: var(--type-h4);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-h4);
+  letter-spacing: var(--tracking-body);
+  color: var(--color-ink);
+  margin-block: 0;
+}
+
+:where(.ds-foundation) :is(h1, h2, h3, h4):lang(th) {
+  letter-spacing: 0;
+}
+
+:where(.ds-foundation) p {
+  font-family: var(--font-serif);
+  line-height: var(--leading-body);
+  max-width: var(--container-reading);
+  margin-block: 0;
+}
+
+:where(.ds-foundation) p + p {
+  margin-top: var(--paragraph-spacing);
+}
+
+:where(.ds-foundation) a {
+  color: var(--color-bronze-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+:where(.ds-foundation) a:hover {
+  color: var(--color-ink);
+}
+
+:where(.ds-foundation) :is(ul, ol) {
+  max-width: var(--container-reading);
+  margin-block: 0;
+  padding-inline-start: 1.5em;
+}
+
+:where(.ds-foundation) blockquote {
+  max-width: var(--container-reading);
+  margin-block: var(--spacing-list-gap);
+  margin-inline: 0;
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 2px solid var(--color-bronze);
+  color: var(--color-graphite);
+}
+
+:where(.ds-foundation) :is(code, pre) {
+  font-family: var(--font-mono);
+}
+
+:where(.ds-foundation) table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+:where(.ds-foundation) :is(th, td) {
+  border-bottom: var(--border-default);
+  padding: var(--space-3) var(--space-4);
+}
+
+/* ---- Accessibility: WCAG 2.2 AA Focus & Touch Targets ---- */
+:where(.ds-foundation) :focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.ds-touch-target {
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+}
+
+/* ---- Accessibility: Intentional Reduced Motion Policy ---- */
+@media (prefers-reduced-motion: reduce) {
+  .ds-foundation {
+    scroll-behavior: auto;
+  }
+
+  :where(.ds-foundation) *,
+  :where(.ds-foundation) *::before,
+  :where(.ds-foundation) *::after {
+    animation: none !important;
+    transition-property: opacity, background-color, border-color, color !important;
+    scroll-behavior: auto !important;
+  }
+}

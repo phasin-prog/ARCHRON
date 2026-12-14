@@ -1,0 +1,88 @@
+/* ============================================================================
+   ARCHRON Design Bible & Design System v1.0 — Reading Themes
+   ----------------------------------------------------------------------------
+   4 WCAG 2.2 AA calibrated reading surfaces scoped via [data-reading-theme].
+   ============================================================================ */
+
+[data-reading-theme="paper"] {
+  --reader-bg: #F7F6F2;
+  --reader-text: #20201E;
+  --reader-muted: #454541;
+  --reader-border: #E4E1D9;
+  --reader-accent: #76613F;
+  --reader-surface: #EFECE5;
+  color-scheme: light;
+}
+
+[data-reading-theme="white"] {
+  --reader-bg: #FFFFFF;
+  --reader-text: #252525;
+  --reader-muted: #454541;
+  --reader-border: #E4E1D9;
+  --reader-accent: #76613F;
+  --reader-surface: #F7F6F2;
+  color-scheme: light;
+}
+
+[data-reading-theme="sepia"] {
+  --reader-bg: #F1E8D7;
+  --reader-text: #463C30;
+  --reader-muted: #615545;
+  --reader-border: #DDD0BA;
+  --reader-accent: #76613F;
+  --reader-surface: #E9DEC9;
+  color-scheme: light;
+}
+
+[data-reading-theme="dark"] {
+  --reader-bg: #191A1C;
+  --reader-text: #E7E5DF;
+  --reader-muted: #A6A39B;
+  --reader-border: #2E3034;
+  --reader-accent: #9A8057;
+  --reader-surface: #232528;
+  color-scheme: dark;
+}
+
+/* ---- Scoped Reading Surface ---- */
+.ds-reading-surface {
+  background-color: var(--reader-bg, var(--color-paper, #F7F6F2));
+  color: var(--reader-text, var(--color-ink, #20201E));
+  transition:
+    background-color var(--duration-normal, 200ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    color var(--duration-normal, 200ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+.ds-reading-surface a {
+  color: var(--reader-accent, #76613F);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.ds-reading-surface ::selection {
+  background-color: color-mix(in srgb, var(--reader-accent, #76613F) 22%, transparent);
+  color: var(--reader-text, #20201E);
+}
+
+.ds-reading-surface :focus-visible {
+  outline: var(--focus-ring-width, 2px) solid var(--reader-accent, #76613F);
+  outline-offset: var(--focus-ring-offset, 2px);
+}
+
+.ds-reading-surface code,
+.ds-reading-surface pre {
+  font-family: var(--font-mono, "IBM Plex Mono", monospace);
+  background-color: var(--reader-surface, #EFECE5);
+  border: 1px solid var(--reader-border, #E4E1D9);
+}
+
+.ds-reading-surface blockquote {
+  border-inline-start: 2px solid var(--reader-accent, #76613F);
+  background-color: var(--reader-surface, #EFECE5);
+  color: var(--reader-muted, #454541);
+}
+
+.ds-reading-surface hr {
+  border: 0;
+  border-top: 1px solid var(--reader-border, #E4E1D9);
+}

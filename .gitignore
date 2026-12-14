@@ -29,3 +29,13 @@ node_modules/
 
 # opencode (contains API keys)
 /opencode.json
+
+# Agent skills (do not push)
+/.agent/skills/
+/.agents/skills/
+/.claude/skills/
+/.codex/skills/
+/.cursor/skills/
+/.gemini/skills/
+/.grok/skills/
+/skills-lock.json

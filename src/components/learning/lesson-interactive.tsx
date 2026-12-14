@@ -171,12 +171,12 @@ export function LessonInteractive({
 
                 {res && (
                   <div
-                    className={`rounded-xl border p-4 text-sm ${
+                    className={`rounded-[var(--radius-md)] border p-4 text-[14px] ${
                       !res.autoGraded
-                        ? "border-accent/30 bg-accent/5 text-text-body"
+                        ? "border-[var(--color-line)] bg-[var(--color-paper)] text-[var(--color-ink)]"
                         : res.isCorrect
-                        ? "border-emerald-600/30 bg-emerald-500/10 text-text-heading"
-                        : "border-amber-600/30 bg-amber-500/10 text-text-heading"
+                        ? "border-[var(--color-success)]/40 bg-[var(--color-success)]/10 text-[var(--color-ink)]"
+                        : "border-[var(--color-warning)]/40 bg-[var(--color-warning)]/10 text-[var(--color-ink)]"
                     }`}
                   >
                     {res.autoGraded && (
@@ -206,10 +206,10 @@ export function LessonInteractive({
         <button
           type="button"
           onClick={toggleCompletion}
-          className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${
+          className={`min-h-[44px] rounded-[var(--radius-md)] px-5 py-2.5 text-[14px] font-semibold transition-colors cursor-pointer ${
             status === "completed"
-              ? "border border-emerald-600/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
-              : "bg-accent text-text-inverse hover:opacity-95"
+              ? "border border-[var(--color-success)]/40 bg-[var(--color-success)]/10 text-[var(--color-success)]"
+              : "bg-[var(--color-ink)] text-[var(--color-paper)] hover:bg-[var(--color-graphite)]"
           }`}
         >
           {status === "completed" ? "✓ เรียนจบแล้ว (คลิกเพื่อยกเลิก)" : "ทำเครื่องหมายว่าเรียนจบ (Mark as Complete)"}

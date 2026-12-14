@@ -1,7 +1,0 @@
-:root {
-  --container-sm: 640px; --container-md: 768px;
-  --container-lg: 1024px; --container-xl: 1280px; --container-2xl: 1536px;
-  --container-prose: 75ch; --container-reading: 760px;
-  --container-narrow: 640px; --container-standard: 1024px;
-  --container-wide: 1280px; --container-full: 100%;
-}

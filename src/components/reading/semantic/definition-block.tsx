@@ -19,7 +19,7 @@ export function DefinitionBlock({
   category,
 }: DefinitionBlockProps) {
   return (
-    <div className="border-l-4 border-accent bg-accent/5 p-5 rounded-r-lg my-6 transition-all duration-300 shadow-2xs">
+    <div className="my-6 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5">
       {/* Header Row */}
       <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-accent/15 pb-3">
         <div className="flex items-baseline gap-2 flex-wrap">

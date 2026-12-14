@@ -1,151 +1,97 @@
 @import "tailwindcss";
-@import "./grid.css";
-@import "./layout.css";
-@import "./spacing.css";
-@import "./containers.css";
-@import "./motion.css";
-@import "./responsive.css";
-@import "./typography.css";
-@import "./texture.css";
-@import "./cards.css";
-@import "./icon.css";
-@import "./buttons.css";
-@import "./inputs.css";
-@import "./navigation.css";
-@import "./overlays.css";
-@import "./feedback.css";
-@import "./interaction.css";
+@import "../design-system/foundation.css";
+@import "../design-system/tailwind-bridge.css";
 
 /* ============================================================================
-   ARCHRON — Color System (Light Academic · 95-3-2)
+   ARCHRON Design Bible v1.0 — Font Bindings & Temporary Compatibility Aliases
    ----------------------------------------------------------------------------
-   95% Neutral Canvas — 3% Blue Accent — 2% Discipline Identity Tokens
-   "Color represents meaning, not decoration."
-   พื้นซับแสงสบายตา — Serif สงบบนแคนวาสว่าง — Blue เฉพาะ dominant action
-   Discipline identity tokens สำหรับ badges/icons/graph nodes เท่านั้น
-   Semantic สำหรับ status indicators เท่านั้น
+   Maps next/font/google variables into Design Bible tokens and provides
+   temporary @theme aliases for legacy utilities until Stage 5 cleanup.
    ============================================================================ */
+:root {
+  --font-sans: var(--font-ibm-plex-sans-thai), var(--font-ibm-plex-sans), sans-serif;
+  --font-serif: var(--font-noto-serif-thai), var(--font-source-serif-4), serif;
+  --font-mono: var(--font-ibm-plex-mono), monospace;
+}
+
 @theme {
-  /* ---- Neutral Canvas (95%) — SEP-inspired #F9F5F3 ---- */
-  --color-bg: #F9F5F3;            /* Page background — SEP warm off-white */
-  --color-bg-card: #FFFFFF;       /* Card surface — clean white */
-  --color-bg-elevated: #EDEBE9;   /* Hover states — SEP surface */
-  --color-surface-1: #EDEBE9;     /* Skeleton card bg */
-  --color-surface-2: #E3DFDB;     /* Skeleton secondary surface */
-  --color-surface-3: #D5D1CD;     /* Skeleton bar base */
-  --color-border: #D7D5D3;        /* Borders, dividers — SEP light gray */
-  --color-text-heading: #1A1815;  /* Headings — warm near-black */
-  --color-text-body: #3A3835;     /* Body text — warm dark gray */
-  --color-text-secondary: #65625C;/* Meta, captions — warm medium gray */
-  --color-text-inverse: #FFFFFF;  /* Text on accent/dark backgrounds */
+  /* ---- Temporary Compatibility Aliases (Legacy -> Design Bible v1.0) ---- */
+  --color-bg: #F7F6F2;
+  --color-bg-card: #FFFFFF;
+  --color-bg-elevated: #EFECE5;
+  --color-surface-1: #EFECE5;
+  --color-surface-2: #E4E1D9;
+  --color-surface-3: #D8D5CD;
+  --color-border: #E4E1D9;
+  --color-text-heading: #20201E;
+  --color-text-body: #20201E;
+  --color-text-secondary: #8C8981;
+  --color-text-inverse: #F7F6F2;
 
-  /* ---- Academic (Accent) — SEP Cardinal Red #8C1515 ---- */
-  --color-accent: #8C1515;        /* Links, active elements — Stanford Cardinal Red */
-  --color-accent-hover: #6B1010;  /* Hover state — darker cardinal */
-  --color-accent-on-bg: #8C1515;  /* Accent text on bg surfaces */
-  --color-accent-subtle: color-mix(in srgb, var(--color-accent) 15%, var(--color-bg-card)); /* Subtle background — matches accent hue */
+  --color-accent: #76613F;
+  --color-accent-hover: #20201E;
+  --color-accent-on-bg: #76613F;
+  --color-accent-subtle: #EFECE5;
 
-  /* ---- Focus First Accent Palette (4 voices) ---- */
-  --color-accent-knowledge: #2F3A5A;  /* Knowledge — deep navy */
-  --color-accent-wisdom: #C2A46E;     /* Wisdom — gold, warm parchment */
-  --color-accent-mind: #7E9B8F;       /* Mind — sage green, quiet focus */
-  --color-accent-spirit: #7A657F;     /* Spirit — dust purple, mystery */
+  --color-premium: #9A8057;
+  --color-premium-hover: #76613F;
+  --color-premium-subtle: #F1E8D7;
 
-  /* ---- Premium Gold (featured/premium only) ---- */
-  --color-premium: #B89A63;        /* Featured badges, premium elements */
-  --color-premium-hover: #C8AA73;  /* Hover state */
-  --color-premium-subtle: #F5F0E8; /* Subtle background */
+  --color-success: #47745B;
+  --color-success-subtle: color-mix(in srgb, var(--color-success) 14%, var(--color-bg-card));
+  --color-warning: #A77B35;
+  --color-warning-subtle: color-mix(in srgb, var(--color-warning) 14%, var(--color-bg-card));
+  --color-error: #A34F4A;
+  --color-error-subtle: color-mix(in srgb, var(--color-error) 14%, var(--color-bg-card));
 
-  /* ---- Knowledge Categories (badges/icons/graph nodes only) ---- */
-  --color-concept: #7BA3D4;       /* Warm Blue */
-  --color-thinker: #7AB57A;       /* Deep Green */
-  --color-theory: #A89AC8;        /* Purple */
-  --color-school: #7AACAC;        /* Teal */
-  --color-book: #D4A96A;          /* Amber */
-  --color-article: #C48A9A;       /* Rose */
-  --color-symbol: #D4B050;        /* Gold */
-  --color-timeline: #8A9AAA;      /* Slate */
-  --color-quote: #9ABA9A;         /* Sage */
-  --color-guide: #8A9AC8;         /* Indigo */
+  --color-interactive-primary: var(--color-accent);
+  --color-interactive-hover: var(--color-accent-hover);
+  --color-interactive-subtle: var(--color-accent-subtle);
+  --color-surface-card: var(--color-bg-card);
+  --color-surface-elevated: var(--color-bg-elevated);
+  --color-surface-hover: var(--color-bg-elevated);
+  --color-text-muted: var(--color-text-secondary);
+  --color-text-on-accent: var(--color-text-inverse);
+  --color-border-subtle: var(--color-border);
+  --color-border-emphasis: color-mix(in srgb, var(--color-accent) 40%, var(--color-border));
+  --color-focus-ring: var(--color-accent);
 
-  /* ---- 12 Disciplines Identity Tokens (2%) — badges/borders/hover only ---- */
-  --token-01-psychology: #1C5D99;
-  --token-02-philosophy: #6B4E71;
-  --token-03-anthropology: #C87D55;
-  --token-04-history: #8C6D46;
-  --token-05-language: #2A8C82;
-  --token-06-mythology: #A84B4B;
-  --token-07-religion: #8CCFAB;
-  --token-08-science: #0F62FE;
-  --token-09-symbolism: #435585;
-  --token-10-art: #BA5A82;
-  --token-11-future: #3887BE;
-  --token-12-civilization: #4A677E;
+  --color-card-bg: var(--color-surface-card);
+  --color-card-border: var(--color-border-subtle);
+  --color-card-hover-border: var(--color-border-emphasis);
+  --color-nav-bg: #F7F6F2;
+  --color-nav-border: var(--color-border-subtle);
+  --color-btn-primary-bg: #20201E;
+  --color-btn-primary-text: #F7F6F2;
+  --color-btn-primary-hover: #454541;
+  --color-badge-bg: var(--color-interactive-subtle);
+  --color-badge-text: var(--color-accent);
+  --color-input-bg: var(--color-bg-card);
+  --color-input-border: #D8D5CD;
+  --color-input-focus: var(--color-focus-ring);
 
-  /* ---- Semantic (status indicators only) ---- */
-  --color-success: #6AAA7A;       /* Published, approved */
-  --color-warning: #D4AA50;       /* Needs review, warning */
-  --color-error: #CC7A7A;         /* Error, critical */
-  --color-info: #7A8ABA;          /* Information */
-
-  /* ---- Shared Content Palette (graph/cosmology/roles/themes) ---- */
-  --color-steel-blue: #6E93A8;      /* Graph concept · Roles writer · Themes unconscious */
-  --color-sage-darker: #8AA395;     /* Graph person · Themes freedom */
-  --color-amber-gold: #C9A24A;      /* Graph book · Themes self */
-  --color-teal-green: #7FB08A;      /* Graph school · Themes individuation */
-  --color-silver-gray: #B9C2CE;     /* Graph symbol · Themes existence/symbol-myth */
-  --color-ash-gray: #9A948A;        /* Graph term · Roles user · Themes shadow */
-  --color-ochre-gold: #CBA45A;      /* Roles admin · Themes meaning */
-  --color-neutral-muted: #858992;   /* Dashboard stats · Content type fallback */
-  --color-gold-accent: #C49B55;     /* Dashboard article · Studio Clerk · Sources tier */
-  --color-muted-slate: #6A7A8A;     /* Dashboard archived · Cosmology framework */
-
-  /* ---- Cosmology Accents (knowledge categories) ---- */
-  --color-warm-gray: #8A8780;       /* Cosmology prima/term/default */
-  --color-soft-blue: #5B7FAB;       /* Cosmology psyche/framework */
-  --color-warm-gold: #C4A040;       /* Cosmology lumen/symbol-myth */
-  --color-amber-brown: #B58A5A;     /* Cosmology sapientia/book/primary-source */
-  --color-forest-green: #5A8A6A;    /* Cosmology mercurius/commentary */
-  --color-sage-green: #7A9A7A;      /* Cosmology humanitas/source-note */
-  --color-rose-muted: #AB6B7A;      /* Cosmology article/editorial */
-  --color-indigo-soft: #6A7AB5;     /* Cosmology reading-set */
-
-  /* ---- Status & Difficulty Accents ---- */
-  --color-red-muted: #B55A5A;       /* Needs source check */
-  --color-amber-dark: #C48A30;      /* Ready to publish / Advanced */
-  --color-green-forest: #4A8A5A;    /* Published / Beginner */
-  --color-blue-slate: #5A7AAA;      /* Intermediate / Website */
-
-  /* ---- Seal Progression Colors ---- */
-  --color-slate-dark: #465264;      /* Seal levels 1-2 */
-  --color-seal-academic: #8C3030;   /* Seal levels 3-4 — SEP cardinal */
-  --color-silver-light: #C7D0DB;    /* Seal levels 5-6 */
-
-  /* ---- Shadow color (for elevation — light bg, black shadow) ---- */
-  --color-shadow: #000000;
-
-  /* ---- Dynamic Typography — Classic Garamond (Pairing #5) ---- */
-  /* Heading = EB Garamond (อังกฤษ) + Noto Serif Thai (ไทย) */
-  --font-heading: var(--font-eb-garamond), var(--font-noto-serif-thai), "EB Garamond",
-    "Noto Serif Thai", Georgia, serif;
-  /* Body = Prompt (ไทย) + Crimson Pro (อังกฤษ) — serif วิชาการ อ่านลื่น */
-  --font-body: var(--font-prompt), var(--font-crimson-pro), "Prompt",
-    "Crimson Pro", system-ui, sans-serif;
-  /* UI / Labels = Figtree (อังกฤษ) + Prompt (ไทย) */
-  --font-ui: var(--font-figtree), var(--font-prompt), "Figtree",
-    "Prompt", system-ui, sans-serif;
-  /* alias เดิม — ให้ utility ที่มีอยู่ทำงานต่อโดยไม่ต้องแก้รายไฟล์ */
+  /* ---- Legacy Font Aliases -> Design Bible v1.0 ---- */
+  --font-ui: var(--font-ibm-plex-sans-thai), var(--font-ibm-plex-sans), sans-serif;
+  --font-heading: var(--font-ibm-plex-sans-thai), var(--font-source-serif-4), sans-serif;
+  --font-body: var(--font-noto-serif-thai), var(--font-source-serif-4), serif;
   --font-sans: var(--font-ui);
-  --font-serif: var(--font-heading);
-  --font-display: var(--font-eb-garamond), "EB Garamond", Georgia, serif;
-  --font-wordmark: var(--font-eb-garamond), "EB Garamond", Georgia, serif;
-  --font-mono: "JetBrains Mono", "SF Mono", "Fira Code", "Cascadia Code", ui-monospace, monospace;
+  --font-serif: var(--font-body);
+  --font-display: var(--font-source-serif-4), var(--font-noto-serif-thai), serif;
+  --font-wordmark: var(--font-ibm-plex-sans), sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), monospace;
+
+  --measure: 720px;
+  --ease-soft: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 150ms;
+  --dur-base: 200ms;
+  --dur-slow: 300ms;
 
   /* ── Editor (studio form inputs) ─────── */
-  --color-editor-input-bg: color-mix(in srgb, var(--color-text-heading) 25%, transparent);
-  --color-editor-input-border: color-mix(in srgb, var(--color-text-heading) 20%, transparent);
-  --color-editor-input-focus: var(--color-accent);
-  --color-editor-label: var(--color-text-body);
+  --color-editor-input-bg: #FFFFFF;
+  --color-editor-input-border: #D8D5CD;
+  --color-editor-input-focus: #76613F;
+  --color-editor-label: #454541;
 }
 
 /* ── Z-index Scale (centralized — ห้ามใช้ magic numbers) ─────── */
@@ -629,18 +575,17 @@
 /* Core-Epiphany blockquote — แถบสีฟ้า Academic ด้านซ้าย + ผิว surface อบอุ่น */
 .md-body blockquote {
   position: relative;
-  margin: 2.25rem 0;
-  padding: 1.25rem 1.75rem 1.25rem 2.5rem;
-  border: 1px solid var(--color-border);
-  border-left: 4px solid var(--color-accent);
-  border-radius: 0 0.6rem 0.6rem 0;
-  background: var(--color-bg-elevated);
-  color: var(--color-text-body);
+  margin: 2rem 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border: none;
+  border-left: 2px solid var(--color-bronze);
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-graphite);
   font-family: var(--font-serif);
-  font-size: 1.1rem;
+  font-size: 1.0625rem;
   line-height: 1.8;
   font-style: italic;
-  box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.04);
 }
 .md-body blockquote::before {
   content: "\201C";
@@ -970,38 +915,7 @@
 
 
 
-/* ============================================================================
-   Atmosphere System — per-page ambient gradient overlays (::before)
-   ============================================================================ */
-.atmo-magazine {
-  --cosmology-accent: #6E93A8;
-}
-.atmo-magazine::before {
-  content: "";
-  position: fixed; inset: 0; z-index: var(--z-base);
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--color-psyche) 10%, transparent) 0%, transparent 60%);
-}
 
-.atmo-dictionary {
-  --cosmology-accent: #6E93A8;
-}
-.atmo-dictionary::before {
-  content: "";
-  position: fixed; inset: 0; z-index: var(--z-base);
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at 50% 100%, color-mix(in srgb, var(--color-lumen) 12%, transparent) 0%, transparent 50%),
-    radial-gradient(ellipse at 50% 50%, color-mix(in srgb, var(--color-psyche) 6%, transparent) 0%, transparent 70%);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .atmo-magazine::before,
-  .atmo-dictionary::before {
-    content: none;
-  }
-}
 
 /* ============================================================================
    Reading Grid — sidebar collapse adjustments
@@ -1036,16 +950,22 @@
   }
 }
 
-/* ── Comprehensive reduced-motion guard — catches every animation on the site ── */
-/* Covers: feedback.css (spinner, dots, shimmer, pulse-ring), overlays.css (toast-in/out),
-          buttons.css (spin), and any future animation not yet covered by specific rules */
+/* ── Intentional reduced-motion guard: disable spatial motion, preserve subtle opacity/color feedback ── */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    animation: none !important;
+    transition-property: opacity, background-color, border-color, color !important;
     scroll-behavior: auto !important;
   }
+}
+
+
+/* Design Bible v1.0 Container Alias for Restructured Routes */
+.tpl-content {
+  width: 100%;
+  max-width: var(--container-main);
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
 }

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   CONCEPT_FAMILIES,
   type ConceptFamily,
@@ -19,12 +20,12 @@ type ActiveDetail = {
 };
 
 function findInitialSelection(initialFocus?: string): {
-  familyId: string;
+  familyId: string | null;
   slug: string;
 } {
   if (initialFocus) {
     for (const fam of CONCEPT_FAMILIES) {
-      if (fam.root.slug === initialFocus) {
+      if (fam.id === initialFocus || fam.root.slug === initialFocus) {
         return { familyId: fam.id, slug: fam.root.slug };
       }
       for (const br of fam.branches) {
@@ -40,7 +41,7 @@ function findInitialSelection(initialFocus?: string): {
     }
   }
   return {
-    familyId: CONCEPT_FAMILIES[0].id,
+    familyId: null, // Default: แสดงหน้าคั่นแบบ Card Design ก่อน
     slug: CONCEPT_FAMILIES[0].root.slug,
   };
 }
@@ -84,58 +85,190 @@ function getActiveDetail(fam: ConceptFamily, selectedSlug: string): ActiveDetail
   };
 }
 
+function countFamilyNodes(fam: ConceptFamily): number {
+  const childCount = fam.branches.reduce((acc, b) => acc + b.children.length, 0);
+  return 1 + fam.branches.length + childCount;
+}
+
 export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
+  const router = useRouter();
   const initial = useMemo(() => findInitialSelection(initialFocus), [initialFocus]);
-  const [familyId, setFamilyId] = useState(initial.familyId);
+  const [familyId, setFamilyId] = useState<string | null>(initial.familyId);
   const [selectedSlug, setSelectedSlug] = useState(initial.slug);
   const [query, setQuery] = useState("");
 
   const family = useMemo(
-    () => CONCEPT_FAMILIES.find((f) => f.id === familyId) ?? CONCEPT_FAMILIES[0],
+    () => (familyId ? CONCEPT_FAMILIES.find((f) => f.id === familyId) ?? null : null),
     [familyId]
   );
 
   const activeDetail = useMemo(
-    () => getActiveDetail(family, selectedSlug),
+    () => (family ? getActiveDetail(family, selectedSlug) : null),
     [family, selectedSlug]
   );
 
   const q = query.trim().toLowerCase();
   const isMatch = (text: string) => (q ? text.toLowerCase().includes(q) : false);
 
-  const handleSelectFamily = (id: string) => {
-    setFamilyId(id);
-    const nextFam = CONCEPT_FAMILIES.find((f) => f.id === id) ?? CONCEPT_FAMILIES[0];
-    setSelectedSlug(nextFam.root.slug);
+  const openFamily = (fam: ConceptFamily) => {
+    setFamilyId(fam.id);
+    setSelectedSlug(fam.root.slug);
+    setQuery("");
+    router.replace(`/constellation?focus=${fam.id}`, { scroll: false });
   };
 
-  return (
-    <div className="space-y-6">
-      {/* Controls: Family Pills + Search */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap gap-2" role="tablist" aria-label="เลือกตระกูลแนวคิด">
-          {CONCEPT_FAMILIES.map((f) => {
-            const active = f.id === family.id;
-            return (
-              <button
-                key={f.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => handleSelectFamily(f.id)}
-                className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors ${
-                  active
-                    ? "border-premium bg-premium/15 text-text-heading"
-                    : "border-border bg-bg-card text-text-secondary hover:border-accent/40 hover:text-text-heading"
-                }`}
-              >
-                {f.name}
-              </button>
-            );
-          })}
+  const backToHub = () => {
+    setFamilyId(null);
+    setQuery("");
+    router.replace("/constellation", { scroll: false });
+  };
+
+  // ── Stage 1: Card Design Landing Gate (หน้าคั่นก่อนเข้าผังตระกูล) ─────────
+  if (!family || !activeDetail) {
+    const filteredFamilies = CONCEPT_FAMILIES.filter((fam) => {
+      if (!q) return true;
+      const hay = [
+        fam.name,
+        fam.founder.label,
+        fam.root.title,
+        fam.root.thai,
+        ...fam.branches.flatMap((b) => [b.title, b.thai, ...b.children.map((c) => `${c.title} ${c.thai}`)]),
+      ]
+        .join(" ")
+        .toLowerCase();
+      return hay.includes(q);
+    });
+
+    return (
+      <div className="space-y-6">
+        <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+          <p className="text-sm text-text-secondary">
+            เลือก <strong className="text-text-heading">ตระกูลแนวคิดหลัก</strong> ด้านล่างเพื่อเปิดดูแผนผังสายตระกูลและรากที่มา
+          </p>
+          <div className="relative w-full sm:w-72">
+            <SearchIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-text-secondary" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="ค้นหาตระกูลหรือรากแนวคิด..."
+              aria-label="ค้นหาตระกูลแนวคิด"
+              className="w-full rounded-full border border-border bg-bg-card py-2 pl-9 pr-4 text-xs text-text-heading placeholder:text-text-secondary focus:border-accent focus:outline-none"
+            />
+          </div>
         </div>
 
-        <div className="relative w-full sm:w-64">
+        {filteredFamilies.length === 0 ? (
+          <div className="rounded-2xl border border-border bg-bg-card p-10 text-center">
+            <p className="font-serif text-base font-medium text-text-heading">
+              ไม่พบตระกูลแนวคิดที่ตรงกับคำค้นหา
+            </p>
+            <button
+              type="button"
+              onClick={() => setQuery("")}
+              className="mt-4 rounded-full bg-accent px-4 py-2 text-xs font-medium text-text-inverse"
+            >
+              แสดงตระกูลทั้งหมด
+            </button>
+          </div>
+        ) : (
+          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {filteredFamilies.map((fam) => {
+              const totalNodes = countFamilyNodes(fam);
+              return (
+                <button
+                  key={fam.id}
+                  type="button"
+                  onClick={() => openFamily(fam)}
+                  className="group flex flex-col justify-between rounded-2xl border border-border bg-bg-card p-6 text-left transition-all hover:-translate-y-0.5 hover:border-premium/60 hover:bg-bg-elevated hover:shadow-md"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="rounded-full bg-premium/15 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-premium">
+                        Origin Root
+                      </span>
+                      <span className="text-xs text-text-secondary">
+                        {totalNodes} แนวคิดในสาย
+                      </span>
+                    </div>
+
+                    <h2 className="mt-4 font-serif text-2xl font-bold text-text-heading group-hover:text-accent">
+                      {fam.root.title}
+                    </h2>
+                    <p className="mt-1 text-xs font-medium text-accent">{fam.root.thai}</p>
+                    <p className="mt-1 text-xs text-text-secondary">{fam.name}</p>
+
+                    <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-text-body">
+                      {fam.root.desc}
+                    </p>
+
+                    <div className="mt-4 flex flex-wrap gap-1.5">
+                      {fam.branches.map((br) => (
+                        <span
+                          key={br.slug}
+                          className="rounded-full border border-border bg-bg px-2.5 py-0.5 text-[11px] text-text-secondary"
+                        >
+                          {br.title}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="mt-5 flex items-center justify-between border-t border-border/60 pt-4 text-xs">
+                    <span className="text-text-secondary truncate max-w-[60%]">
+                      {fam.founder.label}
+                    </span>
+                    <span className="inline-flex items-center gap-1 font-semibold text-accent">
+                      ดูสายตระกูล <ArrowRightIcon className="h-3.5 w-3.5" />
+                    </span>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  // ── Stage 2: Selected Family Lineage Tree + Inspector ────────────────────
+  return (
+    <div className="space-y-6">
+      {/* Top Bar: Back to Card Hub + Family Switcher + Search */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={backToHub}
+            className="inline-flex items-center gap-1.5 rounded-full border border-border bg-bg-card px-3.5 py-1.5 text-xs font-medium text-text-heading transition-colors hover:border-accent hover:text-accent"
+          >
+            ← กลับไปเลือกตระกูลทั้งหมด
+          </button>
+          <span className="text-xs text-text-secondary hidden sm:inline">|</span>
+          <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="สลับตระกูลแนวคิด">
+            {CONCEPT_FAMILIES.map((f) => {
+              const active = f.id === family.id;
+              return (
+                <button
+                  key={f.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => openFamily(f)}
+                  className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                    active
+                      ? "border-premium bg-premium/15 text-text-heading"
+                      : "border-border bg-bg-card text-text-secondary hover:border-accent/40 hover:text-text-heading"
+                  }`}
+                >
+                  {f.root.title}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <div className="relative w-full sm:w-60">
           <SearchIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-text-secondary" />
           <input
             type="search"

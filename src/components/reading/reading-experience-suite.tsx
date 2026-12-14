@@ -2,6 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import {
+  BookmarkActiveIcon,
+  BookmarkIcon,
+  EditIcon,
+  VolumeIcon,
+} from "@/components/icons";
+import {
   DEFAULT_READING_PREFS,
   loadReadingPreferences,
   resetReadingPreferences,
@@ -51,17 +57,28 @@ export function ReadingExperienceSuite({
   const [noteTitle, setNoteTitle] = useState("");
   const [noteBody, setNoteBody] = useState("");
 
-  // TTS state
+  // TTS state (initialized false for SSR hydration safety, checked in useEffect)
   const [ttsPlaying, setTtsPlaying] = useState(false);
   const [ttsRate, setTtsRate] = useState(1);
-  const ttsSupported = typeof window !== "undefined" && "speechSynthesis" in window;
+  const [ttsSupported, setTtsSupported] = useState(false);
   const scrollTimerRef = useRef<number | null>(null);
 
   // Apply reading preferences to #reading-article
   useEffect(() => {
+    setTtsSupported(typeof window !== "undefined" && "speechSynthesis" in window);
     const loaded = loadReadingPreferences();
     setPrefs(loaded);
   }, []);
+
+  // Dismiss active reading drawer on Escape
+  useEffect(() => {
+    if (!openPanel) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpenPanel(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [openPanel]);
 
   useEffect(() => {
     const articleEl = document.getElementById("reading-article");
@@ -144,6 +161,15 @@ export function ReadingExperienceSuite({
     };
   }, [slug]);
 
+  useEffect(() => {
+    if (!openPanel) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpenPanel(null);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [openPanel]);
+
   const updatePref = <K extends keyof ReadingPreferences>(key: K, val: ReadingPreferences[K]) => {
     const next = { ...prefs, [key]: val };
     setPrefs(next);
@@ -213,8 +239,8 @@ export function ReadingExperienceSuite({
     <>
       {/* Resume Reading Toast */}
       {resumePct !== null && (
-        <div className="fixed bottom-20 left-1/2 z-40 flex -translate-x-1/2 items-center gap-3 rounded-full border border-accent/30 bg-bg-card px-4 py-2 text-xs shadow-lg">
-          <span className="text-text-body">อ่านค้างไว้ที่ {resumePct}%</span>
+        <div className="ds-num fixed bottom-16 left-1/2 z-40 flex -translate-x-1/2 items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-bronze)] bg-[var(--color-white)] px-4 py-2 text-[12px]">
+          <span className="text-[var(--color-ink)]">อ่านค้างไว้ที่ {resumePct}%</span>
           <button
             type="button"
             onClick={() => {
@@ -222,14 +248,14 @@ export function ReadingExperienceSuite({
               window.scrollTo({ top: (docHeight * resumePct) / 100, behavior: "smooth" });
               setResumePct(null);
             }}
-            className="font-semibold text-accent hover:underline"
+            className="font-semibold text-[var(--color-bronze-dark)] hover:underline cursor-pointer"
           >
             อ่านต่อ
           </button>
           <button
             type="button"
             onClick={() => setResumePct(null)}
-            className="text-text-secondary hover:text-text-heading"
+            className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-[var(--radius-sm)] text-[var(--color-stone)] hover:text-[var(--color-ink)] cursor-pointer"
             aria-label="ปิดการแจ้งเตือน"
           >
             ✕
@@ -237,56 +263,104 @@ export function ReadingExperienceSuite({
         </div>
       )}
 
-      {/* Compact Floating Toolbar */}
-      <div className="fixed bottom-4 left-1/2 z-40 flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-border bg-bg-card/95 px-3 py-1.5 shadow-lg backdrop-blur">
+      {/* Editorial Reading Bar (4 Themes directly clickable + Controls, zero blur/shadow) */}
+      <div className="fixed bottom-4 left-1/2 z-40 flex max-w-[96vw] -translate-x-1/2 flex-wrap items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5">
+        {/* Direct 1-click 4 Reading Themes */}
+        <div className="flex items-center gap-1 pr-1.5 border-r border-[var(--color-line)]" role="group" aria-label="เลือกธีมการอ่าน">
+          {(
+            [
+              ["paper", "Paper", "#F7F6F2", "#20201E"],
+              ["contrast", "White", "#FFFFFF", "#252525"],
+              ["sepia", "Sepia", "#F1E8D7", "#463C30"],
+              ["night", "Dark", "#191A1C", "#E7E5DF"],
+            ] as const
+          ).map(([k, label, bg, fg]) => {
+            const active = prefs.theme === k;
+            return (
+              <button
+                key={k}
+                type="button"
+                onClick={() => updatePref("theme", k)}
+                aria-pressed={active}
+                title={`ธีม ${label}`}
+                style={{ backgroundColor: bg, color: fg }}
+                className={`ds-num rounded-[var(--radius-sm)] border px-2 py-1 text-[11px] font-medium transition-colors cursor-pointer ${
+                  active
+                    ? "border-[var(--color-bronze-dark)] ring-1 ring-[var(--color-bronze-dark)]"
+                    : "border-[var(--color-line)] hover:border-[var(--color-bronze)]"
+                }`}
+              >
+                {label}
+              </button>
+            );
+          })}
+        </div>
+
         <button
           type="button"
           onClick={toggleBookmark}
-          className={`rounded-full px-3 py-1.5 text-xs font-medium transition-colors ${
-            bookmarked ? "bg-accent text-text-inverse" : "text-text-body hover:text-accent"
+          className={`inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] px-2.5 py-1 text-[12px] font-medium transition-colors cursor-pointer ${
+            bookmarked
+              ? "bg-[var(--color-ink)] text-[var(--color-paper)]"
+              : "text-[var(--color-graphite)] hover:text-[var(--color-ink)]"
           }`}
           aria-pressed={bookmarked}
         >
-          {bookmarked ? "★ บันทึกแล้ว" : "☆ บุ๊กมาร์ก"}
+          {bookmarked ? (
+            <BookmarkActiveIcon className="h-3.5 w-3.5" />
+          ) : (
+            <BookmarkIcon className="h-3.5 w-3.5" />
+          )}
+          <span>{bookmarked ? "บันทึกแล้ว" : "บุ๊กมาร์ก"}</span>
         </button>
         <button
           type="button"
           onClick={() => setOpenPanel(openPanel === "settings" ? null : "settings")}
-          className={`rounded-full px-3 py-1.5 text-xs font-medium transition-colors ${
-            openPanel === "settings" ? "bg-accent/15 text-accent" : "text-text-body hover:text-accent"
+          className={`rounded-[var(--radius-sm)] px-2.5 py-1 text-[12px] font-medium transition-colors cursor-pointer ${
+            openPanel === "settings"
+              ? "bg-[var(--color-paper)] text-[var(--color-bronze-dark)] border border-[var(--color-bronze)]"
+              : "text-[var(--color-graphite)] hover:text-[var(--color-ink)]"
           }`}
         >
-          Aa ตั้งค่าการอ่าน
+          Aa ตั้งค่า
         </button>
         <button
           type="button"
           onClick={() => setOpenPanel(openPanel === "notes" ? null : "notes")}
-          className={`rounded-full px-3 py-1.5 text-xs font-medium transition-colors ${
-            openPanel === "notes" ? "bg-accent/15 text-accent" : "text-text-body hover:text-accent"
+          className={`ds-num inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] px-2.5 py-1 text-[12px] font-medium transition-colors cursor-pointer ${
+            openPanel === "notes"
+              ? "bg-[var(--color-paper)] text-[var(--color-bronze-dark)] border border-[var(--color-bronze)]"
+              : "text-[var(--color-graphite)] hover:text-[var(--color-ink)]"
           }`}
         >
-          ✎ บันทึก ({notes.length})
+          <EditIcon className="h-3.5 w-3.5" />
+          <span>บันทึก ({notes.length})</span>
         </button>
         {ttsSupported && (
           <button
             type="button"
             onClick={() => setOpenPanel(openPanel === "tts" ? null : "tts")}
-            className={`rounded-full px-3 py-1.5 text-xs font-medium transition-colors ${
+            className={`inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] px-2.5 py-1 text-[12px] font-medium transition-colors cursor-pointer ${
               ttsPlaying || openPanel === "tts"
-                ? "bg-accent/15 text-accent"
-                : "text-text-body hover:text-accent"
+                ? "bg-[var(--color-paper)] text-[var(--color-bronze-dark)] border border-[var(--color-bronze)]"
+                : "text-[var(--color-graphite)] hover:text-[var(--color-ink)]"
             }`}
           >
-            {ttsPlaying ? "🔊 กำลังอ่าน" : "🔈 ฟังเสียง"}
+            <VolumeIcon className="h-3.5 w-3.5" />
+            <span>{ttsPlaying ? "กำลังอ่าน" : "ฟังเสียง"}</span>
           </button>
         )}
       </div>
 
       {/* Settings Drawer */}
       {openPanel === "settings" && (
-        <div className="fixed bottom-16 left-1/2 z-40 w-[min(92vw,420px)] -translate-x-1/2 rounded-2xl border border-border bg-bg-card p-5 shadow-2xl space-y-4">
-          <div className="flex items-center justify-between">
-            <h3 className="font-heading text-sm font-semibold text-text-heading">
+        <div
+          role="dialog"
+          aria-label="ตั้งค่าการอ่าน"
+          className="ds-num fixed bottom-16 left-1/2 z-40 w-[min(92vw,420px)] -translate-x-1/2 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4"
+        >
+          <div className="flex items-center justify-between border-b border-[var(--color-line)] pb-2.5">
+            <h3 className="text-[14px] font-semibold text-[var(--color-ink)]">
               ตั้งค่าการอ่าน (Reading Settings)
             </h3>
             <button
@@ -294,31 +368,31 @@ export function ReadingExperienceSuite({
               onClick={() => {
                 setPrefs(resetReadingPreferences());
               }}
-              className="text-xs text-accent hover:underline"
+              className="text-[12px] text-[var(--color-bronze-dark)] hover:underline cursor-pointer"
             >
               คืนค่าเริ่มต้น
             </button>
           </div>
 
           <div>
-            <p className="text-xs text-text-secondary mb-1.5">ธีมการอ่าน (Theme)</p>
+            <p className="text-[12px] text-[var(--color-stone)] mb-1.5">ธีมการอ่าน (Theme)</p>
             <div className="grid grid-cols-4 gap-1.5">
               {(
                 [
                   ["paper", "Paper"],
+                  ["contrast", "White"],
                   ["sepia", "Sepia"],
-                  ["night", "Night"],
-                  ["contrast", "Contrast"],
+                  ["night", "Dark"],
                 ] as const
               ).map(([k, label]) => (
                 <button
                   key={k}
                   type="button"
                   onClick={() => updatePref("theme", k)}
-                  className={`rounded-lg border py-1.5 text-xs font-medium ${
+                  className={`rounded-[var(--radius-md)] border py-1.5 text-[12px] font-medium cursor-pointer ${
                     prefs.theme === k
-                      ? "border-accent bg-accent/15 text-accent"
-                      : "border-border text-text-body"
+                      ? "border-[var(--color-bronze-dark)] bg-[var(--color-paper)] text-[var(--color-bronze-dark)]"
+                      : "border-[var(--color-line)] text-[var(--color-graphite)]"
                   }`}
                 >
                   {label}
@@ -399,26 +473,30 @@ export function ReadingExperienceSuite({
 
       {/* Notes Drawer */}
       {openPanel === "notes" && (
-        <div className="fixed bottom-16 left-1/2 z-40 max-h-[70vh] w-[min(92vw,440px)] -translate-x-1/2 overflow-y-auto rounded-2xl border border-border bg-bg-card p-5 shadow-2xl space-y-4">
-          <div className="flex items-center justify-between">
-            <h3 className="font-heading text-sm font-semibold text-text-heading">
+        <div
+          role="dialog"
+          aria-label="บันทึกส่วนตัวสำหรับหน้านี้"
+          className="fixed bottom-16 left-1/2 z-40 max-h-[70vh] w-[min(92vw,440px)] -translate-x-1/2 overflow-y-auto rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4"
+        >
+          <div className="flex items-center justify-between border-b border-[var(--color-line)] pb-2.5">
+            <h3 className="text-[14px] font-semibold text-[var(--color-ink)]">
               บันทึกส่วนตัวสำหรับหน้านี้
             </h3>
-            <button type="button" onClick={() => setOpenPanel(null)} className="text-xs text-text-secondary">
+            <button type="button" onClick={() => setOpenPanel(null)} className="text-[12px] text-[var(--color-stone)] hover:text-[var(--color-ink)] cursor-pointer">
               ปิด
             </button>
           </div>
-          <p className="text-[11px] text-text-secondary">
+          <p className="text-[12px] text-[var(--color-stone)]">
             บันทึกถูกเก็บไว้ในเบราว์เซอร์ของอุปกรณ์นี้เท่านั้น
           </p>
-          <form onSubmit={handleAddNote} className="space-y-2">
+          <form onSubmit={handleAddNote} className="space-y-2.5">
             <input
               type="text"
               required
               placeholder="หัวข้อบันทึก..."
               value={noteTitle}
               onChange={(e) => setNoteTitle(e.target.value)}
-              className="w-full rounded-lg border border-border bg-bg px-3 py-1.5 text-xs"
+              className="h-10 w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[13px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
             />
             <textarea
               required
@@ -426,30 +504,30 @@ export function ReadingExperienceSuite({
               placeholder="จดประเด็นสำคัญ..."
               value={noteBody}
               onChange={(e) => setNoteBody(e.target.value)}
-              className="w-full rounded-lg border border-border bg-bg p-2.5 text-xs"
+              className="w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] p-2.5 text-[13px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
             />
             <button
               type="submit"
-              className="rounded-full bg-accent px-4 py-1.5 text-xs font-medium text-text-inverse"
+              className="h-9 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-4 text-[13px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)] cursor-pointer"
             >
               บันทึกโน้ต
             </button>
           </form>
           {notes.length > 0 && (
-            <div className="space-y-2 border-t border-border pt-3">
+            <div className="space-y-2 border-t border-[var(--color-line)] pt-3">
               {notes.map((n) => (
-                <div key={n.id} className="rounded-xl border border-border/60 bg-bg p-3 text-xs">
+                <div key={n.id} className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] p-3 text-[12px]">
                   <div className="flex justify-between">
-                    <span className="font-semibold text-text-heading">{n.title}</span>
+                    <span className="font-semibold text-[var(--color-ink)]">{n.title}</span>
                     <button
                       type="button"
                       onClick={() => handleDeleteNote(n.id)}
-                      className="text-rose-600 hover:underline"
+                      className="text-[var(--color-danger)] hover:underline cursor-pointer"
                     >
                       ลบ
                     </button>
                   </div>
-                  <p className="mt-1 text-text-body">{n.body}</p>
+                  <p className="mt-1 text-[var(--color-graphite)]">{n.body}</p>
                 </div>
               ))}
             </div>
@@ -459,12 +537,16 @@ export function ReadingExperienceSuite({
 
       {/* TTS Panel */}
       {openPanel === "tts" && ttsSupported && (
-        <div className="fixed bottom-16 left-1/2 z-40 w-[min(92vw,360px)] -translate-x-1/2 rounded-2xl border border-border bg-bg-card p-5 shadow-2xl space-y-3">
-          <div className="flex items-center justify-between">
-            <h3 className="font-heading text-sm font-semibold text-text-heading">
+        <div
+          role="dialog"
+          aria-label="อ่านออกเสียง"
+          className="ds-num fixed bottom-16 left-1/2 z-40 w-[min(92vw,360px)] -translate-x-1/2 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-3"
+        >
+          <div className="flex items-center justify-between border-b border-[var(--color-line)] pb-2">
+            <h3 className="text-[14px] font-semibold text-[var(--color-ink)]">
               อ่านออกเสียง (Text-to-Speech)
             </h3>
-            <button type="button" onClick={() => setOpenPanel(null)} className="text-xs text-text-secondary">
+            <button type="button" onClick={() => setOpenPanel(null)} className="text-[12px] text-[var(--color-stone)] hover:text-[var(--color-ink)] cursor-pointer">
               ปิด
             </button>
           </div>
@@ -472,16 +554,16 @@ export function ReadingExperienceSuite({
             <button
               type="button"
               onClick={toggleTts}
-              className="rounded-full bg-accent px-5 py-2 text-xs font-semibold text-text-inverse"
+              className="h-9 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-4 text-[13px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)] cursor-pointer"
             >
               {ttsPlaying ? "หยุดอ่าน" : "เริ่มอ่านเนื้อหา"}
             </button>
-            <label className="flex items-center gap-1.5 text-xs">
+            <label className="flex items-center gap-1.5 text-[12px] text-[var(--color-graphite)]">
               <span>ความเร็ว</span>
               <select
                 value={ttsRate}
                 onChange={(e) => setTtsRate(Number(e.target.value))}
-                className="rounded border border-border bg-bg px-2 py-1"
+                className="h-8 rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-2 text-[12px] text-[var(--color-ink)]"
               >
                 <option value={0.75}>0.75x</option>
                 <option value={1}>1.0x</option>

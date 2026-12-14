@@ -1,0 +1,76 @@
+/* ============================================================================
+   ARCHRON Design Bible & Design System v1.0 — Tailwind CSS v4 Bridge (Phase 2)
+   ----------------------------------------------------------------------------
+   OPT-IN FOR PHASE 2 ONLY:
+   Import this file immediately AFTER `@import "tailwindcss";` in a Tailwind v4
+   entry stylesheet when migrating or building Phase 2+ UI primitives:
+
+     @import "tailwindcss";
+     @import "../design-system/tailwind-bridge.css";
+
+   All tokens use non-colliding `--*-ds-*` prefixes so they never collide with
+   existing `src/app/globals.css` `@theme` utilities during side-by-side rollout.
+   Do NOT import this file from `foundation.css`.
+   ============================================================================ */
+
+@theme {
+  /* ---- Brand & Neutral Colors ---- */
+  --color-ds-ink: #20201E;
+  --color-ds-paper: #F7F6F2;
+  --color-ds-white: #FFFFFF;
+  --color-ds-graphite: #454541;
+  --color-ds-stone: #8C8981;
+  --color-ds-line: #E4E1D9;
+  --color-ds-bronze: #9A8057;
+  --color-ds-bronze-dark: #76613F;
+  --color-ds-input-border: #D8D5CD;
+
+  /* ---- Functional Colors ---- */
+  --color-ds-success: #47745B;
+  --color-ds-warning: #A77B35;
+  --color-ds-danger: #A34F4A;
+  --color-ds-info: #526F8A;
+  --color-ds-disabled: #B9B7B0;
+
+  /* ---- Font Families ---- */
+  --font-ds-sans: "IBM Plex Sans Thai", "IBM Plex Sans", sans-serif;
+  --font-ds-serif: "Noto Serif Thai", "Source Serif 4", serif;
+  --font-ds-mono: "IBM Plex Mono", monospace;
+
+  /* ---- Type Scale ---- */
+  --text-ds-micro: 0.6875rem;
+  --text-ds-xs: 0.75rem;
+  --text-ds-caption: 0.8125rem;
+  --text-ds-sm: 0.875rem;
+  --text-ds-base: 1.0625rem;
+  --text-ds-lg: 1.1875rem;
+  --text-ds-xl: 1.3125rem;
+  --text-ds-2xl: 1.5625rem;
+  --text-ds-3xl: 2rem;
+  --text-ds-4xl: 2.5rem;
+  --text-ds-display: 3.5rem;
+
+  /* ---- 4px Spacing Scale ---- */
+  --spacing-ds-1: 4px;
+  --spacing-ds-2: 8px;
+  --spacing-ds-3: 12px;
+  --spacing-ds-4: 16px;
+  --spacing-ds-5: 20px;
+  --spacing-ds-6: 24px;
+  --spacing-ds-8: 32px;
+  --spacing-ds-10: 40px;
+  --spacing-ds-12: 48px;
+  --spacing-ds-16: 64px;
+  --spacing-ds-20: 80px;
+  --spacing-ds-24: 96px;
+
+  /* ---- Radius ---- */
+  --radius-ds-sm: 2px;
+  --radius-ds-md: 4px;
+  --radius-ds-lg: 6px;
+
+  /* ---- Motion Easing ---- */
+  --ease-ds-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-ds-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-ds-exit: cubic-bezier(0.4, 0, 1, 1);
+}

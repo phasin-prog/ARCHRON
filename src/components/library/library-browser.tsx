@@ -128,9 +128,9 @@ export function LibraryBrowser({
   return (
     <div className="space-y-8">
       {/* Filter Bar */}
-      <div className="rounded-2xl border border-border bg-bg-card p-5 space-y-4">
+      <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4">
         <div className="relative">
-          <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-text-secondary" />
+          <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--color-stone)]" />
           <input
             type="search"
             value={query}
@@ -141,7 +141,7 @@ export function LibraryBrowser({
             }}
             placeholder="กรองตามชื่อเรื่อง คำสำคัญ หรือผู้เขียน..."
             aria-label="กรองเนื้อหาในคลังความรู้"
-            className="w-full rounded-xl border border-border bg-bg py-2.5 pl-10 pr-4 text-sm text-text-heading placeholder:text-text-secondary focus:border-accent focus:outline-none"
+            className="h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] pl-10 pr-4 text-[16px] text-[var(--color-ink)] placeholder:text-[var(--color-stone)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           />
         </div>
 
@@ -154,7 +154,7 @@ export function LibraryBrowser({
               setVisibleCount(PAGE_SIZE);
               syncUrl({ discipline: e.target.value });
             }}
-            className="rounded-lg border border-border bg-bg px-3 py-2 text-sm text-text-body focus:border-accent focus:outline-none"
+            className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[14px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           >
             <option value="all">ทุกศาสตร์วิชา</option>
             {disciplines.map((d) => (
@@ -172,7 +172,7 @@ export function LibraryBrowser({
               setVisibleCount(PAGE_SIZE);
               syncUrl({ type: e.target.value });
             }}
-            className="rounded-lg border border-border bg-bg px-3 py-2 text-sm text-text-body focus:border-accent focus:outline-none"
+            className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[14px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           >
             {Object.entries(TYPE_LABEL).map(([k, v]) => (
               <option key={k} value={k}>
@@ -189,7 +189,7 @@ export function LibraryBrowser({
               setVisibleCount(PAGE_SIZE);
               syncUrl({ topic: e.target.value });
             }}
-            className="rounded-lg border border-border bg-bg px-3 py-2 text-sm text-text-body focus:border-accent focus:outline-none"
+            className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[14px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           >
             <option value="all">ทุกหัวข้อ (Topics)</option>
             {allTopics.map((t) => (
@@ -207,7 +207,7 @@ export function LibraryBrowser({
               setVisibleCount(PAGE_SIZE);
               syncUrl({ difficulty: e.target.value });
             }}
-            className="rounded-lg border border-border bg-bg px-3 py-2 text-sm text-text-body focus:border-accent focus:outline-none"
+            className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[14px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           >
             {Object.entries(DIFFICULTY_LABEL).map(([k, v]) => (
               <option key={k} value={k}>
@@ -223,20 +223,20 @@ export function LibraryBrowser({
               setSort(e.target.value);
               syncUrl({ sort: e.target.value });
             }}
-            className="rounded-lg border border-border bg-bg px-3 py-2 text-sm text-text-body focus:border-accent focus:outline-none"
+            className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[14px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           >
             <option value="latest">เรียงตามวันที่ล่าสุด</option>
             <option value="title">เรียงตามชื่อเรื่อง (ก-ฮ / A-Z)</option>
           </select>
         </div>
 
-        <div className="flex items-center justify-between text-xs text-text-secondary">
+        <div className="ds-num flex items-center justify-between text-[13px] text-[var(--color-stone)]">
           <span>พบทั้งหมด {filtered.length} รายการ</span>
           {(query || discipline !== "all" || contentType !== "all" || difficulty !== "all" || topic !== "all") && (
             <button
               type="button"
               onClick={resetFilters}
-              className="font-medium text-accent hover:underline"
+              className="font-medium text-[var(--color-bronze-dark)] hover:underline"
             >
               ล้างตัวกรองทั้งหมด
             </button>
@@ -246,56 +246,56 @@ export function LibraryBrowser({
 
       {/* Results Grid or Empty State */}
       {visible.length === 0 ? (
-        <div className="rounded-2xl border border-border bg-bg-card p-12 text-center">
-          <p className="font-serif text-lg font-medium text-text-heading">
+        <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-12 text-center">
+          <p className="font-serif text-[18px] font-medium text-[var(--color-ink)]">
             ไม่พบเนื้อหาที่ตรงกับเงื่อนไข
           </p>
-          <p className="mt-2 text-sm text-text-secondary">
+          <p className="mt-2 text-[14px] text-[var(--color-graphite)]">
             ลองปรับเปลี่ยนคำค้นหาหรือล้างตัวกรองเพื่อดูเนื้อหาทั้งหมดในคลัง
           </p>
           <button
             type="button"
             onClick={resetFilters}
-            className="mt-5 inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2 text-sm font-medium text-text-inverse"
+            className="mt-5 inline-flex h-10 items-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-5 text-[14px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)]"
           >
             แสดงเนื้อหาทั้งหมด
           </button>
         </div>
       ) : (
         <>
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {visible.map((entry) => {
               const meta = contentTypeMeta(entry.contentType);
               return (
                 <Link
                   key={`${entry.contentType}:${entry.slug}`}
                   href={contentEntryHref(entry)}
-                  className="group flex flex-col justify-between rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+                  className="group flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1 rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent">
+                      <span className="ds-num inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-graphite)]">
                         {resolveIconElement(meta.icon, { className: "h-3 w-3" })}
                         {meta.label}
                       </span>
                       {entry.difficulty && (
-                        <span className="text-xs text-text-secondary">
+                        <span className="ds-num text-[12px] text-[var(--color-stone)]">
                           {DIFFICULTY_LABEL[entry.difficulty] ?? entry.difficulty}
                         </span>
                       )}
                     </div>
-                    <h2 className="mt-3 font-serif text-lg font-semibold text-text-heading group-hover:text-accent">
+                    <h2 className="mt-3 font-serif text-[18px] font-semibold leading-[1.45] text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
                       {entry.thaiName ? `${entry.thaiName} (${entry.title})` : entry.title}
                     </h2>
                     {(entry.summary || entry.shortDescription) && (
-                      <p className="mt-2 line-clamp-2 text-sm text-text-secondary">
+                      <p className="mt-2 line-clamp-2 text-[14px] leading-[1.7] text-[var(--color-graphite)]">
                         {entry.summary || entry.shortDescription}
                       </p>
                     )}
                   </div>
-                  <div className="mt-4 flex items-center justify-between border-t border-border/50 pt-3 text-xs text-text-secondary">
+                  <div className="ds-num mt-4 flex items-center justify-between border-t border-[var(--color-line)] pt-3 text-[12px] text-[var(--color-stone)]">
                     <span>{entry.readingTime ? `${entry.readingTime} นาที` : "อ่านเนื้อหา"}</span>
-                    <span className="inline-flex items-center gap-1 text-accent">
+                    <span className="inline-flex items-center gap-1 font-medium text-[var(--color-bronze-dark)]">
                       เปิดอ่าน <ArrowRightIcon className="h-3.5 w-3.5" />
                     </span>
                   </div>
@@ -309,7 +309,7 @@ export function LibraryBrowser({
               <button
                 type="button"
                 onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
-                className="rounded-full border border-accent/40 px-6 py-2.5 text-sm font-medium text-accent transition-colors hover:bg-accent/10"
+                className="ds-num h-10 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-6 text-[14px] font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
               >
                 โหลดเพิ่มเติม ({filtered.length - visible.length} รายการ)
               </button>

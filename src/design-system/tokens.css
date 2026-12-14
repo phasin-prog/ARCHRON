@@ -1,0 +1,180 @@
+/* ============================================================================
+   ARCHRON Design Bible & Design System v1.0 — Phase 1 Design Tokens
+   ----------------------------------------------------------------------------
+   Isolated CSS Custom Properties (non-intrusive Phase 1 Visual Foundation).
+   Do NOT import into src/app/globals.css during Phase 1.
+   ============================================================================ */
+
+:root {
+  /* ---- Primary & Neutral Palette ---- */
+  --color-ink: #20201E;
+  --color-paper: #F7F6F2;
+  --color-white: #FFFFFF;
+  --color-graphite: #454541;
+  --color-stone: #8C8981;
+  --color-line: #E4E1D9;
+  --color-bronze: #9A8057;
+  --color-bronze-dark: #76613F;
+  --color-input-border: #D8D5CD;
+
+  /* ---- Functional Colors (Semantic Indicators Only) ---- */
+  --color-success: #47745B;
+  --color-warning: #A77B35;
+  --color-danger: #A34F4A;
+  --color-info: #526F8A;
+  --color-disabled: #B9B7B0;
+
+  /* ---- Typography Families & Weights ---- */
+  --font-sans: "IBM Plex Sans Thai", "IBM Plex Sans", sans-serif;
+  --font-serif: "Noto Serif Thai", "Source Serif 4", serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ---- Canonical Type Scale (Design Bible v1.0) ---- */
+  --text-micro: 0.6875rem;   /* 11px */
+  --text-xs: 0.75rem;        /* 12px */
+  --text-caption: 0.8125rem; /* 13px */
+  --text-sm: 0.875rem;       /* 14px */
+  --text-base: 1.0625rem;    /* 17px */
+  --text-lg: 1.1875rem;      /* 19px */
+  --text-xl: 1.3125rem;      /* 21px */
+  --text-2xl: 1.5625rem;     /* 25px */
+  --text-3xl: 2rem;          /* 32px */
+  --text-4xl: 2.5rem;        /* 40px */
+  --text-display: 3.5rem;    /* 56px */
+
+  /* ---- Responsive Semantic Type Role Tokens (Mobile-First <1024px) ---- */
+  --type-display: 2.25rem;   /* 36px */
+  --type-h1: 2rem;           /* 32px */
+  --type-h2: 1.6875rem;      /* 27px */
+  --type-h3: 1.4375rem;      /* 23px */
+  --type-h4: 1.25rem;        /* 20px */
+  --type-body-lg: 1.125rem;  /* 18px */
+  --type-body: 1rem;         /* 16px */
+  --type-body-sm: 0.875rem;  /* 14px */
+  --type-caption: 0.75rem;   /* 12px */
+  --type-micro: 0.6875rem;   /* 11px */
+
+  /* ---- Letter Spacing ---- */
+  --tracking-display: -0.035em;
+  --tracking-h1: -0.025em;
+  --tracking-heading: -0.015em;
+  --tracking-body: 0;
+  --tracking-nav: 0.01em;
+  --tracking-uppercase: 0.08em;
+
+  /* ---- Leading (Line Height) ---- */
+  --leading-tight: 1.15;
+  --leading-h1: 1.3;
+  --leading-heading: 1.4;
+  --leading-h3: 1.45;
+  --leading-h4: 1.5;
+  --leading-body-lg: 1.85;
+  --leading-body: 1.8;
+  --leading-body-sm: 1.7;
+  --leading-caption: 1.5;
+
+  /* ---- Paragraph & Vertical Composition Spacing ---- */
+  --paragraph-spacing: 1.2em;
+  --spacing-h2-body: 1em;
+  --spacing-h3-body: 0.7em;
+  --spacing-list-gap: 1em;
+  --spacing-section: 3em;
+
+  /* ---- 4px Base Spacing Scale ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ---- Container & Reading Widths ---- */
+  --container-reading: 720px;
+  --container-longform: 760px;
+  --container-article-header: 880px;
+  --container-main: 1200px;
+  --container-wide: 1320px;
+
+  /* ---- Grid & Breakpoint Tokens (Mobile-First 0-639px) ---- */
+  --bp-tablet: 640px;
+  --bp-desktop: 1024px;
+  --bp-wide: 1440px;
+
+  --grid-columns: 4;
+  --grid-gutter: 16px;
+  --grid-margin: 20px;
+
+  /* ---- Radius & Borders ---- */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --border-default: 1px solid var(--color-line);
+  --border-input: 1px solid var(--color-input-border);
+
+  /* ---- Motion Tokens ---- */
+  --duration-instant: 100ms;
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-moderate: 300ms;
+  --duration-slow: 300ms;
+  --duration-slower: 400ms;
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  /* ---- Accessibility Tokens (WCAG 2.2 AA) ---- */
+  --touch-target-min: 44px;
+  --focus-ring-color: var(--color-bronze-dark);
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+}
+
+/* ---- Tablet Breakpoint (640px-1023px) ---- */
+@media (min-width: 640px) {
+  :root {
+    --grid-columns: 8;
+    --grid-gutter: 24px;
+    --grid-margin: 32px;
+  }
+}
+
+/* ---- Desktop Breakpoint (1024px-1439px) ---- */
+@media (min-width: 1024px) {
+  :root {
+    --type-display: 3.5rem;    /* 56px */
+    --type-h1: 2.5rem;         /* 40px */
+    --type-h2: 2rem;           /* 32px */
+    --type-h3: 1.5625rem;      /* 25px */
+    --type-h4: 1.3125rem;      /* 21px */
+    --type-body-lg: 1.1875rem; /* 19px */
+    --type-body: 1.0625rem;    /* 17px */
+    --type-body-sm: 0.9375rem; /* 15px */
+    --type-caption: 0.8125rem; /* 13px */
+    --type-micro: 0.6875rem;   /* 11px */
+
+    --grid-columns: 12;
+    --grid-gutter: 24px;
+    --grid-margin: 48px;
+  }
+}
+
+/* ---- Wide Breakpoint (1440px+) ---- */
+@media (min-width: 1440px) {
+  :root {
+    --grid-columns: 12;
+    --grid-gutter: 28px;
+    --grid-margin: 64px;
+  }
+}

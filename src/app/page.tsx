@@ -100,44 +100,46 @@ export default function HomePage() {
 
       {/* 4. Featured Knowledge */}
       {featured.length > 0 && (
-        <section className="tpl-content mt-16">
-          <div className="flex items-baseline justify-between">
-            <h2 className="font-heading text-2xl font-semibold text-text-heading">
+        <section className="mx-auto mt-14 max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
+          <div className="flex items-baseline justify-between border-b border-[var(--color-line)] pb-3">
+            <h2 className="text-[24px] font-semibold tracking-[-0.015em] text-[var(--color-ink)]">
               องค์ความรู้แนะนำ (Featured Knowledge)
             </h2>
             <Link
               href="/library"
-              className="inline-flex items-center gap-1 text-sm text-accent hover:text-accent-hover"
+              className="inline-flex items-center gap-1 text-[13px] font-medium text-[var(--color-bronze-dark)] hover:underline"
             >
               ดูทั้งหมดใน Library <ArrowRightIcon className="h-4 w-4" />
             </Link>
           </div>
-          <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {featured.map((entry) => {
               const meta = contentTypeMeta(entry.contentType);
               return (
                 <Link
                   key={`${entry.contentType}:${entry.slug}`}
                   href={contentEntryHref(entry)}
-                  className="group rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+                  className="group flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1 rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent">
-                      {resolveIconElement(meta.icon, { className: "h-3 w-3" })}
-                      {meta.label}
-                    </span>
-                    {entry.readingTime && (
-                      <span className="text-xs text-text-secondary">{entry.readingTime} นาที</span>
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="ds-num inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-bronze)] px-2 py-0.5 text-[11px] font-medium uppercase tracking-[0.04em] text-[var(--color-bronze-dark)]">
+                        {resolveIconElement(meta.icon, { className: "h-3 w-3" })}
+                        {meta.label}
+                      </span>
+                      {entry.readingTime && (
+                        <span className="ds-num text-[12px] text-[var(--color-stone)]">{entry.readingTime} นาที</span>
+                      )}
+                    </div>
+                    <h3 className="mt-3 font-serif text-[18px] font-semibold leading-[1.45] text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
+                      {entry.thaiName ? `${entry.thaiName} (${entry.title})` : entry.title}
+                    </h3>
+                    {(entry.summary || entry.shortDescription) && (
+                      <p className="mt-2 line-clamp-2 text-[14px] leading-[1.7] text-[var(--color-graphite)]">
+                        {entry.summary || entry.shortDescription}
+                      </p>
                     )}
                   </div>
-                  <h3 className="mt-3 font-serif text-base font-semibold text-text-heading transition-colors group-hover:text-accent">
-                    {entry.thaiName ? `${entry.thaiName} (${entry.title})` : entry.title}
-                  </h3>
-                  {(entry.summary || entry.shortDescription) && (
-                    <p className="mt-2 line-clamp-2 text-sm text-text-secondary">
-                      {entry.summary || entry.shortDescription}
-                    </p>
-                  )}
                 </Link>
               );
             })}
@@ -146,43 +148,43 @@ export default function HomePage() {
       )}
 
       {/* 5. Explore Disciplines */}
-      <section className="tpl-content mt-20">
-        <div className="flex items-baseline justify-between">
+      <section className="mx-auto mt-16 max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
+        <div className="flex items-baseline justify-between border-b border-[var(--color-line)] pb-3">
           <div>
-            <h2 className="font-heading text-2xl font-semibold text-text-heading">
+            <h2 className="text-[24px] font-semibold tracking-[-0.015em] text-[var(--color-ink)]">
               สำรวจตามศาสตร์วิชา (Disciplines)
             </h2>
-            <p className="mt-1 text-sm text-text-secondary">
+            <p className="mt-1 text-[14px] text-[var(--color-graphite)]">
               9 แขนงศาสตร์หลักที่เชื่อมโยงความเข้าใจเรื่องมนุษย์
             </p>
           </div>
           <Link
             href="/disciplines"
-            className="inline-flex items-center gap-1 text-sm text-accent hover:text-accent-hover"
+            className="inline-flex items-center gap-1 text-[13px] font-medium text-[var(--color-bronze-dark)] hover:underline"
           >
             ดูทั้ง 9 ศาสตร์ <ArrowRightIcon className="h-4 w-4" />
           </Link>
         </div>
-        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {disciplines.map((d) => (
             <Link
               key={d.slug}
               href={`/disciplines/${d.slug}`}
-              className="group flex flex-col justify-between rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+              className="group flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
             >
               <div>
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-medium uppercase tracking-wider text-accent">
+                  <span className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
                     {d.enTitle}
                   </span>
-                  <SchoolIcon className="h-4 w-4 text-text-secondary group-hover:text-accent" />
+                  <SchoolIcon className="h-4 w-4 text-[var(--color-stone)] group-hover:text-[var(--color-bronze-dark)]" />
                 </div>
-                <h3 className="mt-1.5 font-serif text-lg font-semibold text-text-heading group-hover:text-accent">
+                <h3 className="mt-1.5 font-serif text-[19px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
                   {d.thaiTitle}
                 </h3>
-                <p className="mt-2 line-clamp-2 text-sm text-text-secondary">{d.summary}</p>
+                <p className="mt-2 line-clamp-2 text-[14px] leading-[1.7] text-[var(--color-graphite)]">{d.summary}</p>
               </div>
-              <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-accent">
+              <span className="mt-4 inline-flex items-center gap-1 text-[13px] font-medium text-[var(--color-bronze-dark)]">
                 เข้าสู่หน้าศาสตร์ <ArrowRightIcon className="h-3.5 w-3.5" />
               </span>
             </Link>
@@ -191,41 +193,41 @@ export default function HomePage() {
       </section>
 
       {/* 6. Learning Paths */}
-      <section className="tpl-content mt-20">
-        <div className="flex items-baseline justify-between">
+      <section className="mx-auto mt-16 max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
+        <div className="flex items-baseline justify-between border-b border-[var(--color-line)] pb-3">
           <div>
-            <h2 className="font-heading text-2xl font-semibold text-text-heading">
+            <h2 className="text-[24px] font-semibold tracking-[-0.015em] text-[var(--color-ink)]">
               เส้นทางการเรียนรู้ (Learning Paths)
             </h2>
-            <p className="mt-1 text-sm text-text-secondary">
+            <p className="mt-1 text-[14px] text-[var(--color-graphite)]">
               ศึกษาตามลำดับขั้น พร้อมบทเรียน แบบฝึกหัด และแฟลชการ์ดทบทวน
             </p>
           </div>
           <Link
             href="/learning"
-            className="inline-flex items-center gap-1 text-sm text-accent hover:text-accent-hover"
+            className="inline-flex items-center gap-1 text-[13px] font-medium text-[var(--color-bronze-dark)] hover:underline"
           >
             เข้าสู่ศูนย์การเรียนรู้ <ArrowRightIcon className="h-4 w-4" />
           </Link>
         </div>
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
           {learningPaths.map((lp) => (
             <Link
               key={lp.slug}
               href={`/learning/paths/${lp.slug}`}
-              className="group rounded-xl border border-border bg-bg-card p-6 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+              className="group rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 transition-colors hover:border-[var(--color-bronze)]"
             >
-              <div className="flex items-center justify-between text-xs text-text-secondary">
-                <span className="inline-flex items-center gap-1 rounded-full bg-accent/10 px-2.5 py-0.5 font-medium text-accent">
+              <div className="ds-num flex items-center justify-between text-[12px] text-[var(--color-stone)]">
+                <span className="inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-bronze)] px-2 py-0.5 font-medium text-[var(--color-bronze-dark)]">
                   <PathIcon className="h-3.5 w-3.5" />
                   Learning Path
                 </span>
                 <span>~{lp.estimatedHours} ชั่วโมง</span>
               </div>
-              <h3 className="mt-3 font-serif text-lg font-semibold text-text-heading group-hover:text-accent">
+              <h3 className="mt-3 font-serif text-[19px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
                 {lp.title}
               </h3>
-              <p className="mt-2 text-sm text-text-secondary line-clamp-2">{lp.description}</p>
+              <p className="mt-2 line-clamp-2 text-[14px] leading-[1.7] text-[var(--color-graphite)]">{lp.description}</p>
             </Link>
           ))}
         </div>
@@ -233,40 +235,40 @@ export default function HomePage() {
 
       {/* 7. Latest Publications */}
       {latest.length > 0 && (
-        <section className="tpl-content mt-20">
-          <div className="flex items-baseline justify-between">
-            <h2 className="font-heading text-2xl font-semibold text-text-heading">
+        <section className="mx-auto mt-16 max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
+          <div className="flex items-baseline justify-between border-b border-[var(--color-line)] pb-3">
+            <h2 className="text-[24px] font-semibold tracking-[-0.015em] text-[var(--color-ink)]">
               เผยแพร่ล่าสุด (Latest Publications)
             </h2>
             <Link
               href="/library?sort=latest"
-              className="inline-flex items-center gap-1 text-sm text-accent hover:text-accent-hover"
+              className="inline-flex items-center gap-1 text-[13px] font-medium text-[var(--color-bronze-dark)] hover:underline"
             >
               ดูทั้งหมด <ArrowRightIcon className="h-4 w-4" />
             </Link>
           </div>
-          <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {latest.map((entry) => {
               const meta = contentTypeMeta(entry.contentType);
               return (
                 <Link
                   key={`latest:${entry.contentType}:${entry.slug}`}
                   href={contentEntryHref(entry)}
-                  className="group rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+                  className="group rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
                 >
-                  <span className="inline-flex items-center gap-1 rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent">
+                  <span className="ds-num inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-graphite)]">
                     {resolveIconElement(meta.icon, { className: "h-3 w-3" })}
                     {meta.label}
                   </span>
-                  <h3 className="mt-3 font-serif text-base font-semibold text-text-heading group-hover:text-accent">
+                  <h3 className="mt-3 font-serif text-[18px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
                     {entry.title}
                   </h3>
                   {(entry.shortDescription || entry.summary) && (
-                    <p className="mt-2 line-clamp-2 text-sm text-text-secondary">
+                    <p className="mt-2 line-clamp-2 text-[14px] leading-[1.7] text-[var(--color-graphite)]">
                       {entry.shortDescription || entry.summary}
                     </p>
                   )}
-                  <p className="mt-3 text-xs text-text-secondary">
+                  <p className="ds-num mt-3 text-[12px] text-[var(--color-stone)]">
                     อัปเดตล่าสุด · {formatDate(entry.updatedAt ?? entry.publishedAt) ?? "คลังความรู้"}
                   </p>
                 </Link>
@@ -277,50 +279,52 @@ export default function HomePage() {
       )}
 
       {/* 8. Featured Collections & Tools */}
-      <section className="tpl-content mt-20">
-        <h2 className="font-heading text-2xl font-semibold text-text-heading">
-          เครื่องมือและคลังพิเศษ (Featured Collections)
-        </h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="mx-auto mt-16 max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
+        <div className="border-b border-[var(--color-line)] pb-3">
+          <h2 className="text-[24px] font-semibold tracking-[-0.015em] text-[var(--color-ink)]">
+            เครื่องมือและคลังพิเศษ (Featured Collections)
+          </h2>
+        </div>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <Link
             href="/constellation"
-            className="group rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+            className="group rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
           >
-            <ConceptIcon className="h-5 w-5 text-accent" />
-            <h3 className="mt-3 font-serif text-base font-semibold text-text-heading group-hover:text-accent">
+            <ConceptIcon className="h-5 w-5 text-[var(--color-bronze-dark)]" />
+            <h3 className="mt-3 font-serif text-[17px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
               รากแนวคิด (ตระกูลแนวคิด)
             </h3>
-            <p className="mt-1 text-xs text-text-secondary">สำรวจสายตระกูลและการสืบทอดจากรากต้นทาง</p>
+            <p className="mt-1 text-[13px] leading-[1.6] text-[var(--color-graphite)]">สำรวจสายตระกูลและการสืบทอดจากรากต้นทาง</p>
           </Link>
           <Link
             href="/compare"
-            className="group rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+            className="group rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
           >
-            <BookIcon className="h-5 w-5 text-accent" />
-            <h3 className="mt-3 font-serif text-base font-semibold text-text-heading group-hover:text-accent">
+            <BookIcon className="h-5 w-5 text-[var(--color-bronze-dark)]" />
+            <h3 className="mt-3 font-serif text-[17px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
               เปรียบเทียบแนวคิด
             </h3>
-            <p className="mt-1 text-xs text-text-secondary">ตารางเปรียบเทียบทฤษฎีและกรอบคิดข้ามสำนัก</p>
+            <p className="mt-1 text-[13px] leading-[1.6] text-[var(--color-graphite)]">ตารางเปรียบเทียบทฤษฎีและกรอบคิดข้ามสำนัก</p>
           </Link>
           <Link
             href="/learning/flashcards"
-            className="group rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+            className="group rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
           >
-            <PathIcon className="h-5 w-5 text-accent" />
-            <h3 className="mt-3 font-serif text-base font-semibold text-text-heading group-hover:text-accent">
+            <PathIcon className="h-5 w-5 text-[var(--color-bronze-dark)]" />
+            <h3 className="mt-3 font-serif text-[17px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
               แฟลชการ์ดทบทวน
             </h3>
-            <p className="mt-1 text-xs text-text-secondary">ทบทวนความรู้ด้วยระบบ Spaced Repetition</p>
+            <p className="mt-1 text-[13px] leading-[1.6] text-[var(--color-graphite)]">ทบทวนความรู้ด้วยระบบ Spaced Repetition</p>
           </Link>
           <Link
             href="/guide"
-            className="group rounded-xl border border-border bg-bg-card p-5 transition-colors hover:border-accent/35 hover:bg-bg-elevated"
+            className="group rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
           >
-            <SchoolIcon className="h-5 w-5 text-accent" />
-            <h3 className="mt-3 font-serif text-base font-semibold text-text-heading group-hover:text-accent">
+            <SchoolIcon className="h-5 w-5 text-[var(--color-bronze-dark)]" />
+            <h3 className="mt-3 font-serif text-[17px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
               Jungian Type Analysis
             </h3>
-            <p className="mt-1 text-xs text-text-secondary">บริการอ่านแนวโน้มโครงสร้าง Ego ตามกรอบจุง</p>
+            <p className="mt-1 text-[13px] leading-[1.6] text-[var(--color-graphite)]">บริการอ่านแนวโน้มโครงสร้าง Ego ตามกรอบจุง</p>
           </Link>
         </div>
       </section>
@@ -331,14 +335,14 @@ export default function HomePage() {
       </Suspense>
 
       {/* 9. About ARCHRON */}
-      <section className="tpl-content mt-20 mb-16">
-        <div className="rounded-2xl border border-border bg-bg-card p-8 sm:p-10">
+      <section className="mx-auto mt-16 mb-16 max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
+        <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-8 sm:p-10">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
             <div className="max-w-2xl">
-              <h2 className="font-heading text-2xl font-semibold text-text-heading">
+              <h2 className="text-[22px] font-semibold text-[var(--color-ink)]">
                 เกี่ยวกับ ARCHRON
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-text-body sm:text-base">
+              <p className="mt-3 font-serif text-[16px] leading-[1.8] text-[var(--color-graphite)]">
                 เป้าหมายของ ARCHRON ไม่ใช่เพียงการกระจายข้อมูล แต่คือการจัดระเบียบองค์ความรู้
                 แยกแยะข้อเท็จจริงออกจากการตีความ และเปิดพื้นที่ให้ผู้เรียนพัฒนาความเข้าใจด้วยตนเองอย่างอิสระ
               </p>
@@ -346,13 +350,13 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-text-heading transition-colors hover:border-accent hover:text-accent"
+                className="inline-flex h-10 items-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] px-4 text-[14px] font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
               >
                 อ่านเพิ่มเติม
               </Link>
               <Link
                 href="/my-learning"
-                className="inline-flex items-center gap-2 rounded-full bg-accent/10 px-5 py-2.5 text-sm font-medium text-accent transition-colors hover:bg-accent/20"
+                className="inline-flex h-10 items-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-4 text-[14px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)]"
               >
                 การเรียนและบันทึกของฉัน
               </Link>

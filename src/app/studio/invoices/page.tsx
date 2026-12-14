@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { useUser } from "@clerk/nextjs";
 import { roleFromMetadata, isAdmin } from "@/lib/content/utils/roles";
 import { getSupabaseClient } from "@/lib/supabase/client";
@@ -493,10 +494,13 @@ export default function StudioInvoicesAdminPage() {
                   <div className="flex h-36 w-36 shrink-0 items-center justify-center rounded-lg border border-border bg-white p-2">
                     {selectedInvoice.slipImageUrl ? (
                       <a href={selectedInvoice.slipImageUrl} target="_blank" rel="noopener noreferrer" title="คลิกเพื่อเปิดสลิปขนาดเต็มใน R2">
-                        <img
+                        <Image
                           src={selectedInvoice.slipImageUrl}
                           alt="Payment Slip"
-                          className="h-32 w-32 object-contain hover:scale-105 transition-transform"
+                          width={128}
+                          height={128}
+                          unoptimized
+                          className="h-32 w-32 object-contain"
                         />
                       </a>
                     ) : (
@@ -507,9 +511,9 @@ export default function StudioInvoicesAdminPage() {
                     <p>
                       <strong>สถานะสลิป :</strong>{" "}
                       {selectedInvoice.slipImageUrl ? (
-                        <span className="text-success font-semibold">✓ แนบไฟล์บน Cloudflare R2 เรียบร้อยแล้ว</span>
+                        <span className="text-[var(--color-success)] font-semibold">✓ แนบไฟล์บน Cloudflare R2 เรียบร้อยแล้ว</span>
                       ) : (
-                        <span className="text-amber-600 font-semibold">⚠ รอการอัปโหลดหรือสแกนจากลูกค้า</span>
+                        <span className="text-[var(--color-warning)] font-semibold">⚠ รอการอัปโหลดหรือสแกนจากลูกค้า</span>
                       )}
                     </p>
                     {selectedInvoice.slipImageUrl && (

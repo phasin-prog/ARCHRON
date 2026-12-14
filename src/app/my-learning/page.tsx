@@ -33,6 +33,7 @@ export default function MyLearningPage() {
   const [noteBody, setNoteBody] = useState("");
   const [editingId, setEditingId] = useState<string | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [confirmClear, setConfirmClear] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const reloadAll = async () => {
@@ -116,11 +117,9 @@ export default function MyLearningPage() {
   };
 
   const handleClear = async () => {
-    if (!window.confirm("ต้องการล้างข้อมูลบุ๊กมาร์ก บันทึก แฟลชการ์ด และความก้าวหน้าทั้งหมดในเบราว์เซอร์นี้หรือไม่?")) {
-      return;
-    }
     await clearAllPersonalData();
     await reloadAll();
+    setConfirmClear(false);
     setStatusMsg("ล้างข้อมูลในอุปกรณ์นี้เรียบร้อยแล้ว");
   };
 
@@ -165,13 +164,32 @@ export default function MyLearningPage() {
             onChange={handleImport}
             className="hidden"
           />
-          <button
-            type="button"
-            onClick={handleClear}
-            className="rounded-full border border-rose-500/30 px-4 py-2 text-xs font-medium text-rose-600 hover:bg-rose-500/10"
-          >
-            ล้างข้อมูลในเครื่อง
-          </button>
+          {confirmClear ? (
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={handleClear}
+                className="min-h-[40px] rounded-[var(--radius-md)] bg-[var(--color-danger)] px-4 py-2 text-[12px] font-medium text-[var(--color-white)] cursor-pointer"
+              >
+                ยืนยันล้างข้อมูลทั้งหมด
+              </button>
+              <button
+                type="button"
+                onClick={() => setConfirmClear(false)}
+                className="min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-2 text-[12px] font-medium text-[var(--color-graphite)] cursor-pointer"
+              >
+                ยกเลิก
+              </button>
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setConfirmClear(true)}
+              className="min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-danger)]/40 px-4 py-2 text-[12px] font-medium text-[var(--color-danger)] hover:bg-[var(--color-danger)]/10 cursor-pointer"
+            >
+              ล้างข้อมูลในเครื่อง
+            </button>
+          )}
         </div>
       </header>
 
@@ -275,7 +293,7 @@ export default function MyLearningPage() {
                       await deleteRecord("bookmarks", b.slug);
                       await reloadAll();
                     }}
-                    className="text-xs text-rose-600 hover:underline"
+                    className="min-h-[36px] px-2.5 text-[12px] font-medium text-[var(--color-danger)] hover:underline cursor-pointer"
                   >
                     นำออก
                   </button>
@@ -346,7 +364,7 @@ export default function MyLearningPage() {
                         <p className="text-xs text-accent">เชื่อมโยงกับ: {n.articleTitle ?? n.articleSlug}</p>
                       )}
                     </div>
-                    <div className="flex gap-3 text-xs">
+                    <div className="flex gap-1 text-[12px]">
                       <button
                         type="button"
                         onClick={() => {
@@ -354,7 +372,7 @@ export default function MyLearningPage() {
                           setNoteTitle(n.title);
                           setNoteBody(n.body);
                         }}
-                        className="text-accent hover:underline"
+                        className="min-h-[36px] px-2.5 font-medium text-[var(--color-bronze-dark)] hover:underline cursor-pointer"
                       >
                         แก้ไข
                       </button>
@@ -364,7 +382,7 @@ export default function MyLearningPage() {
                           await deleteRecord("notes", n.id);
                           await reloadAll();
                         }}
-                        className="text-rose-600 hover:underline"
+                        className="min-h-[36px] px-2.5 font-medium text-[var(--color-danger)] hover:underline cursor-pointer"
                       >
                         ลบ
                       </button>
@@ -405,10 +423,10 @@ export default function MyLearningPage() {
                   <p className="text-xs text-text-secondary">หลักสูตร: {p.courseSlug}</p>
                 </div>
                 <span
-                  className={`rounded-full px-3 py-1 text-xs font-medium ${
+                  className={`rounded-[var(--radius-sm)] border px-2.5 py-1 text-[12px] font-medium ${
                     p.status === "completed"
-                      ? "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
-                      : "bg-accent/10 text-accent"
+                      ? "border-[var(--color-success)]/40 bg-[var(--color-success)]/10 text-[var(--color-success)]"
+                      : "border-[var(--color-bronze)]/40 bg-[var(--color-paper)] text-[var(--color-bronze-dark)]"
                   }`}
                 >
                   {p.status === "completed" ? "เรียนจบแล้ว" : "กำลังศึกษา"}

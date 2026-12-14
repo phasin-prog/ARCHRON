@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import {
-  EB_Garamond,
-  Crimson_Pro,
-  Prompt,
-  Figtree,
+  IBM_Plex_Sans_Thai,
+  IBM_Plex_Sans,
   Noto_Serif_Thai,
+  Source_Serif_4,
+  IBM_Plex_Mono,
 } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
@@ -13,49 +13,46 @@ import { ScrollToTop } from "@/components/scroll-to-top";
 import { SkipToContent } from "@/components/skip-to-content";
 import { QuickOpen } from "@/components/quick-open-wrapper";
 import { ConceptPopup } from "@/components/concept-popup-wrapper";
-import { Tabbar } from "@/components/tabbar-wrapper";
 import { ClerkProvider } from "@clerk/nextjs";
 
 
-// ── Classic Garamond Typography (Pairing #5) ─────────────────────────────
-// Display/Heading ENG: EB Garamond — pure, bookish, timeless
-// Body ENG: Crimson Pro — elegant academic serif
-// Body ไทย: Prompt — สะอาด โมเดิร์น อ่านง่าย
-// UI: Figtree — friendly modern sans
-// Thai Heading: Noto Serif Thai — เข้ากับ Garamond
-const ebGaramond = EB_Garamond({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-eb-garamond",
-  display: "swap",
-});
-
-const crimsonPro = Crimson_Pro({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-  variable: "--font-crimson-pro",
-  display: "swap",
-});
-
-const prompt = Prompt({
+// ── ARCHRON Design Bible v1.0 Typography ─────────────────────────────────
+// UI / Navigation / Headings: IBM Plex Sans Thai + IBM Plex Sans
+// Article Body / Editorial: Noto Serif Thai + Source Serif 4
+// Code / Technical Data: IBM Plex Mono
+const ibmPlexSansThai = IBM_Plex_Sans_Thai({
   subsets: ["thai", "latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-prompt",
+  variable: "--font-ibm-plex-sans-thai",
   display: "swap",
 });
 
-const figtree = Figtree({
+const ibmPlexSans = IBM_Plex_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-figtree",
+  variable: "--font-ibm-plex-sans",
   display: "swap",
 });
 
 const notoSerifThai = Noto_Serif_Thai({
   subsets: ["thai", "latin"],
-  weight: ["500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-noto-serif-thai",
+  display: "swap",
+});
+
+const sourceSerif4 = Source_Serif_4({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-source-serif-4",
+  display: "swap",
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-ibm-plex-mono",
   display: "swap",
 });
 
@@ -75,30 +72,30 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return (
-    <ClerkProvider>
-      <html
-        lang="th"
-        className={`${ebGaramond.variable} ${crimsonPro.variable} ${prompt.variable} ${figtree.variable} ${notoSerifThai.variable}`}
-      >
-        <head>
-          <meta charSet="utf-8" />
-          <meta name="color-scheme" content="light dark" />
-          <noscript>
-            <style>{`.scroll-reveal{opacity:1!important;transform:none!important}`}</style>
-          </noscript>
-        </head>
-        <body className="min-h-screen bg-bg pb-28 text-text-body antialiased lg:pb-0">
-          <SkipToContent />
-          <SiteHeader />
-          {children}
-          <SiteFooter />
-          <ScrollToTop />
-          <Tabbar />
-          <QuickOpen />
-          <ConceptPopup />
-        </body>
-      </html>
-    </ClerkProvider>
+  const hasClerkKey = Boolean(process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY);
+  const content = (
+    <html
+      lang="th"
+      className={`${ibmPlexSansThai.variable} ${ibmPlexSans.variable} ${notoSerifThai.variable} ${sourceSerif4.variable} ${ibmPlexMono.variable}`}
+    >
+      <head>
+        <meta charSet="utf-8" />
+        <meta name="color-scheme" content="light dark" />
+        <noscript>
+          <style>{`.scroll-reveal{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
+      </head>
+      <body className="min-h-screen bg-[var(--color-paper)] text-[var(--color-ink)] antialiased">
+        <SkipToContent />
+        <SiteHeader />
+        {children}
+        <SiteFooter />
+        <ScrollToTop />
+        <QuickOpen />
+        <ConceptPopup />
+      </body>
+    </html>
   );
+
+  return hasClerkKey ? <ClerkProvider>{content}</ClerkProvider> : content;
 }

@@ -11,11 +11,16 @@ interface PricingSectionProps {
   onBookClick: () => void;
 }
 
-export function PricingSection({ data, onBookClick }: PricingSectionProps) {
+function ClerkPricingEditGuard({ children }: { children: React.ReactNode }) {
   const { isSignedIn } = useAuth();
   const { user } = useUser();
   const role = roleFromMetadata(user?.publicMetadata);
-  const showEdit = isSignedIn && canWrite(role);
+  if (!isSignedIn || !canWrite(role)) return null;
+  return <>{children}</>;
+}
+
+export function PricingSection({ data, onBookClick }: PricingSectionProps) {
+  const hasClerk = Boolean(process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY);
 
   return (
     <section id="pricing" className="border-b border-border/30 bg-bg py-20 lg:py-24">
@@ -35,15 +40,17 @@ export function PricingSection({ data, onBookClick }: PricingSectionProps) {
         <div className="mt-14 grid gap-8 lg:grid-cols-12 lg:items-stretch">
           {/* Primary Rate Card */}
           <div className="group relative flex flex-col justify-between rounded-xl border-2 border-accent bg-bg-card p-8 shadow-[0_16px_50px_rgba(140,21,21,0.08)] lg:col-span-6 md:p-10">
-            {showEdit && (
-              <Link
-                href="/studio/editor?slug=guide-pricing"
-                className="absolute right-3 top-3 z-10 flex items-center gap-1 rounded-md border border-accent/30 bg-bg-card px-2.5 py-1.5 text-[11px] font-semibold text-accent opacity-0 shadow-sm transition-all hover:bg-accent hover:text-text-inverse group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-              >
-                <EditIcon className="h-3 w-3" />
-                แก้ไข
-              </Link>
-            )}
+            {hasClerk ? (
+              <ClerkPricingEditGuard>
+                <Link
+                  href="/studio/editor?slug=guide-pricing"
+                  className="absolute right-3 top-3 z-10 flex items-center gap-1 rounded-md border border-accent/30 bg-bg-card px-2.5 py-1.5 text-[11px] font-semibold text-accent opacity-0 shadow-sm transition-all hover:bg-accent hover:text-text-inverse group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <EditIcon className="h-3 w-3" />
+                  แก้ไข
+                </Link>
+              </ClerkPricingEditGuard>
+            ) : null}
 
             <div>
               <div className="flex items-center justify-between">
@@ -107,15 +114,17 @@ export function PricingSection({ data, onBookClick }: PricingSectionProps) {
 
           {/* Special Brand Promotion Card */}
           <div className="group relative flex flex-col justify-between rounded-xl border border-border/60 bg-gradient-to-br from-bg-card via-bg-card/70 to-bg-elevated/40 p-8 lg:col-span-6 md:p-10">
-            {showEdit && (
-              <Link
-                href="/studio/editor?slug=guide-pricing"
-                className="absolute right-3 top-3 z-10 flex items-center gap-1 rounded-md border border-accent/30 bg-bg-card px-2.5 py-1.5 text-[11px] font-semibold text-accent opacity-0 shadow-sm transition-all hover:bg-accent hover:text-text-inverse group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-              >
-                <EditIcon className="h-3 w-3" />
-                แก้ไข
-              </Link>
-            )}
+            {hasClerk ? (
+              <ClerkPricingEditGuard>
+                <Link
+                  href="/studio/editor?slug=guide-pricing"
+                  className="absolute right-3 top-3 z-10 flex items-center gap-1 rounded-md border border-accent/30 bg-bg-card px-2.5 py-1.5 text-[11px] font-semibold text-accent opacity-0 shadow-sm transition-all hover:bg-accent hover:text-text-inverse group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <EditIcon className="h-3 w-3" />
+                  แก้ไข
+                </Link>
+              </ClerkPricingEditGuard>
+            ) : null}
 
             <div>
               <div className="flex items-center justify-between">

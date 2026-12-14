@@ -273,7 +273,12 @@ function CommentItem({
   );
 }
 
-export function CommentSection({
+export function CommentSection(props: { section: string; slug: string }) {
+  if (!process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY) return null;
+  return <CommentSectionInner {...props} />;
+}
+
+function CommentSectionInner({
   section,
   slug,
 }: {

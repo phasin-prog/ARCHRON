@@ -57,6 +57,12 @@ export const baseEntryFields = z.object({
   relatedCTA: relatedCtaSchema.optional(),
   bodyMarkdown: z.string().optional(),
   coverImage: z.string().optional(),
+  summary: z.string().optional(),
+  language: z.enum(["th", "en"]).optional(),
+  discipline: z.array(z.string()).optional(),
+  topics: z.array(z.string()).optional(),
+  readingTime: z.number().optional(),
+  featured: z.boolean().optional(),
   r2ContentKey: z.string().optional(),
   r2ContentUrl: z.string().optional(),
   rowId: z.string().optional(),
@@ -173,3 +179,97 @@ export const entrySchema = z.discriminatedUnion("contentType", [
   conceptSchema, personSchema, bookSchema, articleSchema,
   symbolSchema, termSchema, readingSetSchema, sourceNoteSchema,
 ]);
+
+// ── PRD v1.0 Learning, Exercise, Flashcard & Discipline Schemas ───────────
+
+export const exerciseTypeEnum = z.enum([
+  "multiple-choice",
+  "multiple-select",
+  "true-false",
+  "short-answer",
+  "matching",
+  "reflection",
+]);
+
+export const assessmentCategoryEnum = z.enum([
+  "knowledge-check",
+  "practice-exercise",
+  "formal-assessment",
+]);
+
+export const exerciseSchema = z.object({
+  id: z.string(),
+  type: exerciseTypeEnum,
+  category: assessmentCategoryEnum.default("knowledge-check"),
+  prompt: z.string(),
+  options: z.array(z.string()).optional(),
+  correctAnswers: z.array(z.string()).optional(),
+  matchingPairs: z.array(z.object({ left: z.string(), right: z.string() })).optional(),
+  explanation: z.string(),
+  allowRetry: z.boolean().default(true),
+});
+
+export const lessonSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  title: z.string(),
+  summary: z.string(),
+  estimatedMinutes: z.number().int().positive(),
+  bodyMarkdown: z.string(),
+  mediaUrl: z.string().optional(),
+  exercises: z.array(exerciseSchema).default([]),
+  references: z.array(sourceItemSchema).default([]),
+  status: articleStatusEnum.default("published"),
+});
+
+export const moduleSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  description: z.string(),
+  lessons: z.array(lessonSchema),
+});
+
+export const courseSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  title: z.string(),
+  description: z.string(),
+  discipline: z.string(),
+  difficulty: difficultyEnum,
+  estimatedMinutes: z.number().int().positive(),
+  objectives: z.array(z.string()),
+  prerequisites: z.array(z.string()).default([]),
+  modules: z.array(moduleSchema),
+  status: articleStatusEnum.default("published"),
+});
+
+export const learningPathSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  title: z.string(),
+  description: z.string(),
+  objectives: z.array(z.string()),
+  prerequisites: z.array(z.string()).default([]),
+  courseSlugs: z.array(z.string()),
+  estimatedHours: z.number().positive(),
+  difficulty: difficultyEnum,
+  featured: z.boolean().default(false),
+  status: articleStatusEnum.default("published"),
+});
+
+export const flashcardSeedSchema = z.object({
+  id: z.string(),
+  front: z.string(),
+  back: z.string(),
+  explanation: z.string().optional(),
+  source: z.string().optional(),
+  tags: z.array(z.string()).default([]),
+  difficulty: difficultyEnum.default("beginner"),
+});
+
+export type ExerciseItem = z.infer<typeof exerciseSchema>;
+export type LessonItem = z.infer<typeof lessonSchema>;
+export type ModuleItem = z.infer<typeof moduleSchema>;
+export type CourseItem = z.infer<typeof courseSchema>;
+export type LearningPathItem = z.infer<typeof learningPathSchema>;
+export type FlashcardSeedItem = z.infer<typeof flashcardSeedSchema>;

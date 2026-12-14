@@ -17,7 +17,27 @@ export type ContentType =
   | "person"
   | "book"
   | "symbol"
-  | "term";
+  | "term"
+  | "chapter"
+  | "lesson"
+  | "course"
+  | "research-note"
+  | "theory"
+  | "reference"
+  | "media"
+  | "exercise"
+  | "assessment";
+
+export type PrdDisciplineSlug =
+  | "psychology"
+  | "philosophy"
+  | "psychiatry"
+  | "anthropology"
+  | "sociology"
+  | "behavioral-science"
+  | "neuroscience"
+  | "logic"
+  | "theology";
 
 export type Difficulty =
   | "beginner"
@@ -106,6 +126,13 @@ export type ContentEntry = {
   publisher?: string;
   isbn?: string;
   founder?: string;
+  // PRD v1.0 Taxonomy & Metadata
+  summary?: string;
+  language?: "th" | "en";
+  discipline?: string[];
+  topics?: string[];
+  readingTime?: number;
+  featured?: boolean;
   period?: string;
   academicOrigins?: { original?: string; language?: string; meaning?: string }[];
   version?: string;

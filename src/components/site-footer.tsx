@@ -17,18 +17,20 @@ import { createClerkSupabaseClient } from "@/lib/supabase/client";
 import { getTotalPageViews } from "@/lib/content/community/views-db";
 
 const EXPLORE = [
-  { label: "เข้าสู่คลังความรู้", href: "/knowledge" },
-  { label: "อ่านงานเขียน", href: "/articles" },
-  { label: "คลังแนวคิด", href: "/concepts" },
-  { label: "นักปราชญ์", href: "/thinkers" },
-  { label: "แผนที่ความสัมพันธ์", href: "/constellation" },
-  { label: "ซีรีส์การอ่าน", href: "/reading-sets" },
+  { label: "คลังความรู้ (Library)", href: "/library" },
+  { label: "ศาสตร์วิชา (Disciplines)", href: "/disciplines" },
+  { label: "ระบบการเรียนรู้ (Learning)", href: "/learning" },
+  { label: "การเรียนของฉัน", href: "/my-learning" },
+  { label: "รากแนวคิด (ตระกูลแนวคิด)", href: "/constellation" },
+  { label: "เปรียบเทียบแนวคิด", href: "/compare" },
+  { label: "เส้นเวลาประวัติศาสตร์", href: "/timeline" },
 ];
 
 const ABOUT = [
-  { label: "ปฏิญญา", href: "/manifesto" },
+  { label: "เกี่ยวกับ ARCHRON", href: "/about" },
+  { label: "ปฏิญญา (Manifesto)", href: "/manifesto" },
   { label: "แหล่งอ้างอิง", href: "/sources" },
-  { label: "ทรัพยากรภายนอก", href: "/external-links" },
+  { label: "วิเคราะห์บุคลิกภาพ (Guide)", href: "/guide" },
   { label: "คำถามที่พบบ่อย", href: "/faq" },
   { label: "สนับสนุนโครงการ", href: "/support" },
 ];
@@ -51,41 +53,43 @@ export function SiteFooter() {
   if (pathname?.startsWith("/studio")) return null;
 
   const linkClass =
-    "inline-flex items-center gap-2 text-sm text-text-secondary transition-colors hover:text-accent";
+    "inline-flex items-center gap-2 text-sm text-[var(--color-graphite)] transition-colors hover:text-[var(--color-ink)]";
 
   return (
-    <footer id="footer" className="archive-hall relative z-10 w-full bg-bg py-16">
-      <div className="mx-auto grid max-w-(--width-content) grid-cols-1 gap-12 px-4 sm:px-6 md:grid-cols-12 md:gap-x-14">
+    <footer id="footer" className="relative z-10 w-full border-t border-[var(--color-line)] bg-[var(--color-paper)] py-14">
+      <div className="mx-auto grid max-w-[var(--container-main)] grid-cols-1 gap-10 px-5 sm:px-8 md:grid-cols-12 md:gap-x-12 lg:px-12">
         {/* Brand */}
         <div className="md:col-span-6">
-          <h6 className="archive-hall__heading flex items-center gap-1.5"><PersonIcon className="h-4 w-4 shrink-0 text-accent stroke-[1.75]" aria-hidden="true" /> ผู้เขียน</h6>
-          <div className="flex items-center gap-3 text-accent">
-            <ArchronLogomark className="h-8 w-8 shrink-0" />
-            <span className="font-wordmark text-[23px] font-semibold tracking-[0.22em]">ARCHRON</span>
+          <h6 className="mb-3 flex items-center gap-1.5 text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-stone)]">
+            <PersonIcon className="h-4 w-4 shrink-0 text-[var(--color-bronze-dark)]" aria-hidden="true" /> ผู้เขียน
+          </h6>
+          <div className="flex items-center gap-2.5 text-[var(--color-ink)]">
+            <ArchronLogomark className="h-7 w-7 shrink-0" />
+            <span className="font-wordmark text-[20px] font-semibold tracking-[0.18em]">ARCHRON</span>
           </div>
-          <p className="mt-3 font-serif text-lg italic text-accent">
-            a living library of human understanding
+          <p className="mt-3 font-serif text-[16px] italic text-[var(--color-bronze-dark)]">
+            Nature gives us Being. Choice writes our Story.
           </p>
-          <p className="mt-2 max-w-md text-sm leading-relaxed text-text-secondary/75">
+          <p className="mt-2 max-w-md text-[14px] leading-[1.7] text-[var(--color-graphite)]">
             คลังความเข้าใจมนุษย์ที่มีชีวิต — ค่อย ๆ เขียน รวบรวม และเชื่อมโยงศาสตร์ต่าง ๆ
             ตั้งแต่จุดกำเนิด ผ่านกาลเวลา
           </p>
-          <p className="mt-4 text-sm italic text-text-secondary/70">
+          <p className="mt-4 text-[13px] text-[var(--color-stone)]">
             บันทึกโดย{" "}
-            <span className="font-wordmark not-italic tracking-[0.14em] text-accent">Archeon</span> — ผู้แสวงหาต้นกำเนิด
+            <span className="font-wordmark tracking-[0.12em] text-[var(--color-ink)]">Archeon</span> — ผู้แสวงหาต้นกำเนิด
           </p>
-          <div className="mt-6 flex gap-3">
+          <div className="mt-5 flex gap-3">
             <Link
               href="/support"
               aria-label="สนับสนุนโครงการ"
-              className="flex h-11 w-11 items-center justify-center rounded-lg border border-accent/20 text-accent/70 transition-all hover:border-accent/50 hover:text-accent"
+              className="flex h-10 w-10 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] text-[var(--color-graphite)] transition-colors hover:border-[var(--color-bronze)] hover:text-[var(--color-ink)]"
             >
               <HeartIcon className="h-[18px] w-[18px]" />
             </Link>
             <Link
               href="/manifesto"
               aria-label="ปฏิญญา"
-              className="flex h-11 w-11 items-center justify-center rounded-lg border border-accent/20 text-accent/70 transition-all hover:border-accent/50 hover:text-accent"
+              className="flex h-10 w-10 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] text-[var(--color-graphite)] transition-colors hover:border-[var(--color-bronze)] hover:text-[var(--color-ink)]"
             >
               <ManifestoIcon className="h-[18px] w-[18px]" />
             </Link>
@@ -94,8 +98,10 @@ export function SiteFooter() {
 
         {/* Explore */}
         <div className="md:col-span-3">
-          <h6 className="archive-hall__heading flex items-center gap-1.5"><ExplorerIcon className="h-4 w-4 shrink-0 text-accent stroke-[1.75]" aria-hidden="true" /> สำรวจ</h6>
-          <ul className="flex flex-col gap-3">
+          <h6 className="mb-3 flex items-center gap-1.5 text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-stone)]">
+            <ExplorerIcon className="h-4 w-4 shrink-0 text-[var(--color-bronze-dark)]" aria-hidden="true" /> สำรวจ
+          </h6>
+          <ul className="flex flex-col gap-2.5">
             {EXPLORE.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className={linkClass}>
@@ -108,8 +114,10 @@ export function SiteFooter() {
 
         {/* เกี่ยวกับ */}
         <div className="md:col-span-3">
-          <h6 className="archive-hall__heading flex items-center gap-1.5"><BookIcon className="h-4 w-4 shrink-0 text-accent stroke-[1.75]" aria-hidden="true" /> เกี่ยวกับ</h6>
-          <ul className="flex flex-col gap-3">
+          <h6 className="mb-3 flex items-center gap-1.5 text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-stone)]">
+            <BookIcon className="h-4 w-4 shrink-0 text-[var(--color-bronze-dark)]" aria-hidden="true" /> เกี่ยวกับ
+          </h6>
+          <ul className="flex flex-col gap-2.5">
             {ABOUT.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className={linkClass}>

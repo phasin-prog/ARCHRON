@@ -7,12 +7,21 @@ type ArticleRouteEntry<T extends RouteableEntry> = Extract<T, { contentType: "ar
 const CONTENT_ROUTE_PREFIX: Record<ContentType, string> = {
   article: "/articles",
   book: "/books",
+  chapter: "/books",
   concept: "/concepts",
   person: "/thinkers",
   "reading-set": "/reading-sets",
   "source-note": "/concepts",
   symbol: "/concepts",
   term: "/concepts",
+  theory: "/concepts",
+  "research-note": "/articles",
+  reference: "/sources",
+  media: "/library",
+  lesson: "/learning/lessons",
+  course: "/learning/courses",
+  exercise: "/learning",
+  assessment: "/learning",
 };
 
 const CONCEPT_ROUTE_CONTENT_TYPES = new Set<ContentType>([

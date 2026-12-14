@@ -22,6 +22,7 @@ import { Tooltip } from "@/components/tooltip";
 import { ContentCardList } from "@/components/content-card";
 import { ReadingToc } from "@/components/reading/reading-toc";
 import { ReadingDock } from "@/components/reading/reading-dock";
+import { ReadingExperienceSuite } from "@/components/reading/reading-experience-suite";
 import { CollapsibleSidebar } from "@/components/reading/collapsible-sidebar";
 import { ReadingProgress } from "@/components/reading/reading-progress";
 import { ScrollProgressBar } from "@/components/reading/scroll-progress-bar";
@@ -609,6 +610,12 @@ export async function ReadingPage({
 
       {/* แถบเครื่องมือหน้าอ่าน (desktop) */}
       <ReadingDock slug={entry.slug} />
+      <ReadingExperienceSuite
+        slug={entry.slug}
+        title={entry.mainTerm ?? entry.title}
+        contentType={entry.contentType}
+        href={`/${section}/${entry.slug}`}
+      />
     </div>
   );
 }

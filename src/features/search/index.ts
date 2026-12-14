@@ -1,14 +1,20 @@
 import { conceptRegistry } from "@/lib/content/core/registry";
 import { EXTERNAL_CATEGORIES } from "@/lib/content/utils/external-links";
 import { NODE_TYPE_LABEL } from "@/lib/content/reading/graph";
+import { PRD_DISCIPLINES } from "@/lib/content/core/seeds/prd-disciplines";
+import { COURSES, LEARNING_PATHS } from "@/lib/content/core/seeds/learning";
 import type { ContentEntry } from "@/types/content";
 import type { SearchItem, SearchType } from "./types";
 import { normalizeText } from "./tokenizer";
 
 const SECTIONS: { title: string; href: string; description: string }[] = [
+  { title: "คลังความรู้รวม (Library)", href: "/library", description: "กรองตามศาสตร์ ประเภทเนื้อหา หัวข้อ และระดับ" },
+  { title: "ศาสตร์วิชา (Disciplines)", href: "/disciplines", description: "สำรวจ 9 แขนงศาสตร์ว่าด้วยมนุษย์" },
+  { title: "ระบบการเรียนรู้ (Learning)", href: "/learning", description: "เส้นทางการเรียนรู้ คอร์ส แบบฝึกหัด และแฟลชการ์ด" },
+  { title: "การเรียนของฉัน (My Learning)", href: "/my-learning", description: "บุ๊กมาร์ก บันทึกส่วนตัว และความก้าวหน้า" },
   { title: "บทความ", href: "/articles", description: "บทความที่อธิบายและตีความแนวคิด" },
   { title: "คลังแนวคิด", href: "/concepts", description: "คำศัพท์และแนวคิดที่เชื่อมโยงกัน" },
-  { title: "แผนที่ความสัมพันธ์", href: "/constellation", description: "แผนภาพความเชื่อมโยงระหว่างเนื้อหา" },
+  { title: "รากแนวคิด (ตระกูลแนวคิด)", href: "/constellation", description: "สายตระกูลและการสืบทอดแนวคิดจากรากต้นทาง" },
   { title: "นักคิด", href: "/thinkers", description: "รายชื่อนักคิดและสำนักคิดที่เกี่ยวข้อง" },
   { title: "เส้นทางการอ่าน / ซีรีส์", href: "/reading-sets", description: "ชุดเนื้อหาที่จัดลำดับการอ่านไว้" },
   { title: "แหล่งอ้างอิง", href: "/sources", description: "รายการแหล่งอ้างอิงภายในคลัง" },
@@ -51,6 +57,42 @@ export function buildStaticIndex(): SearchItem[] {
         keywords: buildKeywords([r.title, r.description, ...r.tags, cat.thaiLabel, cat.enLabel]),
       });
     }
+  }
+
+  for (const d of PRD_DISCIPLINES) {
+    items.push({
+      id: `discipline:${d.slug}`,
+      type: "section" as SearchType,
+      title: `${d.thaiTitle} (${d.enTitle})`,
+      description: d.summary,
+      href: `/disciplines/${d.slug}`,
+      badge: "ศาสตร์วิชา",
+      keywords: buildKeywords([d.thaiTitle, d.enTitle, d.summary, ...d.keyTopics, ...d.keyAuthors]),
+    });
+  }
+
+  for (const lp of LEARNING_PATHS) {
+    items.push({
+      id: `learning-path:${lp.slug}`,
+      type: "section" as SearchType,
+      title: lp.title,
+      description: lp.description,
+      href: `/learning/paths/${lp.slug}`,
+      badge: "Learning Path",
+      keywords: buildKeywords([lp.title, lp.description, ...lp.objectives]),
+    });
+  }
+
+  for (const c of COURSES) {
+    items.push({
+      id: `course:${c.slug}`,
+      type: "section" as SearchType,
+      title: c.title,
+      description: c.description,
+      href: `/learning/courses/${c.slug}`,
+      badge: "Course",
+      keywords: buildKeywords([c.title, c.description, c.discipline, ...c.objectives]),
+    });
   }
 
   for (const s of SECTIONS) {
@@ -118,6 +160,42 @@ export function buildSearchIndex(entries: ContentEntry[]): SearchItem[] {
         keywords: buildKeywords([r.title, r.description, ...r.tags, cat.thaiLabel, cat.enLabel]),
       });
     }
+  }
+
+  for (const d of PRD_DISCIPLINES) {
+    items.push({
+      id: `discipline:${d.slug}`,
+      type: "section" as SearchType,
+      title: `${d.thaiTitle} (${d.enTitle})`,
+      description: d.summary,
+      href: `/disciplines/${d.slug}`,
+      badge: "ศาสตร์วิชา",
+      keywords: buildKeywords([d.thaiTitle, d.enTitle, d.summary, ...d.keyTopics, ...d.keyAuthors]),
+    });
+  }
+
+  for (const lp of LEARNING_PATHS) {
+    items.push({
+      id: `learning-path:${lp.slug}`,
+      type: "section" as SearchType,
+      title: lp.title,
+      description: lp.description,
+      href: `/learning/paths/${lp.slug}`,
+      badge: "Learning Path",
+      keywords: buildKeywords([lp.title, lp.description, ...lp.objectives]),
+    });
+  }
+
+  for (const c of COURSES) {
+    items.push({
+      id: `course:${c.slug}`,
+      type: "section" as SearchType,
+      title: c.title,
+      description: c.description,
+      href: `/learning/courses/${c.slug}`,
+      badge: "Course",
+      keywords: buildKeywords([c.title, c.description, c.discipline, ...c.objectives]),
+    });
   }
 
   for (const s of SECTIONS) {

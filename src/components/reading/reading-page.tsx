@@ -18,6 +18,7 @@ import {
   KnowledgeHubIcon,
   CloseIcon,
   BookmarkIcon,
+  LinkIcon,
 } from "@/components/icons";
 import { Tooltip } from "@/components/tooltip";
 import { ContentCardList } from "@/components/content-card";
@@ -28,8 +29,6 @@ import { CollapsibleSidebar } from "@/components/reading/collapsible-sidebar";
 import { ReadingProgress } from "@/components/reading/reading-progress";
 import { ScrollProgressBar } from "@/components/reading/scroll-progress-bar";
 import { ViewCounter } from "@/components/reading/view-counter";
-import { CommentSection } from "@/components/reading/comment-section";
-import { LocalGraph } from "@/components/reading/local-graph";
 import { ReadCompletionTracker } from "@/components/reading/read-completion-tracker";
 import { FontSizeControl } from "@/components/reading/font-size-control";
 import { themesForEntry } from "@/lib/content/core/seeds/themes";
@@ -263,82 +262,72 @@ export async function ReadingPage({
       </aside>
 
       <main id="reading-article" className="relative z-10 w-full tpl-reading pb-24 pt-10 lg:mx-0">
-        {/* Breadcrumb + Font Size */}
-        <div className="scroll-reveal flex flex-wrap items-center justify-between gap-3">
-          <nav aria-label="เส้นทางนำทาง" className="flex w-full flex-wrap items-center gap-x-1 gap-y-0.5 text-xs text-text-secondary sm:w-auto">
-            <Link href="/" className="rounded px-1.5 py-1 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:text-accent focus-visible:outline-none">หน้าแรก</Link>
+          {/* Breadcrumb + Font Size */}
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <nav aria-label="เส้นทางนำทาง" className="flex w-full flex-wrap items-center gap-x-1 gap-y-0.5 text-[12px] text-[var(--color-stone)] sm:w-auto">
+            <Link href="/" className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[var(--color-ink)]">หน้าแรก</Link>
             <span className="flex items-center gap-1">
-              <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 text-text-secondary/50" />
-              <Link href="/knowledge" className="rounded px-1.5 py-1 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:text-accent focus-visible:outline-none">คลังความรู้</Link>
+              <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 text-[var(--color-stone)]" />
+              <Link href="/library" className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[var(--color-ink)]">คลังความรู้</Link>
             </span>
             <span className="flex items-center gap-1">
-              <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 text-text-secondary/50" />
-              <Link href={`/${section}`} className="rounded px-1.5 py-1 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:text-accent focus-visible:outline-none">
+              <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 text-[var(--color-stone)]" />
+              <Link href={`/${section}`} className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[var(--color-ink)]">
                 {SECTION_LABEL[section]}
               </Link>
             </span>
             <span className="flex min-w-0 items-center gap-1">
-              <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 text-text-secondary/50" />
-              <span className="truncate rounded px-1.5 py-1 text-text-body max-w-[16rem] sm:max-w-[24rem]">{entry.mainTerm ?? entry.title}</span>
+              <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 text-[var(--color-stone)]" />
+              <span className="truncate rounded-[var(--radius-sm)] px-1.5 py-1 text-[var(--color-ink)] max-w-[16rem] sm:max-w-[24rem]">{entry.mainTerm ?? entry.title}</span>
             </span>
           </nav>
           <FontSizeControl />
         </div>
 
-        {/* Header Zone */}
-        <header className="scroll-reveal stagger-1 mt-7">
-          {/* ชื่อภาษาอังกฤษ (Header 1) */}
-          <h1 className="font-serif text-fluid-h2 font-semibold text-text-heading break-words">
+        {/* Header Zone — Gestalt Proximity & Common Region */}
+        <header className="mt-6 border-b border-[var(--color-line)] pb-6">
+          <h1 className="font-serif text-[32px] font-semibold leading-[1.3] tracking-[-0.025em] text-[var(--color-ink)] break-words sm:text-[40px]">
             {entry.mainTerm ?? entry.title}
           </h1>
 
-          {/* คำอธิบายแบบกระชับ */}
           {entry.shortDescription ? (
-            <p className="mt-4 text-base leading-relaxed text-text-body">{entry.shortDescription}</p>
+            <p className="mt-3 font-serif text-[17px] leading-[1.8] text-[var(--color-graphite)]">{entry.shortDescription}</p>
           ) : null}
 
-          {/* ด้านล่าง: คำแปลไทย/ชื่อไทย — ชนิดคำ — กรอบทฤษฎี — ชื่อเรียกภาษาอื่นๆ */}
           {subtitleParts.length > 0 || entry.ipa || entry.framework ? (
-            <p className="mt-3.5 text-xs leading-relaxed text-text-secondary">
+            <p className="mt-3 text-[13px] leading-[1.6] text-[var(--color-stone)]">
               {[
                 entry.thaiName ? `ชื่อไทย/แปลไทย: ${entry.thaiName}` : null,
                 entry.partOfSpeech ? `ชนิดคำ: ${entry.partOfSpeech}` : null,
                 entry.framework ? `กรอบทฤษฎี: ${entry.framework}` : null,
                 entry.originalTerm ? `ชื่อเรียกอื่น: ${entry.originalTerm}` : null
               ].filter(Boolean).join(" — ")}
-              {entry.ipa ? <span className="text-text-secondary/70"> ({entry.ipa})</span> : null}
+              {entry.ipa ? <span className="text-[var(--color-stone)]"> ({entry.ipa})</span> : null}
             </p>
           ) : null}
 
-          {/* บันทึกไปยังหน้าการอ่าน */}
-          <div className="mt-4 flex items-center gap-1.5 text-[12px] font-medium text-[var(--color-bronze-dark)]">
-            <BookmarkIcon className="h-4 w-4 shrink-0" />
-            <span>บันทึกไปยังประวัติการอ่านแล้ว (สามารถอ่านต่อได้จากหน้าแรก)</span>
-          </div>
-
-          <hr className="mt-6 border-border/20" />
-
-          {themes.length > 0 ? (
-            <div className="mt-4 flex flex-wrap items-center gap-2">
-              <span className="text-xs text-text-secondary">แก่นเรื่อง:</span>
-              {themes.map((t) => (
-                <Link
-                  key={t.key}
-                  href={`/themes/${t.key}`}
-                  title={t.description}
-                  className="inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs transition-opacity hover:opacity-80"
-                  style={{
-                    borderColor: `${t.accent}55`,
-                    color: t.accent,
-                    backgroundColor: `${t.accent}12`,
-                  }}
-                >
-                  {t.label}
-                </Link>
-              ))}
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-1.5 text-[12px] font-medium text-[var(--color-bronze-dark)]">
+              <BookmarkIcon className="h-3.5 w-3.5 shrink-0" />
+              <span>บันทึกไปยังประวัติการอ่านแล้ว</span>
             </div>
-          ) : null}
 
+            {themes.length > 0 ? (
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="text-[12px] text-[var(--color-stone)]">แก่นเรื่อง:</span>
+                {themes.map((t) => (
+                  <Link
+                    key={t.key}
+                    href={`/themes/${t.key}`}
+                    title={t.description}
+                    className="inline-flex items-center rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-white)] px-2 py-0.5 text-[12px] text-[var(--color-graphite)] transition-colors hover:border-[var(--color-bronze)] hover:text-[var(--color-ink)]"
+                  >
+                    {t.label}
+                  </Link>
+                ))}
+              </div>
+            ) : null}
+          </div>
         </header>
 
         {/* Meta Card — บริบทของแนวคิด (นักคิด · สำนัก · ราก · เผยแพร่ · แก้ไข · ผู้เขียน) */}
@@ -348,62 +337,61 @@ export async function ReadingPage({
 
         {/* ความเข้าใจผิดที่พบบ่อย (Caution) */}
         {entry.roots?.caution ? (
-          <section className="scroll-reveal mt-14 border border-warning/20 bg-warning/5 p-5 rounded-md">
-            <h3 className="font-serif text-fluid-h3 text-warning/90 flex items-center gap-2">
-              <span className="inline-flex items-center justify-center w-5 h-5 text-[20px]" aria-hidden="true">⚠</span>
-              ความเข้าใจผิดที่พบบ่อย / ข้อควรระวัง
+          <section className="mt-12 rounded-[var(--radius-md)] border border-[var(--color-warning)]/40 bg-[var(--color-white)] p-5">
+            <h3 className="text-[17px] font-semibold text-[var(--color-warning)]">
+              ข้อควรระวัง / ความเข้าใจผิดที่พบบ่อย
             </h3>
-            <p className="mt-3 text-base leading-relaxed text-text-body/95">
+            <p className="mt-2 font-serif text-[16px] leading-[1.8] text-[var(--color-ink)]">
               {entry.roots.caution}
             </p>
           </section>
         ) : null}
 
         {entry.roots && (entry.roots.etymology || entry.roots.historicalUsage || entry.roots.meaningShift) ? (
-          <section className="scroll-reveal mt-14">
+          <section className="mt-12">
             <SectionH3 icon={RootIcon}>ที่มาของคำและบริบท</SectionH3>
-            <ul className="mt-4 space-y-3 text-base leading-relaxed text-text-body">
+            <ul className="mt-4 space-y-3 font-serif text-[16px] leading-[1.8] text-[var(--color-ink)]">
               {entry.roots.etymology ? (
                 <li className="flex gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
-                  <span><span className="text-text-secondary">รากศัพท์: </span>{entry.roots.etymology}</span>
+                  <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
+                  <span><span className="text-[var(--color-stone)]">รากศัพท์: </span>{entry.roots.etymology}</span>
                 </li>
               ) : null}
               {entry.roots.historicalUsage ? (
                 <li className="flex gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
-                  <span><span className="text-text-secondary">การใช้ในอดีต: </span>{entry.roots.historicalUsage}</span>
+                  <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
+                  <span><span className="text-[var(--color-stone)]">การใช้ในอดีต: </span>{entry.roots.historicalUsage}</span>
                 </li>
               ) : null}
               {entry.roots.meaningShift ? (
                 <li className="flex gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
-                  <span><span className="text-text-secondary">การเปลี่ยนความหมาย: </span>{entry.roots.meaningShift}</span>
+                  <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
+                  <span><span className="text-[var(--color-stone)]">การเปลี่ยนความหมาย: </span>{entry.roots.meaningShift}</span>
                 </li>
               ) : null}
             </ul>
           </section>
         ) : null}
 
-        {/* นำมาจากตำราไหน — เอกสารอ้างอิง (Header 3) · ⑦ อยู่ก่อนแนวคิดที่เกี่ยวข้อง */}
+        {/* นำมาจากตำราไหน — เอกสารอ้างอิง */}
         {entry.references.length > 0 ? (
-          <section className="scroll-reveal mt-14">
+          <section className="mt-12">
             <SectionH3 icon={SourceRefIcon}>นำมาจากตำราไหน</SectionH3>
             <ol className="mt-5 space-y-3">
               {entry.references.map((s: SourceItem, i) => (
                 <li
                   key={i}
                   id={`ref-${i + 1}`}
-                  className="reference-item text-sm leading-relaxed text-text-body"
+                  className="reference-item text-[14px] leading-[1.7] text-[var(--color-graphite)]"
                 >
-                  <span className="mr-2 text-accent">{i + 1}.</span>
-                  <span className="mr-1 text-xs tracking-[0.04em] text-accent/70">
+                  <span className="ds-num mr-2 font-medium text-[var(--color-bronze-dark)]">{i + 1}.</span>
+                  <span className="ds-num mr-1.5 text-[12px] text-[var(--color-stone)]">
                     [{SOURCE_TYPE_LABEL[s.sourceType] ?? s.sourceType}]
                   </span>
-                  <span className="text-text-heading">{[s.author, s.title].filter(Boolean).join(", ")}</span>
-                  {s.year ? <span className="text-text-secondary"> ({s.year})</span> : null}
+                  <span className="text-[var(--color-ink)]">{[s.author, s.title].filter(Boolean).join(", ")}</span>
+                  {s.year ? <span className="ds-num text-[var(--color-stone)]"> ({s.year})</span> : null}
                   {s.relatedClaim ? (
-                    <span className="mt-1 block text-text-secondary">รองรับ: {s.relatedClaim}</span>
+                    <span className="mt-1 block text-[var(--color-stone)]">รองรับ: {s.relatedClaim}</span>
                   ) : null}
                 </li>
               ))}
@@ -411,24 +399,19 @@ export async function ReadingPage({
           </section>
         ) : null}
 
-        {/* Ecosystem & Relations Zone — ⑧ แนวคิดที่เกี่ยวข้อง + แผนที่ความสัมพันธ์ */}
+        {/* Ecosystem & Relations Zone — แนวคิดที่เกี่ยวข้อง (เอา LocalGraph ออกแล้ว) */}
         {entry.relatedConcepts.length > 0 ? (
-          <section className="mt-14">
-            <SectionH3 icon={ConceptIcon} className="scroll-reveal">แนวคิดที่เกี่ยวข้อง</SectionH3>
-            <LocalGraph entry={entry} />
-            <ContentCardList
-              items={relatedInline.map((rc) => ({
-                slug: rc.conceptSlug,
-                relationType: rc.relationType,
-                reason: rc.reason,
-              }))}
-              className="mt-5"
-            />
-            {hasOverflow ? (
-              <Link href={`/constellation?focus=${entry.slug}`} className="mt-5 inline-block text-sm text-accent hover:underline">
-                ดูแผนที่ความสัมพันธ์ทั้งหมด →
-              </Link>
-            ) : null}
+          <section className="mt-12">
+            <SectionH3 icon={ConceptIcon}>แนวคิดที่เกี่ยวข้อง</SectionH3>
+            <div className="mt-5">
+              <ContentCardList
+                items={relatedInline.map((rc) => ({
+                  slug: rc.conceptSlug,
+                  relationType: rc.relationType,
+                  reason: rc.reason,
+                }))}
+              />
+            </div>
           </section>
         ) : null}
 
@@ -464,22 +447,19 @@ export async function ReadingPage({
           <ViewCounter slug={entry.slug} title={entry.title} section={section} />
         </div>
 
-        {/* ระบบความคิดเห็น (island) */}
-        <CommentSection section={section} slug={entry.slug} />
-
         {/* บทความที่ใช้แนวคิดนี้ (Backlinks) — แสดงเฉพาะแนวคิด (concepts) */}
         {section === "concepts" && (
-          <section className="scroll-reveal mt-14 border-t border-border/20 pt-10">
-            <h3 className="font-serif text-fluid-h3 text-text-heading">บทความที่ใช้แนวคิดนี้</h3>
+          <section className="mt-12 border-t border-[var(--color-line)] pt-8">
+            <h3 className="text-[20px] font-semibold text-[var(--color-ink)]">บทความที่ใช้แนวคิดนี้</h3>
             {backlinks.length === 0 ? (
-              <p className="mt-4 text-sm text-text-secondary">ยังไม่มีบทความอื่นอ้างถึงแนวคิดนี้</p>
+              <p className="mt-3 text-[14px] text-[var(--color-stone)]">ยังไม่มีบทความอื่นอ้างถึงแนวคิดนี้</p>
             ) : (
-              <ul className="mt-4 space-y-3">
+              <ul className="mt-4 space-y-2.5">
                 {backlinks.map((a) => (
                   <li key={a.slug}>
                     <Link
                       href={`/articles/${a.slug}`}
-                      className="text-base text-text-body transition-colors hover:text-accent"
+                      className="font-serif text-[16px] text-[var(--color-ink)] transition-colors hover:text-[var(--color-bronze-dark)]"
                     >
                       {a.title}
                     </Link>
@@ -493,32 +473,32 @@ export async function ReadingPage({
         {/* ⑬ แถบนำทาง ก่อนหน้า / กลับหน้าหลัก / ถัดไป (สลับตามหมวด บทความ/แนวคิด) */}
         <nav
           aria-label="นำทางระหว่างเนื้อหา"
-          className="mt-16 grid grid-cols-1 items-center gap-4 border-t border-border/20 pt-8 text-sm sm:grid-cols-3 sm:gap-3"
+          className="mt-14 grid grid-cols-1 items-center gap-4 border-t border-[var(--color-line)] pt-8 text-[14px] sm:grid-cols-3 sm:gap-3"
         >
           <div className="justify-self-start">
             {prevEntry ? (
               <Link href={`/${section}/${prevEntry.slug}`} className="group inline-flex flex-col gap-0.5">
-                <span className="flex items-center gap-1 text-sm font-medium text-text-secondary/80">
+                <span className="flex items-center gap-1 text-[13px] font-medium text-[var(--color-stone)]">
                   <ArrowRightIcon className="h-3.5 w-3.5 rotate-180" /> ก่อนหน้า
                 </span>
-                <span className="font-serif text-text-body transition-colors group-hover:text-accent">
+                <span className="font-serif text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-bronze-dark)]">
                   {("mainTerm" in prevEntry ? prevEntry.mainTerm : undefined) ?? prevEntry.title}
                 </span>
               </Link>
             ) : null}
           </div>
           <div className="justify-self-center text-center">
-            <Link href={`/${section}`} className="text-text-secondary transition-colors hover:text-accent">
+            <Link href={`/${section}`} className="text-[var(--color-stone)] transition-colors hover:text-[var(--color-ink)]">
               กลับหน้าหลัก
             </Link>
           </div>
           <div className="justify-self-end text-right">
             {nextEntry ? (
               <Link href={`/${section}/${nextEntry.slug}`} className="group inline-flex flex-col gap-0.5">
-                <span className="flex items-center justify-end gap-1 text-sm font-medium text-text-secondary/80">
+                <span className="flex items-center justify-end gap-1 text-[13px] font-medium text-[var(--color-stone)]">
                   ถัดไป <ArrowRightIcon className="h-3.5 w-3.5" />
                 </span>
-                <span className="font-serif text-text-body transition-colors group-hover:text-accent">
+                <span className="font-serif text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-bronze-dark)]">
                   {("mainTerm" in nextEntry ? nextEntry.mainTerm : undefined) ?? nextEntry.title}
                 </span>
               </Link>
@@ -526,60 +506,51 @@ export async function ReadingPage({
           </div>
         </nav>
 
-        {/* ตัวติดตาม "อ่านจบ" อัตโนมัติ — sentinel ล่องหนท้ายเนื้อหา + dwell timer
-            เมื่อเลื่อนถึงจุดนี้และค้างหน้าครบเวลา → บันทึก reading_progress (ผู้ล็อกอินเท่านั้น) */}
+        {/* ตัวติดตาม "อ่านจบ" อัตโนมัติ */}
         <ReadCompletionTracker slug={entry.slug} contentType={entry.contentType} />
       </main>
 
-      {/* spacer คอลัมน์ขวา — รักษาบทความให้อยู่กึ่งกลาง grid (บน lg) และแสดง Mini-Graph (บน xl) */}
       <div className="hidden lg:block xl:hidden" aria-hidden="true" />
 
-      {/* ข้อมูลเสริมคอลัมน์ขวา (Sticky Mini-Graph & Quick Nav สำหรับจอ Ultra-wide xl >= 1280px) */}
+      {/* ข้อมูลเสริมคอลัมน์ขวา (Gestalt Common Region, 1px line) */}
       <aside className="hidden xl:block">
         <CollapsibleSidebar side="right">
           <div className="space-y-6">
           {entry.relatedConcepts.length > 0 ? (
-            <div className="archron-panel p-5">
-              <h4 className="flex items-center gap-2 font-serif text-base font-semibold text-text-heading">
-                <KnowledgeHubIcon className="h-[18px] w-[18px] text-accent" />
-                แผนที่ความเชื่อมโยง
+            <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5">
+              <h4 className="flex items-center gap-2 text-[15px] font-semibold text-[var(--color-ink)]">
+                <KnowledgeHubIcon className="h-4 w-4 text-[var(--color-bronze-dark)]" />
+                <span>แนวคิดเชื่อมโยง</span>
               </h4>
-              <p className="mt-1.5 text-xs text-text-secondary">เชื่อมโยงกับ {entry.relatedConcepts.length} แนวคิดในคลัง</p>
-              <div className="mt-4 space-y-2.5">
+              <p className="ds-num mt-1 text-[12px] text-[var(--color-stone)]">เชื่อมโยงกับ {entry.relatedConcepts.length} แนวคิดในคลัง</p>
+              <div className="mt-4 space-y-2">
                 {entry.relatedConcepts.slice(0, 5).map((rc) => (
                   <Link
                     key={rc.conceptSlug}
                     href={`/concepts/${rc.conceptSlug}`}
-                    className="block rounded-md border border-border/30 bg-bg-card/60 p-2.5 text-xs text-text-body hover:border-accent/40 hover:bg-bg-card hover:text-accent transition-colors"
+                    className="block rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] p-2.5 text-[12px] text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
                   >
-                    <div className="font-serif font-medium text-text-heading">{conceptTitle(rc.conceptSlug)}</div>
-                    <div className="mt-1 flex items-center justify-between text-[10px] text-accent/90">
+                    <div className="font-serif font-medium">{conceptTitle(rc.conceptSlug)}</div>
+                    <div className="mt-1 flex items-center justify-between text-[11px] text-[var(--color-bronze-dark)]">
                       <span>{RELATION_LABEL[rc.relationType]}</span>
                       <ArrowRightIcon className="h-3 w-3" />
                     </div>
                   </Link>
                 ))}
               </div>
-              <Link
-                href={`/constellation?focus=${entry.slug}`}
-                className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-md border border-accent/30 bg-accent/10 px-3 py-2 text-xs font-medium text-accent transition-colors hover:bg-accent/20"
-              >
-                <KnowledgeHubIcon className="h-4 w-4" />
-                เปิด Constellation Map
-              </Link>
             </div>
           ) : null}
 
           {backlinks.length > 0 ? (
-            <div className="archron-panel p-5">
-              <h4 className="flex items-center gap-2 font-serif text-base font-semibold text-text-heading">
-                <span className="inline-flex items-center justify-center w-[1em] h-[1em] text-[18px] text-accent" aria-hidden="true">🔗</span>
-                อ้างถึงในบทความ ({backlinks.length})
+            <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5">
+              <h4 className="ds-num flex items-center gap-2 text-[15px] font-semibold text-[var(--color-ink)]">
+                <LinkIcon className="h-4 w-4 text-[var(--color-bronze-dark)]" />
+                <span>อ้างถึงในบทความ ({backlinks.length})</span>
               </h4>
-              <ul className="mt-3 space-y-2 text-xs">
+              <ul className="mt-3 space-y-2 text-[13px]">
                 {backlinks.slice(0, 5).map((a) => (
                   <li key={a.slug}>
-                    <Link href={`/articles/${a.slug}`} className="block truncate text-text-body hover:text-accent transition-colors">
+                    <Link href={`/articles/${a.slug}`} className="block truncate text-[var(--color-graphite)] transition-colors hover:text-[var(--color-ink)]">
                       • {a.title}
                     </Link>
                   </li>

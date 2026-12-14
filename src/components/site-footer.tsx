@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import {
   ArchronLogomark,
   HeartIcon,
@@ -36,7 +35,6 @@ const ABOUT = [
 ];
 
 export function SiteFooter() {
-  const pathname = usePathname();
   const [totalViews, setTotalViews] = useState<number | null>(null);
 
   useEffect(() => {
@@ -49,8 +47,6 @@ export function SiteFooter() {
       active = false;
     };
   }, []);
-
-  if (pathname?.startsWith("/studio")) return null;
 
   const linkClass =
     "inline-flex items-center gap-2 text-sm text-[var(--color-graphite)] transition-colors hover:text-[var(--color-ink)]";

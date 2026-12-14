@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export type IconProps = { className?: string; style?: React.CSSProperties };
 
@@ -252,6 +253,16 @@ export function VolumeIcon({ className = "h-5 w-5", style }: IconProps) {
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
       <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
       <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+    </svg>
+  );
+}
+
+export function ThemePaletteIcon({ className = "h-5 w-5", style }: IconProps) {
+  return (
+    <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 3v18" />
+      <path d="M3 12h18" />
     </svg>
   );
 }
@@ -836,14 +847,16 @@ export function ArchronMark({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-// ARCHRON Logomark — The Spiral of Becoming (Golden Dragon Spiral)
+// ARCHRON Logomark
 export function ArchronLogomark({ className = "h-7 w-7", style }: IconProps) {
   return (
-    <img
-      src="/spiral_of_becoming_logo.png"
-      alt="Archron Logo"
-      className={className}
-      style={{ objectFit: "contain", ...style }}
+    <Image
+      src="/archron-logo.jpg"
+      alt="ARCHRON Logo"
+      width={36}
+      height={36}
+      className={`${className} rounded-[2px] object-cover`}
+      style={style}
     />
   );
 }

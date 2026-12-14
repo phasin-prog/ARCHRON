@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { HomeSearch } from "@/components/home-search";
-import { ThemeSwitcher } from "@/components/theme-switcher";
 import { ArrowRightIcon, SchoolIcon } from "@/components/icons";
 import {
   getAllDisciplines,
@@ -24,40 +23,33 @@ export default function HomePage() {
       {/* 1. Editorial Hero + Direct 4-Theme Switcher */}
       <section className="border-b border-[var(--color-line)] py-14 sm:py-20">
         <div className="mx-auto max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
-          <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
-            <div className="max-w-[680px]">
-              <p className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
-                School of Human Inquiry
-              </p>
-              <h1 className="mt-3 font-serif text-[36px] font-semibold leading-[1.15] tracking-[-0.025em] text-[var(--color-ink)] sm:text-[52px]">
-                Nature gives us Being.
-                <br />
-                Choice writes our Story.
-              </h1>
-              <p className="mt-4 font-serif text-[17px] leading-[1.8] text-[var(--color-graphite)] sm:text-[19px] sm:leading-[1.85]">
-                ห้องสมุดวิชาการเพื่อความเข้าใจมนุษย์ — สงบ เป็นระบบ และตรวจสอบแหล่งที่มาได้
-              </p>
-              <div className="mt-7 flex flex-wrap items-center gap-3">
-                <Link
-                  href="/library"
-                  className="inline-flex h-11 items-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-5 text-[14px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)]"
-                >
-                  เข้าสู่คลังความรู้
-                  <ArrowRightIcon className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/learning"
-                  className="inline-flex h-11 items-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-5 text-[14px] font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
-                >
-                  เส้นทางการเรียนรู้
-                  <ArrowRightIcon className="h-4 w-4" />
-                </Link>
-              </div>
-            </div>
-
-            {/* Direct 1-click Theme Switcher on Home */}
-            <div className="shrink-0">
-              <ThemeSwitcher />
+          <div className="max-w-[680px]">
+            <p className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
+              School of Human Inquiry
+            </p>
+            <h1 className="mt-3 font-serif text-[36px] font-semibold leading-[1.15] tracking-[-0.025em] text-[var(--color-ink)] sm:text-[52px]">
+              Nature gives us Being.
+              <br />
+              Choice writes our Story.
+            </h1>
+            <p className="mt-4 font-serif text-[17px] leading-[1.8] text-[var(--color-graphite)] sm:text-[19px] sm:leading-[1.85]">
+              ห้องสมุดวิชาการเพื่อความเข้าใจมนุษย์ — สงบ เป็นระบบ และตรวจสอบแหล่งที่มาได้
+            </p>
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <Link
+                href="/library"
+                className="inline-flex h-11 items-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-5 text-[14px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)]"
+              >
+                เข้าสู่คลังความรู้
+                <ArrowRightIcon className="h-4 w-4" />
+              </Link>
+              <Link
+                href="/learning"
+                className="inline-flex h-11 items-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-5 text-[14px] font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
+              >
+                เส้นทางการเรียนรู้
+                <ArrowRightIcon className="h-4 w-4" />
+              </Link>
             </div>
           </div>
 

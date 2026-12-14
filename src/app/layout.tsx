@@ -13,7 +13,6 @@ import { ScrollToTop } from "@/components/scroll-to-top";
 import { SkipToContent } from "@/components/skip-to-content";
 import { QuickOpen } from "@/components/quick-open-wrapper";
 import { ConceptPopup } from "@/components/concept-popup-wrapper";
-import { ClerkProvider } from "@clerk/nextjs";
 
 
 // ── ARCHRON Design Bible v1.0 Typography ─────────────────────────────────
@@ -65,6 +64,13 @@ export const metadata: Metadata = {
   title: "ARCHRON — คลังความรู้เพื่อเข้าใจจิตวิญญาณของมนุษย์",
   description:
     "ARCHRON — คลังความรู้เพื่อเข้าใจจิตวิญญาณของมนุษย์ ข้ามผ่านห้วงเวลา และศาสตร์วิชา สำนักศึกษามนุษย์ที่เชื่อมจิตวิทยา จิตวิเคราะห์ ปรัชญา ประวัติศาสตร์ ภาษา และศาสตร์ว่าด้วยมนุษย์เข้าด้วยกัน โดยแยกแหล่งที่มา ข้อเท็จจริง และการตีความออกจากกัน",
+  icons: {
+    icon: "/archron-logo.jpg",
+    apple: "/archron-logo.jpg",
+  },
+  openGraph: {
+    images: ["/archron-logo.jpg"],
+  },
 };
 
 export default function RootLayout({
@@ -72,8 +78,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const hasClerkKey = Boolean(process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY);
-  const content = (
+  return (
     <html
       lang="th"
       className={`${ibmPlexSansThai.variable} ${ibmPlexSans.variable} ${notoSerifThai.variable} ${sourceSerif4.variable} ${ibmPlexMono.variable}`}
@@ -96,6 +101,4 @@ export default function RootLayout({
       </body>
     </html>
   );
-
-  return hasClerkKey ? <ClerkProvider>{content}</ClerkProvider> : content;
 }

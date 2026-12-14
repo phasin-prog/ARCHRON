@@ -88,7 +88,7 @@ function HomeSearch({ publishedSlugs }: { publishedSlugs: string[] }) {
 
   return (
     <form action="/search" method="get" className="relative" role="combobox" aria-expanded={showDropdown} aria-haspopup="listbox" aria-controls="home-search-listbox">
-      <SearchIcon className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-text-secondary" />
+      <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--color-stone)]" />
       <input
         ref={inputRef}
         type="search"
@@ -98,8 +98,8 @@ function HomeSearch({ publishedSlugs }: { publishedSlugs: string[] }) {
         onFocus={handleFocus}
         onBlur={handleBlur}
         onKeyDown={handleKeyDown}
-        placeholder="ค้นหาทุกสิ่ง..."
-        className="w-full rounded-xl border border-border bg-bg-card py-4 pl-12 pr-4 font-serif text-text-body shadow-sm transition-colors focus:border-accent/40 focus:ring-1 focus:ring-accent/20 focus:outline-none"
+        placeholder="ค้นหาบทความ แนวคิด นักปราชญ์..."
+        className="h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] pl-10 pr-4 text-[16px] text-[var(--color-ink)] placeholder:text-[var(--color-stone)] transition-colors focus:border-[var(--color-bronze-dark)] focus:outline-none"
         aria-label="ค้นหา"
         aria-autocomplete="list"
         aria-controls="home-search-listbox"
@@ -137,7 +137,7 @@ const SearchSuggestions = memo(function SearchSuggestions({
   }, [selectedIndex]);
 
   return (
-    <div className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-accent/15 bg-bg-card shadow-[0_12px_40px_-12px_rgba(0,0,0,0.3)]">
+    <div className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)]">
       {flatSuggestions.length > 0 ? (
         <ul
           ref={listRef}
@@ -153,11 +153,11 @@ const SearchSuggestions = memo(function SearchSuggestions({
                   e.preventDefault();
                   navigate(it.href, it.external);
                 }}
-                className="flex w-full items-center gap-3 px-4 py-2.5 text-left transition-colors hover:bg-accent/8"
+                className="flex w-full items-center gap-3 px-4 py-2.5 text-left transition-colors hover:bg-[var(--color-paper)]"
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2">
-                    <span className="truncate text-sm font-medium text-text-heading">
+                    <span className="truncate text-[14px] font-medium text-[var(--color-ink)]">
                       {it.thaiTitle || it.title}
                     </span>
                     {it.badge ? (

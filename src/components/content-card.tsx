@@ -1,7 +1,7 @@
+import type { ComponentType } from "react";
 import Link from "next/link";
-import type { ReactNode } from "react";
 import { getConceptBySlug, conceptTitle } from "@/lib/content/core/registry";
-import { contentEntryHref, registryNodeHref } from "@/lib/content/routing";
+import { registryNodeHref } from "@/lib/content/routing";
 import type { RelationType } from "@/types/content";
 import {
   ConceptIcon,
@@ -10,18 +10,38 @@ import {
   SchoolIcon,
   SymbolIcon,
   TermIcon,
-  SourceIcon,
+  SourceRefIcon,
   ArrowRightIcon,
 } from "@/components/icons";
 
 export type CardVariant =
-  | "article"
   | "concept"
   | "person"
   | "book"
   | "school"
   | "symbol"
-  | "term";
+  | "term"
+  | "source";
+
+const VARIANT_ICON: Record<CardVariant, ComponentType<{ className?: string }>> = {
+  concept: ConceptIcon,
+  person: PersonIcon,
+  book: BookIcon,
+  school: SchoolIcon,
+  symbol: SymbolIcon,
+  term: TermIcon,
+  source: SourceRefIcon,
+};
+
+const VARIANT_LABEL: Record<CardVariant, string> = {
+  concept: "แนวคิด",
+  person: "นักปราชญ์",
+  book: "หนังสือ",
+  school: "สำนักคิด",
+  symbol: "สัญลักษณ์",
+  term: "นิยามศัพท์",
+  source: "แหล่งอ้างอิง",
+};
 
 const RELATION_LABEL: Record<RelationType, string> = {
   prerequisite: "ควรอ่านก่อน",
@@ -33,41 +53,23 @@ const RELATION_LABEL: Record<RelationType, string> = {
   "influenced-by": "ได้รับอิทธิพลจาก",
 };
 
-const VARIANT_ICON: Record<CardVariant, (props: { className?: string }) => ReactNode> = {
-  article: SourceIcon,
-  concept: ConceptIcon,
-  person: PersonIcon,
-  book: BookIcon,
-  school: SchoolIcon,
-  symbol: SymbolIcon,
-  term: TermIcon,
-};
-
-function fallbackHref(variant: CardVariant, slug: string): string {
-  if (variant === "school") return registryNodeHref("school", slug);
-  return contentEntryHref({ contentType: variant, slug });
+function variantFromNodeType(nodeType: string): CardVariant {
+  if (nodeType in VARIANT_ICON) return nodeType as CardVariant;
+  return "concept";
 }
 
-const VARIANT_LABEL: Record<CardVariant, string> = {
-  article: "บทความ",
-  concept: "แนวคิด",
-  person: "นักคิด",
-  book: "หนังสือ",
-  school: "สำนักคิด",
-  symbol: "สัญลักษณ์",
-  term: "คำศัพท์",
-};
-
-export function variantFromNodeType(nodeType: string): CardVariant {
-  switch (nodeType) {
-    case "article": return "article";
-    case "concept": return "concept";
-    case "person":  return "person";
-    case "book":    return "book";
-    case "school":  return "school";
-    case "symbol":  return "symbol";
-    case "term":    return "term";
-    default:        return "concept";
+function fallbackHref(variant: CardVariant, slug: string): string {
+  switch (variant) {
+    case "person":
+      return `/thinkers/${slug}`;
+    case "book":
+      return `/books/${slug}`;
+    case "school":
+      return `/schools/${slug}`;
+    case "source":
+      return "/sources";
+    default:
+      return `/concepts/${slug}`;
   }
 }
 
@@ -80,13 +82,15 @@ type ContentCardProps = {
   stagger?: number;
 };
 
+/**
+ * Unified Design Bible v1.0 ContentCard (1px line, 6px radius, zero shadow/effects).
+ */
 export function ContentCard({
   slug,
   variant,
   relationType,
   reason,
   className = "",
-  stagger = 1,
 }: ContentCardProps) {
   const item = getConceptBySlug(slug);
   const v = variant ?? (item ? variantFromNodeType(item.nodeType) : "concept");
@@ -95,42 +99,36 @@ export function ContentCard({
   const title = item?.thaiTitle ?? item?.title ?? conceptTitle(slug) ?? slug;
   const typeLabel = VARIANT_LABEL[v];
 
-  // จำกัด reason ให้สั้น
   const shortReason = reason && reason.length > 120 ? reason.slice(0, 117) + "…" : reason;
 
   return (
     <Link
       href={href}
-      className={`archron-card archron-card--${v} scroll-reveal stagger-${Math.min(stagger, 6)} group flex flex-col justify-between p-5.5 sm:p-6 ${className}`}
+      className={`group flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors duration-[var(--duration-fast)] hover:border-[var(--color-bronze)] ${className}`}
     >
       <div>
-        {/* Header Row: Type Badge + Action Arrow */}
-        <div className="mb-3.5 flex items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--card-accent)]/20 bg-[var(--card-accent)]/10 px-2.5 py-0.5 text-[11px] font-semibold tracking-wide text-[var(--card-accent)]">
-            <Icon className="h-3.5 w-3.5" />
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <span className="ds-num inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-graphite)]">
+            <Icon className="h-3.5 w-3.5 text-[var(--color-bronze-dark)]" />
             {typeLabel}
           </span>
-          <span className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-border/40 text-text-secondary/60 transition-all duration-300 group-hover:border-[var(--card-accent)]/40 group-hover:bg-[var(--card-accent)]/10 group-hover:text-[var(--card-accent)] group-hover:translate-x-0.5">
-            <ArrowRightIcon className="h-3.5 w-3.5" />
-          </span>
+          <ArrowRightIcon className="h-4 w-4 text-[var(--color-stone)] transition-colors group-hover:text-[var(--color-bronze-dark)]" />
         </div>
 
-        {/* Title */}
-        <h3 className="font-serif text-xl font-medium leading-snug tracking-tight text-text-heading break-words transition-colors duration-200 group-hover:text-[var(--card-accent)]">
+        <h3 className="font-serif text-[18px] font-semibold leading-[1.45] text-[var(--color-ink)] break-words group-hover:text-[var(--color-bronze-dark)]">
           {title}
         </h3>
       </div>
 
-      {/* Footer / Relation & Reason */}
       {(relationType || shortReason) && (
-        <div className="mt-4 border-t border-border/40 pt-3">
+        <div className="mt-4 border-t border-[var(--color-line)] pt-3">
           {relationType && (
-            <span className="mb-1.5 inline-flex items-center rounded-md border border-[var(--card-accent)]/30 bg-[var(--card-accent)]/5 px-2 py-0.5 text-[11px] font-medium text-[var(--card-accent)]">
+            <span className="ds-num mb-1.5 inline-flex items-center rounded-[var(--radius-sm)] border border-[var(--color-bronze)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-bronze-dark)]">
               {RELATION_LABEL[relationType]}
             </span>
           )}
           {shortReason && (
-            <p className="text-xs leading-relaxed text-text-secondary line-clamp-2">
+            <p className="text-[13px] leading-[1.6] text-[var(--color-graphite)] line-clamp-2">
               {shortReason}
             </p>
           )}
@@ -151,14 +149,13 @@ type ContentCardListProps = {
 
 export function ContentCardList({ items, className = "" }: ContentCardListProps) {
   return (
-    <div className={`grid gap-4 sm:grid-cols-2 lg:grid-cols-3 ${className}`}>
-      {items.map((item, i) => (
+    <div className={`grid gap-6 sm:grid-cols-2 lg:grid-cols-3 ${className}`}>
+      {items.map((item) => (
         <ContentCard
           key={item.slug}
           slug={item.slug}
           relationType={item.relationType}
           reason={item.reason}
-          stagger={i + 1}
         />
       ))}
     </div>

@@ -3,264 +3,67 @@
 @import "../design-system/tailwind-bridge.css";
 
 /* ============================================================================
-   ARCHRON Design Bible v1.0 — Font Bindings & Temporary Compatibility Aliases
+   ARCHRON Design Bible & Design System v1.0 — Global Entry
    ----------------------------------------------------------------------------
-   Maps next/font/google variables into Design Bible tokens and provides
-   temporary @theme aliases for legacy utilities until Stage 5 cleanup.
+   Pure Design Bible v1.0 tokens & editorial styles.
+   Legacy tokens, gradients, glassmorphism, and decorative effects removed.
    ============================================================================ */
+
 :root {
   --font-sans: var(--font-ibm-plex-sans-thai), var(--font-ibm-plex-sans), sans-serif;
   --font-serif: var(--font-noto-serif-thai), var(--font-source-serif-4), serif;
   --font-mono: var(--font-ibm-plex-mono), monospace;
 }
 
-@theme {
-  /* ---- Temporary Compatibility Aliases (Legacy -> Design Bible v1.0) ---- */
-  --color-bg: #F7F6F2;
-  --color-bg-card: #FFFFFF;
-  --color-bg-elevated: #EFECE5;
-  --color-surface-1: #EFECE5;
-  --color-surface-2: #E4E1D9;
-  --color-surface-3: #D8D5CD;
-  --color-border: #E4E1D9;
-  --color-text-heading: #20201E;
-  --color-text-body: #20201E;
-  --color-text-secondary: #8C8981;
-  --color-text-inverse: #F7F6F2;
-
-  --color-accent: #76613F;
-  --color-accent-hover: #20201E;
-  --color-accent-on-bg: #76613F;
-  --color-accent-subtle: #EFECE5;
-
-  --color-premium: #9A8057;
-  --color-premium-hover: #76613F;
-  --color-premium-subtle: #F1E8D7;
-
-  --color-success: #47745B;
-  --color-success-subtle: color-mix(in srgb, var(--color-success) 14%, var(--color-bg-card));
-  --color-warning: #A77B35;
-  --color-warning-subtle: color-mix(in srgb, var(--color-warning) 14%, var(--color-bg-card));
-  --color-error: #A34F4A;
-  --color-error-subtle: color-mix(in srgb, var(--color-error) 14%, var(--color-bg-card));
-
-  --color-interactive-primary: var(--color-accent);
-  --color-interactive-hover: var(--color-accent-hover);
-  --color-interactive-subtle: var(--color-accent-subtle);
-  --color-surface-card: var(--color-bg-card);
-  --color-surface-elevated: var(--color-bg-elevated);
-  --color-surface-hover: var(--color-bg-elevated);
-  --color-text-muted: var(--color-text-secondary);
-  --color-text-on-accent: var(--color-text-inverse);
-  --color-border-subtle: var(--color-border);
-  --color-border-emphasis: color-mix(in srgb, var(--color-accent) 40%, var(--color-border));
-  --color-focus-ring: var(--color-accent);
-
-  --color-card-bg: var(--color-surface-card);
-  --color-card-border: var(--color-border-subtle);
-  --color-card-hover-border: var(--color-border-emphasis);
-  --color-nav-bg: #F7F6F2;
-  --color-nav-border: var(--color-border-subtle);
-  --color-btn-primary-bg: #20201E;
-  --color-btn-primary-text: #F7F6F2;
-  --color-btn-primary-hover: #454541;
-  --color-badge-bg: var(--color-interactive-subtle);
-  --color-badge-text: var(--color-accent);
-  --color-input-bg: var(--color-bg-card);
-  --color-input-border: #D8D5CD;
-  --color-input-focus: var(--color-focus-ring);
-
-  /* ---- Legacy Font Aliases -> Design Bible v1.0 ---- */
-  --font-ui: var(--font-ibm-plex-sans-thai), var(--font-ibm-plex-sans), sans-serif;
-  --font-heading: var(--font-ibm-plex-sans-thai), var(--font-source-serif-4), sans-serif;
-  --font-body: var(--font-noto-serif-thai), var(--font-source-serif-4), serif;
-  --font-sans: var(--font-ui);
-  --font-serif: var(--font-body);
-  --font-display: var(--font-source-serif-4), var(--font-noto-serif-thai), serif;
-  --font-wordmark: var(--font-ibm-plex-sans), sans-serif;
-  --font-mono: var(--font-ibm-plex-mono), monospace;
-
-  --measure: 720px;
-  --ease-soft: cubic-bezier(0.2, 0, 0, 1);
-  --ease-out: cubic-bezier(0.2, 0, 0, 1);
-  --dur-fast: 150ms;
-  --dur-base: 200ms;
-  --dur-slow: 300ms;
-
-  /* ── Editor (studio form inputs) ─────── */
-  --color-editor-input-bg: #FFFFFF;
-  --color-editor-input-border: #D8D5CD;
-  --color-editor-input-focus: #76613F;
-  --color-editor-label: #454541;
+/* Site-wide live reading theme support (Paper default) */
+html[data-reading-theme="paper"] {
+  --color-paper: #F7F6F2;
+  --color-white: #FFFFFF;
+  --color-ink: #20201E;
+  --color-graphite: #454541;
+  --color-stone: #8C8981;
+  --color-line: #E4E1D9;
 }
 
-/* ── Z-index Scale (centralized — ห้ามใช้ magic numbers) ─────── */
-:root {
-  --z-base:    0;
-  --z-surface: 10;
-  --z-sticky: 30;
-  --z-nav:     40;
-  --z-drawer:  50;
-  --z-overlay: 60;
-  --z-toast:   70;
-  --z-popup:   80;
+html[data-reading-theme="white"] {
+  --color-paper: #FFFFFF;
+  --color-white: #FFFFFF;
+  --color-ink: #252525;
+  --color-graphite: #454541;
+  --color-stone: #8C8981;
+  --color-line: #E4E1D9;
+}
 
-  /* Tabbar icon colors */
-  --tab-color-knowledge: #06b8ff;
-  --tab-color-constellation: #8444d6;
-  --tab-color-home: #f2704d;
-  --tab-color-search: #f8cd4b;
-  --tab-color-thinkers: #405fff;
+html[data-reading-theme="sepia"] {
+  --color-paper: #F1E8D7;
+  --color-white: #F7F0E2;
+  --color-ink: #463C30;
+  --color-graphite: #5C5042;
+  --color-stone: #7D705F;
+  --color-line: #DDD0BA;
+}
+
+html[data-reading-theme="dark"] {
+  --color-paper: #191A1C;
+  --color-white: #212326;
+  --color-ink: #E7E5DF;
+  --color-graphite: #C2BFB7;
+  --color-stone: #8C8981;
+  --color-line: #2E3136;
+  --color-bronze-dark: #B79C71;
+  --color-input-border: #383B40;
 }
 
 @layer base {
-  :root {
-    color-scheme: light dark;
-
-    /* ── Compat defaults — สำหรับ inline style ที่ยังอ้างถึง dynamic accent/domain ──
-       ค่าเริ่มต้น = Academic accent / Neutral; override ได้ตามบริบท (per-content) */
-    --accent: var(--color-accent);
-    --cosmology-accent: var(--color-accent);
-    --active-accent: var(--color-accent);
-    --active-glow: color-mix(in srgb, var(--color-accent) 25%, transparent);
-    --color-psyche: var(--color-steel-blue);
-    --color-lumen: var(--color-warm-gold);
-    --color-burnished-gold: var(--color-amber-gold);
-    --color-mercurius: var(--color-sage-darker);
-    --surface-tint: var(--color-bg-elevated);
-    --border-tint: var(--color-border);
-    --glow-tint: var(--color-accent);
-    --domain-base: var(--color-accent);
-    --domain-tint: var(--color-accent-subtle);
-    --domain-on-tint: var(--color-accent);
-
-    /* Dynamic Typography — Fluid scale (clamp) */
-    --text-base: clamp(1rem, 0.95vw + 0.8rem, 1.25rem);
-    --text-h1: clamp(2rem, 4vw + 1rem, 3.5rem);
-    --text-h2: clamp(1.5rem, 2vw + 1rem, 2.5rem);
-    --text-h3: clamp(1.25rem, 1.2vw + 0.9rem, 1.75rem);
-    --text-lg: clamp(1.125rem, 1.07rem + 0.23vw, 1.25rem);
-
-    /* Reading measure — ความยาวคอลัมน์อ่าน ~60–75 ตัวอักษร/บรรทัด (single source) */
-    --measure: 68ch;
-
-    /* Motion tokens */
-    --ease-soft: cubic-bezier(0.21, 0.6, 0.35, 1);
-    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-    --dur-fast: 200ms;
-    --dur-base: 300ms;
-    --dur-slow: 850ms;
-    --dur-ambient: 8s;
-
-    /* ── Elevation Scale (8 levels — light-mode shadows) ─────── */
-    --elevation-0: 0 0 0 0 transparent;
-    --elevation-1: 0 1px 3px color-mix(in srgb, var(--color-shadow) 12%, transparent), 0 1px 2px color-mix(in srgb, var(--color-shadow) 24%, transparent);
-    --elevation-2: 0 3px 6px color-mix(in srgb, var(--color-shadow) 16%, transparent), 0 3px 6px color-mix(in srgb, var(--color-shadow) 23%, transparent);
-    --elevation-3: 0 10px 20px color-mix(in srgb, var(--color-shadow) 19%, transparent), 0 6px 6px color-mix(in srgb, var(--color-shadow) 23%, transparent);
-    --elevation-4: 0 14px 28px color-mix(in srgb, var(--color-shadow) 25%, transparent), 0 10px 10px color-mix(in srgb, var(--color-shadow) 22%, transparent);
-    --elevation-5: 0 19px 38px color-mix(in srgb, var(--color-shadow) 30%, transparent), 0 15px 12px color-mix(in srgb, var(--color-shadow) 22%, transparent);
-
-    /* ── Border Radius Scale ─────── */
-    --radius-none: 0;
-    --radius-sm: 0.25rem;
-    --radius-md: 0.5rem;
-    --radius-lg: 0.85rem;
-    --radius-xl: 1.15rem;
-    --radius-2xl: 1.5rem;
-    --radius-full: 9999px;
-
-    /* ── Spacing Scale (8pt Grid) ─────── */
-    --space-0: 0;
-    --space-1: 0.25rem;
-    --space-2: 0.5rem;
-    --space-3: 0.75rem;
-    --space-4: 1rem;
-    --space-5: 1.5rem;
-    --space-6: 2rem;
-    --space-7: 2.5rem;
-    --space-8: 3rem;
-    --space-9: 4rem;
-    --space-10: 5rem;
-    --space-11: 6rem;
-    --space-12: 8rem;
-
-    /* ── Density Scale ─────── */
-    --density-compact: 0.75;
-    --density-comfortable: 1;
-    --density-spacious: 1.25;
-
-    /* ── Opacity Scale ─────── */
-    --opacity-0: 0;
-    --opacity-5: 0.05;
-    --opacity-10: 0.1;
-    --opacity-25: 0.25;
-    --opacity-50: 0.5;
-    --opacity-75: 0.75;
-    --opacity-100: 1;
-
-    /* ── Breakpoint Tokens ─────── */
-    --bp-sm: 640px;
-    --bp-md: 768px;
-    --bp-lg: 1024px;
-    --bp-xl: 1280px;
-    --bp-2xl: 1536px;
-  }
-
-  /* Typography Emphasis: การเน้นคำสำหรับบทความวิชาการ */
-  strong {
-    color: var(--color-text-heading);
-    font-weight: 600;
-  }
-  em {
-    color: var(--color-text-body);
-    font-style: italic;
-  }
-  mark {
-    background-color: color-mix(in srgb, var(--color-accent) 22%, transparent);
-    color: var(--color-text-heading);
-    padding: 0.1em 0.3em;
-    border-radius: 0.25rem;
-  }
-
   html,
   body {
-    background-color: var(--color-bg);
-    color: var(--color-text-body);
-  }
-
-  /* Focus First — flat background, no gradients under text */
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: var(--z-base);
-    pointer-events: none;
-    background: transparent;
-  }
-
-  body {
-    font-family: var(--font-body);
-    font-synthesis: none;
-    font-size: var(--text-base);
-    line-height: 1.6;
-    letter-spacing: 0.1px;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--type-body);
+    line-height: var(--leading-body);
     -webkit-font-smoothing: antialiased;
     text-size-adjust: 100%;
-    text-rendering: optimizeLegibility;
-  }
-
-  /* UI elements use sans-serif font */
-  nav,
-  button,
-  input,
-  select,
-  textarea,
-  label,
-  .badge,
-  .chip,
-  .tag,
-  [role="button"] {
-    font-family: var(--font-ui);
   }
 
   h1,
@@ -269,688 +72,162 @@
   h4,
   h5,
   h6 {
-    font-family: var(--font-heading);
-    color: var(--color-text-heading);
-    text-wrap: balance;
-    font-weight: 600;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    font-weight: var(--font-weight-semibold);
   }
-  h1 { font-size: var(--text-h1); line-height: 1.15; }
-  h2 { font-size: var(--text-h2); line-height: 1.2; }
-  h3 { font-size: var(--text-h3); line-height: 1.25; }
-  h4 { font-size: var(--text-2xl, 1.5rem); line-height: 1.3; }
-  h5 { font-size: var(--text-xl, 1.25rem); line-height: 1.35; font-weight: 500; }
-  h6 { font-size: var(--text-lg, 1.125rem); line-height: 1.4; font-weight: 500; color: var(--color-text-body); }
 
-  /* selection — accent อบอุ่น */
   ::selection {
-    background: color-mix(in srgb, var(--color-accent) 85%, transparent);
-    color: var(--color-text-inverse);
+    background-color: var(--color-bronze);
+    color: var(--color-white);
   }
 
-  /* a11y — โฟกัสคีย์บอร์ดมองเห็นชัด (วงแหวน Academic accent) ทั่วทั้วเว็บ */
   :focus-visible {
-    outline: 2px solid var(--color-accent);
+    outline: 2px solid var(--color-bronze-dark);
     outline-offset: 2px;
     border-radius: 2px;
   }
-
-  /* Global focus ring สำหรับ interactive elements ทุกตัว */
-  a:focus-visible,
-  button:focus-visible,
-  input:focus-visible,
-  select:focus-visible,
-  textarea:focus-visible,
-  [role="button"]:focus-visible,
-  [role="menuitem"]:focus-visible,
-  [tabindex]:focus-visible {
-    outline: 2px solid var(--color-accent);
-    outline-offset: 2px;
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-accent) 20%, transparent);
-  }
 }
 
-/* ===== Dark Mode ============================================================
-   Warm-dark variant of the SEP-inspired palette.
-   Flipped neutrals, lightened accent for legibility on dark surfaces.
-   ============================================================================ */
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-
-    /* Neutral Canvas */
-    --color-bg: #1A1714;
-    --color-bg-card: #24211E;
-    --color-bg-elevated: #2E2B27;
-    --color-surface-1: #2E2B27;
-    --color-surface-2: #383531;
-    --color-surface-3: #423F3B;
-    --color-border: #3D3A36;
-    --color-text-heading: #EDEBE7;
-    --color-text-body: #C8C4BE;
-    --color-text-secondary: #989490;
-    --color-text-inverse: #1A1815;
-
-    /* Academic Accent — lightened cardinal for dark bg */
-    --color-accent: #D44A4A;
-    --color-accent-hover: #E05A5A;
-    --color-accent-on-bg: #D44A4A;
-    --color-accent-subtle: color-mix(in srgb, var(--color-accent) 18%, var(--color-bg-card));
-
-    /* Focus Accent Palette */
-    --color-accent-knowledge: #4A5A7A;
-    --color-accent-wisdom: #C2A46E;
-    --color-accent-mind: #7E9B8F;
-    --color-accent-spirit: #8A758F;
-
-    /* Premium Gold */
-    --color-premium: #D4A96A;
-    --color-premium-hover: #E0B87A;
-    --color-premium-subtle: #2D2A24;
-
-    /* Knowledge Categories */
-    --color-concept: #88B0E0;
-    --color-thinker: #85C285;
-    --color-theory: #B4A8D4;
-    --color-school: #7AACAC;
-    --color-book: #D4A96A;
-    --color-article: #C48A9A;
-    --color-symbol: #D4B050;
-    --color-timeline: #8A9AAA;
-    --color-quote: #9ABA9A;
-    --color-guide: #8A9AC8;
-
-    /* 12 Disciplines */
-    --token-01-psychology: #5A8CBD;
-    --token-02-philosophy: #8B7291;
-    --token-03-anthropology: #C87D55;
-    --token-04-history: #A08A60;
-    --token-05-language: #5AACA2;
-    --token-06-mythology: #A84B4B;
-    --token-07-religion: #8CCFAB;
-    --token-08-science: #5A82FE;
-    --token-09-symbolism: #6078A8;
-    --token-10-art: #BA5A82;
-    --token-11-future: #5A9BC8;
-    --token-12-civilization: #6A879E;
-
-    /* Semantic */
-    --color-success: #78B888;
-    --color-warning: #E0B85A;
-    --color-error: #D88888;
-    --color-info: #8898C8;
-
-    /* Shared Content Palette */
-    --color-steel-blue: #6E93A8;
-    --color-sage-darker: #8AA395;
-    --color-amber-gold: #C9A24A;
-    --color-teal-green: #7FB08A;
-    --color-silver-gray: #B9C2CE;
-    --color-ash-gray: #9A948A;
-    --color-ochre-gold: #CBA45A;
-    --color-neutral-muted: #858992;
-    --color-gold-accent: #C49B55;
-    --color-muted-slate: #6A7A8A;
-
-    /* Cosmology Accents */
-    --color-warm-gray: #8A8780;
-    --color-soft-blue: #5B7FAB;
-    --color-warm-gold: #C4A040;
-    --color-amber-brown: #B58A5A;
-    --color-forest-green: #5A8A6A;
-    --color-sage-green: #7A9A7A;
-    --color-rose-muted: #AB6B7A;
-    --color-indigo-soft: #6A7AB5;
-
-    /* Status & Difficulty */
-    --color-red-muted: #B55A5A;
-    --color-amber-dark: #C48A30;
-    --color-green-forest: #4A8A5A;
-    --color-blue-slate: #5A7AAA;
-
-    /* Seal Progression */
-    --color-slate-dark: #586878;
-    --color-seal-academic: #B84040;
-    --color-silver-light: #C7D0DB;
-
-    /* Editor input fields */
-    --color-editor-input-bg: color-mix(in srgb, var(--color-text-heading) 12%, transparent);
-    --color-editor-input-border: color-mix(in srgb, var(--color-text-heading) 20%, transparent);
-    --color-editor-input-focus: var(--color-accent);
-    --color-editor-label: var(--color-text-body);
-
-    /* Dynamic Typography unchanged — only color tokens change */
-    /* Motion tokens unchanged — only colors above */
-  }
-}
-
-/* Dynamic Typography — utility opt-in */
-@layer utilities {
-  .text-fluid-h1 { font-size: var(--text-h1); }
-  .text-fluid-h2 { font-size: var(--text-h2); }
-  .text-fluid-h3 { font-size: var(--text-h3); }
-  .text-fluid-base { font-size: var(--text-base); }
-  .text-fluid-lg { font-size: var(--text-lg); }
-}
-
-/* reading column */
-.reading-column {
-  max-width: var(--measure);
-  line-height: 1.9;
-}
-
-/* Markdown body (E5) — โทนกลางวัน: ตัวอักษรเข้มบนพื้นสว่าง */
-.md-body {
-  font-size: calc(var(--text-base) * var(--reading-font-scale, 1));
-  line-height: 1.9;
-  color: var(--color-text-body);
-  max-width: var(--measure);
-}
-.md-body > :first-child {
-  margin-top: 0;
-}
-.md-body h2,
-.md-body h3,
-.md-body h4 {
-  font-family: var(--font-serif);
-  color: var(--color-text-heading);
-  text-wrap: balance;
-}
-.md-body h2 {
-  font-size: calc(var(--text-h2) * var(--reading-font-scale, 1));
-  line-height: 1.3;
-  margin-top: 2.25em;
-  margin-bottom: 0.75em;
-}
-.md-body h3 {
-  font-size: calc(var(--text-h3) * var(--reading-font-scale, 1));
-  line-height: 1.4;
-  margin-top: 2em;
-  margin-bottom: 0.6em;
-}
-.md-body h4 {
-  font-size: 1.15em;
-  line-height: 1.5;
-  margin-top: 1.75em;
-  margin-bottom: 0.5em;
-}
-.md-body p {
-  margin-top: 0;
-  margin-bottom: 1.5em;
-}
-.md-body a {
-  color: var(--color-accent);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.md-body a:hover {
-  color: var(--color-accent-hover);
-}
-
-/* ── Citation System (A1) ──────────────────────────────────────────────
-   มาร์กเกอร์อ้างอิงในเนื้อหา [[cite:N]] → ลิงก์ [N] ยกกำลัง ชี้ไป #ref-N */
-.md-body a[href^="#ref-"] {
-  font-size: 0.72em;
-  vertical-align: super;
-  line-height: 0;
-  margin: 0 0.05em;
-  padding: 0 0.12em;
-  font-weight: 600;
-  color: var(--color-accent);
-  text-decoration: none;
-}
-.md-body a[href^="#ref-"]::before {
-  content: "[";
-}
-.md-body a[href^="#ref-"]::after {
-  content: "]";
-}
-.md-body a[href^="#ref-"]:hover {
-  color: var(--color-accent-hover);
-}
-
-/* รายการ "เอกสารอ้างอิง" — เลื่อนไม่ให้ header บัง + ไฮไลต์เมื่อถูกอ้างถึง */
-.reference-item {
-  scroll-margin-top: 6.5rem;
-  border-radius: 4px;
-  padding: 0.25rem 0.5rem;
-  margin-left: -0.5rem;
-  transition: background-color 0.5s var(--ease-soft);
-}
-.reference-item:target {
-  background-color: color-mix(in srgb, var(--color-accent) 16%, transparent);
-}
-
-/* GFM footnotes ([^1]) — โทนกลางวัน + เปลี่ยนหัวข้อเป็นไทย "เชิงอรรถ" */
-.md-body .footnotes {
-  margin-top: 2.75rem;
-  border-top: 1px solid var(--color-border);
-  padding-top: 1.25rem;
-  font-size: 0.95rem;
-  color: var(--color-text-secondary);
-}
-.md-body .footnotes h2[id="footnote-label"] {
-  font-size: 0;
-  margin-bottom: 0.75rem;
-}
-.md-body .footnotes h2[id="footnote-label"]::before {
-  content: "เชิงอรรถ";
-  font-family: var(--font-heading);
-  font-size: 1.15rem;
-  color: var(--color-text-heading);
-}
-.md-body sup a[data-footnote-ref],
-.md-body a[data-footnote-ref] {
-  color: var(--color-accent);
-  text-decoration: none;
-  font-weight: 600;
-}
-.md-body a[data-footnote-backref] {
-  color: var(--color-accent);
-  text-decoration: none;
-}
-.md-body strong {
-  color: var(--color-text-heading);
-  font-weight: 600;
-}
-.md-body em {
-  font-style: italic;
-}
-.md-body ul,
-.md-body ol {
-  margin: 1.15rem 0;
-  padding-left: 1.5rem;
-}
-.md-body ul {
-  list-style: disc;
-}
-.md-body ol {
-  list-style: decimal;
-}
-.md-body li {
-  margin: 0.4rem 0;
-}
-.md-body li::marker {
-  color: var(--color-accent);
-}
-/* Core-Epiphany blockquote — แถบสีฟ้า Academic ด้านซ้าย + ผิว surface อบอุ่น */
-.md-body blockquote {
-  position: relative;
-  margin: 2rem 0;
-  padding: 0.25rem 0 0.25rem 1.25rem;
-  border: none;
-  border-left: 2px solid var(--color-bronze);
-  border-radius: 0;
-  background: transparent;
-  color: var(--color-graphite);
-  font-family: var(--font-serif);
-  font-size: 1.0625rem;
-  line-height: 1.8;
-  font-style: italic;
-}
-.md-body blockquote::before {
-  content: "\201C";
-  position: absolute;
-  top: -0.1rem;
-  left: 0.6rem;
-  font-family: var(--font-serif);
-  font-size: 2.75rem;
-  line-height: 1;
-  color: var(--color-accent);
-  opacity: 0.35;
-  pointer-events: none;
-}
-.md-body blockquote p {
-  margin: 0.5rem 0;
-}
-.md-body blockquote p:first-of-type {
-  margin-top: 0;
-}
-.md-body blockquote p:last-of-type {
-  margin-bottom: 0;
-}
-
-/* Task Lists & Checkboxes */
-.md-body input[type="checkbox"] {
-  accent-color: var(--color-accent);
-  margin-right: 0.5rem;
-  cursor: pointer;
-  transform: scale(1.1);
-}
-.md-body li.task-list-item {
-  list-style: none;
-  margin-left: -1.5rem;
-}
-
-.md-body code {
-  font-family: var(--font-mono, ui-monospace, "SFMono-Regular", Menlo, monospace);
-  font-size: 0.9em;
-  background: var(--color-bg-elevated);
-  border: 1px solid var(--color-border);
-  border-radius: 0.3rem;
-  padding: 0.15rem 0.45rem;
-  color: var(--color-text-heading);
-}
-.md-body pre {
-  margin: 1.6rem 0;
-  padding: 1.1rem 1.25rem;
-  background: var(--color-bg-elevated);
-  border: 1px solid var(--color-border);
-  border-radius: 0.6rem;
-  overflow-x: auto;
-  line-height: 1.7;
-}
-.md-body pre code {
-  background: transparent;
-  border: 0;
-  padding: 0;
-  font-size: 0.9rem;
-}
-.md-body hr {
-  margin: 3rem 0;
-  border: 0;
-  border-top: 1px solid var(--color-border);
-  opacity: 0.8;
-}
-.md-body table {
+/* Container utility aligned with Design Bible v1.0 Swiss Grid */
+.tpl-content {
   width: 100%;
-  margin: 1.6rem 0;
-  border-collapse: collapse;
-  font-size: 0.95rem;
-}
-.md-body th,
-.md-body td {
-  border: 1px solid var(--color-border);
-  padding: 0.65rem 0.9rem;
-  text-align: left;
-  vertical-align: top;
-}
-.md-body th {
-  color: var(--color-text-heading);
-  background: var(--color-bg-elevated);
-  font-weight: 600;
-}
-.md-body img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 0.6rem;
-  margin: 1.6rem auto;
-  display: block;
+  max-width: var(--container-main);
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
 }
 
-/* ===== chrome — โหมดสว่าง ===== */
-.glass-nav {
-  background: var(--color-bg);
-  border-bottom: 1px solid color-mix(in srgb, var(--color-accent) 18%, transparent);
-}
-/* แผงเมนูมือถือ */
-.glass-nav-panel {
-  background: var(--color-bg);
-}
-/* Material Symbols removed — using custom SVG icons from components/icons.tsx */
-
-/* hero — flat (Focus First) */
-.hero-gradient {
-  background: var(--color-bg);
-}
-/* ============================================================================
-   ARCHRON Card — ภาษาการ์ดมาตรฐาน
-   ผิวสว่าง · ขอบประณีต · hover ยกตัว + เรือง accent
-   ============================================================================ */
-.archron-card {
-  position: relative;
-  border: 1px solid var(--color-border);
-  border-radius: 0.85rem;
-  background: var(--color-bg-card);
-  box-shadow: none;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 280px;
-  contain: layout style paint;
-  transition:
-    border-color var(--dur-base) var(--ease-out),
-    box-shadow var(--dur-base) var(--ease-out),
-    transform var(--dur-base) var(--ease-out);
-}
-.archron-card:hover {
-  transform: translateY(-3px);
-  border-color: color-mix(in srgb, var(--card-accent, var(--color-accent)) 55%, transparent);
-  box-shadow: 0 4px 20px -4px color-mix(in srgb, var(--card-accent, var(--color-accent)) 12%, transparent);
+.tpl-reading {
+  width: 100%;
+  max-width: var(--container-reading);
+  margin-inline: auto;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .archron-card,
-  .archron-card:hover {
-    transform: none;
-    box-shadow: none;
-  }
-}
-/* Thinker card — accent gradient via CSS custom property (avoids inline color-mix) */
-.thinker-card {
-  background: linear-gradient(135deg, color-mix(in srgb, var(--thinker-accent, var(--color-accent)) 5%, var(--color-bg-card)) 0%, var(--color-bg-card) 100%);
-}
-.scroll-reveal {
-  opacity: 1;
-  transform: none;
-}
-
-/* ===== Motion system ===== */
-@keyframes seal-notif-in {
-  from {
-    opacity: 0;
-    transform: translate(-50%, -20px);
-  }
-  to {
-    opacity: 1;
-    transform: translate(-50%, 0);
-  }
-}
-/* route-fade removed — disrupts reading flow */
-@keyframes menu-in {
-  from { opacity: 0; transform: translateY(-6px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.menu-in {
-  animation: menu-in var(--dur-fast) var(--ease-out) both;
-}
-.ambient-glow {
-  opacity: 0.8;
-}
-/* ── Accent Pill Navigation ───────────── */
-.gold-pill {
-  border: 1px solid color-mix(in srgb, var(--color-accent) 30%, transparent);
-  border-radius: 9999px;
-  padding: 5px 16px;
-  font-family: var(--font-serif);
-  font-size: 0.8125rem;
-  letter-spacing: 0.01em;
-  color: var(--color-accent);
-  transition:
-    border-color var(--dur-base) var(--ease-out),
-    background var(--dur-base) var(--ease-out),
-    box-shadow var(--dur-base) var(--ease-out);
-}
-.gold-pill:hover {
-  border-color: var(--color-accent);
-  background: color-mix(in srgb, var(--color-accent) 8%, transparent);
-  box-shadow: 0 0 24px color-mix(in srgb, var(--color-accent) 10%, transparent);
-}
-.gold-pill--active {
-  border-color: var(--color-accent);
-  background: color-mix(in srgb, var(--color-accent) 14%, transparent);
-  box-shadow: 0 0 20px color-mix(in srgb, var(--color-accent) 12%, transparent);
-  color: var(--color-accent-hover);
-}
-
-/* ── Archive Hall Footer ── */
-.archive-hall {
-  border-top: 1px solid color-mix(in srgb, var(--color-accent) 18%, transparent);
-}
-.archive-hall__heading {
-  font-family: var(--font-serif);
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--color-accent);
-  border-bottom: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
-  padding-bottom: 0.625rem;
-  margin-bottom: 0.875rem;
-}
-
-/* ── Accent Tab (mobile tabbar) ── */
-.gold-tab {
-  transition: color var(--dur-fast) var(--ease-out);
-}
-.gold-tab--active {
-  color: var(--color-accent);
-}
-.gold-tab--active::before {
-  content: "";
-  position: absolute;
-  inset-inline: 20%;
-  bottom: 2px;
-  height: 2px;
-  background: var(--color-accent);
-  border-radius: 1px;
-}
-
-.glass-nav {
-  transition: background var(--dur-base) var(--ease-out),
-    border-color var(--dur-base) var(--ease-out);
-}
-.glass-nav.is-scrolled {
-  background: color-mix(in srgb, var(--color-bg-elevated) 88%, transparent);
-  backdrop-filter: blur(16px) saturate(140%);
-  -webkit-backdrop-filter: blur(16px) saturate(140%);
-  border-bottom-color: color-mix(in srgb, var(--color-accent) 28%, transparent);
-}
-
-@keyframes concept-pulse {
-  0%, 100% { opacity: 0.3; transform: scale(1); }
-  50% { opacity: 0.6; transform: scale(1.6); }
-}
-
-@keyframes mm-fade {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-.mm-fade {
-  animation: mm-fade var(--dur-base) var(--ease-out) both;
-}
-
-/* ── Mobile Tabbar (Facebook-style clean) ── */
-
-@keyframes tab-float {
-  0%   { opacity: 0.8; transform: translateY(0) scale(0.6); }
-  50%  { opacity: 0.5; transform: translateY(-14px) scale(1.3); }
-  100% { opacity: 0;   transform: translateY(-30px) scale(1.6); }
-}
-.tab-float {
-  animation: tab-float 450ms var(--ease-out) both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .menu-in,
-  .ambient-glow,
-  .concept-pulse,
-  .mm-fade,
-  .tab-float {
-    animation: none !important;
-  }
-}
-
-/* ============================================================================
-   Alexandria Library Hero Background Utilities
-   ============================================================================ */
-.symbol-parallax {
-  position: absolute;
-  font-family: var(--font-serif);
-  font-weight: 700;
-  user-select: none;
-  pointer-events: none;
-  z-index: var(--z-base);
-  line-height: 1;
-  transition: opacity 1s ease-out, transform 1s ease-out;
-}
-
-.colonnade-pillar {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 1px;
-  pointer-events: none;
-  z-index: var(--z-base);
-  background: linear-gradient(
-    180deg,
-    transparent 0%,
-    color-mix(in srgb, var(--color-accent) 15%, transparent) 30%,
-    color-mix(in srgb, var(--color-concept) 15%, transparent) 70%,
-    transparent 100%
-  );
-}
-
-.astrolabe-ring {
-  position: absolute;
-  left: 50%;
-  top: 45%;
-  transform: translate(-50%, -50%);
-  border-radius: 9999px;
-  border: 1px solid color-mix(in srgb, var(--color-accent) 18%, transparent);
-  pointer-events: none;
-  z-index: var(--z-base);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .symbol-parallax {
-    transition: none !important;
-    transform: none !important;
-  }
-}
-
-/* ============================================================================
-   ICON CONTAINER & 3D ICON LAYOUT
-   (Moved to icon.css per All-in-One Icon System)
-   ============================================================================ */
-
-
-
-
-
-
-
-/* ============================================================================
-   Reading Grid — sidebar collapse adjustments
-   ============================================================================ */
+/* Reading Grid — sidebar collapse adjustments */
 @media (min-width: 1024px) {
   .reading-grid:has([data-collapsed-sidebar="left"]) {
-    grid-template-columns: auto minmax(0px, 900px) 1fr;
+    grid-template-columns: auto minmax(0px, 760px) 1fr;
   }
   .reading-grid:has([data-collapsed-sidebar="right"]) {
-    grid-template-columns: 1fr minmax(0px, 900px) auto;
+    grid-template-columns: 1fr minmax(0px, 760px) auto;
   }
   .reading-grid:has([data-collapsed-sidebar="left"]):has([data-collapsed-sidebar="right"]) {
     grid-template-columns: auto minmax(0px, 100%) auto;
   }
 }
 
-@keyframes seal-stagger {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+/* Long-form Markdown Editorial Body (.md-body) */
+.md-body {
+  font-family: var(--font-serif);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  color: var(--color-ink);
+  text-align: left;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .seal-stagger,
-  [style*="seal-stagger"] {
-    animation: none !important;
-  }
+.md-body > :first-child {
+  margin-top: 0;
 }
 
-/* ── Intentional reduced-motion guard: disable spatial motion, preserve subtle opacity/color feedback ── */
+.md-body h2 {
+  font-family: var(--font-sans);
+  font-size: var(--type-h2);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-heading);
+  margin-top: var(--spacing-section);
+  margin-bottom: var(--spacing-h2-body);
+}
+
+.md-body h3 {
+  font-family: var(--font-sans);
+  font-size: var(--type-h3);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--leading-h3);
+  margin-top: 2em;
+  margin-bottom: var(--spacing-h3-body);
+}
+
+.md-body h4 {
+  font-family: var(--font-sans);
+  font-size: var(--type-h4);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-h4);
+  margin-top: 1.5em;
+  margin-bottom: var(--spacing-h3-body);
+}
+
+.md-body p + p {
+  margin-top: var(--paragraph-spacing);
+}
+
+.md-body a {
+  color: var(--color-bronze-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.md-body a:hover {
+  color: var(--color-ink);
+}
+
+.md-body ul,
+.md-body ol {
+  margin: var(--spacing-list-gap) 0;
+  padding-left: 1.5em;
+}
+
+.md-body ul {
+  list-style: disc;
+}
+
+.md-body ol {
+  list-style: decimal;
+}
+
+.md-body li + li {
+  margin-top: 0.4em;
+}
+
+.md-body blockquote {
+  margin: 2em 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border: none;
+  border-left: 2px solid var(--color-bronze);
+  color: var(--color-graphite);
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.md-body code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  padding: 0.15em 0.35em;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-line);
+  background-color: var(--color-paper);
+}
+
+.md-body pre {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  overflow-x: auto;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-line);
+  background-color: var(--color-white);
+}
+
+.md-body pre code {
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+.md-body strong {
+  font-weight: var(--font-weight-bold);
+}
+
+/* Intentional reduced-motion guard: disable spatial motion, preserve subtle opacity/color feedback */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -959,13 +236,4 @@
     transition-property: opacity, background-color, border-color, color !important;
     scroll-behavior: auto !important;
   }
-}
-
-
-/* Design Bible v1.0 Container Alias for Restructured Routes */
-.tpl-content {
-  width: 100%;
-  max-width: var(--container-main);
-  margin-inline: auto;
-  padding-inline: var(--grid-margin);
 }

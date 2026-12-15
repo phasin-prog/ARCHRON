@@ -99,7 +99,7 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
       <div className="grid gap-4 sm:grid-cols-[2fr_1fr]">
         {/* ค้นหา */}
         <div className="flex items-center gap-3 rounded-lg border border-text-heading/12 bg-bg-card/60 px-4 py-2.5 focus-within:border-accent/40 focus-within:ring-1 focus-within:ring-accent/20 transition-colors">
-          <SearchIcon className="h-5 w-5 text-accent" />
+          <SearchIcon className="ds-icon text-accent" />
           <input
             value={query}
             onChange={(e) => {
@@ -157,7 +157,7 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
           }}
           className="flex items-center gap-1.5 rounded border border-border/30 bg-bg-card/40 px-2.5 py-1 transition-colors hover:border-accent/40 hover:text-accent"
         >
-          <EyeIcon className="h-4 w-4 shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
+          <EyeIcon className="ds-icon ds-icon-sm shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
           {showStubs ? "ซ่อนโครงร่างรอเขียน" : "แสดงโครงร่างรอเขียน"}
         </button>
       </div>
@@ -166,7 +166,7 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
       {(paginatedReal.length > 0 || realConcepts.length === 0) && (
         <div className="space-y-4">
           <h2 className="font-serif text-lg font-semibold text-accent flex items-center gap-2">
-            <CheckIcon className="h-4 w-4 shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
+            <CheckIcon className="ds-icon ds-icon-sm shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
             ชิ้นความรู้ที่เรียบเรียงแล้ว ({realConcepts.length})
           </h2>
           {realConcepts.length === 0 ? (
@@ -187,7 +187,7 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
       {showStubs && paginatedStubs.length > 0 && (
         <div className="mt-12 space-y-4 border-t border-border/20 pt-8">
           <h2 className="font-serif text-lg font-semibold text-text-secondary flex items-center gap-2">
-            <ClockIcon className="h-4 w-4 shrink-0 text-text-secondary stroke-[1.75]" aria-hidden="true" />
+            <ClockIcon className="ds-icon ds-icon-sm shrink-0 text-text-secondary stroke-[1.75]" aria-hidden="true" />
             โครงร่างและบันทึกความรู้ย่อ ({stubConcepts.length})
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

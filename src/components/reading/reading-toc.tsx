@@ -83,13 +83,13 @@ export function ReadingToc({ containerId = "reading-article" }: { containerId?: 
       <button
         type="button"
         onClick={() => setCollapsed((v) => !v)}
-        className="mb-3 flex w-full items-center justify-between text-left text-[11px] tracking-[0.05em] text-text-secondary transition-colors hover:text-text-heading"
+        className="mb-3 flex w-full items-center justify-between text-left text-[length:var(--type-micro)] tracking-[0.05em] text-text-secondary transition-colors hover:text-text-heading"
         aria-expanded={!collapsed}
         aria-controls="reading-toc-list"
       >
         ในหน้านี้
         <ChevronDownIcon
-          className={`h-3.5 w-3.5 transition-transform duration-200 ${collapsed ? "" : "rotate-180"}`}
+          className={`ds-icon ds-icon-xs transition-transform duration-200 ${collapsed ? "" : "rotate-180"}`}
         />
       </button>
       <div

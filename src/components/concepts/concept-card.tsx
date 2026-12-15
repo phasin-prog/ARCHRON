@@ -105,7 +105,7 @@ const ConceptCardInner = function ConceptCard({ c, hasRealContent = false }: { c
         </span>
 
         {!hasRealContent && (
-          <span className="absolute left-4 top-4 rounded-full border border-dashed border-border/30 bg-bg-card/60 px-2.5 py-0.5 text-[9px] font-medium text-text-secondary/45">
+          <span className="absolute left-4 top-4 rounded-full border border-dashed border-border/30 bg-bg-card/60 px-2.5 py-0.5 text-[length:var(--type-micro)] font-medium leading-ds-caption text-text-secondary/45">
             โครงร่าง
           </span>
         )}
@@ -162,7 +162,7 @@ const ConceptCardInner = function ConceptCard({ c, hasRealContent = false }: { c
 
         {c.description ? (
           <p
-            className={`mt-4 flex-1 text-sm leading-relaxed line-clamp-3 ${
+            className={`mt-4 flex-1 text-sm leading-ds-body line-clamp-3 ${
               hasRealContent ? "text-text-body/70" : "text-text-secondary/40"
             }`}
           >
@@ -178,13 +178,13 @@ const ConceptCardInner = function ConceptCard({ c, hasRealContent = false }: { c
             style={{ color: hasRealContent ? accent : `color-mix(in srgb, ${accent} 50%, var(--color-text-secondary))` }}
           >
             {hasRealContent ? "สำรวจ" : "เปิดดู"}
-            <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 stroke-[1.75]" aria-hidden="true" />
+            <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 stroke-[1.75]" aria-hidden="true" />
           </span>
           <ViewBadge slug={c.slug} />
         </div>
       </Link>
       {copied ? (
-        <span className="pointer-events-none absolute right-3 top-3 rounded bg-accent px-2 py-0.5 text-[11px] font-medium text-text-inverse">
+        <span className="pointer-events-none absolute right-3 top-3 rounded bg-accent px-2 py-0.5 text-[length:var(--type-micro)] font-medium text-text-inverse">
           คัดลอกแล้ว
         </span>
       ) : null}

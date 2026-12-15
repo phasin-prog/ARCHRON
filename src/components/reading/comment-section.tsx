@@ -11,6 +11,7 @@ import {
   hideCommentAction,
 } from "@/lib/content/community/comments-actions";
 import type { Comment } from "@/lib/content/community/comments-db";
+import { ArrowRightIcon } from "@/components/icons";
 
 const FMT_OPTS: Intl.DateTimeFormatOptions = {
   year: "numeric",
@@ -196,7 +197,7 @@ function CommentItem({
                 {fmt(comment.created_at)}
               </span>
             </div>
-            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-text-body">
+            <p className="mt-2 whitespace-pre-line text-sm leading-ds-body text-text-body">
               {comment.body}
             </p>
 
@@ -206,7 +207,7 @@ function CommentItem({
                 onClick={() => onReply(isReplying ? null : comment.id)}
                 className="inline-flex items-center gap-1 text-text-secondary/75 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none rounded px-1"
               >
-                ↩ ตอบกลับ
+                ตอบกลับ
               </button>
               {isOwner ? (
                 <>
@@ -215,14 +216,14 @@ function CommentItem({
                     onClick={handleHide}
                     className="inline-flex items-center gap-1 text-text-secondary/75 transition-colors hover:text-amber-600 focus-visible:ring-1 focus-visible:ring-amber-600/60 focus-visible:outline-none rounded px-1"
                   >
-                    ⊘ ซ่อน
+                    ซ่อน
                   </button>
                   <button
                     type="button"
                     onClick={handleDelete}
                     className="inline-flex items-center gap-1 text-text-secondary/75 transition-colors hover:text-error focus-visible:ring-1 focus-visible:ring-error/60 focus-visible:outline-none rounded px-1"
                   >
-                    🗑 ลบ
+                    ลบ
                   </button>
                 </>
               ) : null}
@@ -248,7 +249,7 @@ function CommentItem({
               disabled={loading}
               className="mt-2 inline-flex items-center gap-1 text-xs text-accent/80 hover:text-accent transition-colors disabled:opacity-50 ml-2"
             >
-              {loading ? "กำลังโหลด…" : `📥 ดูคำตอบ (${replyCount})`}
+              {loading ? "กำลังโหลด…" : `ดูคำตอบ (${replyCount})`}
             </button>
           ) : null}
 
@@ -351,7 +352,7 @@ function CommentSectionInner({
           </span>
         ) : null}
       </h2>
-      <p className="mt-2 text-sm leading-relaxed text-text-secondary/70">
+      <p className="mt-2 text-sm leading-ds-body text-text-secondary/70">
         แลกเปลี่ยนความเข้าใจอย่างมีเหตุผลและให้เกียรติกัน — โปรดอ้างอิงแหล่งที่มาเมื่อยกข้อเท็จจริง
       </p>
 
@@ -383,19 +384,19 @@ function CommentSectionInner({
                 className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-br from-accent to-accent px-5 py-2 text-sm font-semibold text-text-inverse transition-all hover:-translate-y-0.5 hover:shadow-md focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none disabled:opacity-50 disabled:transform-none"
               >
                 {busy ? (
-                  <span
-                    className="inline-flex items-center justify-center w-[1em] h-[1em] text-[18px] animate-spin"
+                  <svg
+                    className="ds-icon ds-icon-sm animate-spin"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
                     aria-hidden="true"
                   >
-                    ⟳
-                  </span>
+                    <path d="M21 12a9 9 0 1 1-6.2-8.56" />
+                  </svg>
                 ) : (
-                  <span
-                    className="inline-flex items-center justify-center w-[1em] h-[1em] text-[18px]"
-                    aria-hidden="true"
-                  >
-                    ↗
-                  </span>
+                  <ArrowRightIcon className="ds-icon ds-icon-sm" />
                 )}
                 {busy ? "กำลังส่ง…" : "ส่งความคิดเห็น"}
               </button>

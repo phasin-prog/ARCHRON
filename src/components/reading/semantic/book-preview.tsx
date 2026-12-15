@@ -45,9 +45,9 @@ export function BookPreview({
           ) : (
             <div className="w-24 sm:w-28 h-36 sm:h-40 rounded-md border border-border/80 bg-[linear-gradient(135deg,var(--color-bg-elevated)_0%,var(--color-bg-card)_100%)] flex flex-col items-center justify-center p-3 text-center shadow-2xs transition-transform duration-300 group-hover:scale-102">
               <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-accent/10 text-accent mb-2">
-                <BookIcon className="w-5 h-5" />
+                <BookIcon className="ds-icon" />
               </span>
-              <span className="font-serif text-[11px] font-semibold text-text-heading line-clamp-3">
+              <span className="font-serif text-[length:var(--type-micro)] font-semibold text-text-heading line-clamp-3">
                 {titleTh}
               </span>
             </div>
@@ -68,7 +68,7 @@ export function BookPreview({
                   </p>
                 )}
               </div>
-              <span className="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-accent/10 text-accent border border-accent/20 shrink-0">
+              <span className="inline-flex items-center px-2 py-0.5 rounded text-[length:var(--type-micro)] font-medium bg-accent/10 text-accent border border-accent/20 shrink-0">
                 หนังสือ / ตำรา
               </span>
             </div>
@@ -80,7 +80,7 @@ export function BookPreview({
             </div>
 
             {summary && (
-              <p className="text-sm text-text-body/90 mt-2.5 line-clamp-2 leading-relaxed">
+              <p className="text-sm text-text-body/90 mt-2.5 line-clamp-2 leading-ds-body">
                 {summary}
               </p>
             )}
@@ -90,7 +90,7 @@ export function BookPreview({
             <span className="text-text-secondary">อ่านบทวิเคราะห์และสรุปสาระสำคัญ</span>
             <span className="inline-flex items-center gap-1 font-semibold text-accent group-hover:underline">
               <span>ดูรายละเอียดหนังสือ</span>
-              <ArrowRightIcon className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRightIcon className="ds-icon ds-icon-xs transition-transform duration-300 group-hover:translate-x-1" />
             </span>
           </div>
         </div>

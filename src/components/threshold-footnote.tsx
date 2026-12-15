@@ -24,7 +24,7 @@ export function ThresholdFootnote({
           className="inline-block transition-transform duration-300"
           style={{ transform: open ? "rotate(90deg)" : "rotate(0deg)" }}
         >
-          <ChevronRightIcon className="h-3.5 w-3.5" />
+          <ChevronRightIcon className="ds-icon ds-icon-xs" />
         </span>
         {label}
       </button>

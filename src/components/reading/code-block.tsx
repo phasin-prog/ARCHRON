@@ -77,7 +77,7 @@ export function CodeBlock({ className = "", children, showLineNumbersByDefault =
             <button
               type="button"
               onClick={() => setShowNumbers(!showNumbers)}
-              className="text-[11px] text-text-secondary hover:text-accent transition-colors"
+              className="text-[length:var(--type-micro)] text-text-secondary hover:text-accent transition-colors"
               title="สลับแสดงเลขบรรทัด"
             >
               {showNumbers ? "ซ่อนเลขบรรทัด" : "แสดงเลขบรรทัด"}
@@ -92,12 +92,12 @@ export function CodeBlock({ className = "", children, showLineNumbersByDefault =
           >
             {copied ? (
               <>
-                <CheckIcon className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
+                <CheckIcon className="ds-icon ds-icon-xs text-emerald-600 dark:text-emerald-400" />
                 <span className="text-emerald-600 dark:text-emerald-400 font-sans text-xs">คัดลอกแล้ว</span>
               </>
             ) : (
               <>
-                <CopyIcon className="h-3.5 w-3.5" />
+                <CopyIcon className="ds-icon ds-icon-xs" />
                 <span className="font-sans text-xs">คัดลอก</span>
               </>
             )}

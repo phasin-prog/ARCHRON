@@ -40,14 +40,14 @@ export function CitationNote({
             title="เปิดแหล่งอ้างอิงภายนอก"
           >
             <span>แหล่งอ้างอิง</span>
-            <ExternalLinkIcon className="w-3.5 h-3.5 inline shrink-0" />
+            <ExternalLinkIcon className="ds-icon ds-icon-xs inline shrink-0" />
           </a>
         )}
 
         {/* Anchor Back-link to #cite-[id] */}
         <a
           href={`#cite-${id}`}
-          className="inline-flex items-center justify-center ml-2 px-1.5 py-0.5 rounded text-[11px] font-mono font-bold text-accent/70 hover:text-accent hover:bg-accent/10 transition-colors select-none"
+          className="inline-flex items-center justify-center ml-2 px-1.5 py-0.5 rounded text-[length:var(--type-micro)] font-mono font-bold text-accent/70 hover:text-accent hover:bg-accent/10 transition-colors select-none"
           title="กลับไปยังจุดอ้างอิงในเนื้อหา"
           aria-label={`กลับไปยังจุดอ้างอิงที่ ${number}`}
         >

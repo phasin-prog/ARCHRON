@@ -36,6 +36,8 @@ describe("ARCHRON Design System CSS Foundation — Structural Integrity", () => 
     "themes.css",
     "typography.css",
     "grid.css",
+    "gestalt.css",
+    "icons.css",
     "foundation.css",
     "tailwind-bridge.css",
   ];
@@ -57,6 +59,8 @@ describe("ARCHRON Design System CSS Foundation — Structural Integrity", () => 
       "./themes.css",
       "./typography.css",
       "./grid.css",
+      "./gestalt.css",
+      "./icons.css",
     ]);
     expect(imports).not.toContain("./tailwind-bridge.css");
 

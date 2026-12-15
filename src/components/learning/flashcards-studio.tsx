@@ -124,7 +124,7 @@ export function FlashcardsStudio() {
             สร้างแฟลชการ์ดใหม่
           </h2>
           <div>
-            <label htmlFor="fc-front" className="block text-[12px] font-medium text-[var(--color-graphite)]">
+            <label htmlFor="fc-front" className="block text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)]">
               ด้านหน้า (คำถาม / แนวคิด)
             </label>
             <input
@@ -133,11 +133,11 @@ export function FlashcardsStudio() {
               required
               value={frontInput}
               onChange={(e) => setFrontInput(e.target.value)}
-              className="mt-1 h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[15px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
+              className="mt-1 h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
             />
           </div>
           <div>
-            <label htmlFor="fc-back" className="block text-[12px] font-medium text-[var(--color-graphite)]">
+            <label htmlFor="fc-back" className="block text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)]">
               ด้านหลัง (คำตอบ / คำอธิบาย)
             </label>
             <textarea
@@ -146,11 +146,11 @@ export function FlashcardsStudio() {
               rows={3}
               value={backInput}
               onChange={(e) => setBackInput(e.target.value)}
-              className="mt-1 w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 py-2 text-[15px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
+              className="mt-1 w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 py-2 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
             />
           </div>
           <div>
-            <label htmlFor="fc-source" className="block text-[12px] font-medium text-[var(--color-graphite)]">
+            <label htmlFor="fc-source" className="block text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)]">
               แหล่งที่มา (ไม่บังคับ)
             </label>
             <input
@@ -158,12 +158,12 @@ export function FlashcardsStudio() {
               type="text"
               value={sourceInput}
               onChange={(e) => setSourceInput(e.target.value)}
-              className="mt-1 h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[15px] text-[var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
+              className="mt-1 h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
             />
           </div>
           <button
             type="submit"
-            className="h-10 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-5 text-[14px] font-medium text-[var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)] cursor-pointer"
+            className="h-10 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)] cursor-pointer"
           >
             บันทึกแฟลชการ์ด
           </button>
@@ -206,28 +206,28 @@ export function FlashcardsStudio() {
                 <button
                   type="button"
                   onClick={() => handleRate("again")}
-                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-danger)]/40 bg-[var(--color-danger)]/10 px-4 py-2 text-[12px] font-semibold text-[var(--color-danger)] cursor-pointer"
+                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-danger)]/40 bg-[var(--color-danger)]/10 px-4 py-2 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-danger)] cursor-pointer"
                 >
                   จำไม่ได้ (Again · 1 วัน)
                 </button>
                 <button
                   type="button"
                   onClick={() => handleRate("hard")}
-                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-warning)]/40 bg-[var(--color-warning)]/10 px-4 py-2 text-[12px] font-semibold text-[var(--color-warning)] cursor-pointer"
+                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-warning)]/40 bg-[var(--color-warning)]/10 px-4 py-2 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-warning)] cursor-pointer"
                 >
                   ยาก (Hard)
                 </button>
                 <button
                   type="button"
                   onClick={() => handleRate("good")}
-                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-bronze)]/50 bg-[var(--color-paper)] px-4 py-2 text-[12px] font-semibold text-[var(--color-bronze-dark)] cursor-pointer"
+                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-bronze)]/50 bg-[var(--color-paper)] px-4 py-2 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)] cursor-pointer"
                 >
                   จำได้ (Good)
                 </button>
                 <button
                   type="button"
                   onClick={() => handleRate("easy")}
-                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-success)]/40 bg-[var(--color-success)]/10 px-4 py-2 text-[12px] font-semibold text-[var(--color-success)] cursor-pointer"
+                  className="ds-num min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-success)]/40 bg-[var(--color-success)]/10 px-4 py-2 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-success)] cursor-pointer"
                 >
                   ง่ายมาก (Easy)
                 </button>
@@ -261,14 +261,14 @@ export function FlashcardsStudio() {
                 <p className="font-serif text-sm font-semibold text-text-heading">{c.front}</p>
                 <p className="mt-1 text-xs text-text-secondary line-clamp-2">{c.back}</p>
               </div>
-              <div className="mt-3 flex items-center justify-between text-[11px] text-text-secondary">
+              <div className="mt-3 flex items-center justify-between text-[length:var(--type-micro)] text-text-secondary">
                 <span>
                   ทบทวนถัดไป: {new Date(c.nextReviewDate).toLocaleDateString("th-TH")}
                 </span>
                 <button
                   type="button"
                   onClick={() => handleDelete(c.id)}
-                  className="min-h-[36px] px-2.5 text-[12px] font-medium text-[var(--color-danger)] hover:underline cursor-pointer"
+                  className="min-h-[36px] px-2.5 text-[length:var(--type-caption)] font-medium text-[color:var(--color-danger)] hover:underline cursor-pointer"
                 >
                   ลบ
                 </button>

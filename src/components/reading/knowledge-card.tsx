@@ -1,6 +1,20 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import type { ComponentType } from "react";
 import type { ContentEntry } from "@/types/content";
+import {
+  BookIcon,
+  GridIcon,
+  PsychologyIcon,
+  SchoolIcon,
+} from "@/components/icons";
+
+const CHIP_ICONS: Record<string, ComponentType<{ className?: string }>> = {
+  library_books: BookIcon,
+  account_balance: SchoolIcon,
+  category: GridIcon,
+  psychology: PsychologyIcon,
+};
 import { contentTypeMeta, deriveDomain, DOMAIN_LABEL } from "@/lib/content/core/cosmology";
 import { conceptTitle } from "@/lib/content/core/registry";
 import { themesForEntry } from "@/lib/content/core/seeds/themes";
@@ -15,10 +29,11 @@ function formatThaiDate(iso: string | undefined): string | null {
 const DIFFICULTY_LABEL: Record<string, string> = { beginner:"ผู้เริ่มต้น", intermediate:"ระดับกลาง", advanced:"อ่านลึก", "source-note":"บันทึกอ้างอิง" };
 
 function Chip({ children, icon }: { children: ReactNode; icon?: string }) {
+  const Icon = icon ? CHIP_ICONS[icon] : undefined;
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium"
+    <span className="ds-icon-label rounded-full border px-3 py-1 text-xs font-medium leading-ds-caption"
       style={{ borderColor:"color-mix(in srgb, var(--accent) 35%, transparent)", color:"var(--accent)", backgroundColor:"color-mix(in srgb, var(--accent) 10%, transparent)" }}>
-      {icon ? <span className="inline-flex items-center justify-center w-[1em] h-[1em] text-[14px]" aria-hidden="true">{icon === "library_books" ? "📚" : icon === "account_balance" ? "🏛" : icon === "category" ? "📋" : icon === "psychology" ? "🧠" : icon[0]?.toUpperCase()}</span> : null}
+      {Icon ? <Icon className="ds-icon ds-icon-xs" /> : icon ? <span aria-hidden="true">{icon[0]?.toUpperCase()}</span> : null}
       {children}
     </span>
   );
@@ -26,7 +41,7 @@ function Chip({ children, icon }: { children: ReactNode; icon?: string }) {
 
 function MetaRow({ label, value }: { label: string; value: ReactNode }) {
   if (value === null || value === undefined || value === "") return null;
-  return (<div className="flex flex-col gap-0.5"><dt className="text-[11px] tracking-[0.06em] text-text-secondary">{label}</dt><dd className="text-sm leading-snug text-text-heading">{value}</dd></div>);
+  return (<div className="flex flex-col gap-0.5"><dt className="text-[length:var(--type-micro)] leading-ds-caption text-text-secondary">{label}</dt><dd className="text-sm leading-ds-body-sm text-text-heading">{value}</dd></div>);
 }
 
 function ThinkerLinks({ names }: { names: string[] }) {
@@ -61,14 +76,14 @@ function ThemeChips({ entry }: { entry: ContentEntry }) {
   const themes = themesForEntry(entry);
   if (themes.length === 0) return null;
   return (<span className="flex flex-wrap gap-1.5">{themes.map((t) => (
-    <Link key={t.key} href={`/themes/${t.key}`} className="rounded-full border px-2 py-0.5 text-[11px] transition-opacity hover:opacity-80"
+    <Link key={t.key} href={`/themes/${t.key}`} className="rounded-full border px-2 py-0.5 text-[length:var(--type-micro)] transition-opacity hover:opacity-80"
       style={{ borderColor:`${t.accent}55`, color:t.accent, backgroundColor:`${t.accent}12` }}>{t.label}</Link>))}</span>);
 }
 
 function HeroSection({ entry }: { entry: ContentEntry }) {
   const title = entry.mainTerm ?? entry.title;
   return (<header className="scroll-reveal"><h1 className="font-serif text-fluid-h2 font-semibold text-text-heading">{title}</h1>
-    {entry.shortDescription ? <p className="mt-4 text-base leading-relaxed text-text-body">{entry.shortDescription}</p> : null}</header>);
+    {entry.shortDescription ? <p className="mt-4 text-base leading-ds-body text-text-body">{entry.shortDescription}</p> : null}</header>);
 }
 
 function IdentitySection({ entry }: { entry: ContentEntry }) {
@@ -163,7 +178,7 @@ function AcademicSection({ entry }: { entry: ContentEntry }) {
     <div className="scroll-reveal space-y-2.5">
       {valid.map((o, i) => (
         <div key={i} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm">
-          {o.language ? (<span className="rounded border px-1.5 py-0.5 text-[11px] font-medium" style={{ borderColor:"color-mix(in srgb, var(--accent) 35%, transparent)", color:"var(--accent)" }}>{o.language}</span>) : null}
+          {o.language ? (<span className="rounded border px-1.5 py-0.5 text-[length:var(--type-micro)] font-medium" style={{ borderColor:"color-mix(in srgb, var(--accent) 35%, transparent)", color:"var(--accent)" }}>{o.language}</span>) : null}
           {o.original ? <span className="font-serif text-text-heading">{o.original}</span> : null}
           {o.meaning ? <span className="text-text-secondary">— {o.meaning}</span> : null}
         </div>

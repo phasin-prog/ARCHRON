@@ -25,11 +25,6 @@ const ABOUT_LINKS = [
     desc: "คลังงานวิจัย ฐานข้อมูลวิชาการ และแหล่งค้นคว้าภายนอก",
   },
   {
-    title: "Jungian Type Analysis (Guide)",
-    href: "/guide",
-    desc: "บริการอ่านแนวโน้มโครงสร้าง Ego ตามกรอบ Psychological Types ของ C. G. Jung",
-  },
-  {
     title: "คำถามที่พบบ่อย (FAQ)",
     href: "/faq",
     desc: "คำอธิบายการใช้งาน ระดับเนื้อหา และวิธีการอ้างอิง",
@@ -47,16 +42,16 @@ export default function AboutPage() {
       <Breadcrumb items={[{ label: "หน้าแรก", href: "/" }, { label: "เกี่ยวกับ ARCHRON" }]} />
 
       <header className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 sm:p-10">
-        <p className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
+        <p className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
           School of Human Inquiry
         </p>
-        <h1 className="mt-2 text-[32px] font-semibold tracking-[-0.025em] text-[var(--color-ink)] sm:text-[40px]">
+        <h1 className="mt-2 text-[length:var(--type-h1)] font-semibold tracking-[-0.025em] text-[color:var(--color-ink)] sm:text-[length:var(--type-h1)]">
           เกี่ยวกับ ARCHRON
         </h1>
-        <p className="mt-3 font-serif text-[18px] italic text-[var(--color-bronze-dark)]">
+        <p className="mt-3 font-serif text-[length:var(--type-body-lg)] italic text-[color:var(--color-bronze-dark)]">
           Nature gives us Being. Choice writes our Story.
         </p>
-        <p className="mt-4 max-w-3xl font-serif text-[16px] leading-[1.8] text-[var(--color-graphite)]">
+        <p className="mt-4 max-w-3xl font-serif text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-graphite)]">
           ARCHRON คือห้องสมุดดิจิทัลและพื้นที่เรียนรู้เพื่อความเข้าใจมนุษย์
           ออกแบบมาเพื่อจัดระบบองค์ความรู้จากศาสตร์ต่าง ๆ ให้เข้าถึงได้ง่าย ตรวจสอบแหล่งที่มาได้
           และสนับสนุนการเรียนรู้ด้วยตนเองอย่างต่อเนื่อง
@@ -71,13 +66,13 @@ export default function AboutPage() {
             className="group flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 transition-colors hover:border-[var(--color-bronze)]"
           >
             <div>
-              <h2 className="font-serif text-[19px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
+              <h2 className="font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
                 {item.title}
               </h2>
-              <p className="mt-2 text-[14px] leading-[1.6] text-[var(--color-graphite)]">{item.desc}</p>
+              <p className="mt-2 text-[length:var(--type-body-sm)] leading-[1.6] text-[color:var(--color-graphite)]">{item.desc}</p>
             </div>
-            <span className="mt-4 inline-flex items-center gap-1 text-[13px] font-medium text-[var(--color-bronze-dark)]">
-              เปิดดู <ArrowRightIcon className="h-3.5 w-3.5" />
+            <span className="mt-4 inline-flex items-center gap-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
+              เปิดดู <ArrowRightIcon className="ds-icon ds-icon-xs" />
             </span>
           </Link>
         ))}
@@ -87,7 +82,7 @@ export default function AboutPage() {
         <h2 className="font-heading text-xl font-semibold text-text-heading">
           ความเป็นส่วนตัวและการจัดเก็บข้อมูล (Privacy & Local Storage)
         </h2>
-        <p className="text-sm leading-relaxed text-text-body">
+        <p className="text-sm leading-ds-body text-text-body">
           ในรุ่นปัจจุบัน (Static-first / No-API) ข้อมูลส่วนบุคคลของคุณ ได้แก่ บุ๊กมาร์ก บันทึกส่วนตัว
           แฟลชการ์ด ความก้าวหน้าบทเรียน และการตั้งค่าการอ่าน จะถูกเก็บไว้ในเบราว์เซอร์ของอุปกรณ์นี้เท่านั้น
           ไม่มีการส่งข้อมูลส่วนตัวเหล่านั้นไปยังเซิร์ฟเวอร์ภายนอก และคุณสามารถส่งออกหรือลบข้อมูลทั้งหมดได้ทุกเมื่อที่หน้า{" "}

@@ -51,7 +51,7 @@ export function Accordion({
               }`}
             >
               <div className="overflow-hidden">
-                <div className="px-5 pb-5 text-[15px] leading-relaxed text-text-secondary/80">
+                <div className="px-5 pb-5 text-[length:var(--type-body-sm)] leading-relaxed text-text-secondary/80">
                   {it.content}
                 </div>
               </div>

@@ -25,16 +25,16 @@ export const metadata: Metadata = {
 };
 
 const icons = {
-  preamble: <PreambleIcon className="h-6 w-6" />,
-  why: <WhyExistIcon className="h-6 w-6" />,
-  study: <WhatStudyIcon className="h-6 w-6" />,
-  believe: <WhatBelieveIcon className="h-6 w-6" />,
-  method: <OurMethodIcon className="h-6 w-6" />,
-  reject: <WhatRejectIcon className="h-6 w-6" />,
-  offer: <WhatOfferIcon className="h-6 w-6" />,
-  responsibility: <OurResponsibilityIcon className="h-6 w-6" />,
-  legacy: <OurLegacyIcon className="h-6 w-6" />,
-  closing: <ClosingDeclIcon className="h-6 w-6" />,
+  preamble: <PreambleIcon className="ds-icon ds-icon-lg" />,
+  why: <WhyExistIcon className="ds-icon ds-icon-lg" />,
+  study: <WhatStudyIcon className="ds-icon ds-icon-lg" />,
+  believe: <WhatBelieveIcon className="ds-icon ds-icon-lg" />,
+  method: <OurMethodIcon className="ds-icon ds-icon-lg" />,
+  reject: <WhatRejectIcon className="ds-icon ds-icon-lg" />,
+  offer: <WhatOfferIcon className="ds-icon ds-icon-lg" />,
+  responsibility: <OurResponsibilityIcon className="ds-icon ds-icon-lg" />,
+  legacy: <OurLegacyIcon className="ds-icon ds-icon-lg" />,
+  closing: <ClosingDeclIcon className="ds-icon ds-icon-lg" />,
 };
 
 function Movement({

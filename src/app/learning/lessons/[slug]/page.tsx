@@ -118,7 +118,7 @@ export default async function LessonDetailPage({
             href={`/learning/lessons/${nextSlug}`}
             className="inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2 text-sm font-medium text-text-inverse"
           >
-            บทเรียนถัดไป <ArrowRightIcon className="h-4 w-4" />
+            บทเรียนถัดไป <ArrowRightIcon className="ds-icon ds-icon-sm" />
           </Link>
         )}
       </nav>

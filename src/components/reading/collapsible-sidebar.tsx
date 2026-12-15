@@ -36,9 +36,9 @@ export function CollapsibleSidebar({
           }`}
         >
           {isLeft ? (
-            <ChevronRightIcon className="h-4 w-4" />
+            <ChevronRightIcon className="ds-icon ds-icon-sm" />
           ) : (
-            <ChevronLeftIcon className="h-4 w-4" />
+            <ChevronLeftIcon className="ds-icon ds-icon-sm" />
           )}
         </button>
       ) : (

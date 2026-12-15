@@ -158,7 +158,7 @@ export const ContextMenu = memo(function ContextMenu({
                   className="flex w-full items-center gap-2.5 px-4 py-3 text-left text-sm text-text-heading transition-colors hover:bg-accent/12 hover:text-accent focus:bg-accent/12 focus:text-accent focus:outline-none"
                 >
                   {it.icon ? (
-                    <SymbolIcon className="h-4 w-4 shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
+                    <SymbolIcon className="ds-icon ds-icon-sm shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
                   ) : null}
                   {it.label}
                 </button>

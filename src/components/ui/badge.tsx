@@ -38,7 +38,7 @@ export function Badge({
   return (
     <span
       className={[
-        "ds-num inline-flex items-center px-2 py-0.5 text-[11px] font-medium uppercase tracking-[0.06em]",
+        "ds-num inline-flex items-center px-2 py-0.5 text-[length:var(--type-micro)] font-medium uppercase tracking-[0.06em]",
         "border rounded-[var(--radius-sm)]",
         BADGE_CLASSES[variant],
         className,

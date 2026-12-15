@@ -31,7 +31,7 @@ export function Tabs({ items, defaultTabId, className = "" }: TabsProps) {
     <div className={className}>
       <div
         role="tablist"
-        className="flex gap-6 overflow-x-auto whitespace-nowrap border-b border-[var(--color-line)] text-[14px]"
+        className="flex gap-6 overflow-x-auto whitespace-nowrap border-b border-[var(--color-line)] text-[length:var(--type-body-sm)]"
       >
         {items.map((item) => {
           const isActive = item.id === activeItem.id;

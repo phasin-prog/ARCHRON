@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import { SealGallery } from "./seal-gallery";
 import { SealDetailModal } from "./seal-detail-modal";
 import { SealIcon } from "./seal-icon";
+import { CloseIcon } from "@/components/icons";
 import { SEALS, type AcademicSeal } from "@/lib/content/community/seals";
 
 export function SealProfileSection() {
@@ -56,10 +57,10 @@ export function SealProfileSection() {
                   <button
                     type="button"
                     onClick={() => setShowGallery(false)}
-                    className="text-text-secondary hover:text-text-heading"
+                    className="inline-flex h-11 w-11 items-center justify-center text-text-secondary hover:text-text-heading"
                     aria-label="ปิด"
                   >
-                    ✕
+                    <CloseIcon />
                   </button>
                 </div>
                 <SealGallery

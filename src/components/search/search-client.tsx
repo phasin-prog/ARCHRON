@@ -25,7 +25,7 @@ const SearchBar = memo(function SearchBar({
   return (
     <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-3">
       <div className="flex flex-1 items-center gap-3 rounded-xl border border-border bg-bg-card px-5 py-3.5 shadow-sm transition-all duration-300 focus-within:border-accent/30 focus-within:shadow-md focus-within:ring-1 focus-within:ring-accent/20">
-        <SearchIcon className="h-5.5 w-5.5 text-accent" />
+        <SearchIcon className="ds-icon text-accent" />
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
@@ -42,7 +42,7 @@ const SearchBar = memo(function SearchBar({
               aria-label="ล้างคำค้น"
               className="rounded-md p-1 text-text-secondary/60 transition-colors hover:text-text-heading hover:bg-bg-card focus-visible:ring-2 focus-visible:ring-accent/40 focus-visible:outline-none"
             >
-              <CloseIcon className="h-5 w-5" />
+              <CloseIcon className="ds-icon" />
             </button>
           </div>
         ) : null}
@@ -153,16 +153,16 @@ const SearchResults = memo(function SearchResults({
                             <span className="ml-2 text-xs text-text-secondary/45">{it.title}</span>
                           ) : null}
                           {it.external ? (
-                            <ExternalLinkIcon className="h-[15px] w-[15px] text-text-secondary/55" />
+                            <ExternalLinkIcon className="ds-icon ds-icon-xs text-text-secondary/55" />
                           ) : null}
                         </div>
                         {it.description ? (
-                          <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-text-body/70">
+                          <p className="mt-1.5 line-clamp-2 text-sm leading-ds-body text-text-body/70">
                             {it.description}
                           </p>
                         ) : null}
                         {it.badge ? (
-                          <span className="mt-2.5 inline-flex text-[11px] px-1.5 py-0.5 rounded-md bg-accent/5 text-accent/70">
+                          <span className="mt-2.5 inline-flex text-[length:var(--type-micro)] px-1.5 py-0.5 rounded-md bg-accent/5 text-accent/70">
                             {it.badge}
                           </span>
                         ) : null}

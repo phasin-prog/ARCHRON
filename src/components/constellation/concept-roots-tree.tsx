@@ -146,7 +146,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
             เลือก <strong className="text-text-heading">ตระกูลแนวคิดหลัก</strong> ด้านล่างเพื่อเปิดดูแผนผังสายตระกูลและรากที่มา
           </p>
           <div className="relative w-full sm:w-72">
-            <SearchIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-text-secondary" />
+            <SearchIcon className="pointer-events-none absolute left-3 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-text-secondary" />
             <input
               type="search"
               value={query}
@@ -184,7 +184,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span className="rounded-full bg-premium/15 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-premium">
+                      <span className="rounded-full bg-premium/15 px-2.5 py-0.5 text-[length:var(--type-micro)] font-semibold uppercase tracking-wider text-premium">
                         Origin Root
                       </span>
                       <span className="text-xs text-text-secondary">
@@ -198,7 +198,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                     <p className="mt-1 text-xs font-medium text-accent">{fam.root.thai}</p>
                     <p className="mt-1 text-xs text-text-secondary">{fam.name}</p>
 
-                    <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-text-body">
+                    <p className="mt-3 line-clamp-2 text-sm leading-ds-body text-text-body">
                       {fam.root.desc}
                     </p>
 
@@ -206,7 +206,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                       {fam.branches.map((br) => (
                         <span
                           key={br.slug}
-                          className="rounded-full border border-border bg-bg px-2.5 py-0.5 text-[11px] text-text-secondary"
+                          className="rounded-full border border-border bg-bg px-2.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary"
                         >
                           {br.title}
                         </span>
@@ -219,7 +219,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                       {fam.founder.label}
                     </span>
                     <span className="inline-flex items-center gap-1 font-semibold text-accent">
-                      ดูสายตระกูล <ArrowRightIcon className="h-3.5 w-3.5" />
+                      ดูสายตระกูล <ArrowRightIcon className="ds-icon ds-icon-xs" />
                     </span>
                   </div>
                 </button>
@@ -269,7 +269,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
         </div>
 
         <div className="relative w-full sm:w-60">
-          <SearchIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-text-secondary" />
+          <SearchIcon className="pointer-events-none absolute left-3 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-text-secondary" />
           <input
             type="search"
             value={query}
@@ -415,7 +415,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                 <span className="text-text-secondary">{activeDetail.etymology}</span>
               </div>
             </div>
-            <p className="text-sm leading-relaxed text-text-body">{activeDetail.desc}</p>
+            <p className="text-sm leading-ds-body text-text-body">{activeDetail.desc}</p>
           </div>
 
           <div className="border-t border-border pt-4">
@@ -424,7 +424,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
               className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-text-inverse transition-opacity hover:opacity-95"
             >
               เปิดอ่านเนื้อหาฉบับเต็ม
-              <ArrowRightIcon className="h-4 w-4" />
+              <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </Link>
           </div>
         </aside>

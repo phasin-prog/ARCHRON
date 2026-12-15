@@ -39,7 +39,7 @@ export function ScrollToTop() {
         show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
       }`}
     >
-      <ArrowRightIcon className="h-5.5 w-5.5" style={{ transform: 'rotate(-90deg)' }} />
+      <ArrowRightIcon className="ds-icon" style={{ transform: 'rotate(-90deg)' }} />
     </button>
   );
 }

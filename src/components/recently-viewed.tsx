@@ -68,7 +68,7 @@ export function RecentlyViewed() {
     <section className="scroll-reveal tpl-content py-16">
       <div className="mb-8 flex items-center gap-3">
         <span className="text-accent/70">
-          <ClockIcon className="h-[18px] w-[18px]" />
+          <ClockIcon className="ds-icon ds-icon-sm" />
         </span>
         <h2 className="font-serif text-xl text-text-heading">อ่านต่อ</h2>
         <span className="text-xs text-text-secondary/50">— ล่าสุดที่คุณเปิดอ่าน</span>
@@ -117,7 +117,7 @@ export function RecentlyViewed() {
                   style={{ color: meta.accent }}
                 >
                   อ่านต่อ
-                  <ArrowRightIcon className="h-3.5 w-3.5" />
+                  <ArrowRightIcon className="ds-icon ds-icon-xs" />
                 </span>
               </div>
             </Link>

@@ -1,0 +1,98 @@
+/* ============================================================================
+   ARCHRON Design Bible v1.0 — §06 Gestalt Design System
+   ----------------------------------------------------------------------------
+   Opt-in utilities encoding the 8 Gestalt laws (Bible §06). No element
+   restyling: apply classes to layout wrappers only. Pair with tokens.css
+   spacing scale — proximity is expressed ONLY through these gaps.
+   ============================================================================ */
+
+/* 1. Proximity — related items close (--space-2/3), groups far (--space-6/12).
+   Never uniform gaps across a whole region. */
+.ds-stack-tight {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.ds-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.ds-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.ds-section-gap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+/* Inline proximity: icon + label, chips in one cluster (icon rhythm §08). */
+.ds-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* 4. Continuity — one left axis for headings/body/references. */
+.ds-axis {
+  text-align: left;
+}
+.ds-axis > * {
+  min-width: 0;
+}
+
+/* 5. Closure — a single hairline implies the boundary; do not box every item. */
+.ds-rule {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin-block: var(--space-6);
+}
+.ds-rule-bronze {
+  border-top-color: var(--color-bronze);
+}
+
+/* 6. Common Region — ONE bounded surface per meaning-group (never nest >2). */
+.ds-region {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+.ds-region > .ds-region {
+  border-radius: var(--radius-md);
+}
+
+/* 3. Figure–Ground — Paper ground, Ink/White figure. Never type on imagery. */
+.ds-ground {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+/* 8. Prägnanz — one focal point per region: children marked secondary recede
+   until interaction. Color alone never carries grouping (7. Connectedness):
+   pair any accent with position, rule or label. */
+.ds-secondary {
+  color: var(--color-graphite);
+}
+.ds-focal {
+  color: var(--color-ink);
+}
+
+/* 7. Connectedness leader — thin connector for breadcrumb/timeline/graph rows. */
+.ds-connector {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-stone);
+}
+.ds-connector::before {
+  content: "";
+  width: var(--space-4);
+  height: 1px;
+  background-color: var(--color-bronze);
+  flex: none;
+}

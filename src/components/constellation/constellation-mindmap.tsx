@@ -110,7 +110,7 @@ export function ConstellationMindmap({
           disabled={history.length === 0}
           className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-md border border-text-heading/12 px-3 py-2 text-sm text-text-secondary transition-colors hover:border-accent/40 hover:text-text-heading disabled:cursor-default disabled:opacity-35"
         >
-          <ArrowRightIcon className="h-[18px] w-[18px]" style={{ transform: 'rotate(180deg)' }} />
+          <ArrowRightIcon className="ds-icon ds-icon-sm" style={{ transform: 'rotate(180deg)' }} />
           ย้อนกลับ
         </button>
         <form
@@ -120,7 +120,7 @@ export function ConstellationMindmap({
           }}
           className="flex min-h-[44px] flex-1 items-center gap-2 rounded-lg border border-text-heading/12 bg-bg-card/60 px-3 py-2 focus-within:border-accent/40 focus-within:ring-1 focus-within:ring-accent/20 transition-colors"
         >
-          <SearchIcon className="h-[18px] w-[18px] text-accent" />
+          <SearchIcon className="ds-icon ds-icon-sm text-accent" />
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -186,11 +186,11 @@ export function ConstellationMindmap({
             </span>
           </span>
           {focusNode.thaiTitle ? (
-            <span className="mt-1.5 text-[11px] text-text-secondary/70">{focusNode.thaiTitle}</span>
+            <span className="mt-1.5 text-[length:var(--type-micro)] text-text-secondary/70">{focusNode.thaiTitle}</span>
           ) : null}
-          <span className="mt-2 inline-flex items-center gap-1 text-[11px] text-accent opacity-80 transition-opacity group-hover:opacity-100">
+          <span className="mt-2 inline-flex items-center gap-1 text-[length:var(--type-micro)] text-accent opacity-80 transition-opacity group-hover:opacity-100">
             เปิดหน้าเต็ม
-            <ArrowRightIcon className="h-[13px] w-[13px]" />
+            <ArrowRightIcon className="ds-icon ds-icon-xs" />
           </span>
         </Link>
         </ContextMenu>
@@ -227,9 +227,9 @@ export function ConstellationMindmap({
                   <span className="font-serif text-sm text-text-heading">{n.label}</span>
                 </span>
                 {n.thaiTitle ? (
-                  <span className="text-[10px] text-text-secondary/70">{n.thaiTitle}</span>
+                  <span className="text-[length:var(--type-micro)] text-text-secondary/70">{n.thaiTitle}</span>
                 ) : null}
-                <span className="text-[10px] text-text-secondary/55">
+                <span className="text-[length:var(--type-micro)] text-text-secondary/55">
                   {RELATION_LABEL[p.relation]}
                 </span>
               </button>
@@ -269,7 +269,7 @@ export function ConstellationMindmap({
           </span>
         </div>
         {focusNode.description ? (
-          <p className="mt-2 text-sm leading-relaxed text-text-body">{focusNode.description}</p>
+          <p className="mt-2 text-sm leading-ds-body text-text-body">{focusNode.description}</p>
         ) : null}
         <p className="mt-3 text-xs text-text-secondary/55">
           เชื่อมโยง {neighbors.length} แนวคิด · คลิกแนวคิดรอบ ๆ เพื่อย้ายศูนย์กลาง ·{" "}
@@ -280,7 +280,7 @@ export function ConstellationMindmap({
         {relationsPresent.length > 0 ? (
           <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-text-heading/10 pt-3">
             {relationsPresent.map((r) => (
-              <span key={r} className="flex items-center gap-1.5 text-[11px] text-text-secondary/60">
+              <span key={r} className="flex items-center gap-1.5 text-[length:var(--type-micro)] text-text-secondary/60">
                 <span className="h-2 w-4 rounded-full" style={{ backgroundColor: RELATION_COLOR[r] }} />
                 {RELATION_LABEL[r]}
               </span>

@@ -58,7 +58,7 @@ export function CardFooter({
   return (
     <div
       className={[
-        "mt-4 pt-3 border-t border-[var(--color-line)] flex items-center justify-between gap-3 text-[13px] text-[var(--color-stone)]",
+        "mt-4 pt-3 border-t border-[var(--color-line)] flex items-center justify-between gap-3 text-[length:var(--type-caption)] text-[color:var(--color-stone)]",
         className,
       ]
         .filter(Boolean)

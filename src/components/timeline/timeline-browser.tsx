@@ -142,7 +142,7 @@ export function TimelineBrowser() {
             <div className="archron-card p-6 transition-all duration-300 hover:border-accent/50 hover:-translate-y-0.5 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-accent font-mono">
                 <span className="flex items-center gap-1.5 bg-accent/10 px-2.5 py-1 rounded border border-accent/30">
-                  <CalendarIcon className="h-3.5 w-3.5" />
+                  <CalendarIcon className="ds-icon ds-icon-xs" />
                   {ev.year}
                 </span>
                 <span className="text-sm font-medium text-text-secondary/80">
@@ -161,7 +161,7 @@ export function TimelineBrowser() {
               {ev.thinker && (
                 <div className="pt-2 flex items-center justify-between border-t border-text-heading/10 text-xs text-text-secondary">
                   <span className="inline-flex items-center gap-1.5">
-                    <PersonIcon className="h-3.5 w-3.5 text-accent" />
+                    <PersonIcon className="ds-icon ds-icon-xs text-accent" />
                     {ev.thinker}
                   </span>
                   {ev.slug && (
@@ -170,7 +170,7 @@ export function TimelineBrowser() {
                       className="inline-flex items-center gap-1 text-accent hover:underline"
                     >
                       ศึกษามโนทัศน์นี้
-                      <ArrowRightIcon className="h-3.5 w-3.5" />
+                      <ArrowRightIcon className="ds-icon ds-icon-xs" />
                     </Link>
                   )}
                 </div>

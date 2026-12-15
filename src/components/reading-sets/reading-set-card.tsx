@@ -5,7 +5,13 @@ import { difficultyMeta } from "@/lib/content/core/cosmology";
 import Link from "next/link";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { ArrowRightIcon, ReadingSetBadgeIcon } from "@/components/icons";
+import {
+  ArrowRightIcon,
+  BookIcon,
+  LevelBadgeIcon,
+  ReadingSetBadgeIcon,
+  ScholarIcon,
+} from "@/components/icons";
 
 export function ReadingSetCard({ set }: { set: ReadingSetItem }) {
   const accent = "var(--color-accent)"; // Sapientia Gold
@@ -33,7 +39,13 @@ export function ReadingSetCard({ set }: { set: ReadingSetItem }) {
                   borderWidth: "1px",
                 }}
               >
-                <span className="inline-flex items-center justify-center w-[1em] h-[1em] text-[11px]" aria-hidden="true">{diffMeta.icon === "auto_stories" ? "📖" : diffMeta.icon === "school" ? "🎓" : "◆"}</span>
+                {diffMeta.icon === "auto_stories" ? (
+                  <BookIcon className="ds-icon ds-icon-xs" />
+                ) : diffMeta.icon === "school" ? (
+                  <ScholarIcon className="ds-icon ds-icon-xs" />
+                ) : (
+                  <LevelBadgeIcon className="ds-icon ds-icon-xs" />
+                )}
                 {set.difficulty === "beginner"
                   ? "ระดับเริ่มต้น"
                   : set.difficulty === "intermediate"
@@ -51,12 +63,12 @@ export function ReadingSetCard({ set }: { set: ReadingSetItem }) {
             className="inline-flex items-center justify-center w-11 h-11 flex-none border border-border/40 rounded-[0.9rem_0.3rem] bg-bg-card shrink-0 scale-100"
             style={{ borderColor: `color-mix(in srgb, ${accent} 26%, var(--color-border))` }}
           >
-            <ReadingSetBadgeIcon className="w-6 h-6 text-accent" />
+            <ReadingSetBadgeIcon className="ds-icon ds-icon-lg text-accent" />
           </span>
         </div>
 
         {set.shortDescription && (
-          <p className="text-sm leading-relaxed text-text-body/85">
+          <p className="text-sm leading-ds-body text-text-body/85">
             {set.shortDescription}
           </p>
         )}
@@ -81,7 +93,7 @@ export function ReadingSetCard({ set }: { set: ReadingSetItem }) {
                     }
                     className="w-full flex items-center gap-2.5 rounded border border-border/30 bg-text-heading/[0.01] px-3 py-2 text-xs text-text-body hover:border-accent/45 hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
                   >
-                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-[10px] font-bold text-accent font-mono">
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-[length:var(--type-micro)] font-bold text-accent font-mono">
                       {idx + 1}
                     </span>
                     <span className="truncate flex-1 font-medium">{step.title}</span>
@@ -91,7 +103,7 @@ export function ReadingSetCard({ set }: { set: ReadingSetItem }) {
                     <div className="flex justify-center w-5 mt-1.5 mb-1.5 md:mt-0 md:mb-0 md:w-auto md:mx-2 text-text-secondary/40 shrink-0">
                       {/* ลูกศรชี้ลงในมือถือ และชี้ขวาในเดสก์ท็อป */}
                       <span className="inline-flex items-center justify-center w-4 h-4 md:hidden" aria-hidden="true">↓</span>
-                      <ArrowRightIcon className="h-4 w-4 hidden md:inline" />
+                      <ArrowRightIcon className="ds-icon ds-icon-sm hidden md:inline" />
                     </div>
                   )}
                 </div>
@@ -113,7 +125,7 @@ export function ReadingSetCard({ set }: { set: ReadingSetItem }) {
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent/80 hover:text-accent transition-colors mt-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-bg rounded"
         >
           ดูรายละเอียดซีรีส์
-          <ArrowRightIcon className="h-3.5 w-3.5" />
+          <ArrowRightIcon className="ds-icon ds-icon-xs" />
         </Link>
       </div>
     </article>

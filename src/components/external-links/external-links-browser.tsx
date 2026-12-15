@@ -94,7 +94,7 @@ export function ExternalLinksBrowser({ categories }: { categories: ExternalCateg
     <div className="mt-8 space-y-6">
       {/* แท่งค้นหา */}
       <div className="flex items-center gap-3 rounded-lg border border-text-heading/12 bg-bg-card/60 px-4 py-2.5 focus-within:border-accent/40 focus-within:ring-1 focus-within:ring-accent/20 transition-colors">
-        <SearchIcon className="h-5 w-5 text-accent" />
+        <SearchIcon className="ds-icon text-accent" />
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
@@ -168,19 +168,19 @@ export function ExternalLinksBrowser({ categories }: { categories: ExternalCateg
                         <div className="flex items-center justify-between gap-3">
                           {host ? (
                             <span className="inline-flex min-w-0 items-center gap-1.5 text-xs text-text-secondary/55">
-                              <GlobeIcon className="h-3.5 w-3.5 shrink-0 text-accent/70 stroke-[1.75]" aria-hidden="true" />
+                              <GlobeIcon className="ds-icon ds-icon-xs shrink-0 text-accent/70 stroke-[1.75]" aria-hidden="true" />
                               <span className="truncate">{host}</span>
                             </span>
                           ) : (
                             <span />
                           )}
-                          <ExternalLinkIcon className="shrink-0 h-[18px] w-[18px] text-text-secondary/40 transition-colors group-hover:text-accent" />
+                          <ExternalLinkIcon className="shrink-0 ds-icon ds-icon-sm text-text-secondary/40 transition-colors group-hover:text-accent" />
                         </div>
 
                         <h3 className="mt-3 font-serif text-lg leading-snug text-text-heading transition-colors group-hover:text-accent">
                           {item.title}
                         </h3>
-                        <p className="mt-2 text-xs leading-relaxed text-text-body/85">
+                        <p className="mt-2 text-xs leading-ds-body text-text-body/85">
                           {item.description}
                         </p>
 
@@ -189,7 +189,7 @@ export function ExternalLinksBrowser({ categories }: { categories: ExternalCateg
                             {item.tags.map((t) => (
                               <span
                                 key={t}
-                                className="rounded bg-text-heading/[0.02] px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[0.06em] text-text-secondary/60 border border-border/10"
+                                className="rounded bg-text-heading/[0.02] px-1.5 py-0.5 font-mono text-[length:var(--type-micro)] uppercase tracking-[0.06em] text-text-secondary/60 border border-border/10"
                               >
                                 {t}
                               </span>
@@ -198,7 +198,7 @@ export function ExternalLinksBrowser({ categories }: { categories: ExternalCateg
                         ) : null}
 
                         {item.checkedAt && (
-                          <span className="mt-3 text-[9px] font-mono text-text-secondary/40 block">
+                          <span className="mt-3 text-[length:var(--type-micro)] font-mono text-text-secondary/40 block">
                             ตรวจสอบล่าสุดเมื่อ: {item.checkedAt}
                           </span>
                         )}
@@ -206,7 +206,7 @@ export function ExternalLinksBrowser({ categories }: { categories: ExternalCateg
 
                       <span className="mt-5 flex items-center gap-1.5 border-t border-text-heading/8 pt-3 text-xs font-semibold text-accent">
                         เปิดลิงก์ภายนอก
-                        <ExternalLinkIcon className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                        <ExternalLinkIcon className="ds-icon ds-icon-xs transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </span>
                     </a>
                   );

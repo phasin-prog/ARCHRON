@@ -2,6 +2,12 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import {
+  CheckIcon,
+  ConceptIcon,
+  LinkIcon,
+  PrinterIcon,
+} from "@/components/icons";
 
 type DockAction = {
   key: string;
@@ -56,13 +62,17 @@ export function ReadingDock({ slug }: { slug: string }) {
           aria-label={a.label}
           className="group relative flex items-center justify-end"
         >
-          <span className="pointer-events-none absolute right-14 translate-x-2 whitespace-nowrap rounded-md border border-accent/15 bg-bg-card/95 px-3 py-1.5 text-sm text-text-heading opacity-0 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.6)] backdrop-blur transition duration-300 group-hover:translate-x-0 group-hover:opacity-100" aria-live="polite" aria-atomic="true">
+          <span className="pointer-events-none absolute right-14 translate-x-2 whitespace-nowrap rounded-md border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5 text-sm leading-ds-body-sm text-[var(--color-ink)] opacity-0 transition duration-[var(--duration-fast)] group-hover:translate-x-0 group-hover:opacity-100" aria-live="polite" aria-atomic="true">
             {a.label}
           </span>
-          <span className="flex h-11 w-11 items-center justify-center rounded-full border border-accent/25 bg-bg-card/85 text-accent shadow-[0_8px_24px_-8px_rgba(0,0,0,0.6)] backdrop-blur transition-transform duration-300 group-hover:scale-110 group-hover:border-accent/50">
-            <span className="inline-flex items-center justify-center w-5 h-5 text-[20px]" aria-hidden="true">
-              {a.key === "copy" ? (copied ? "✓" : "🔗") : a.key === "map" ? "✦" : "🖨"}
-            </span>
+          <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-line)] bg-[var(--color-white)] text-[var(--color-bronze-dark)] transition-colors duration-[var(--duration-fast)] group-hover:border-[var(--color-bronze)]">
+            {a.key === "copy" ? (
+              copied ? <CheckIcon /> : <LinkIcon />
+            ) : a.key === "map" ? (
+              <ConceptIcon />
+            ) : (
+              <PrinterIcon />
+            )}
           </span>
         </button>
       ))}

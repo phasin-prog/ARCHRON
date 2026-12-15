@@ -2,6 +2,12 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import {
+  CheckIcon,
+  ConceptIcon,
+  LinkIcon,
+  ShareIcon,
+} from "@/components/icons";
 
 // ReadingMobileBar - แถบเครื่องมือล่างมือถือสำหรับหน้าอ่าน (≤ lg)
 // แสดง 3 actions: คัดลอกลิงก์ · ดูในแผนที่ · แชร์ (Web Share API)
@@ -36,9 +42,11 @@ export function ReadingMobileBar({ slug }: { slug: string }) {
         aria-label={copied ? "คัดลอกลิงก์แล้ว" : "คัดลอกลิงก์"}
         className="flex flex-1 items-center justify-center gap-1.5 rounded-md px-3 py-2 text-xs text-text-secondary transition-colors hover:bg-bg-card hover:text-accent active:scale-95 max-w-[160px]"
       >
-        <span className="inline-flex items-center justify-center w-[18px] h-[18px] text-[18px]" aria-hidden="true">
-          {copied ? "✓" : "🔗"}
-        </span>
+        {copied ? (
+          <CheckIcon className="ds-icon ds-icon-sm" />
+        ) : (
+          <LinkIcon className="ds-icon ds-icon-sm" />
+        )}
         <span className="hidden sm:inline" aria-live="polite" aria-atomic="true">{copied ? "คัดลอกแล้ว" : "คัดลอกลิงก์"}</span>
       </button>
 
@@ -48,7 +56,7 @@ export function ReadingMobileBar({ slug }: { slug: string }) {
         aria-label="ดูในแผนที่ความสัมพันธ์"
         className="flex flex-1 items-center justify-center gap-1.5 rounded-md px-3 py-2 text-xs text-text-secondary transition-colors hover:bg-bg-card hover:text-accent active:scale-95 max-w-[160px]"
       >
-        <span className="inline-flex items-center justify-center w-[18px] h-[18px] text-[18px]" aria-hidden="true">✦</span>
+        <ConceptIcon className="ds-icon ds-icon-sm" />
         <span className="hidden sm:inline">แผนที่</span>
       </button>
 
@@ -58,7 +66,7 @@ export function ReadingMobileBar({ slug }: { slug: string }) {
         aria-label="แชร์"
         className="flex flex-1 items-center justify-center gap-1.5 rounded-md px-3 py-2 text-xs text-text-secondary transition-colors hover:bg-bg-card hover:text-accent active:scale-95 max-w-[160px]"
       >
-        <span className="inline-flex items-center justify-center w-[18px] h-[18px] text-[18px]" aria-hidden="true">↗</span>
+        <ShareIcon className="ds-icon ds-icon-sm" />
         <span className="hidden sm:inline">แชร์</span>
       </button>
     </div>

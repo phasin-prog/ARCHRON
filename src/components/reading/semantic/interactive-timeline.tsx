@@ -51,13 +51,13 @@ export function InteractiveTimeline({ items = [] }: InteractiveTimelineProps) {
               {/* Header Row: Year & Thinker */}
               <div className="flex flex-wrap items-center gap-2 mb-1.5">
                 <span className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-accent bg-accent/10 px-2.5 py-0.5 rounded border border-accent/20">
-                  <CalendarIcon className="w-3.5 h-3.5" />
+                  <CalendarIcon className="ds-icon ds-icon-xs" />
                   <span>{item.year}</span>
                 </span>
 
                 {item.thinker && (
                   <span className="inline-flex items-center gap-1 text-xs text-text-secondary bg-bg-elevated px-2.5 py-0.5 rounded border border-border/80">
-                    <PersonIcon className="w-3.5 h-3.5 text-accent" />
+                    <PersonIcon className="ds-icon ds-icon-xs text-accent" />
                     <span className="font-medium text-text-body">{item.thinker}</span>
                   </span>
                 )}

@@ -49,7 +49,7 @@ export function TimelineConstellation({
               />
               {/* Year badge */}
               <span
-                className="pointer-events-none absolute left-1/2 whitespace-nowrap rounded px-2 py-0.5 font-mono text-[11px] font-bold"
+                className="pointer-events-none absolute left-1/2 whitespace-nowrap rounded px-2 py-0.5 font-mono text-[length:var(--type-micro)] font-bold"
                 style={{
                   top: "-32px",
                   transform: "translateX(-50%)",
@@ -62,7 +62,7 @@ export function TimelineConstellation({
               </span>
               {/* Label */}
               <span
-                className="pointer-events-none absolute left-1/2 whitespace-nowrap text-center font-heading text-[13px] font-bold transition-colors duration-300 group-hover:text-[var(--active-accent,var(--color-accent))]"
+                className="pointer-events-none absolute left-1/2 whitespace-nowrap text-center font-heading text-[length:var(--type-caption)] font-bold transition-colors duration-300 group-hover:text-[var(--active-accent,var(--color-accent))]"
                 style={{
                   top: "24px",
                   transform: "translateX(-50%)",

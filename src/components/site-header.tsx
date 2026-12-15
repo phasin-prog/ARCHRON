@@ -78,7 +78,7 @@ export function SiteHeader() {
   if (isReadingPage) return null;
 
   const navLinkClass = (href: string) =>
-    `px-2 py-1.5 text-[15px] font-medium tracking-[0.01em] transition-colors ${
+    `whitespace-nowrap px-2 py-1.5 text-[length:var(--type-body-sm)] font-medium tracking-[0.01em] transition-colors ${
       isActive(href)
         ? "text-[var(--color-bronze-dark)] border-b-2 border-[var(--color-bronze-dark)]"
         : "text-[var(--color-graphite)] hover:text-[var(--color-ink)]"
@@ -97,10 +97,10 @@ export function SiteHeader() {
                 aria-label="ARCHRON หน้าแรก"
               >
                 <ArchronLogomark className="h-6 w-6 shrink-0" />
-                <span className="font-wordmark text-[18px] font-semibold tracking-[0.18em]">ARCHRON</span>
+                <span className="font-wordmark text-[length:var(--type-body-lg)] font-semibold tracking-[0.18em]">ARCHRON</span>
               </Link>
 
-              <nav className="flex items-center gap-6" aria-label="เมนูหลัก">
+              <nav className="flex items-center gap-4 xl:gap-6" aria-label="เมนูหลัก">
                 <Link href="/" className={navLinkClass("/")} data-nav-label="หน้าแรก">
                   หน้าแรก
                 </Link>
@@ -111,7 +111,7 @@ export function SiteHeader() {
                     data-nav-label="คลังความรู้"
                   >
                     คลังความรู้
-                    <ChevronDownIcon className="h-3.5 w-3.5 transition-transform duration-150 group-hover:rotate-180" />
+                    <ChevronDownIcon className="ds-icon ds-icon-xs transition-transform duration-150 group-hover:rotate-180" />
                   </Link>
                   <div className="pointer-events-none absolute left-0 top-[calc(100%+8px)] z-50 w-[440px] rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-2 opacity-0 transition-opacity duration-150 group-hover:pointer-events-auto group-hover:opacity-100 focus-within:pointer-events-auto focus-within:opacity-100">
                     <div className="grid grid-cols-2 gap-0.5">
@@ -142,7 +142,7 @@ export function SiteHeader() {
                       className="flex items-center gap-2 rounded-[var(--radius-md)] px-3 py-2 text-sm font-medium text-[var(--color-bronze-dark)] transition-colors hover:bg-[var(--color-paper)]"
                     >
                       เปิดคลังความรู้ทั้งหมด
-                      <ArrowRightIcon className="h-3.5 w-3.5" />
+                      <ArrowRightIcon className="ds-icon ds-icon-xs" />
                     </Link>
                   </div>
                 </div>
@@ -161,15 +161,15 @@ export function SiteHeader() {
                 aria-label="ค้นหา"
                 className="flex h-10 w-10 items-center justify-center rounded-[var(--radius-md)] text-[var(--color-graphite)] transition-colors hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]"
               >
-                <SearchIcon className="h-[18px] w-[18px]" />
+                <SearchIcon className="ds-icon ds-icon-sm" />
               </Link>
               <Link
                 href="/my-learning"
                 aria-label="การเรียนและบุ๊กมาร์กของฉัน"
                 title="การเรียนของฉัน (บุ๊กมาร์ก / บันทึก / แฟลชการ์ด)"
-                className="flex h-10 items-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 text-[13px] font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
+                className="flex h-10 items-center gap-1.5 whitespace-nowrap rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 text-[length:var(--type-caption)] font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
               >
-                <BookIcon className="h-4 w-4 text-[var(--color-bronze-dark)]" />
+                <BookIcon className="ds-icon ds-icon-sm shrink-0 text-[var(--color-bronze-dark)]" />
                 <span>บันทึกของฉัน</span>
               </Link>
             </div>
@@ -184,7 +184,7 @@ export function SiteHeader() {
             aria-label="ARCHRON หน้าแรก"
           >
             <ArchronLogomark className="h-6 w-6 shrink-0" />
-            <span className="font-wordmark text-[17px] font-semibold tracking-[0.18em]">ARCHRON</span>
+            <span className="font-wordmark text-[length:var(--type-body)] font-semibold tracking-[0.18em]">ARCHRON</span>
           </Link>
           <div className="flex items-center gap-1">
             <ThemeSwitcher />
@@ -196,7 +196,7 @@ export function SiteHeader() {
               aria-expanded={open}
               aria-controls="mobile-nav"
             >
-              {open ? <CloseIcon className="h-6 w-6" /> : <MenuIcon className="h-6 w-6" />}
+              {open ? <CloseIcon className="ds-icon ds-icon-lg" /> : <MenuIcon className="ds-icon ds-icon-lg" />}
             </button>
           </div>
         </div>
@@ -219,7 +219,7 @@ export function SiteHeader() {
               aria-label="ARCHRON หน้าแรก"
             >
               <ArchronLogomark className="h-6 w-6 shrink-0" />
-              <span className="font-wordmark text-[17px] font-semibold tracking-[0.18em]">ARCHRON</span>
+              <span className="font-wordmark text-[length:var(--type-body)] font-semibold tracking-[0.18em]">ARCHRON</span>
             </Link>
             <button
               type="button"
@@ -227,7 +227,7 @@ export function SiteHeader() {
               className="flex h-11 w-11 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] text-[var(--color-ink)]"
               aria-label="ปิดเมนู"
             >
-              <CloseIcon className="h-5 w-5" />
+              <CloseIcon className="ds-icon" />
             </button>
           </div>
 
@@ -235,9 +235,9 @@ export function SiteHeader() {
             <Link
               href="/search"
               onClick={() => setOpen(false)}
-              className="flex h-[44px] w-full items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3.5 text-[14px] text-[var(--color-stone)] hover:border-[var(--color-bronze)] hover:text-[var(--color-ink)]"
+              className="flex h-[44px] w-full items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3.5 text-[length:var(--type-body-sm)] text-[color:var(--color-stone)] hover:border-[var(--color-bronze)] hover:text-[color:var(--color-ink)]"
             >
-              <SearchIcon className="h-4 w-4 text-[var(--color-bronze-dark)]" />
+              <SearchIcon className="ds-icon ds-icon-sm text-[var(--color-bronze-dark)]" />
               <span>ค้นหาความรู้ แนวคิด หรือสำนักคิด...</span>
             </Link>
 
@@ -257,7 +257,7 @@ export function SiteHeader() {
                     }`}
                   >
                     <item.Icon className="h-5 w-5 shrink-0 text-[var(--color-bronze-dark)]" />
-                    <span className="text-[15px] font-medium">{item.label}</span>
+                    <span className="text-[length:var(--type-body-sm)] font-medium">{item.label}</span>
                   </Link>
                 );
               })}
@@ -268,18 +268,18 @@ export function SiteHeader() {
             <Link
               href="/my-learning"
               onClick={() => setOpen(false)}
-              className="flex h-11 w-full items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] text-[14px] font-medium text-[var(--color-ink)] hover:border-[var(--color-bronze)]"
+              className="flex h-11 w-full items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-ink)] hover:border-[var(--color-bronze)]"
             >
-              <BookIcon className="h-4 w-4 text-[var(--color-bronze-dark)]" />
+              <BookIcon className="ds-icon ds-icon-sm text-[var(--color-bronze-dark)]" />
               <span>การเรียนและบันทึกของฉัน</span>
             </Link>
             <div className="text-center">
               <Link
                 href="/support"
                 onClick={() => setOpen(false)}
-                className="inline-flex items-center justify-center gap-1.5 text-[12px] text-[var(--color-stone)] hover:text-[var(--color-ink)]"
+                className="inline-flex items-center justify-center gap-1.5 text-[length:var(--type-caption)] text-[color:var(--color-stone)] hover:text-[color:var(--color-ink)]"
               >
-                <HeartIcon className="h-3.5 w-3.5 text-[var(--color-bronze-dark)]" />
+                <HeartIcon className="ds-icon ds-icon-xs text-[var(--color-bronze-dark)]" />
                 <span>สนับสนุนโครงการ ARCHRON</span>
               </Link>
             </div>

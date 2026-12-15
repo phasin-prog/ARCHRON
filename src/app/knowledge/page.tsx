@@ -96,14 +96,14 @@ export default async function KnowledgePage() {
         />
 
         <header className="mb-12 space-y-4 text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-accent/30 px-4 py-1.5 text-[11px] uppercase tracking-[0.2em] text-accent">
+          <span className="inline-flex items-center gap-2 rounded-full border border-accent/30 px-4 py-1.5 text-[length:var(--type-micro)] uppercase tracking-[0.2em] text-accent">
             <span className="h-[5px] w-[5px] rounded-full bg-accent" aria-hidden="true" />
             สารบัญเนื้อหา
           </span>
           <h1 className="font-serif text-4xl tracking-tight text-text-heading sm:text-5xl">
             สารบัญเนื้อหา
           </h1>
-          <p className="mx-auto max-w-xl text-base leading-relaxed text-text-secondary/80">
+          <p className="mx-auto max-w-xl text-base leading-ds-body text-text-secondary/80">
             ค้นหาและเรียกดูบทความ แนวคิด และนักปราชญ์ในหน้านี้
           </p>
         </header>
@@ -115,19 +115,19 @@ export default async function KnowledgePage() {
           <div className="grid gap-5 sm:grid-cols-3">
             <QuickLink
               href="/constellation"
-              icon={<SynthesisIcon className="h-5 w-5" />}
+              icon={<SynthesisIcon className="ds-icon" />}
               title="แผนที่ความสัมพันธ์"
               desc="ดูความเชื่อมโยงระหว่างแนวคิดในรูปแผนภาพ"
             />
             <QuickLink
               href="/reading-sets"
-              icon={<BookIcon className="h-5 w-5" />}
+              icon={<BookIcon className="ds-icon" />}
               title="เส้นทางการอ่าน"
               desc="ชุดเนื้อหาที่จัดลำดับการอ่านไว้เป็นขั้นตอน"
             />
             <QuickLink
               href="/themes"
-              icon={<GridIcon className="h-5 w-5" />}
+              icon={<GridIcon className="ds-icon" />}
               title="แก่นเรื่องข้ามศาสตร์"
               desc="หัวข้อที่ปรากฏในหลายสาขา เช่น จิตไร้สำนึก เสรีภาพ และความหมาย"
             />
@@ -161,7 +161,7 @@ function QuickLink({
         <span className="text-sm font-medium text-text-heading transition-colors duration-300 group-hover:text-accent">
           {title}
         </span>
-        <p className="mt-0.5 text-xs leading-relaxed text-text-secondary/60">
+        <p className="mt-0.5 text-xs leading-ds-body text-text-secondary/60">
           {desc}
         </p>
       </div>

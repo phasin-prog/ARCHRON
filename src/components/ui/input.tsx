@@ -22,8 +22,8 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
         {label ? (
           <label
             htmlFor={inputId}
-            className={`block text-[13px] font-medium ${
-              disabled ? "text-[var(--color-stone)]" : "text-[var(--color-graphite)]"
+            className={`block text-[length:var(--type-caption)] font-medium ${
+              disabled ? "text-[color:var(--color-stone)]" : "text-[color:var(--color-graphite)]"
             }`}
           >
             {label}
@@ -36,13 +36,13 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
           aria-invalid={Boolean(error) || undefined}
           aria-describedby={messageId}
           className={[
-            "ds-num w-full h-[44px] px-3 text-[16px] rounded-[var(--radius-md)]",
-            "bg-[var(--color-white)] text-[var(--color-ink)] placeholder:text-[var(--color-stone)]",
+            "ds-num w-full h-[44px] px-3 text-[length:var(--type-body)] rounded-[var(--radius-md)]",
+            "bg-[var(--color-white)] text-[color:var(--color-ink)] placeholder:text-[color:var(--color-stone)]",
             "border transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)]",
             error
               ? "border-[var(--color-danger)] focus:outline-2 focus:outline-offset-0 focus:outline-[var(--color-danger)]"
               : "border-[var(--color-input-border)] focus:outline-none focus:border-[var(--color-bronze-dark)]",
-            "disabled:cursor-not-allowed disabled:bg-[var(--color-paper)] disabled:text-[var(--color-disabled)] disabled:border-[var(--color-line)]",
+            "disabled:cursor-not-allowed disabled:bg-[var(--color-paper)] disabled:text-[color:var(--color-disabled)] disabled:border-[var(--color-line)]",
             className,
           ]
             .filter(Boolean)
@@ -50,11 +50,11 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
           {...props}
         />
         {error ? (
-          <p id={messageId} className="text-[12px] text-[var(--color-danger)]">
+          <p id={messageId} className="text-[length:var(--type-caption)] text-[color:var(--color-danger)]">
             {error}
           </p>
         ) : hint ? (
-          <p id={messageId} className="text-[12px] text-[var(--color-stone)]">
+          <p id={messageId} className="text-[length:var(--type-caption)] text-[color:var(--color-stone)]">
             {hint}
           </p>
         ) : null}

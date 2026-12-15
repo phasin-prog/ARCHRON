@@ -22,7 +22,7 @@ export function BookCard({ entry }: BookCardProps) {
         {/* Field Badge & Year Row */}
         <div className="mb-3.5 flex items-center justify-between gap-2">
           <span
-            className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold tracking-wide border"
+            className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[length:var(--type-micro)] font-semibold tracking-wide border"
             style={{
               backgroundColor: `${meta.accent}14`,
               borderColor: `${meta.accent}33`,
@@ -53,7 +53,7 @@ export function BookCard({ entry }: BookCardProps) {
 
         {/* Description */}
         {entry.shortDescription && (
-          <p className="mt-3 text-xs leading-relaxed text-text-secondary line-clamp-3">
+          <p className="mt-3 text-xs leading-ds-body text-text-secondary line-clamp-3">
             {entry.shortDescription}
           </p>
         )}
@@ -66,7 +66,7 @@ export function BookCard({ entry }: BookCardProps) {
             {entry.tags.slice(0, 3).map((tag) => (
               <span
                 key={tag}
-                className="rounded-md border border-border/40 bg-bg-card/80 px-2 py-0.5 text-[10px] font-medium text-text-secondary"
+                className="rounded-md border border-border/40 bg-bg-card/80 px-2 py-0.5 text-[length:var(--type-micro)] font-medium text-text-secondary"
               >
                 #{tag}
               </span>

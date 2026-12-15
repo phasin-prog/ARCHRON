@@ -88,7 +88,7 @@ function HomeSearch({ publishedSlugs }: { publishedSlugs: string[] }) {
 
   return (
     <form action="/search" method="get" className="relative" role="combobox" aria-expanded={showDropdown} aria-haspopup="listbox" aria-controls="home-search-listbox">
-      <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--color-stone)]" />
+      <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-[var(--color-stone)]" />
       <input
         ref={inputRef}
         type="search"
@@ -99,7 +99,7 @@ function HomeSearch({ publishedSlugs }: { publishedSlugs: string[] }) {
         onBlur={handleBlur}
         onKeyDown={handleKeyDown}
         placeholder="ค้นหาบทความ แนวคิด นักปราชญ์..."
-        className="h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] pl-10 pr-4 text-[16px] text-[var(--color-ink)] placeholder:text-[var(--color-stone)] transition-colors focus:border-[var(--color-bronze-dark)] focus:outline-none"
+        className="h-[44px] w-full rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] pl-10 pr-4 text-[length:var(--type-body)] text-[color:var(--color-ink)] placeholder:text-[color:var(--color-stone)] transition-colors focus:border-[var(--color-bronze-dark)] focus:outline-none"
         aria-label="ค้นหา"
         aria-autocomplete="list"
         aria-controls="home-search-listbox"
@@ -157,11 +157,11 @@ const SearchSuggestions = memo(function SearchSuggestions({
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2">
-                    <span className="truncate text-[14px] font-medium text-[var(--color-ink)]">
+                    <span className="truncate text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-ink)]">
                       {it.thaiTitle || it.title}
                     </span>
                     {it.badge ? (
-                      <span className="shrink-0 text-[10px] text-text-secondary/50">
+                      <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/50">
                         {it.badge}
                       </span>
                     ) : null}
@@ -172,7 +172,7 @@ const SearchSuggestions = memo(function SearchSuggestions({
                     </p>
                   ) : null}
                 </div>
-                <span className="shrink-0 text-[10px] text-text-secondary/40">
+                <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/40">
                   {it.external ? "ภายนอก" : "→"}
                 </span>
               </button>
@@ -184,7 +184,7 @@ const SearchSuggestions = memo(function SearchSuggestions({
           ไม่พบผลลัพธ์สำหรับ &ldquo;{query}&rdquo;
         </div>
       )}
-      <div className="flex items-center justify-between border-t border-accent/10 px-4 py-1.5 text-[10px] text-text-secondary/45">
+      <div className="flex items-center justify-between border-t border-accent/10 px-4 py-1.5 text-[length:var(--type-micro)] text-text-secondary/45">
         <span>
           <kbd className="mr-1 rounded border border-border/40 px-1 py-0.5">↑↓</kbd>
           นำทาง{" "}

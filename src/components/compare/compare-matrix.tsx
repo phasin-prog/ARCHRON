@@ -98,7 +98,7 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
           <div>
             <dt className="flex items-center gap-1.5 font-semibold text-text-secondary">
               <span style={{ color: meta.accent }}>
-                <PersonIcon className="h-4 w-4" />
+                <PersonIcon className="ds-icon ds-icon-sm" />
               </span>
               นักคิดหลัก
             </dt>
@@ -108,7 +108,7 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
           <div>
             <dt className="flex items-center gap-1.5 font-semibold text-text-secondary">
               <span style={{ color: meta.accent }}>
-                <SchoolIcon className="h-4 w-4" />
+                <SchoolIcon className="ds-icon ds-icon-sm" />
               </span>
               สำนักคิด / กรอบแนวคิด
             </dt>
@@ -134,7 +134,7 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
             className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2.5 text-sm font-semibold text-accent transition-colors hover:bg-accent/20"
           >
             อ่านฉบับเต็ม
-            <ArrowRightIcon className="h-4 w-4" />
+            <ArrowRightIcon className="ds-icon ds-icon-sm" />
           </Link>
         </div>
       </div>

@@ -21,7 +21,7 @@ function SectionLabel({ num, children }: { num: string; children: React.ReactNod
   return (
     <div className="mb-6 mt-12 flex items-center gap-3.5">
       <span className="text-xs tabular-nums tracking-[0.15em] text-accent/70">{num}</span>
-      <span className="whitespace-nowrap font-serif text-[15px] font-semibold text-text-heading">{children}</span>
+      <span className="whitespace-nowrap font-serif text-[length:var(--type-body-sm)] font-semibold text-text-heading">{children}</span>
       <span className="h-px flex-1 bg-gradient-to-r from-border/40 to-transparent" />
     </div>
   );
@@ -90,7 +90,7 @@ export default function SourcesPage() {
                   <h3 className="mt-4 font-serif text-base font-semibold" style={{ color: t.accent }}>
                     {t.title}
                   </h3>
-                  <p className="mt-3 text-xs leading-relaxed text-text-body">{t.desc}</p>
+                  <p className="mt-3 text-xs leading-ds-body text-text-body">{t.desc}</p>
                 </div>
               </article>
             ))}
@@ -109,8 +109,8 @@ export default function SourcesPage() {
           <div className="grid gap-6 md:grid-cols-3">
             {METHOD.map((m) => (
               <div key={m.title} className="border-l-2 border-accent/30 pl-4 space-y-1">
-                <h4 className="font-serif text-[15px] font-semibold text-text-heading">{m.title}</h4>
-                <p className="text-xs leading-relaxed text-text-body">{m.desc}</p>
+                <h4 className="font-serif text-[length:var(--type-body-sm)] font-semibold text-text-heading">{m.title}</h4>
+                <p className="text-xs leading-ds-body text-text-body">{m.desc}</p>
               </div>
             ))}
           </div>

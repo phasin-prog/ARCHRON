@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { AcademicSeal } from "@/lib/content/community/seals";
 import { SealIcon } from "./seal-icon";
+import { CloseIcon } from "@/components/icons";
 
 interface SealNotificationProps {
   seal: AcademicSeal;
@@ -55,10 +56,10 @@ export function SealNotification({ seal, onClose, onView }: SealNotificationProp
         <button
           type="button"
           onClick={onClose}
-          className="ml-2 text-text-secondary hover:text-text-heading"
+          className="ml-2 inline-flex h-11 w-11 items-center justify-center text-text-secondary hover:text-text-heading"
           aria-label="ปิด"
         >
-          ✕
+          <CloseIcon className="ds-icon ds-icon-sm" />
         </button>
       </div>
     </div>,

@@ -56,7 +56,7 @@ export function PageNav({ current }: { current: string }) {
         <div>
           {prev ? (
             <Link href={prev.href} className="inline-flex items-center gap-2 text-text-body transition-colors hover:text-accent">
-              <ArrowRightIcon className="h-4 w-4 rotate-180" />
+              <ArrowRightIcon className="ds-icon ds-icon-sm rotate-180" />
               {prev.label}
             </Link>
           ) : null}
@@ -70,7 +70,7 @@ export function PageNav({ current }: { current: string }) {
           {next ? (
             <Link href={next.href} className="inline-flex items-center gap-2 text-text-body transition-colors hover:text-accent">
               {next.label}
-              <ArrowRightIcon className="h-4 w-4" />
+              <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </Link>
           ) : null}
         </div>

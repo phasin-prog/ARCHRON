@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { CloseIcon } from "@/components/icons";
 
 export interface ModalProps {
   open: boolean;
@@ -52,11 +53,11 @@ export function Modal({
         <div className="flex items-start justify-between gap-4 border-b border-[var(--color-line)] pb-3">
           <div>
             {eyebrow ? (
-              <p className="ds-num text-[11px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
+              <p className="ds-num text-[length:var(--type-micro)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
                 {eyebrow}
               </p>
             ) : null}
-            <h2 id={titleId} className="text-[20px] font-semibold mt-0.5">
+            <h2 id={titleId} className="text-[length:var(--type-h4)] font-semibold mt-0.5">
               {title}
             </h2>
           </div>
@@ -64,13 +65,13 @@ export function Modal({
             type="button"
             onClick={onClose}
             aria-label="ปิดหน้าต่าง"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] text-[var(--color-graphite)] hover:text-[var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)] cursor-pointer"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] text-[var(--color-graphite)] hover:text-[var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)] cursor-pointer"
           >
-            ✕
+            <CloseIcon className="ds-icon ds-icon-sm" />
           </button>
         </div>
 
-        <div className="py-4 text-[15px] leading-[1.7] text-[var(--color-graphite)]">
+        <div className="py-4 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
           {children}
         </div>
 

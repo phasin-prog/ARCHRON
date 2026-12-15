@@ -108,10 +108,10 @@ export function LoopCarousel({
     <div>
       <div className="mb-5 flex items-center justify-end gap-2">
         <button type="button" onClick={() => go(-1)} aria-label="เลื่อนซ้าย" className={btn}>
-          <ChevronLeftIcon className="h-5 w-5" />
+          <ChevronLeftIcon className="ds-icon" />
         </button>
         <button type="button" onClick={() => go(1)} aria-label="เลื่อนขวา" className={btn}>
-          <ChevronRightIcon className="h-5 w-5" />
+          <ChevronRightIcon className="ds-icon" />
         </button>
       </div>
 

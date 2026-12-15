@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { createClerkSupabaseClient } from "@/lib/supabase/client";
 import { incrementPageView, getPageView } from "@/lib/content/community/views-db";
 import { recordView } from "@/components/recently-viewed";
+import { EyeIcon } from "@/components/icons";
 
 // ตัวนับผู้เยี่ยมชมต่อบทความ — เพิ่ม +1 ครั้งเดียวต่อ session ต่อ slug
 // ใช้ anon client (ไม่ต้องล็อกอิน) · ถ้าตาราง/RPC ยังไม่พร้อม จะซ่อนตัวเองอย่างนุ่มนวล
@@ -41,7 +42,7 @@ export function ViewCounter({ slug, title, section }: { slug: string; title: str
 
   return (
     <span className="inline-flex items-center gap-1.5 text-xs text-text-secondary/60">
-      <span className="inline-flex items-center justify-center w-[1em] h-[1em] text-[16px] text-accent/70" aria-hidden="true">👁</span>
+      <EyeIcon className="ds-icon ds-icon-sm text-accent/70" />
       ผู้เยี่ยมชม {views.toLocaleString("th-TH")} ครั้ง
     </span>
   );

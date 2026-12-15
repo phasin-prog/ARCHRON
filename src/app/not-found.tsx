@@ -1,6 +1,13 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { SearchIcon, ArrowRightIcon } from "@/components/icons";
+import {
+  ArrowRightIcon,
+  BookIcon,
+  ConceptIcon,
+  ExplorerIcon,
+  HomeIcon,
+  SearchIcon,
+} from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "ไม่พบหน้าที่ต้องการ — ARCHRON",
@@ -11,14 +18,14 @@ export default function NotFound() {
     <main className="tpl-reference flex min-h-[70vh] flex-col items-center justify-center py-24 text-center">
       {/* Icon */}
       <div className="mb-8">
-        <span className="inline-flex items-center justify-center w-[72px] h-[72px] text-[72px] text-accent/25" aria-hidden="true">◎</span>
+        <ExplorerIcon className="h-[72px] w-[72px] text-accent/25" />
       </div>
 
       {/* Message */}
-      <h1 className="font-serif text-3xl text-text-heading sm:text-4xl">
+      <h1 className="ds-balance font-serif text-3xl leading-ds-h1 text-text-heading sm:text-4xl">
         ไม่พบหน้าที่ต้องการ
       </h1>
-      <p className="mx-auto mt-4 max-w-md text-base leading-relaxed text-text-secondary/70">
+      <p className="mx-auto mt-4 max-w-md text-base leading-ds-body text-text-secondary/70">
         หน้านี้อาจถูกย้าย ลบ หรือเปลี่ยนชื่อ — หรือคุณอาจพิมพ์ที่อยู่ผิด
       </p>
 
@@ -28,7 +35,7 @@ export default function NotFound() {
           href="/"
           className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
         >
-          <span className="inline-flex items-center justify-center w-6 h-6 text-[24px] text-accent/60" aria-hidden="true">⌂</span>
+          <HomeIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
           <div>
             <p className="text-sm font-medium text-text-heading group-hover:text-accent">
               กลับหน้าแรก
@@ -37,14 +44,14 @@ export default function NotFound() {
               เริ่มต้นสำรวจจากจุดเริ่มต้น
             </p>
           </div>
-          <ArrowRightIcon className="ml-auto h-[18px] w-[18px] text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
+          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
         </Link>
 
         <Link
           href="/search"
           className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
         >
-          <SearchIcon className="h-6 w-6 text-accent/60" />
+          <SearchIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
           <div>
             <p className="text-sm font-medium text-text-heading group-hover:text-accent">
               ค้นหา
@@ -53,14 +60,14 @@ export default function NotFound() {
               ค้นแนวคิด บทความ และหน้าต่าง ๆ
             </p>
           </div>
-          <ArrowRightIcon className="ml-auto h-[18px] w-[18px] text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
+          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
         </Link>
 
         <Link
           href="/concepts"
           className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
         >
-          <span className="inline-flex items-center justify-center w-6 h-6 text-[24px] text-accent/60" aria-hidden="true">🧠</span>
+          <ConceptIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
           <div>
             <p className="text-sm font-medium text-text-heading group-hover:text-accent">
               คลังแนวคิด
@@ -69,14 +76,14 @@ export default function NotFound() {
               ระบบความรู้แบบเชื่อมโยง
             </p>
           </div>
-          <ArrowRightIcon className="ml-auto h-[18px] w-[18px] text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
+          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
         </Link>
 
         <Link
           href="/articles"
           className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
         >
-          <span className="inline-flex items-center justify-center w-6 h-6 text-[24px] text-accent/60" aria-hidden="true">📄</span>
+          <BookIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
           <div>
             <p className="text-sm font-medium text-text-heading group-hover:text-accent">
               บทความ
@@ -85,7 +92,7 @@ export default function NotFound() {
               งานอ่านที่อธิบายและตีความแนวคิด
             </p>
           </div>
-          <ArrowRightIcon className="ml-auto h-[18px] w-[18px] text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
+          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
         </Link>
       </div>
     </main>

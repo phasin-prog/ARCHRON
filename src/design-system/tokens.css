@@ -134,6 +134,12 @@
   --ease-enter: cubic-bezier(0, 0, 0.2, 1);
   --ease-exit: cubic-bezier(0.4, 0, 1, 1);
 
+  /* ---- Icon Sizes (Bible §02/§06 — see icons.css) ---- */
+  --icon-xs: 14px;
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+
   /* ---- Accessibility Tokens (WCAG 2.2 AA) ---- */
   --touch-target-min: 44px;
   --focus-ring-color: var(--color-bronze-dark);

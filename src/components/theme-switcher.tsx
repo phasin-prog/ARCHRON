@@ -15,15 +15,18 @@ const THEMES: {
   label: string;
   bg: string;
   fg: string;
+  accent: string;
+  border: string;
 }[] = [
-  { key: "paper", attr: "paper", label: "Paper", bg: "#F7F6F2", fg: "#20201E" },
-  { key: "contrast", attr: "white", label: "White", bg: "#FFFFFF", fg: "#252525" },
-  { key: "sepia", attr: "sepia", label: "Sepia", bg: "#F1E8D7", fg: "#463C30" },
-  { key: "night", attr: "dark", label: "Dark", bg: "#191A1C", fg: "#E7E5DF" },
+  { key: "paper", attr: "paper", label: "Paper", bg: "#F7F6F2", fg: "#20201E", accent: "#76613F", border: "#D8D5CD" },
+  { key: "contrast", attr: "white", label: "White", bg: "#FFFFFF", fg: "#252525", accent: "#76613F", border: "#D8D5CD" },
+  { key: "sepia", attr: "sepia", label: "Sepia", bg: "#F1E8D7", fg: "#463C30", accent: "#76613F", border: "#CBBBA0" },
+  { key: "night", attr: "dark", label: "Dark", bg: "#191A1C", fg: "#E7E5DF", accent: "#B79C71", border: "#34373D" },
 ];
 
 /**
- * Icon-only Theme Switcher that slides down 4 tone swatches (Paper, White, Sepia, Dark).
+ * Editorial Contrast Icon button that slides down 4 miniature Reading Page icons
+ * (Paper, White, Sepia, Dark) — zero text labels, adapts to active theme.
  */
 export function ThemeSwitcher({ className = "" }: { className?: string }) {
   const [activeTheme, setActiveTheme] = useState<ReadingTheme>(
@@ -74,16 +77,16 @@ export function ThemeSwitcher({ className = "" }: { className?: string }) {
         aria-haspopup="menu"
         aria-label="เลือกโทนสีการอ่าน"
         title="เลือกโทนสี"
-        className={`flex h-10 w-10 items-center justify-center rounded-[var(--radius-md)] border transition-colors cursor-pointer ${
+        className={`flex h-9 w-9 items-center justify-center rounded-[var(--radius-md)] border transition-colors cursor-pointer ${
           open
             ? "border-[var(--color-bronze-dark)] bg-[var(--color-white)] text-[var(--color-ink)]"
-            : "border-transparent text-[var(--color-graphite)] hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]"
+            : "border-transparent text-[var(--color-graphite)] hover:border-[var(--color-line)] hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]"
         }`}
       >
-        <ThemePaletteIcon className="h-[18px] w-[18px]" />
+        <ThemePaletteIcon className="ds-icon ds-icon-sm" />
       </button>
 
-      {/* Slide-down 4-tone selector (visual swatches only, no text) */}
+      {/* Slide-down 4 miniature reading-page tone icons (zero text) */}
       <div
         role="menu"
         aria-label="โทนสีทั้งสี่"
@@ -104,15 +107,26 @@ export function ThemeSwitcher({ className = "" }: { className?: string }) {
               aria-label={`โทน ${t.label}`}
               title={t.label}
               onClick={() => selectTheme(t)}
-              style={{ backgroundColor: t.bg }}
-              className={`flex h-8 w-8 items-center justify-center rounded-[var(--radius-sm)] border transition-colors cursor-pointer ${
-                isActive
-                  ? "border-[var(--color-bronze-dark)] ring-2 ring-[var(--color-bronze-dark)] ring-offset-1"
-                  : "border-[var(--color-line)] hover:border-[var(--color-bronze)]"
+              style={{
+                backgroundColor: t.bg,
+                borderColor: isActive ? t.accent : t.border,
+              }}
+              className={`flex h-10 w-8 flex-col justify-center gap-1.5 rounded-[3px] border px-1.5 transition-colors cursor-pointer ${
+                isActive ? "ring-1 ring-[var(--color-bronze-dark)]" : "hover:opacity-90"
               }`}
             >
               <span
-                className="h-2.5 w-2.5 rounded-full"
+                className="block h-[2px] w-2.5 rounded-full"
+                style={{ backgroundColor: t.accent }}
+                aria-hidden="true"
+              />
+              <span
+                className="block h-[1.5px] w-full rounded-full opacity-80"
+                style={{ backgroundColor: t.fg }}
+                aria-hidden="true"
+              />
+              <span
+                className="block h-[1.5px] w-3.5 rounded-full opacity-60"
                 style={{ backgroundColor: t.fg }}
                 aria-hidden="true"
               />

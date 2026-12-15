@@ -41,13 +41,13 @@ export default async function ThemesPage() {
                     {t.label}
                   </h2>
                   <span
-                    className="shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-medium"
+                    className="shrink-0 rounded-full px-2.5 py-0.5 text-[length:var(--type-micro)] font-medium"
                     style={{ backgroundColor: `${t.accent}1f`, color: t.accent }}
                   >
                     {count} รายการ
                   </span>
                 </div>
-                <p className="mt-2 text-sm leading-relaxed text-text-body">{t.description}</p>
+                <p className="mt-2 text-sm leading-ds-body text-text-body">{t.description}</p>
               </Link>
             );
           })}

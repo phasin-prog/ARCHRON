@@ -133,7 +133,7 @@ export default async function DisciplineDetailPage({
                   className="inline-flex items-center gap-1.5 text-sm text-accent hover:underline"
                 >
                   {c.label}
-                  <ArrowRightIcon className="h-3.5 w-3.5" />
+                  <ArrowRightIcon className="ds-icon ds-icon-xs" />
                 </Link>
               </li>
             ))}
@@ -190,7 +190,7 @@ export default async function DisciplineDetailPage({
               href={`/library?discipline=${discipline.slug}`}
               className="inline-flex items-center gap-1 text-sm text-accent hover:underline"
             >
-              ดูทั้งหมดใน Library <ArrowRightIcon className="h-4 w-4" />
+              ดูทั้งหมดใน Library <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </Link>
           </div>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

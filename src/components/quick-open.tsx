@@ -3,6 +3,11 @@
 import { useEffect, useState, useRef, useMemo, useCallback, useDeferredValue } from "react";
 import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
+import {
+  ExternalLinkIcon,
+  SearchIcon,
+  SourceIcon,
+} from "@/components/icons";
 import { buildStaticIndex } from "@/features/search/index";
 import type { SearchItem } from "@/features/search/types";
 
@@ -141,9 +146,7 @@ export function QuickOpen() {
       <div className="relative z-10 w-full max-w-xl rounded-xl border border-accent/15 bg-bg-card shadow-[0_20px_60px_-20px_rgba(0,0,0,0.7)]">
         {/* Search input */}
         <div className="flex items-center gap-3 border-b border-accent/10 px-4 py-3">
-          <span className="inline-flex items-center justify-center w-5 h-5 text-[20px] text-accent/70" aria-hidden="true">
-            🔍
-          </span>
+          <SearchIcon className="ds-icon text-accent/70" />
           <input
             ref={inputRef}
             type="text"
@@ -158,7 +161,7 @@ export function QuickOpen() {
             aria-controls="quick-open-listbox"
             aria-autocomplete="list"
           />
-          <kbd className="hidden rounded border border-border/40 px-1.5 py-0.5 text-[10px] text-text-secondary/60 sm:inline">
+          <kbd className="hidden rounded border border-border/40 px-1.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary/60 sm:inline">
             ESC
           </kbd>
         </div>
@@ -184,16 +187,18 @@ export function QuickOpen() {
                       : "hover:bg-bg-card"
                   }`}
                 >
-                  <span className="inline-flex items-center justify-center shrink-0 w-[1em] h-[1em] text-[18px] text-text-secondary/60" aria-hidden="true">
-                    {item.external ? "↗" : "📄"}
-                  </span>
+                  {item.external ? (
+                    <ExternalLinkIcon className="ds-icon ds-icon-sm shrink-0 text-text-secondary/60" />
+                  ) : (
+                    <SourceIcon className="ds-icon ds-icon-sm shrink-0 text-text-secondary/60" />
+                  )}
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2">
                       <span className="truncate text-sm font-medium text-text-heading">
                         {highlight(item.thaiTitle || item.title)}
                       </span>
                       {item.badge ? (
-                        <span className="shrink-0 text-[10px] text-text-secondary/50">
+                        <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/50">
                           {item.badge}
                         </span>
                       ) : null}
@@ -204,7 +209,7 @@ export function QuickOpen() {
                       </p>
                     ) : null}
                   </div>
-                  <span className="shrink-0 text-[10px] text-text-secondary/45">
+                  <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/45">
                     {item.external ? "ภายนอก" : "ไป →"}
                   </span>
                 </button>
@@ -231,7 +236,7 @@ export function QuickOpen() {
         )}
 
         {/* Footer hint */}
-        <div className="flex items-center justify-between border-t border-accent/10 px-4 py-2 text-[10px] text-text-secondary/45">
+        <div className="flex items-center justify-between border-t border-accent/10 px-4 py-2 text-[length:var(--type-micro)] text-text-secondary/45">
           <span>
             <kbd className="mr-1 rounded border border-border/40 px-1 py-0.5">↑↓</kbd>
             นำทาง{" "}

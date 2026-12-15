@@ -130,7 +130,7 @@ export function CardCarousel({
           aria-label="เลื่อนซ้าย"
           className="flex h-11 w-11 items-center justify-center rounded-full border border-border/40 text-text-secondary transition-all hover:border-accent/45 hover:text-text-heading disabled:opacity-30 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
         >
-          <ChevronLeftIcon className="h-5 w-5" />
+          <ChevronLeftIcon className="ds-icon" />
         </button>
         <button
           type="button"
@@ -139,7 +139,7 @@ export function CardCarousel({
           aria-label="เลื่อนขวา"
           className="flex h-11 w-11 items-center justify-center rounded-full border border-border/40 text-text-secondary transition-all hover:border-accent/45 hover:text-text-heading disabled:opacity-30 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
         >
-          <ChevronRightIcon className="h-5 w-5" />
+          <ChevronRightIcon className="ds-icon" />
         </button>
       </div>
 

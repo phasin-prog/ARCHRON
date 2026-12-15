@@ -169,14 +169,14 @@ export default function MyLearningPage() {
               <button
                 type="button"
                 onClick={handleClear}
-                className="min-h-[40px] rounded-[var(--radius-md)] bg-[var(--color-danger)] px-4 py-2 text-[12px] font-medium text-[var(--color-white)] cursor-pointer"
+                className="min-h-[40px] rounded-[var(--radius-md)] bg-[var(--color-danger)] px-4 py-2 text-[length:var(--type-caption)] font-medium text-[color:var(--color-white)] cursor-pointer"
               >
                 ยืนยันล้างข้อมูลทั้งหมด
               </button>
               <button
                 type="button"
                 onClick={() => setConfirmClear(false)}
-                className="min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-2 text-[12px] font-medium text-[var(--color-graphite)] cursor-pointer"
+                className="min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-2 text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)] cursor-pointer"
               >
                 ยกเลิก
               </button>
@@ -185,7 +185,7 @@ export default function MyLearningPage() {
             <button
               type="button"
               onClick={() => setConfirmClear(true)}
-              className="min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-danger)]/40 px-4 py-2 text-[12px] font-medium text-[var(--color-danger)] hover:bg-[var(--color-danger)]/10 cursor-pointer"
+              className="min-h-[40px] rounded-[var(--radius-md)] border border-[var(--color-danger)]/40 px-4 py-2 text-[length:var(--type-caption)] font-medium text-[color:var(--color-danger)] hover:bg-[var(--color-danger)]/10 cursor-pointer"
             >
               ล้างข้อมูลในเครื่อง
             </button>
@@ -293,7 +293,7 @@ export default function MyLearningPage() {
                       await deleteRecord("bookmarks", b.slug);
                       await reloadAll();
                     }}
-                    className="min-h-[36px] px-2.5 text-[12px] font-medium text-[var(--color-danger)] hover:underline cursor-pointer"
+                    className="min-h-[36px] px-2.5 text-[length:var(--type-caption)] font-medium text-[color:var(--color-danger)] hover:underline cursor-pointer"
                   >
                     นำออก
                   </button>
@@ -364,7 +364,7 @@ export default function MyLearningPage() {
                         <p className="text-xs text-accent">เชื่อมโยงกับ: {n.articleTitle ?? n.articleSlug}</p>
                       )}
                     </div>
-                    <div className="flex gap-1 text-[12px]">
+                    <div className="flex gap-1 text-[length:var(--type-caption)]">
                       <button
                         type="button"
                         onClick={() => {
@@ -389,7 +389,7 @@ export default function MyLearningPage() {
                     </div>
                   </div>
                   <p className="mt-2 whitespace-pre-wrap text-sm text-text-body">{n.body}</p>
-                  <p className="mt-2 text-[11px] text-text-secondary">
+                  <p className="mt-2 text-[length:var(--type-micro)] text-text-secondary">
                     แก้ไขล่าสุด: {new Date(n.updatedAt).toLocaleString("th-TH")}
                   </p>
                 </div>
@@ -423,10 +423,10 @@ export default function MyLearningPage() {
                   <p className="text-xs text-text-secondary">หลักสูตร: {p.courseSlug}</p>
                 </div>
                 <span
-                  className={`rounded-[var(--radius-sm)] border px-2.5 py-1 text-[12px] font-medium ${
+                  className={`rounded-[var(--radius-sm)] border px-2.5 py-1 text-[length:var(--type-caption)] font-medium ${
                     p.status === "completed"
-                      ? "border-[var(--color-success)]/40 bg-[var(--color-success)]/10 text-[var(--color-success)]"
-                      : "border-[var(--color-bronze)]/40 bg-[var(--color-paper)] text-[var(--color-bronze-dark)]"
+                      ? "border-[var(--color-success)]/40 bg-[var(--color-success)]/10 text-[color:var(--color-success)]"
+                      : "border-[var(--color-bronze)]/40 bg-[var(--color-paper)] text-[color:var(--color-bronze-dark)]"
                   }`}
                 >
                   {p.status === "completed" ? "เรียนจบแล้ว" : "กำลังศึกษา"}

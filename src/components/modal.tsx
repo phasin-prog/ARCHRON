@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { CloseIcon } from "@/components/icons";
 
 type Props = {
   open: boolean;
@@ -98,19 +99,19 @@ export function Modal({ open, onClose, title, children, footer, className = "" }
         >
           {title && (
             <div className="flex shrink-0 items-center justify-between px-6 py-4 sm:px-7 sm:py-[22px] border-b border-border/60 bg-bg-card">
-              <h2 id={titleId} className="font-heading text-lg sm:text-[22px] text-text-heading">{title}</h2>
+              <h2 id={titleId} className="font-heading text-lg sm:text-[length:var(--type-h3)] text-text-heading">{title}</h2>
               <button
                 type="button"
                 onClick={onClose}
-                className="flex size-[38px] shrink-0 items-center justify-center rounded-[10px] border-none bg-bg-elevated text-lg text-text-secondary transition-colors hover:bg-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="flex size-[44px] shrink-0 items-center justify-center rounded-[10px] border-none bg-bg-elevated text-text-secondary transition-colors hover:bg-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 aria-label="ปิด"
               >
-                ✕
+                <CloseIcon className="ds-icon ds-icon-sm" />
               </button>
             </div>
           )}
 
-          <div className="flex-1 overflow-y-auto px-6 py-5 sm:px-7 sm:py-[28px] text-text-body leading-relaxed overscroll-contain">
+          <div className="flex-1 overflow-y-auto px-6 py-5 sm:px-7 sm:py-[28px] text-text-body leading-ds-body overscroll-contain">
             {children}
           </div>
 

@@ -19,13 +19,13 @@ export default function LibraryPage() {
     <main className="mx-auto max-w-[var(--container-main)] px-5 py-10 sm:px-8 lg:px-12">
       <Breadcrumb items={[{ label: "หน้าแรก", href: "/" }, { label: "คลังความรู้" }]} />
       <header className="mt-4 mb-8 border-b border-[var(--color-line)] pb-6">
-        <p className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
+        <p className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
           Knowledge Library
         </p>
-        <h1 className="mt-2 text-[32px] font-semibold tracking-[-0.025em] text-[var(--color-ink)] sm:text-[40px]">
+        <h1 className="mt-2 text-[length:var(--type-h1)] font-semibold tracking-[-0.025em] text-[color:var(--color-ink)] sm:text-[length:var(--type-h1)]">
           คลังความรู้ ARCHRON
         </h1>
-        <p className="mt-2 max-w-2xl text-[15px] leading-[1.7] text-[var(--color-graphite)]">
+        <p className="mt-2 max-w-2xl text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
           รวบรวมบทความ แนวคิด หนังสือ นักปราชญ์ และแหล่งอ้างอิงที่เผยแพร่แล้ว
           สามารถกรองตามศาสตร์ ประเภทเนื้อหา หัวข้อ และระดับความซับซ้อนได้ทันที
         </p>

@@ -58,13 +58,13 @@ const ThinkerCard = memo(function ThinkerCard({ t }: { t: ThinkerWithSchool }) {
             {t.masterpieces.slice(0, 2).map((m) => (
               <span
                 key={m}
-                className="inline-flex items-center gap-1 rounded-full bg-text-heading/[0.04] px-2.5 py-0.5 text-[10px] text-text-secondary/70 border border-border/15"
+                className="inline-flex items-center gap-1 rounded-full bg-text-heading/[0.04] px-2.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary/70 border border-border/15"
               >
                 {m}
               </span>
             ))}
             {t.masterpieces.length > 2 ? (
-              <span className="inline-flex items-center rounded-full bg-text-heading/[0.04] px-2 py-0.5 text-[10px] text-text-secondary font-mono">
+              <span className="inline-flex items-center rounded-full bg-text-heading/[0.04] px-2 py-0.5 text-[length:var(--type-micro)] text-text-secondary font-mono">
                 +{t.masterpieces.length - 2}
               </span>
             ) : null}
@@ -77,9 +77,9 @@ const ThinkerCard = memo(function ThinkerCard({ t }: { t: ThinkerWithSchool }) {
           style={{ color: meta.accent }}
         >
           ดูข้อมูลนักคิด
-          <ArrowRightIcon className="h-4 w-4" />
+          <ArrowRightIcon className="ds-icon ds-icon-sm" />
         </span>
-        <span className="text-[11px] font-mono text-text-secondary">นักคิด</span>
+        <span className="text-[length:var(--type-micro)] font-mono text-text-secondary">นักคิด</span>
       </div>
     </Link>
   );
@@ -197,7 +197,7 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
       </div>
 
       <div className="flex items-center gap-3 rounded-md border border-text-heading/12 bg-bg-card/60 px-4 py-3 focus-within:border-accent/40">
-        <SearchIcon className="h-5.5 w-5.5 text-accent" />
+        <SearchIcon className="ds-icon text-accent" />
         <input
           value={query}
           onChange={(e) => startTransition(() => { setQuery(e.target.value); setPage(1); })}
@@ -212,7 +212,7 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
             aria-label="ล้างคำค้น"
             className="text-text-secondary/60 transition-colors hover:text-text-heading"
           >
-            <CloseIcon className="h-5 w-5" />
+            <CloseIcon className="ds-icon" />
           </button>
         ) : null}
       </div>
@@ -222,7 +222,7 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
         <button
           type="button"
           onClick={() => { setSelectedField("all"); setPage(1); }}
-          className={`inline-flex items-center rounded-full text-[11px] font-semibold leading-[1.4] bg-accent/10 text-accent px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
+          className={`inline-flex items-center rounded-full text-[length:var(--type-micro)] font-semibold leading-ds-heading bg-accent/10 text-accent px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
              selectedField === "all"
                ? "border border-accent/40 bg-accent/15 text-accent font-semibold"
                : "border border-transparent bg-text-heading/5 text-text-secondary/70 hover:text-text-body"
@@ -243,7 +243,7 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
                 backgroundColor: on ? `${meta.accent}24` : undefined,
                 color: on ? meta.accent : undefined,
               }}
-              className={`inline-flex items-center rounded-full text-[11px] font-semibold leading-[1.4] bg-accent/10 text-accent px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
+              className={`inline-flex items-center rounded-full text-[length:var(--type-micro)] font-semibold leading-ds-heading bg-accent/10 text-accent px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
                  on
                    ? "border font-semibold"
                    : "border border-transparent bg-text-heading/5 text-text-secondary/70 hover:text-text-body"
@@ -301,7 +301,7 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
             onClick={() => { setPage((p) => Math.max(1, p - 1)); window.scrollTo({ top: 0, behavior: "smooth" }); }}
             className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
           >
-            <ArrowRightIcon className="h-4 w-4" style={{ transform: "rotate(180deg)" }} />
+            <ArrowRightIcon className="ds-icon ds-icon-sm" style={{ transform: "rotate(180deg)" }} />
             ก่อนหน้า
           </button>
           <span className="text-sm text-text-secondary/60">
@@ -314,7 +314,7 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
             className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
           >
             ถัดไป
-            <ArrowRightIcon className="h-4 w-4" />
+            <ArrowRightIcon className="ds-icon ds-icon-sm" />
           </button>
         </div>
       )}

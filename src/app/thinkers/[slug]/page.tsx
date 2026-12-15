@@ -144,11 +144,11 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
           <ol className="flex flex-wrap items-center gap-1">
             <li className="inline-flex items-center gap-0.5">
               <Link href="/" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">หน้าแรก</Link>
-              <ArrowRightIcon className="h-4 w-4" />
+              <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </li>
             <li className="inline-flex items-center gap-0.5">
               <Link href="/thinkers" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">นักปราชญ์</Link>
-              <ArrowRightIcon className="h-4 w-4" />
+              <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </li>
             <li className="px-2 py-1.5 text-text-body" aria-current="page">{t.nameTh}</li>
           </ol>
@@ -198,12 +198,12 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
                 </ReactMarkdown>
               </div>
             ) : (
-              <p className="mt-6 text-base leading-relaxed text-text-body whitespace-pre-line">
+              <p className="mt-6 text-base leading-ds-body text-text-body whitespace-pre-line">
                 {bioContent}
               </p>
             )
           ) : (
-            <p className="mt-6 text-base leading-relaxed text-text-body whitespace-pre-line">
+            <p className="mt-6 text-base leading-ds-body text-text-body whitespace-pre-line">
               — ไม่มีข้อมูลประวัติชีวิตเพิ่มเติมในขณะนี้ —
             </p>
           )}
@@ -214,7 +214,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
             <h2 className="font-serif text-2xl font-semibold text-text-heading border-b border-border/20 pb-3">
               ความสัมพันธ์และอิทธิพลทางความคิด
             </h2>
-            <p className="mt-6 text-base leading-relaxed text-text-body whitespace-pre-line">
+            <p className="mt-6 text-base leading-ds-body text-text-body whitespace-pre-line">
               {t.relationships}
             </p>
           </section>
@@ -256,7 +256,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
                         {event.title}
                       </h3>
                       {event.description && (
-                        <p className="mt-2 text-sm text-text-secondary/70 leading-relaxed">
+                        <p className="mt-2 text-sm text-text-secondary/70 leading-ds-body">
                           {event.description}
                         </p>
                       )}
@@ -303,7 +303,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
                       <p className="mt-0.5 text-xs text-text-secondary/55">
                         {other.nameEn} · {other.era}
                       </p>
-                      <p className="mt-1 text-[10px] text-accent/70">
+                      <p className="mt-1 text-[length:var(--type-micro)] text-accent/70">
                         สังกัด {other.schoolNameTh}
                       </p>
                     </Link>
@@ -331,7 +331,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
                   className="flex items-center justify-between rounded-md border border-border/30 bg-bg-card/20 p-5 transition-colors hover:bg-bg-card/50 hover:border-accent/25"
                 >
                   <div>
-                    <span className="inline-flex rounded-full bg-accent/10 px-2 py-0.5 text-[10px] font-semibold text-accent mb-1">
+                    <span className="inline-flex rounded-full bg-accent/10 px-2 py-0.5 text-[length:var(--type-micro)] font-semibold text-accent mb-1">
                       {e.contentType === "article" ? "บทความ" : "คลังแนวคิด"}
                     </span>
                     <h3 className="font-serif text-base text-text-heading hover:text-accent">

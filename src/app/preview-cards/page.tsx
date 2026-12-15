@@ -87,20 +87,20 @@ function VariantCard({ card }: { card: CardPreview }) {
         <div>
           <div className="mb-3.5 flex items-center justify-between gap-2">
             <span
-              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--card-accent)]/20 bg-[var(--card-accent)]/10 px-2.5 py-0.5 text-[11px] font-semibold tracking-wide"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--card-accent)]/20 bg-[var(--card-accent)]/10 px-2.5 py-0.5 text-[length:var(--type-micro)] font-semibold tracking-wide"
               style={{ color: card.accentVar } as React.CSSProperties}
             >
               {card.label}
             </span>
             <span className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-border/40 text-text-secondary/60 transition-all duration-300 group-hover:border-[var(--card-accent)]/40 group-hover:bg-[var(--card-accent)]/10 group-hover:text-[var(--card-accent)] group-hover:translate-x-0.5">
-              <ArrowRightIcon className="h-3.5 w-3.5" />
+              <ArrowRightIcon className="ds-icon ds-icon-xs" />
             </span>
           </div>
           <h3 className="font-serif text-xl font-medium leading-snug tracking-tight text-text-heading break-words transition-colors duration-200 group-hover:text-[var(--card-accent)]">
             {card.title}
           </h3>
         </div>
-        <p className="mt-4 border-t border-border/40 pt-3 text-xs leading-relaxed text-text-secondary line-clamp-2">
+        <p className="mt-4 border-t border-border/40 pt-3 text-xs leading-ds-body text-text-secondary line-clamp-2">
           {card.body}
         </p>
       </a>
@@ -109,7 +109,7 @@ function VariantCard({ card }: { card: CardPreview }) {
           <span className="inline-block h-2 w-2 rounded-full" style={{ backgroundColor: card.accentVar }} />
           <span className="text-sm font-medium text-text-secondary/80">{card.accentLabel}</span>
         </div>
-        <p className="text-[10px] opacity-60">{card.description}</p>
+        <p className="text-[length:var(--type-micro)] opacity-60">{card.description}</p>
       </div>
     </div>
   );

@@ -69,6 +69,24 @@
   --radius-ds-md: 4px;
   --radius-ds-lg: 6px;
 
+  /* ---- Leading (Bible §05) — use leading-ds-* instead of Tailwind
+     leading-tight/snug/relaxed defaults, which collide Thai vowels ---- */
+  --leading-ds-tight: 1.15;
+  --leading-ds-h1: 1.3;
+  --leading-ds-heading: 1.4;
+  --leading-ds-h3: 1.45;
+  --leading-ds-h4: 1.5;
+  --leading-ds-body-lg: 1.85;
+  --leading-ds-body: 1.8;
+  --leading-ds-body-sm: 1.7;
+  --leading-ds-caption: 1.5;
+
+  /* ---- Icon Sizes (see icons.css) ---- */
+  --icon-ds-xs: 14px;
+  --icon-ds-sm: 16px;
+  --icon-ds-md: 20px;
+  --icon-ds-lg: 24px;
+
   /* ---- Motion Easing ---- */
   --ease-ds-standard: cubic-bezier(0.2, 0, 0, 1);
   --ease-ds-enter: cubic-bezier(0, 0, 0.2, 1);

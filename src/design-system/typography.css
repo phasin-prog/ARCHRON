@@ -94,10 +94,41 @@
   text-transform: uppercase;
 }
 
-/* ---- Thai-Script Negative-Tracking Guard ---- */
+/* ---- Thai-Script Negative-Tracking Guard (Bible §4.4) ---- */
 :is(.ds-display, .ds-h1, .ds-h2, .ds-h3, .ds-h4):lang(th) {
   letter-spacing: 0;
 }
+
+/* Site-wide guard: Thai headings must never take negative tracking, even
+   when a component uses Tailwind tracking-[-…] utilities directly.
+   Specificity (element + :lang) beats a single utility class, and this
+   unlayered stylesheet beats Tailwind's layered utilities. */
+:is(h1, h2, h3, h4):lang(th) {
+  letter-spacing: 0;
+}
+
+/* Multi-line Thai display needs more air than Latin tight leading (§5.1). */
+.ds-display:lang(th) {
+  line-height: var(--leading-h1);
+}
+
+/* Latin-only exception: opt in explicitly for pure-Latin display type.
+   Selector specificity matches the Thai guard above and, coming later in
+   the cascade, wins — but only where a component opted in deliberately. */
+:is(h1, h2, h3, h4).ds-latin-display,
+[data-ds-tracking="latin"] {
+  letter-spacing: var(--tracking-display);
+}
+
+/* Thai has no uppercase: never transform/space Thai labels (§4.4 rule 3). */
+.ds-label:lang(th) {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Resilient heading wrapping: balance short titles, pretty long prose. */
+.ds-balance { text-wrap: balance; }
+.ds-pretty { text-wrap: pretty; }
 
 /* ---- Long-Form Editorial Prose Scope ---- */
 .ds-prose {

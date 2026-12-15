@@ -92,7 +92,7 @@ export default async function LearningPathDetailPage({
                 <p className="mt-1.5 text-sm text-text-secondary">{course.description}</p>
               </div>
               <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-accent px-4 py-2 text-sm font-medium text-text-inverse">
-                เริ่มเรียน <ArrowRightIcon className="h-4 w-4" />
+                เริ่มเรียน <ArrowRightIcon className="ds-icon ds-icon-sm" />
               </span>
             </Link>
           ))}

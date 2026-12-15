@@ -63,7 +63,7 @@ const ArticleCard = memo(function ArticleCard({ entry }: { entry: ContentEntry }
               {entry.framework ?? meta.label}
             </span>
             <span className="flex items-center gap-1 text-xs font-medium text-text-secondary/65">
-              <ClockIcon className="h-3.5 w-3.5" />
+              <ClockIcon className="ds-icon ds-icon-xs" />
               {readMin} นาที
             </span>
           </div>
@@ -79,7 +79,7 @@ const ArticleCard = memo(function ArticleCard({ entry }: { entry: ContentEntry }
         <div className="relative z-surface mt-6 pt-4 border-t border-border/40 flex items-center justify-between text-xs font-semibold text-text-secondary transition-colors group-hover:text-[var(--card-accent)]">
           <span>อ่านบทความ</span>
           <span className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-border/40 transition-all duration-300 group-hover:border-[var(--card-accent)]/40 group-hover:bg-[var(--card-accent)]/10 group-hover:translate-x-0.5">
-            <ArrowRightIcon className="h-3.5 w-3.5" />
+            <ArrowRightIcon className="ds-icon ds-icon-xs" />
           </span>
         </div>
       </Link>
@@ -156,7 +156,7 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
     <div className="space-y-6">
       <div className="grid gap-4 md:grid-cols-[2fr_1fr_1fr_1fr]">
         <div className="flex items-center gap-3 rounded-md border border-text-heading/12 bg-bg-card/60 px-4 py-2.5 focus-within:border-accent/45">
-          <SearchIcon className="h-5 w-5 text-accent" />
+          <SearchIcon className="ds-icon text-accent" />
           <input
             value={query}
             onChange={(e) => {
@@ -248,7 +248,7 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
             onClick={() => setPage((p) => Math.max(1, p - 1))}
             className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
           >
-            <ArrowRightIcon className="h-4 w-4" style={{ transform: 'rotate(180deg)' }} />
+            <ArrowRightIcon className="ds-icon ds-icon-sm" style={{ transform: 'rotate(180deg)' }} />
             ก่อนหน้า
           </button>
           <span className="text-sm text-text-secondary/60">
@@ -261,7 +261,7 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
             className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
           >
             ถัดไป
-            <ArrowRightIcon className="h-4 w-4" />
+            <ArrowRightIcon className="ds-icon ds-icon-sm" />
           </button>
         </div>
       )}

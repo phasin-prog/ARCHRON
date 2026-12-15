@@ -47,14 +47,14 @@ export default async function ArticlesPage() {
                 className="inline-flex items-center gap-1.5 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2 text-sm font-semibold text-accent transition-colors hover:bg-accent/20"
               >
                 สำรวจคลังแนวคิด
-                <ArrowRightIcon className="h-4 w-4" />
+                <ArrowRightIcon className="ds-icon ds-icon-sm" />
               </Link>
               <Link
                 href="/thinkers"
                 className="inline-flex items-center gap-1.5 rounded-lg border border-border/50 px-4 py-2 text-sm text-text-body transition-colors hover:border-accent/40 hover:text-accent"
               >
                 ดูนักปราชญ์
-                <ArrowRightIcon className="h-4 w-4" />
+                <ArrowRightIcon className="ds-icon ds-icon-sm" />
               </Link>
             </div>
           </EmptyState>

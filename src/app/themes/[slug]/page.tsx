@@ -62,9 +62,9 @@ export default async function ThemePage({
       <main className="tpl-reference pb-24 pt-10">
         <nav aria-label="เส้นทางนำทาง" className="flex flex-wrap items-center gap-1 text-xs text-text-secondary">
           <Link href="/" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">หน้าแรก</Link>
-          <ArrowRightIcon className="h-4 w-4" />
+          <ArrowRightIcon className="ds-icon ds-icon-sm" />
           <Link href="/themes" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">แก่นเรื่อง</Link>
-          <ArrowRightIcon className="h-4 w-4" />
+          <ArrowRightIcon className="ds-icon ds-icon-sm" />
           <span className="px-2 py-1.5 text-text-body">{theme.label}</span>
         </nav>
 
@@ -77,7 +77,7 @@ export default async function ThemePage({
           <h1 className="mt-4 font-serif text-4xl font-bold md:text-5xl" style={{ color: theme.accent }}>
             {theme.label}
           </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-text-body">
+          <p className="mt-4 max-w-2xl text-lg leading-ds-body text-text-body">
             {theme.description}
           </p>
           <p className="mt-3 text-sm text-text-secondary">
@@ -103,7 +103,7 @@ export default async function ThemePage({
                     className="archron-card group p-6"
                   >
                     <span
-                      className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-medium"
+                      className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[length:var(--type-micro)] font-medium"
                       style={{ backgroundColor: `${meta.accent}1f`, color: meta.accent }}
                     >
                       {meta.label}
@@ -112,7 +112,7 @@ export default async function ThemePage({
                       {e.mainTerm ?? e.title}
                     </h2>
                     {e.shortDescription ? (
-                      <p className="mt-2 text-sm leading-relaxed text-text-body">
+                      <p className="mt-2 text-sm leading-ds-body text-text-body">
                         {e.shortDescription}
                       </p>
                     ) : null}

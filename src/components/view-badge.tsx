@@ -3,6 +3,7 @@
 import { useEffect, useState, memo } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { createClerkSupabaseClient } from "@/lib/supabase/client";
+import { EyeIcon } from "@/components/icons";
 
 // ป้ายจำนวนผู้เยี่ยมชมสำหรับการ์ดในหน้า list — แสดงอย่างเดียว (ไม่นับเพิ่ม)
 // ดึงแบบ batch: รวม slug ที่ร้องขอใน tick เดียวกันแล้วยิงคำถามครั้งเดียว (.in)
@@ -82,7 +83,7 @@ export const ViewBadge = memo(function ViewBadge({ slug, className }: { slug: st
       }
       role="status" aria-live="polite"
     >
-      <span className="inline-flex items-center justify-center w-[1em] h-[1em] text-[14px] text-accent/70" aria-hidden="true">👁</span>
+      <EyeIcon className="ds-icon ds-icon-xs text-accent/70" />
       {n.toLocaleString("th-TH")}
     </span>
   );

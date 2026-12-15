@@ -1,0 +1,33 @@
+/* ============================================================================
+   ARCHRON Design Bible v1.0 — Icon Contract (§02 brand graphics, §06 proximity)
+   ----------------------------------------------------------------------------
+   One stroke glyph set (src/components/icons.tsx, 24 viewBox, currentColor).
+   Sizes come ONLY from --icon-* tokens: xs 14 (badge/micro), sm 16 (inline
+   label), md 20 (default action), lg 24 (standalone/section).
+   Icons never shrink inside a flex row and never sit on the text baseline
+   (display:block removes the inline-baseline gap) — Gestalt proximity +
+   Similarity: same role => same size everywhere.
+   ============================================================================ */
+
+.ds-icon {
+  display: block;
+  flex: none;
+  width: var(--icon-md);
+  height: var(--icon-md);
+}
+.ds-icon-xs { width: var(--icon-xs); height: var(--icon-xs); }
+.ds-icon-sm { width: var(--icon-sm); height: var(--icon-sm); }
+.ds-icon-md { width: var(--icon-md); height: var(--icon-md); }
+.ds-icon-lg { width: var(--icon-lg); height: var(--icon-lg); }
+
+/* Icon + label pair: --space-2 gap, optically centered (icon leading aligns
+   to the label's x-height, not its line box). */
+.ds-icon-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.ds-icon-label > .ds-icon,
+.ds-icon-label > svg {
+  flex: none;
+}

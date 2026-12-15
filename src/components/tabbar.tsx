@@ -51,7 +51,7 @@ export function Tabbar() {
               }`}
             />
             <span
-              className={`text-[10px] font-medium leading-none transition-colors duration-200 ${
+              className={`text-[length:var(--type-micro)] font-medium leading-none transition-colors duration-200 ${
                 active ? "text-accent" : "text-text-secondary/50"
               }`}
             >

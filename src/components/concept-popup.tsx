@@ -85,12 +85,12 @@ export function ConceptPopup() {
       <div className="mb-2.5 flex items-center justify-between gap-3 border-b border-accent/20 pb-2">
         <div className="flex items-center gap-2">
           <span className="h-2 w-2 animate-pulse rounded-full bg-accent" />
-          <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-accent">
+          <span className="font-sans text-[length:var(--type-micro)] font-bold uppercase tracking-[0.2em] text-accent">
             {p.tag}
           </span>
         </div>
       </div>
-      <p className="font-body text-sm leading-relaxed text-text-heading">
+      <p className="font-body text-sm leading-ds-body text-text-heading">
         {p.text}
       </p>
     </div>,

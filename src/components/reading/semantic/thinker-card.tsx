@@ -40,7 +40,7 @@ export function ThinkerCard({
           <div className="flex items-start justify-between gap-3 mb-2.5">
             <div className="flex items-center gap-2.5">
               <span className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-accent/10 text-accent border border-accent/20 transition-transform duration-300 group-hover:scale-105 shrink-0">
-                <PersonIcon className="w-5 h-5" />
+                <PersonIcon className="ds-icon" />
               </span>
               <div>
                 <h4 className="font-heading text-base md:text-lg font-semibold text-text-heading group-hover:text-accent transition-colors">
@@ -56,7 +56,7 @@ export function ThinkerCard({
 
             {schoolName && (
               <span className="inline-flex items-center gap-1 text-xs bg-accent/10 text-accent px-2.5 py-0.5 rounded-full font-medium border border-accent/20 shrink-0">
-                <SchoolIcon className="w-3.5 h-3.5" />
+                <SchoolIcon className="ds-icon ds-icon-xs" />
                 <span>{schoolName}</span>
               </span>
             )}
@@ -82,7 +82,7 @@ export function ThinkerCard({
           <span>สำรวจแนวคิดและผลงาน</span>
           <span className="inline-flex items-center gap-1 text-accent font-semibold">
             <span>อ่านเพิ่มเติม</span>
-            <ArrowRightIcon className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
+            <ArrowRightIcon className="ds-icon ds-icon-xs transition-transform duration-300 group-hover:translate-x-1" />
           </span>
         </div>
       </Link>

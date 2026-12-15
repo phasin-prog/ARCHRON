@@ -5,7 +5,7 @@ export type IconProps = { className?: string; style?: React.CSSProperties };
 
 // ── 1. Core Navigation & UI Actions ──
 
-export function SearchIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SearchIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="11" cy="11" r="7.5" />
@@ -14,7 +14,7 @@ export function SearchIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function EyeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function EyeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
@@ -23,7 +23,7 @@ export function EyeIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ExplorerIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ExplorerIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="10" />
@@ -33,17 +33,17 @@ export function ExplorerIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function DiscoverIcon({ className = "h-5 w-5", style }: IconProps) {
+export function DiscoverIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="10" />
-      <path d="m15.41 8.59-2.82 4.24-4.24 2.82 2.82-4.24 4.24-2.82Z" />
-      <circle cx="12" cy="12" r="1.5" />
+      <path d="M12 4.5 13.9 10.1 19.5 12 13.9 13.9 12 19.5 10.1 13.9 4.5 12 10.1 10.1Z" />
+      <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none" />
     </svg>
   );
 }
 
-export function GlobeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function GlobeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="10" />
@@ -53,7 +53,7 @@ export function GlobeIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function TrendingUpIcon({ className = "h-5 w-5", style }: IconProps) {
+export function TrendingUpIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="m22 7-8.5 8.5-5-5L2 17" />
@@ -62,7 +62,7 @@ export function TrendingUpIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ShuffleIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ShuffleIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.6-8.6c.8-1.1 2-1.7 3.3-1.7H22" />
@@ -73,7 +73,7 @@ export function ShuffleIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function LinkIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LinkIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
@@ -82,7 +82,7 @@ export function LinkIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function MenuIcon({ className = "h-5 w-5", style }: IconProps) {
+export function MenuIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M4 6h16M4 12h16M4 18h12" />
@@ -90,7 +90,7 @@ export function MenuIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function CloseIcon({ className = "h-5 w-5", style }: IconProps) {
+export function CloseIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M18 6 6 18M6 6l12 12" />
@@ -98,7 +98,7 @@ export function CloseIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ArrowRightIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ArrowRightIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M5 12h14M13 6l6 6-6 6" />
@@ -106,7 +106,7 @@ export function ArrowRightIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ArrowLeftIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ArrowLeftIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M19 12H5M11 18l-6-6 6-6" />
@@ -114,7 +114,7 @@ export function ArrowLeftIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ArrowUpIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ArrowUpIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 19V5M6 11l6-6 6 6" />
@@ -122,7 +122,7 @@ export function ArrowUpIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ChevronDownIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ChevronDownIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="m6 9 6 6 6-6" />
@@ -130,7 +130,7 @@ export function ChevronDownIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ChevronLeftIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ChevronLeftIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="m15 18-6-6 6-6" />
@@ -138,7 +138,7 @@ export function ChevronLeftIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ChevronRightIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ChevronRightIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="m9 18 6-6-6-6" />
@@ -146,7 +146,7 @@ export function ChevronRightIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ExternalLinkIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ExternalLinkIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
@@ -154,7 +154,7 @@ export function ExternalLinkIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function HelpIcon({ className = "h-5 w-5", style }: IconProps) {
+export function HelpIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="9.5" />
@@ -163,7 +163,7 @@ export function HelpIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function HeartIcon({ className = "h-5 w-5", style }: IconProps) {
+export function HeartIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
@@ -171,7 +171,7 @@ export function HeartIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function LoginIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LoginIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3" />
@@ -179,7 +179,7 @@ export function LoginIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function EditIcon({ className = "h-5 w-5", style }: IconProps) {
+export function EditIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
@@ -187,7 +187,7 @@ export function EditIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function LogoutIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LogoutIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
@@ -195,7 +195,7 @@ export function LogoutIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function CopyIcon({ className = "h-5 w-5", style }: IconProps) {
+export function CopyIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect width="13" height="13" x="9" y="9" rx="2" ry="2" />
@@ -204,7 +204,7 @@ export function CopyIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ShareIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ShareIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="18" cy="5" r="3" />
@@ -215,7 +215,17 @@ export function ShareIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function FilterIcon({ className = "h-5 w-5", style }: IconProps) {
+export function PrinterIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
+  return (
+    <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M6 9V3h12v6" />
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+      <rect width="12" height="8" x="6" y="14" rx="1" />
+    </svg>
+  );
+}
+
+export function FilterIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3Z" />
@@ -223,7 +233,7 @@ export function FilterIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function SortIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SortIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 6h12M3 12h8M3 18h4M17 14l3 3 3-3M20 6v11" />
@@ -231,7 +241,7 @@ export function SortIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function BookmarkIcon({ className = "h-5 w-5", style }: IconProps) {
+export function BookmarkIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16Z" />
@@ -239,7 +249,7 @@ export function BookmarkIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function BookmarkActiveIcon({ className = "h-5 w-5", style }: IconProps) {
+export function BookmarkActiveIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16Z" />
@@ -247,7 +257,7 @@ export function BookmarkActiveIcon({ className = "h-5 w-5", style }: IconProps) 
   );
 }
 
-export function VolumeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function VolumeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
@@ -257,17 +267,16 @@ export function VolumeIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ThemePaletteIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ThemePaletteIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M12 3v18" />
-      <path d="M3 12h18" />
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor" stroke="none" />
     </svg>
   );
 }
 
-export function NotificationIcon({ className = "h-5 w-5", style }: IconProps) {
+export function NotificationIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0" />
@@ -275,7 +284,7 @@ export function NotificationIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function CheckIcon({ className = "h-5 w-5", style }: IconProps) {
+export function CheckIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M20 6 9 17l-5-5" />
@@ -283,7 +292,7 @@ export function CheckIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function HomeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function HomeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
@@ -292,7 +301,7 @@ export function HomeIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ClockIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ClockIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="9.5" />
@@ -301,7 +310,7 @@ export function ClockIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function HistoryIcon({ className = "h-5 w-5", style }: IconProps) {
+export function HistoryIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
@@ -310,7 +319,7 @@ export function HistoryIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function CalendarIcon({ className = "h-5 w-5", style }: IconProps) {
+export function CalendarIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
@@ -319,7 +328,7 @@ export function CalendarIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function MoreIcon({ className = "h-5 w-5", style }: IconProps) {
+export function MoreIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="1.25" fill="currentColor" />
@@ -329,7 +338,7 @@ export function MoreIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ProfileIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ProfileIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="8" r="4.5" />
@@ -338,7 +347,7 @@ export function ProfileIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function GridIcon({ className = "h-5 w-5", style }: IconProps) {
+export function GridIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect width="7.5" height="7.5" x="3" y="3" rx="1.75" />
@@ -349,13 +358,11 @@ export function GridIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function CollectionIcon({ className = "h-5 w-5", style }: IconProps) {
+export function CollectionIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect width="7.5" height="7.5" x="3" y="3" rx="1.75" />
-      <rect width="7.5" height="7.5" x="13.5" y="3" rx="1.75" />
-      <rect width="7.5" height="7.5" x="3" y="13.5" rx="1.75" />
-      <rect width="7.5" height="7.5" x="13.5" y="13.5" rx="1.75" />
+      <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+      <path d="m3 13 9 5 9-5" />
     </svg>
   );
 }
@@ -363,7 +370,7 @@ export function CollectionIcon({ className = "h-5 w-5", style }: IconProps) {
 // ── 2. Knowledge Objects & Core Concept Map ──
 
 // แผนที่ความสัมพันธ์ — Triquetra / 3 Interlocking Circles เทียบเคียงสไตล์ภาพอ้างอิง
-export function ConceptIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ConceptIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="8.5" r="5.5" />
@@ -374,7 +381,7 @@ export function ConceptIcon({ className = "h-5 w-5", style }: IconProps) {
 }
 
 // เส้นทางการอ่าน / หนังสือ — Open book with central spine & smooth rounded pages เทียบเคียงสไตล์ภาพอ้างอิง
-export function BookIcon({ className = "h-5 w-5", style }: IconProps) {
+export function BookIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 6.5C5.5 5 8.5 5 12 6.5v13c-3.5-1.5-6.5-1.5-9 0v-13zM21 6.5C18.5 5 15.5 5 12 6.5v13c3.5-1.5 6.5-1.5 9 0v-13z" />
@@ -382,15 +389,16 @@ export function BookIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ReadingSetIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ReadingSetIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M3 6.5C5.5 5 8.5 5 12 6.5v13c-3.5-1.5-6.5-1.5-9 0v-13zM21 6.5C18.5 5 15.5 5 12 6.5v13c3.5-1.5 6.5-1.5 9 0v-13z" />
+      <path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6-4V4a1 1 0 0 1 1-1Z" />
+      <path d="M10 7h4" />
     </svg>
   );
 }
 
-export function ReadingSetBadgeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ReadingSetBadgeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z" />
@@ -400,18 +408,16 @@ export function ReadingSetBadgeIcon({ className = "h-5 w-5", style }: IconProps)
 }
 
 // แก่นเรื่องข้ามศาสตร์ / การสังเคราะห์ — 4 rounded matrix cells เทียบเคียงสไตล์ภาพอ้างอิง
-export function SynthesisIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SynthesisIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect width="7.5" height="7.5" x="3" y="3" rx="1.75" />
-      <rect width="7.5" height="7.5" x="13.5" y="3" rx="1.75" />
-      <rect width="7.5" height="7.5" x="3" y="13.5" rx="1.75" />
-      <rect width="7.5" height="7.5" x="13.5" y="13.5" rx="1.75" />
+      <circle cx="9" cy="12" r="6" />
+      <circle cx="15" cy="12" r="6" />
     </svg>
   );
 }
 
-export function PersonIcon({ className = "h-5 w-5", style }: IconProps) {
+export function PersonIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="7" r="4" />
@@ -420,7 +426,7 @@ export function PersonIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function SchoolIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SchoolIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3" />
@@ -428,7 +434,7 @@ export function SchoolIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function SymbolIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SymbolIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 2 2 12l10 10 10-10L12 2z" />
@@ -437,7 +443,7 @@ export function SymbolIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function TermIcon({ className = "h-5 w-5", style }: IconProps) {
+export function TermIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8 8a2 2 0 0 0 2.828 0l7.172-7.172a2 2 0 0 0 0-2.828l-8-8Z" />
@@ -446,7 +452,7 @@ export function TermIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function SourceIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SourceIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
@@ -455,7 +461,7 @@ export function SourceIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function SourceRefIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SourceRefIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
@@ -464,7 +470,7 @@ export function SourceRefIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function PrimarySourceIcon({ className = "h-5 w-5", style }: IconProps) {
+export function PrimarySourceIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z" />
@@ -473,7 +479,7 @@ export function PrimarySourceIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function SecondarySourceIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SecondarySourceIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M16 2v4M8 2v4M3 10h18" />
@@ -483,7 +489,7 @@ export function SecondarySourceIcon({ className = "h-5 w-5", style }: IconProps)
   );
 }
 
-export function InterpretationIcon({ className = "h-5 w-5", style }: IconProps) {
+export function InterpretationIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z" />
@@ -492,7 +498,7 @@ export function InterpretationIcon({ className = "h-5 w-5", style }: IconProps) 
   );
 }
 
-export function SourcesIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SourcesIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7l-5-5Z" />
@@ -501,7 +507,7 @@ export function SourcesIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function PathIcon({ className = "h-5 w-5", style }: IconProps) {
+export function PathIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M6 18c0-3.5 3-5 6-5s6-1.5 6-5" />
@@ -511,7 +517,7 @@ export function PathIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function RootIcon({ className = "h-5 w-5", style }: IconProps) {
+export function RootIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 3v18M12 14l-4 4M12 10l-5 5M12 14l4 4M12 10l5 5" />
@@ -519,7 +525,7 @@ export function RootIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function LibraryIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LibraryIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z" />
@@ -528,20 +534,22 @@ export function LibraryIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function KnowledgeHubIcon({ className = "h-5 w-5", style }: IconProps) {
+export function KnowledgeHubIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="18" cy="5" r="3" />
-      <circle cx="6" cy="12" r="3" />
-      <circle cx="18" cy="19" r="3" />
-      <path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98" />
+      <circle cx="12" cy="12" r="2.5" />
+      <circle cx="12" cy="4.5" r="1.75" />
+      <circle cx="12" cy="19.5" r="1.75" />
+      <circle cx="4.5" cy="12" r="1.75" />
+      <circle cx="19.5" cy="12" r="1.75" />
+      <path d="M12 9.5V6.25M12 17.75v-3.25M9.5 12H6.25M17.75 12h-3.25" />
     </svg>
   );
 }
 
 // ── 3. Domains / 12 Disciplines (แหวนวิชาทั้ง 12) ──
 
-export function PsychologyIcon({ className = "h-5 w-5", style }: IconProps) {
+export function PsychologyIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 4.5V20M9.5 4.8A5.5 5.5 0 0 0 4 10.25c0 2.8 1.8 4.75 4 5.75v1.5h4M14.5 4.8A5.5 5.5 0 0 1 20 10.25c0 2.8-1.8 4.75-4 5.75v1.5h-4" />
@@ -550,7 +558,7 @@ export function PsychologyIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function PhilosophyIcon({ className = "h-5 w-5", style }: IconProps) {
+export function PhilosophyIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 3v18M7 6l-4.5 9h9L7 6ZM17 6l-4.5 9h9L17 6ZM6 21h12" />
@@ -558,7 +566,7 @@ export function PhilosophyIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function AnthropologyIcon({ className = "h-5 w-5", style }: IconProps) {
+export function AnthropologyIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="6" r="3.5" />
@@ -567,7 +575,7 @@ export function AnthropologyIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function LanguageIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LanguageIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M5 8h10M9 5v3c0 4.5-2 8-6.5 10.5M12.5 13.5c-1.5 2-3.5 3.5-6 4.5" />
@@ -576,7 +584,7 @@ export function LanguageIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function MythologyIcon({ className = "h-5 w-5", style }: IconProps) {
+export function MythologyIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" />
@@ -584,7 +592,7 @@ export function MythologyIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ReligionIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ReligionIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 2v6M9 5h6M4 22v-8a8 8 0 0 1 16 0v8H4Z" />
@@ -593,7 +601,7 @@ export function ReligionIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ScienceIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ScienceIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="2.5" />
@@ -603,7 +611,7 @@ export function ScienceIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function SymbolismIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SymbolismIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 3 3 19h18L12 3Z" />
@@ -612,7 +620,7 @@ export function SymbolismIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function ArtIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ArtIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.21-.64-1.67-.4-.45-.61-1.04-.61-1.66 0-1.38 1.12-2.5 2.5-2.5H18c2.21 0 4-1.79 4-4 0-4.42-4.48-7.67-10-7.67Z" />
@@ -624,7 +632,7 @@ export function ArtIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function AIFutureIcon({ className = "h-5 w-5", style }: IconProps) {
+export function AIFutureIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect width="14" height="14" x="5" y="5" rx="3" />
@@ -636,7 +644,7 @@ export function AIFutureIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function CivilizationIcon({ className = "h-5 w-5", style }: IconProps) {
+export function CivilizationIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="9.5" />
@@ -647,7 +655,7 @@ export function CivilizationIcon({ className = "h-5 w-5", style }: IconProps) {
 
 // ── 4. Manifesto Section Icons ──
 
-export function ManifestoIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ManifestoIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M19 4v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2Z" />
@@ -656,7 +664,7 @@ export function ManifestoIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function QuoteIcon({ className = "h-5 w-5", style }: IconProps) {
+export function QuoteIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21ZM15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21Z" />
@@ -664,7 +672,7 @@ export function QuoteIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function PreambleIcon({ className = "h-6 w-6", style }: IconProps) {
+export function PreambleIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z" />
@@ -673,7 +681,7 @@ export function PreambleIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function WhyExistIcon({ className = "h-6 w-6", style }: IconProps) {
+export function WhyExistIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="9.5" />
@@ -682,7 +690,7 @@ export function WhyExistIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function WhatStudyIcon({ className = "h-6 w-6", style }: IconProps) {
+export function WhatStudyIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="11" cy="11" r="7.5" />
@@ -691,7 +699,7 @@ export function WhatStudyIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function WhatBelieveIcon({ className = "h-6 w-6", style }: IconProps) {
+export function WhatBelieveIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
@@ -700,7 +708,7 @@ export function WhatBelieveIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function OurMethodIcon({ className = "h-6 w-6", style }: IconProps) {
+export function OurMethodIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z" />
@@ -708,7 +716,7 @@ export function OurMethodIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function WhatRejectIcon({ className = "h-6 w-6", style }: IconProps) {
+export function WhatRejectIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="9.5" />
@@ -717,7 +725,7 @@ export function WhatRejectIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function WhatOfferIcon({ className = "h-6 w-6", style }: IconProps) {
+export function WhatOfferIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect width="18" height="14" x="3" y="8" rx="2" />
@@ -726,7 +734,7 @@ export function WhatOfferIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function OurResponsibilityIcon({ className = "h-6 w-6", style }: IconProps) {
+export function OurResponsibilityIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
@@ -735,7 +743,7 @@ export function OurResponsibilityIcon({ className = "h-6 w-6", style }: IconProp
   );
 }
 
-export function OurLegacyIcon({ className = "h-6 w-6", style }: IconProps) {
+export function OurLegacyIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M7 20h10M12 20V10M12 10a5 5 0 0 1 5-5h2v2a5 5 0 0 1-5 5H12ZM12 14a5 5 0 0 1-5-5H5V7a5 5 0 0 1 5 5v2Z" />
@@ -743,7 +751,7 @@ export function OurLegacyIcon({ className = "h-6 w-6", style }: IconProps) {
   );
 }
 
-export function ClosingDeclIcon({ className = "h-6 w-6", style }: IconProps) {
+export function ClosingDeclIcon({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="9.5" />
@@ -754,16 +762,17 @@ export function ClosingDeclIcon({ className = "h-6 w-6", style }: IconProps) {
 
 // ── 5. Reading Page Section ──
 
-export function VisualMeaningIcon({ className = "h-5 w-5", style }: IconProps) {
+export function VisualMeaningIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
       <circle cx="12" cy="12" r="3" />
+      <path d="M19 2.5v3M17.5 4h3" />
     </svg>
   );
 }
 
-export function ScholarIcon({ className = "h-5 w-5", style }: IconProps) {
+export function ScholarIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
@@ -772,7 +781,7 @@ export function ScholarIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function RealExampleIcon({ className = "h-5 w-5", style }: IconProps) {
+export function RealExampleIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
@@ -781,7 +790,7 @@ export function RealExampleIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function AuthorPenIcon({ className = "h-5 w-5", style }: IconProps) {
+export function AuthorPenIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z" />
@@ -791,7 +800,7 @@ export function AuthorPenIcon({ className = "h-5 w-5", style }: IconProps) {
 
 // ── 6. Badges & Lanterns ──
 
-export function LevelBadgeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LevelBadgeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
@@ -799,7 +808,7 @@ export function LevelBadgeIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function AchievementBadgeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function AchievementBadgeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
@@ -809,7 +818,7 @@ export function AchievementBadgeIcon({ className = "h-5 w-5", style }: IconProps
   );
 }
 
-export function SourceBadgeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function SourceBadgeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="9" r="6" />
@@ -818,15 +827,16 @@ export function SourceBadgeIcon({ className = "h-5 w-5", style }: IconProps) {
   );
 }
 
-export function LanternBadgeIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LanternBadgeIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+      <path d="m9.5 19-1.5 3 4-1.5L16 22l-1.5-3" />
     </svg>
   );
 }
 
-export function LanternIcon({ className = "h-5 w-5", style }: IconProps) {
+export function LanternIcon({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <svg className={className} style={style} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
@@ -836,7 +846,7 @@ export function LanternIcon({ className = "h-5 w-5", style }: IconProps) {
 
 /* eslint-disable @next/next/no-img-element */
 // ARCHRON mark — The Spiral of Becoming (Golden Dragon Spiral)
-export function ArchronMark({ className = "h-5 w-5", style }: IconProps) {
+export function ArchronMark({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <img
       src="/spiral_of_becoming_logo.png"

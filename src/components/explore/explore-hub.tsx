@@ -38,11 +38,11 @@ const ExploreEntryCard = memo(function ExploreEntryCard({ entry }: { entry: Cont
       style={{ borderTopColor: meta.accent } as React.CSSProperties}
     >
       <div className="space-y-3">
-        <div className="flex items-center justify-between gap-2 text-[11px] font-medium tracking-wider text-text-secondary">
+        <div className="flex items-center justify-between gap-2 text-[length:var(--type-micro)] font-medium tracking-wider text-text-secondary">
           <span className="uppercase" style={{ color: meta.accent }}>
             {entry.framework ?? entry.contentType}
           </span>
-          <span className="rounded bg-bg-card/80 px-2 py-0.5 text-[10px] text-text-secondary">
+          <span className="rounded bg-bg-card/80 px-2 py-0.5 text-[length:var(--type-micro)] text-text-secondary">
             {entry.contentType === "concept" ? "แนวคิด" : "บทความ"}
           </span>
         </div>
@@ -50,7 +50,7 @@ const ExploreEntryCard = memo(function ExploreEntryCard({ entry }: { entry: Cont
           {entry.title}
         </h3>
         {entry.subtitle && (
-          <p className="line-clamp-2 text-xs leading-relaxed text-text-secondary">
+          <p className="line-clamp-2 text-xs leading-ds-body text-text-secondary">
             {entry.subtitle}
           </p>
         )}
@@ -59,7 +59,7 @@ const ExploreEntryCard = memo(function ExploreEntryCard({ entry }: { entry: Cont
         <span>{entry.mainThinkers?.[0] ?? "ARCHRON"}</span>
         <span className="inline-flex items-center gap-1 text-accent opacity-80 group-hover:opacity-100 transition-opacity">
           อ่านต่อ
-          <ArrowRightIcon className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+          <ArrowRightIcon className="ds-icon ds-icon-xs transition-transform group-hover:translate-x-0.5" />
         </span>
       </div>
     </Link>
@@ -138,7 +138,7 @@ export function ExploreHub({ entries }: { entries: ContentEntry[] }) {
                     : "bg-bg-card/40 text-text-secondary hover:bg-bg-card hover:text-text-heading border border-transparent"
                 }`}
               >
-                <TabIcon className="h-4 w-4 shrink-0 stroke-[1.75]" aria-hidden="true" />
+                <TabIcon className="ds-icon ds-icon-sm shrink-0 stroke-[1.75]" aria-hidden="true" />
                 <span>{tab.label}</span>
               </button>
             );
@@ -150,7 +150,7 @@ export function ExploreHub({ entries }: { entries: ContentEntry[] }) {
             onClick={handleRandomize}
             className="inline-flex items-center gap-2 rounded-lg border border-accent/30 bg-bg-card px-3.5 py-2 text-xs text-accent hover:bg-accent/10 transition-colors self-start sm:self-auto"
           >
-            <ShuffleIcon className="h-3.5 w-3.5 shrink-0 stroke-[1.75]" aria-hidden="true" />
+            <ShuffleIcon className="ds-icon ds-icon-xs shrink-0 stroke-[1.75]" aria-hidden="true" />
             <span>สุ่มรายการอีกครั้ง</span>
           </button>
         )}

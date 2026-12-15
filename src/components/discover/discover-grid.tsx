@@ -181,7 +181,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
       {/* Search Bar */}
       <div className="mb-8">
         <div className="relative">
-          <SearchIcon className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-text-secondary stroke-[1.75]" aria-hidden="true" />
+          <SearchIcon className="absolute left-3 top-1/2 -translate-y-1/2 ds-icon ds-icon-sm text-text-secondary stroke-[1.75]" aria-hidden="true" />
           <input
             type="text"
             placeholder="ค้นหาบทความ แนวคิด นักคิด..."
@@ -258,7 +258,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                     <span className="text-xs text-text-secondary">{entry.framework}</span>
                     {entry.difficulty && (
                       <span
-                        className="rounded px-1.5 py-0.5 text-[10px] font-medium"
+                        className="rounded px-1.5 py-0.5 text-[length:var(--type-micro)] font-medium"
                         style={{
                           backgroundColor: `${DIFFICULTY_COLOR[entry.difficulty]}20`,
                           color: DIFFICULTY_COLOR[entry.difficulty],
@@ -279,7 +279,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                       {entry.tags.slice(0, 3).map((tag) => (
                         <span
                           key={tag}
-                          className="rounded bg-bg-elevated px-1.5 py-0.5 text-[10px] text-text-secondary"
+                          className="rounded bg-bg-elevated px-1.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary"
                         >
                           {tag}
                         </span>
@@ -320,7 +320,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                               : "var(--color-accent)",
                       }}
                     />
-                    <span className="text-[10px] text-text-secondary">
+                    <span className="text-[length:var(--type-micro)] text-text-secondary">
                       {concept.nodeType === "concept"
                         ? "แนวคิด"
                         : concept.nodeType === "person"
@@ -365,7 +365,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                   </h4>
                   <p className="text-xs text-text-secondary">{thinker.title}</p>
                   {thinker.framework && (
-                    <p className="mt-1 text-[10px] text-accent">
+                    <p className="mt-1 text-[length:var(--type-micro)] text-accent">
                       {thinker.framework}
                     </p>
                   )}

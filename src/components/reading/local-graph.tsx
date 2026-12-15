@@ -28,7 +28,7 @@ export function LocalGraph({ entry }: { entry: ContentEntry }) {
   return (
     <figure className="archron-panel mt-6 p-4">
       <figcaption className="mb-2 flex items-center gap-1.5 text-xs text-text-secondary/60">
-        <KnowledgeHubIcon className="h-4 w-4 text-accent/70" />
+        <KnowledgeHubIcon className="ds-icon ds-icon-sm text-accent/70" />
         แผนที่ความสัมพันธ์เฉพาะหน้านี้
       </figcaption>
 
@@ -86,7 +86,7 @@ export function LocalGraph({ entry }: { entry: ContentEntry }) {
         className="mt-2 inline-flex items-center gap-1 text-xs text-accent hover:underline"
       >
         เปิดแผนที่ความสัมพันธ์เต็ม
-        <ArrowRightIcon className="h-3.5 w-3.5" />
+        <ArrowRightIcon className="ds-icon ds-icon-xs" />
       </Link>
     </figure>
   );

@@ -81,7 +81,7 @@ export function validateEditorDraft(
       fieldId: "field-title",
       label: "Title (ชื่อหัวข้อ)",
       severity: "error",
-      message: "🛑 ระบุชื่อหัวข้อบทความหรือแนวคิดที่ชัดเจนและเข้าใจง่าย",
+      message: "ระบุชื่อหัวข้อบทความหรือแนวคิดที่ชัดเจนและเข้าใจง่าย",
       whyItMatters: "ชื่อหัวข้อคือจุดแรกที่ผู้อ่านและระบบสืบค้นเห็น เป็นตัวแทนหลักของเนื้อหาในคลังความรู้",
       sectionName: "ข้อมูลพื้นฐาน",
     });
@@ -93,7 +93,7 @@ export function validateEditorDraft(
       fieldId: "field-slug",
       label: "Slug (ลิงก์ถาวร)",
       severity: "error",
-      message: "🛑 กำหนด Slug เป็นภาษาอังกฤษตัวพิมพ์เล็กหรือตัวเลขคั่นด้วยยัติภังค์ (เช่น analytical-psychology)",
+      message: "กำหนด Slug เป็นภาษาอังกฤษตัวพิมพ์เล็กหรือตัวเลขคั่นด้วยยัติภังค์ (เช่น analytical-psychology)",
       whyItMatters: "Slug เป็น URL ถาวรของบทความ สำหรับใช้ในการอ้างอิงและเชื่อมโยง Wikilink [[...]]",
       sectionName: "ข้อมูลพื้นฐาน",
     });
@@ -138,7 +138,7 @@ export function validateEditorDraft(
       fieldId: "field-framework",
       label: "Framework (กรอบทฤษฎี/แขนงวิชา)",
       severity: "error",
-      message: "🛑 เลือกกรอบทฤษฎีหลักหรือเขียนระบุหัวข้อ '## กรอบทฤษฎี (Framework)' ใน Body Markdown เพื่อให้ผู้อ่านและระบบ Constellation ทราบพิกัดความรู้",
+      message: "เลือกกรอบทฤษฎีหลักหรือเขียนระบุหัวข้อ '## กรอบทฤษฎี (Framework)' ใน Body Markdown เพื่อให้ผู้อ่านและระบบ Constellation ทราบพิกัดความรู้",
       whyItMatters: "ช่วยให้ระบบสามารถเชื่อมโยงและจัดหมวดหมู่ความรู้ในแผนที่ Constellation ได้อย่างถูกต้องตามแนวทาง Academic Knowledge Graph",
       sectionName: "ข้อมูลพื้นฐานและกรอบแนวคิด",
     });
@@ -150,7 +150,7 @@ export function validateEditorDraft(
       fieldId: "field-body-markdown",
       label: "คำอธิบายให้เห็นภาพ (Visual Explanation)",
       severity: "suggestion",
-      message: "💡 แนะนำให้อธิบายภาพเปรียบเปรย หรือเขียนหัวข้อ '## คำอธิบายให้เห็นภาพ (Visual Explanation)' ใน Body Markdown เพื่อให้บุคคลทั่วไปเข้าใจแนวคิดนี้ได้ทันทีตั้งแต่ย่อหน้าแรก",
+      message: "แนะนำให้อธิบายภาพเปรียบเปรย หรือเขียนหัวข้อ '## คำอธิบายให้เห็นภาพ (Visual Explanation)' ใน Body Markdown เพื่อให้บุคคลทั่วไปเข้าใจแนวคิดนี้ได้ทันทีตั้งแต่ย่อหน้าแรก",
       whyItMatters: "ช่วยเปลี่ยนนามธรรมที่ซับซ้อนให้กลายเป็นภาพจำในใจผู้อ่าน ทำให้เนื้อหาวิชาการเข้าถึงง่ายและน่าติดตาม",
       sectionName: "ห้องเขียนเนื้อหาหลัก (Studio Workspace)",
     });
@@ -162,7 +162,7 @@ export function validateEditorDraft(
       fieldId: "field-body-markdown",
       label: "ความหมายทางวิชาการ / เทคนิค (Technical Meaning)",
       severity: "suggestion",
-      message: "💡 แนะนำให้ระบุนิยามทางวิชาการหรือเขียนหัวข้อ '## นิยามและความหมายทางวิชาการ (Technical Meaning)' ใน Body Markdown เพื่อคงความแม่นยำตามมาตรฐาน Archron",
+      message: "แนะนำให้ระบุนิยามทางวิชาการหรือเขียนหัวข้อ '## นิยามและความหมายทางวิชาการ (Technical Meaning)' ใน Body Markdown เพื่อคงความแม่นยำตามมาตรฐาน Archron",
       whyItMatters: "เป็นรากฐานความแม่นยำทางวิชาการ สำหรับนักศึกษาและผู้ค้นคว้าที่ต้องการอ้างอิงและทำความเข้าใจแก่นทฤษฎีเชิงลึก",
       sectionName: "ห้องเขียนเนื้อหาหลัก (Studio Workspace)",
     });
@@ -174,7 +174,7 @@ export function validateEditorDraft(
       fieldId: "field-body-markdown",
       label: "รากศัพท์หรือเหตุผลที่ยังไม่ใส่ (Roots / Etymology)",
       severity: "suggestion",
-      message: "💡 แนะนำให้ระบุที่มาและรากศัพท์ หรือเขียนหัวข้อ '## รากศัพท์และการเปลี่ยนความหมาย (Etymology & Roots)' ใน Body Markdown",
+      message: "แนะนำให้ระบุที่มาและรากศัพท์ หรือเขียนหัวข้อ '## รากศัพท์และการเปลี่ยนความหมาย (Etymology & Roots)' ใน Body Markdown",
       whyItMatters: "การเข้าใจรากศัพท์และประวัติศาสตร์การเปลี่ยนความหมาย (Etymology) คือกุญแจสำคัญสู่ความเข้าใจจิตใจมนุษย์เชิงลึกตามวิถี Archron",
       sectionName: "ห้องเขียนเนื้อหาหลัก (Studio Workspace)",
     });
@@ -185,7 +185,7 @@ export function validateEditorDraft(
       fieldId: "field-body-markdown",
       label: "รากศัพท์หรือที่มา (Roots / Etymology) — ไม่บังคับ",
       severity: "warning",
-      message: "💡 หากบทความเกี่ยวข้องกับศัพท์เฉพาะ แนะนำให้ระบุรากศัพท์ หรือเขียนหัวข้อ '## รากศัพท์และการเปลี่ยนความหมาย (Etymology & Roots)' ใน Body Markdown (ไม่บังคับสำหรับบทความ)",
+      message: "หากบทความเกี่ยวข้องกับศัพท์เฉพาะ แนะนำให้ระบุรากศัพท์ หรือเขียนหัวข้อ '## รากศัพท์และการเปลี่ยนความหมาย (Etymology & Roots)' ใน Body Markdown (ไม่บังคับสำหรับบทความ)",
       whyItMatters: "รากศัพท์ช่วยให้ผู้อ่านเข้าใจที่มาของแนวคิด แต่บทความที่เป็นการตีความหรือวิเคราะห์อาจไม่จำเป็นต้องมี",
       sectionName: "ห้องเขียนเนื้อหาหลัก (Studio Workspace)",
     });
@@ -197,7 +197,7 @@ export function validateEditorDraft(
       fieldId: "field-body-markdown",
       label: "Related Concepts (แนวคิดที่เกี่ยวข้อง)",
       severity: "warning",
-      message: "🛑 ใช้ลิงก์ภายใน [[ชื่อโหนด]] ใน Body Markdown เพื่อเชื่อมโยงและขยายโครงข่ายปัญญา (Knowledge Graph)",
+      message: "ใช้ลิงก์ภายใน [[ชื่อโหนด]] ใน Body Markdown เพื่อเชื่อมโยงและขยายโครงข่ายปัญญา (Knowledge Graph)",
       whyItMatters: "โครงการ Archron ออกแบบในรูปแบบโครงข่ายความรู้ การเชื่อมโยงช่วยให้ผู้อ่านสำรวจหัวข้อที่เกี่ยวเนื่องและเห็นภาพรวมข้ามศาสตร์ได้ไม่รู้จบ",
       sectionName: "ห้องเขียนเนื้อหาหลัก (Studio Workspace)",
     });
@@ -209,7 +209,7 @@ export function validateEditorDraft(
       fieldId: "field-body-markdown",
       label: "References (แหล่งอ้างอิง/ตำรา)",
       severity: "warning",
-      message: "🛑 เขียนหัวข้อ '## แหล่งอ้างอิง (References)' หรือใช้เชิงอรรถ [^1] ใน Body Markdown เพื่อระบุตำราหลัก",
+      message: "เขียนหัวข้อ '## แหล่งอ้างอิง (References)' หรือใช้เชิงอรรถ [^1] ใน Body Markdown เพื่อระบุตำราหลัก",
       whyItMatters: "แหล่งอ้างอิงคือเกราะป้องกันข้อมูลคลาดเคลื่อน และเป็นการให้เกียรติปัญญาชนผู้บุกเบิกทฤษฎี",
       sectionName: "ห้องเขียนเนื้อหาหลัก (Studio Workspace)",
     });
@@ -221,7 +221,7 @@ export function validateEditorDraft(
       fieldId: "field-body-markdown",
       label: "เนื้อหาบทความ (Body Markdown)",
       severity: "error",
-      message: "🛑 เขียนเนื้อหาบทความ (Body Markdown) เพื่อให้ผู้อ่านได้รับสาระสำคัญอย่างครบถ้วนสมบูรณ์",
+      message: "เขียนเนื้อหาบทความ (Body Markdown) เพื่อให้ผู้อ่านได้รับสาระสำคัญอย่างครบถ้วนสมบูรณ์",
       whyItMatters: "เนื้อหาหลักคือหัวใจของบทความ ที่อธิบายการเดินทางทางปัญญาและการวิเคราะห์เชิงลึก",
       sectionName: "ห้องเขียนเนื้อหาหลัก (Studio Workspace)",
     });
@@ -233,7 +233,7 @@ export function validateEditorDraft(
       fieldId: "field-short-description",
       label: "คำอธิบายสั้น / บทคัดย่อ (Short Description)",
       severity: "warning",
-      message: "⚠️ เขียนสรุปบทคัดย่อสั้น ๆ 1-2 ประโยค สำหรับแสดงบนการ์ดและผลลัพธ์การค้นหาในหน้าแรก",
+      message: "เขียนสรุปบทคัดย่อสั้น ๆ 1-2 ประโยค สำหรับแสดงบนการ์ดและผลลัพธ์การค้นหาในหน้าแรก",
       whyItMatters: "บทคัดย่อที่กระชับและดึงดูด ช่วยเพิ่มอัตราการคลิกอ่านและช่วยในด้าน SEO ของเว็บไซต์",
       sectionName: "ข้อมูลพื้นฐานและกรอบแนวคิด",
     });
@@ -244,7 +244,7 @@ export function validateEditorDraft(
       fieldId: "field-tags",
       label: "คำค้น / แท็ก (Tags)",
       severity: "warning",
-      message: "⚠️ เพิ่มคำค้น (Tags) อย่างน้อย 2-3 คำ คั่นด้วยคอมมา เพื่อช่วยในการจัดหมวดหมู่",
+      message: "เพิ่มคำค้น (Tags) อย่างน้อย 2-3 คำ คั่นด้วยคอมมา เพื่อช่วยในการจัดหมวดหมู่",
       whyItMatters: "คำค้นช่วยให้ผู้ใช้พบเนื้อหาของท่านได้ง่ายขึ้นเมื่อค้นหาด้วยคำศัพท์เฉพาะในระบบค้นหากลาง",
       sectionName: "ข้อมูลพื้นฐานและกรอบแนวคิด",
     });

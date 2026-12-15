@@ -47,7 +47,7 @@ export function Breadcrumb({ items, className = "" }: BreadcrumbProps) {
         {items.map((item, i) => (
           <span key={i} className="flex min-w-0 items-center gap-1">
             {i > 0 ? (
-              <ArrowRightIcon className="h-3.5 w-3.5 shrink-0 text-text-secondary/50" />
+              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-text-secondary/50" />
             ) : null}
             {item.href ? (
               <Link

@@ -98,7 +98,7 @@ export function KnowledgeIndex({ articles, concepts, thinkers }: Props) {
       {/* Search + Filter bar */}
       <div className="mb-10 space-y-4">
         <div className="flex items-center gap-3 rounded-xl border border-border bg-bg-card px-5 py-3.5 shadow-sm transition-all duration-300 focus-within:border-accent/30 focus-within:shadow-md focus-within:ring-1 focus-within:ring-accent/20">
-          <SearchIcon className="h-5 w-5 shrink-0 text-accent" />
+          <SearchIcon className="ds-icon shrink-0 text-accent" />
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -113,7 +113,7 @@ export function KnowledgeIndex({ articles, concepts, thinkers }: Props) {
               aria-label="ล้างคำค้น"
               className="rounded-md p-1 text-text-secondary/60 transition-colors hover:text-text-heading focus-visible:ring-2 focus-visible:ring-accent/40 focus-visible:outline-none"
             >
-              <CloseIcon className="h-5 w-5" />
+              <CloseIcon className="ds-icon" />
             </button>
           )}
         </div>
@@ -162,7 +162,7 @@ export function KnowledgeIndex({ articles, concepts, thinkers }: Props) {
                   className="group flex items-center gap-3 rounded-lg border border-border/15 bg-bg-card/50 px-4 py-3 transition-all duration-200 hover:-translate-x-0.5 hover:border-accent/20 hover:bg-bg-card hover:shadow-sm focus-visible:ring-2 focus-visible:ring-accent/40 focus-visible:outline-none"
                 >
                   {/* Type badge */}
-                  <span className="shrink-0 rounded-md border border-border/40 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.05em] text-text-secondary/50 transition-colors duration-200 group-hover:text-accent group-hover:border-accent/30">
+                  <span className="shrink-0 rounded-md border border-border/40 px-2 py-0.5 text-[length:var(--type-micro)] font-semibold uppercase tracking-[0.05em] text-text-secondary/50 transition-colors duration-200 group-hover:text-accent group-hover:border-accent/30">
                     {TYPE_LABEL[row.type]}
                   </span>
 
@@ -173,12 +173,12 @@ export function KnowledgeIndex({ articles, concepts, thinkers }: Props) {
 
                   {/* Metadata */}
                   {"framework" in row && row.framework ? (
-                    <span className="hidden shrink-0 text-[11px] text-text-secondary/40 sm:inline">
+                    <span className="hidden shrink-0 text-[length:var(--type-micro)] text-text-secondary/40 sm:inline">
                       {row.framework}
                     </span>
                   ) : null}
                   {row.type === "article" && "publishedAt" in row && row.publishedAt ? (
-                    <span className="hidden shrink-0 text-[11px] text-text-secondary/40 sm:inline">
+                    <span className="hidden shrink-0 text-[length:var(--type-micro)] text-text-secondary/40 sm:inline">
                       {new Date(row.publishedAt).toLocaleDateString("th-TH", {
                         year: "numeric",
                         month: "short",

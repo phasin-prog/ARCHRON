@@ -24,7 +24,7 @@ export function DefinitionBlock({
       <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-accent/15 pb-3">
         <div className="flex items-baseline gap-2 flex-wrap">
           <span className="inline-flex items-center gap-1.5 font-serif text-lg text-text-heading font-semibold">
-            <TermIcon className="w-4 h-4 text-accent inline-block shrink-0" />
+            <TermIcon className="ds-icon ds-icon-sm text-accent inline-block shrink-0" />
             <span>{term}</span>
           </span>
           {phonetic && (

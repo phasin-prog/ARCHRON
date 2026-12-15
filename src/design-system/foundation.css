@@ -11,6 +11,8 @@
 @import "./themes.css";
 @import "./typography.css";
 @import "./grid.css";
+@import "./gestalt.css";
+@import "./icons.css";
 
 .ds-foundation {
   background-color: var(--color-paper);

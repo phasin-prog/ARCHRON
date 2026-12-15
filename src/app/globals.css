@@ -77,6 +77,14 @@ html[data-reading-theme="dark"] {
     font-weight: var(--font-weight-semibold);
   }
 
+  /* Bible §05.1: every unclassed heading gets its role leading instead of
+     silently inheriting body 1.8; Thai tracking guard lives in typography.css */
+  h1 { line-height: var(--leading-h1); }
+  h2 { line-height: var(--leading-heading); }
+  h3 { line-height: var(--leading-h3); }
+  h4 { line-height: var(--leading-h4); }
+  h5, h6 { line-height: var(--leading-caption); }
+
   ::selection {
     background-color: var(--color-bronze);
     color: var(--color-white);

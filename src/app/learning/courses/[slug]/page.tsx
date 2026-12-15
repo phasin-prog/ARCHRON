@@ -94,7 +94,7 @@ export default async function CourseDetailPage({
                       {lesson.title}
                     </p>
                   </div>
-                  <ArrowRightIcon className="h-4 w-4 text-text-secondary group-hover:text-accent" />
+                  <ArrowRightIcon className="ds-icon ds-icon-sm text-text-secondary group-hover:text-accent" />
                 </Link>
               ))}
             </div>

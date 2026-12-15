@@ -108,14 +108,14 @@ export function ContentCard({
     >
       <div>
         <div className="mb-3 flex items-center justify-between gap-2">
-          <span className="ds-num inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-graphite)]">
-            <Icon className="h-3.5 w-3.5 text-[var(--color-bronze-dark)]" />
+          <span className="ds-num ds-icon-label rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[length:var(--type-micro)] font-medium leading-ds-caption text-[color:var(--color-graphite)]">
+            <Icon className="ds-icon ds-icon-xs text-[var(--color-bronze-dark)]" />
             {typeLabel}
           </span>
-          <ArrowRightIcon className="h-4 w-4 text-[var(--color-stone)] transition-colors group-hover:text-[var(--color-bronze-dark)]" />
+          <ArrowRightIcon className="ds-icon ds-icon-sm text-[var(--color-stone)] transition-colors group-hover:text-[var(--color-bronze-dark)]" />
         </div>
 
-        <h3 className="font-serif text-[18px] font-semibold leading-[1.45] text-[var(--color-ink)] break-words group-hover:text-[var(--color-bronze-dark)]">
+        <h3 className="ds-balance font-serif text-[length:var(--type-body-lg)] font-semibold leading-ds-h3 text-[color:var(--color-ink)] break-words group-hover:text-[color:var(--color-bronze-dark)]">
           {title}
         </h3>
       </div>
@@ -123,12 +123,12 @@ export function ContentCard({
       {(relationType || shortReason) && (
         <div className="mt-4 border-t border-[var(--color-line)] pt-3">
           {relationType && (
-            <span className="ds-num mb-1.5 inline-flex items-center rounded-[var(--radius-sm)] border border-[var(--color-bronze)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-bronze-dark)]">
+            <span className="ds-num mb-1.5 inline-flex items-center rounded-[var(--radius-sm)] border border-[var(--color-bronze)] px-2 py-0.5 text-[length:var(--type-micro)] font-medium text-[color:var(--color-bronze-dark)]">
               {RELATION_LABEL[relationType]}
             </span>
           )}
           {shortReason && (
-            <p className="text-[13px] leading-[1.6] text-[var(--color-graphite)] line-clamp-2">
+            <p className="text-[length:var(--type-caption)] leading-ds-body-sm text-[color:var(--color-graphite)] line-clamp-2">
               {shortReason}
             </p>
           )}

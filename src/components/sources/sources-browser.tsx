@@ -136,7 +136,7 @@ export function SourcesBrowser({ sources }: { sources: SourceItemWithId[] }) {
       <div className="grid gap-4 sm:grid-cols-[2fr_1fr]">
         {/* ค้นหา */}
         <div className="flex items-center gap-3 rounded-lg border border-text-heading/12 bg-bg-card/60 px-4 py-2.5 focus-within:border-accent/40 focus-within:ring-1 focus-within:ring-accent/20 transition-colors">
-          <SearchIcon className="h-5 w-5 text-accent" />
+          <SearchIcon className="ds-icon text-accent" />
           <input
             value={query}
             onChange={(e) => {

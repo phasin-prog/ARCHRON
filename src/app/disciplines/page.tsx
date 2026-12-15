@@ -16,13 +16,13 @@ export default function DisciplinesPage() {
     <main className="mx-auto max-w-[var(--container-main)] px-5 py-10 sm:px-8 lg:px-12">
       <Breadcrumb items={[{ label: "หน้าแรก", href: "/" }, { label: "ศาสตร์วิชา" }]} />
       <header className="mt-4 mb-10 border-b border-[var(--color-line)] pb-6">
-        <p className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
+        <p className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
           Knowledge Hierarchy
         </p>
-        <h1 className="mt-2 text-[32px] font-semibold tracking-[-0.025em] text-[var(--color-ink)] sm:text-[40px]">
+        <h1 className="mt-2 text-[length:var(--type-h1)] font-semibold tracking-[-0.025em] text-[color:var(--color-ink)] sm:text-[length:var(--type-h1)]">
           ศาสตร์วิชาใน ARCHRON
         </h1>
-        <p className="mt-2 max-w-2xl text-[15px] leading-[1.7] text-[var(--color-graphite)]">
+        <p className="mt-2 max-w-2xl text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
           ARCHRON จัดระบบองค์ความรู้ตามศาสตร์หลัก 9 แขนง เพื่อให้เห็นทั้งขอบเขตเฉพาะทางและความเชื่อมโยงข้ามศาสตร์
         </p>
       </header>
@@ -36,28 +36,28 @@ export default function DisciplinesPage() {
           >
             <div>
               <div className="flex items-center justify-between">
-                <span className="ds-num text-[12px] font-medium uppercase tracking-[0.06em] text-[var(--color-bronze-dark)]">
+                <span className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
                   {d.enTitle}
                 </span>
-                <SchoolIcon className="h-5 w-5 text-[var(--color-stone)] group-hover:text-[var(--color-bronze-dark)]" />
+                <SchoolIcon className="ds-icon text-[var(--color-stone)] group-hover:text-[var(--color-bronze-dark)]" />
               </div>
-              <h2 className="mt-2 font-serif text-[21px] font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-bronze-dark)]">
+              <h2 className="mt-2 font-serif text-[length:var(--type-h4)] font-semibold text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
                 {d.thaiTitle}
               </h2>
-              <p className="mt-2 text-[14px] leading-[1.7] text-[var(--color-graphite)]">{d.summary}</p>
+              <p className="mt-2 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">{d.summary}</p>
               <div className="mt-4 flex flex-wrap gap-1.5">
                 {d.keyTopics.slice(0, 3).map((t) => (
                   <span
                     key={t}
-                    className="rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[12px] text-[var(--color-graphite)]"
+                    className="rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]"
                   >
                     {t}
                   </span>
                 ))}
               </div>
             </div>
-            <span className="mt-5 inline-flex items-center gap-1.5 text-[13px] font-medium text-[var(--color-bronze-dark)]">
-              ศึกษาศาสตร์นี้ <ArrowRightIcon className="h-4 w-4" />
+            <span className="mt-5 inline-flex items-center gap-1.5 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
+              ศึกษาศาสตร์นี้ <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </span>
           </Link>
         ))}

@@ -256,7 +256,7 @@ export function FeedbackModal({
               className="flex size-9 items-center justify-center rounded-xl border-none bg-transparent text-text-secondary transition-colors hover:bg-bg-elevated hover:text-text-heading focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
               aria-label="ปิดหน้าต่าง"
             >
-              <CloseIcon className="size-5" />
+              <CloseIcon className="ds-icon" />
             </button>
           </div>
 

@@ -48,7 +48,7 @@ export function Alert({
     <div
       role={variant === "danger" ? "alert" : "status"}
       className={[
-        "rounded-[var(--radius-md)] border px-4 py-3 text-[14px] text-[var(--color-ink)]",
+        "rounded-[var(--radius-md)] border px-4 py-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]",
         style.border,
         className,
       ]

@@ -32,11 +32,11 @@ export function EmptyState({
           {icon}
         </div>
       ) : null}
-      <h3 className="text-[17px] font-semibold text-[var(--color-ink)]">
+      <h3 className="text-[length:var(--type-body)] font-semibold text-[color:var(--color-ink)]">
         {title}
       </h3>
       {description ? (
-        <p className="mx-auto max-w-[44ch] text-[14px] leading-[1.7] text-[var(--color-graphite)]">
+        <p className="mx-auto max-w-[44ch] text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
           {description}
         </p>
       ) : null}

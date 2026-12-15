@@ -169,6 +169,16 @@ export const LINE_HEIGHTS = {
   caption: 1.5,
 } as const;
 
+/** Icon glyph sizes — Bible §02/§06, mirrors tokens.css --icon-* (icons.css). */
+export const ICON_SIZES = {
+  xs: "14px",
+  sm: "16px",
+  md: "20px",
+  lg: "24px",
+} as const;
+
+export type IconSizeRole = keyof typeof ICON_SIZES;
+
 export const PARAGRAPH_SPACING = {
   paragraph: "1.2em",
   h2ToBody: "1em",
@@ -330,6 +340,7 @@ export const DESIGN_BIBLE_TOKENS = {
     radius: RADIUS_SCALE,
     borders: BORDER_TOKENS,
   },
+  icons: ICON_SIZES,
   accessibility: ACCESSIBILITY_TOKENS,
   motion: MOTION_TOKENS,
 } as const;

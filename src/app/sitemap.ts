@@ -30,7 +30,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { route: "/external-links", priority: 0.6, freq: "monthly" as const },
     { route: "/timeline", priority: 0.6, freq: "monthly" as const },
     { route: "/faq", priority: 0.5, freq: "monthly" as const },
-    { route: "/guide", priority: 0.6, freq: "monthly" as const },
     { route: "/manifesto", priority: 0.5, freq: "monthly" as const },
     { route: "/support", priority: 0.4, freq: "monthly" as const },
     { route: "/icons", priority: 0.3, freq: "monthly" as const },

@@ -49,7 +49,7 @@ export function SymbolCard({
           <div className="flex items-start justify-between gap-3 relative z-10">
             <div className="flex items-center gap-2.5">
               <span className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-premium/15 text-premium border border-premium/30 transition-transform duration-300 group-hover:scale-110 shrink-0 shadow-2xs">
-                <AutoAwesomeIcon className="w-5 h-5 text-[#B89A63]" />
+                <AutoAwesomeIcon className="ds-icon text-[#B89A63]" />
               </span>
               <div>
                 <h4 className="font-heading text-base md:text-lg font-semibold text-text-heading group-hover:text-[#B89A63] transition-colors flex items-center gap-1.5">
@@ -65,7 +65,7 @@ export function SymbolCard({
 
             {archetype && (
               <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-premium/15 text-premium-dark text-[#8E7343] dark:text-[#D4B050] border border-premium/30 shrink-0">
-                <SymbolIcon className="w-3.5 h-3.5 inline-block" />
+                <SymbolIcon className="ds-icon ds-icon-xs inline-block" />
                 <span>{archetype}</span>
               </span>
             )}
@@ -84,7 +84,7 @@ export function SymbolCard({
           <span className="text-text-secondary/90">สัญลักษณ์วิทยาเชิงลึกและจิตวิทยาวิเคราะห์</span>
           <span className="inline-flex items-center gap-1 font-semibold text-[#8E7343] dark:text-[#D4B050] group-hover:underline">
             <span>สำรวจสัญลักษณ์</span>
-            <ArrowRightIcon className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
+            <ArrowRightIcon className="ds-icon ds-icon-xs transition-transform duration-300 group-hover:translate-x-1" />
           </span>
         </div>
       </Link>

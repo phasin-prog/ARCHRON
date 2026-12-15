@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
+import { CloseIcon, MenuIcon } from "@/components/icons";
 
 type TocItem = { id: string; text: string; level: 2 | 3 };
 
@@ -102,9 +103,7 @@ export function FloatingToc({ containerId = "reading-article" }: { containerId?:
         aria-controls="floating-toc-panel"
         className="fixed bottom-[calc(7rem+env(safe-area-inset-bottom))] right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-accent/30 bg-bg-card/90 text-accent shadow-[0_8px_24px_-8px_rgba(0,0,0,0.6)] backdrop-blur transition-all duration-300 hover:bg-accent hover:text-text-inverse lg:hidden print:hidden"
       >
-        <span className="inline-flex items-center justify-center w-[22px] h-[22px] text-[22px]" aria-hidden="true">
-          {open ? "✕" : "≡"}
-        </span>
+        {open ? <CloseIcon /> : <MenuIcon />}
       </button>
 
       {/* Backdrop */}
@@ -125,7 +124,7 @@ export function FloatingToc({ containerId = "reading-article" }: { containerId?:
         }`}
       >
         <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-border/60" />
-        <p className="mb-3 text-[11px] font-semibold tracking-[0.05em] text-accent/70">
+        <p className="mb-3 text-[length:var(--type-micro)] font-semibold tracking-[0.05em] text-accent/70">
           สารบัญ
         </p>
         <ul className="space-y-0.5">

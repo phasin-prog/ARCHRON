@@ -51,7 +51,7 @@ export function InternalConceptLink({ slug, label }: { slug: string; label: stri
               ) : null}
             </span>
             {g.framework ? (
-              <span className="mt-1 block text-[11px] tracking-[0.02em] text-accent/80">
+              <span className="mt-1 block text-[length:var(--type-micro)] tracking-[0.02em] text-accent/80">
                 {g.framework}
               </span>
             ) : null}
@@ -60,7 +60,7 @@ export function InternalConceptLink({ slug, label }: { slug: string; label: stri
                 {g.description}
               </span>
             ) : null}
-            <span className="mt-2 block text-[11px] text-accent">เปิดหน้าเต็ม →</span>
+            <span className="mt-2 block text-[length:var(--type-micro)] text-accent">เปิดหน้าเต็ม →</span>
           </span>
         ) : null}
       </span>

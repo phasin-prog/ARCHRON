@@ -81,7 +81,7 @@ export default async function ReadingSetDetailPage({
             </Link>
           </li>
           <li aria-hidden className="text-text-secondary/30">
-            <ArrowRightIcon className="h-4 w-4" />
+            <ArrowRightIcon className="ds-icon ds-icon-sm" />
           </li>
           <li>
             <Link href="/reading-sets" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">
@@ -89,7 +89,7 @@ export default async function ReadingSetDetailPage({
             </Link>
           </li>
           <li aria-hidden className="text-text-secondary/30">
-            <ArrowRightIcon className="h-4 w-4" />
+            <ArrowRightIcon className="ds-icon ds-icon-sm" />
           </li>
           <li className="px-2 py-1.5 text-text-body truncate max-w-[200px]">{set.title}</li>
         </ol>
@@ -118,7 +118,7 @@ export default async function ReadingSetDetailPage({
                 ? "ระดับกลาง"
                 : "ระดับสูง"}
           </span>
-          <span className="flex items-center gap-1 text-[10px] text-text-secondary">
+          <span className="flex items-center gap-1 text-[length:var(--type-micro)] text-text-secondary">
             <ClockIcon className="h-3 w-3" />
             ~{estimatedMinutes} นาที
           </span>
@@ -129,7 +129,7 @@ export default async function ReadingSetDetailPage({
         </h1>
 
         {set.shortDescription && (
-          <p className="mt-4 text-base leading-relaxed text-text-body/85">
+          <p className="mt-4 text-base leading-ds-body text-text-body/85">
             {set.shortDescription}
           </p>
         )}
@@ -153,7 +153,7 @@ export default async function ReadingSetDetailPage({
                     <div className="absolute left-[15px] top-[32px] bottom-0 w-px bg-border/25" />
                   )}
 
-                  <div className="relative z-10 flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-full border border-accent/30 bg-bg text-[11px] font-bold text-accent font-mono">
+                  <div className="relative z-10 flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-full border border-accent/30 bg-bg text-[length:var(--type-micro)] font-bold text-accent font-mono">
                     {idx + 1}
                   </div>
 
@@ -172,7 +172,7 @@ export default async function ReadingSetDetailPage({
                       </h3>
                       <span className="mt-1 inline-flex items-center gap-1 text-xs text-accent/70 opacity-0 group-hover:opacity-100 transition-opacity">
                         เข้าสู่หน้าอ่าน
-                        <ArrowRightIcon className="h-3.5 w-3.5" />
+                        <ArrowRightIcon className="ds-icon ds-icon-xs" />
                       </span>
                     </Link>
                   </div>
@@ -209,7 +209,7 @@ export default async function ReadingSetDetailPage({
               className="mt-4 inline-flex items-center gap-2 rounded-lg bg-accent/90 px-5 py-2.5 text-sm font-semibold text-bg transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
             >
               เริ่มขั้นตอนที่ 1
-              <ArrowRightIcon className="h-3.5 w-3.5" />
+              <ArrowRightIcon className="ds-icon ds-icon-xs" />
             </Link>
           )}
         </div>

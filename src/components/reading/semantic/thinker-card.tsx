@@ -71,7 +71,7 @@ export function ThinkerCard({
 
           {/* Summary Snippet */}
           {summary && (
-            <p className="text-sm text-text-body/90 mt-2 line-clamp-3 leading-relaxed">
+            <p className="text-sm text-text-body/90 mt-2 line-clamp-3 leading-ds-body">
               {summary}
             </p>
           )}

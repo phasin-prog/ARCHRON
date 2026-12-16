@@ -63,7 +63,7 @@ export default async function DisciplineDetailPage({
         <h1 className="mt-2 font-heading text-3xl font-bold text-text-heading sm:text-4xl">
           {discipline.thaiTitle}
         </h1>
-        <p className="mt-4 text-base leading-relaxed text-text-body">
+        <p className="mt-4 text-base leading-ds-body text-text-body">
           {discipline.introduction}
         </p>
       </header>

@@ -28,7 +28,7 @@ function frameworkToDiscipline(framework?: string): DisciplineKey {
 const ArticleCard = memo(function ArticleCard({ entry }: { entry: ContentEntry }) {
   const discKey = frameworkToDiscipline(entry.framework);
   const meta = disciplineMeta(discKey);
-  const bodyLen = entry.bodyMarkdown?.length ?? 0;
+  const bodyLen = entry.bodyMarkdown?.length ?? entry.bodyLength ?? 0;
   const readMin = Math.max(1, Math.round(bodyLen / 1200));
   return (
     <div className="relative">
@@ -67,11 +67,11 @@ const ArticleCard = memo(function ArticleCard({ entry }: { entry: ContentEntry }
               {readMin} นาที
             </span>
           </div>
-          <h2 className="font-serif text-2xl font-medium leading-snug tracking-tight text-text-heading transition-colors duration-200 group-hover:text-[var(--card-accent)]">
+          <h2 className="font-serif text-2xl font-medium leading-ds-heading tracking-tight text-text-heading transition-colors duration-200 group-hover:text-[var(--card-accent)]">
             {entry.title}
           </h2>
           {entry.shortDescription ? (
-            <p className="mt-3 text-sm leading-relaxed text-text-secondary line-clamp-3">
+            <p className="mt-3 text-sm leading-ds-body text-text-secondary line-clamp-3">
               {entry.shortDescription}
             </p>
           ) : null}

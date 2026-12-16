@@ -103,7 +103,7 @@ export function ReadingToc({ containerId = "reading-article" }: { containerId?: 
                 <a
                   href={`#${it.id}`}
                   onClick={(e) => handleClick(e, it.id)}
-                  className={`-ml-px block border-l-2 py-1 pl-3 leading-snug transition-colors ${
+                  className={`-ml-px block border-l-2 py-1 pl-3 leading-ds-caption transition-colors ${
                     active === it.id
                       ? "border-accent text-accent"
                       : "border-transparent text-text-secondary hover:text-text-body"

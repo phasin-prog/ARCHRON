@@ -59,7 +59,7 @@ export function BookPreview({
           <div>
             <div className="flex items-start justify-between gap-2">
               <div>
-                <h4 className="font-serif text-base md:text-lg font-semibold text-text-heading group-hover:text-accent transition-colors leading-snug">
+                <h4 className="font-serif text-base md:text-lg font-semibold text-text-heading group-hover:text-accent transition-colors leading-ds-h4">
                   {titleTh}
                 </h4>
                 {titleEn && (

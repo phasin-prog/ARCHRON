@@ -40,7 +40,7 @@ export function BookCard({ entry }: BookCardProps) {
         </div>
 
         {/* Title */}
-        <h3 className="font-serif text-xl font-medium leading-snug tracking-tight text-text-heading transition-colors duration-200 group-hover:text-[var(--card-accent)]">
+        <h3 className="font-serif text-xl font-medium leading-ds-h3 tracking-tight text-text-heading transition-colors duration-200 group-hover:text-[var(--card-accent)]">
           {entry.title}
         </h3>
 

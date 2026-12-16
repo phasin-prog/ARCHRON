@@ -60,7 +60,7 @@ export function Alert({
         <span className={`font-semibold shrink-0 ${style.labelColor}`}>
           {title ?? style.defaultTitle}:
         </span>
-        <div className="min-w-0 leading-[1.6]">{children}</div>
+        <div className="min-w-0 leading-ds-body-sm">{children}</div>
       </div>
     </div>
   );

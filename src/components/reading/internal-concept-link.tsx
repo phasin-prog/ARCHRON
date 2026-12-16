@@ -44,7 +44,7 @@ export function InternalConceptLink({ slug, label }: { slug: string; label: stri
             role="tooltip"
             className="pointer-events-none absolute left-1/2 top-full z-50 mt-2 w-64 max-w-[80vw] -translate-x-1/2 translate-y-1 rounded-md border border-accent/25 bg-bg-card/95 p-3 text-left opacity-0 shadow-[0_16px_40px_-16px_rgba(0,0,0,0.7)] backdrop-blur transition duration-200 group-hover/gloss:translate-y-0 group-hover/gloss:opacity-100 group-focus-within/gloss:translate-y-0 group-focus-within/gloss:opacity-100"
           >
-            <span className="block font-serif text-sm leading-snug text-text-heading">
+            <span className="block font-serif text-sm leading-ds-caption text-text-heading">
               {g.thaiTitle ?? g.title}
               {g.thaiTitle ? (
                 <span className="text-text-secondary/50"> · {g.title}</span>
@@ -56,7 +56,7 @@ export function InternalConceptLink({ slug, label }: { slug: string; label: stri
               </span>
             ) : null}
             {g.description ? (
-              <span className="mt-1.5 block text-xs leading-relaxed text-text-secondary/80">
+              <span className="mt-1.5 block text-xs leading-ds-body-sm text-text-secondary/80">
                 {g.description}
               </span>
             ) : null}

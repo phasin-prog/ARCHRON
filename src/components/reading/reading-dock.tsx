@@ -8,6 +8,7 @@ import {
   LinkIcon,
   PrinterIcon,
 } from "@/components/icons";
+import { haptic } from "@/lib/mobile/feedback";
 
 type DockAction = {
   key: string;
@@ -32,6 +33,7 @@ export function ReadingDock({ slug }: { slug: string }) {
         navigator.clipboard
           ?.writeText(window.location.href)
           .then(() => {
+            haptic(12);
             setCopied(true);
             window.setTimeout(() => setCopied(false), 1500);
           })

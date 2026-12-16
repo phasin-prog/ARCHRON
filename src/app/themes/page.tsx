@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import { THEMES, entriesForTheme } from "@/lib/content/core/seeds/themes";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export const revalidate = 300;
 
 export default async function ThemesPage() {
-  const entries = await getPublicEntries();
+  const entries = await getPublicEntrySummaries();
 
   return (
     <main className="pb-24">

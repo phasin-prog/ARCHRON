@@ -122,7 +122,7 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
         </dl>
 
         {/* เนื้อหาข้อความสรุป */}
-        <div className="space-y-2 text-sm leading-relaxed text-text-body">
+        <div className="space-y-2 text-sm leading-ds-body-sm text-text-body">
           <h3 className="text-sm font-medium text-text-secondary/80">คำอธิบายโดยย่อ</h3>
           <p className="line-clamp-6">{item.visualExplanation ?? item.technicalMeaning ?? "อ่านฉบับเต็มเพื่อดูรายละเอียดของรายการนี้"}</p>
         </div>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageScaffold } from "@/components/page-scaffold";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import { CompareMatrix } from "@/components/compare/compare-matrix";
 
 export const metadata: Metadata = {
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export const revalidate = 300;
 
 export default async function ComparePage() {
-  const entries = await getPublicEntries();
+  const entries = await getPublicEntrySummaries();
 
   return (
     <PageScaffold

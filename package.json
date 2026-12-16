@@ -12,7 +12,8 @@
     "lint": "eslint .",
     "test": "playwright test",
     "test:unit": "vitest run",
-    "test:unit:watch": "vitest"
+    "test:unit:watch": "vitest",
+    "build:knowledge": "node scripts/build-knowledge.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1075.0",

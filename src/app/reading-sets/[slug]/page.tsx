@@ -186,7 +186,7 @@ export default async function ReadingSetDetailPage({
       {/* Body Markdown */}
       {set.bodyMarkdown && (
         <section className="tpl-reading pb-10">
-          <div className="markdown-body prose prose-invert max-w-none text-sm text-text-body/80 leading-relaxed">
+          <div className="markdown-body prose prose-invert max-w-none text-sm text-text-body/80 leading-ds-body-sm">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>
               {set.bodyMarkdown}
             </ReactMarkdown>

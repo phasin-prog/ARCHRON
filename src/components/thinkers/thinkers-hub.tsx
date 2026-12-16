@@ -25,7 +25,7 @@ const ThinkerCard = memo(function ThinkerCard({ t }: { t: ThinkerWithSchool }) {
       style={{ "--thinker-accent": meta.accent } as React.CSSProperties}
     >
       <div>
-        <h2 className="font-serif text-2xl font-bold leading-tight text-text-heading transition-colors group-hover:text-accent">
+        <h2 className="font-serif text-2xl font-bold leading-ds-heading text-text-heading transition-colors group-hover:text-accent">
           {t.nameTh}
         </h2>
         <div className="mt-1 flex items-center gap-2 text-xs font-mono text-text-secondary/55">
@@ -44,7 +44,7 @@ const ThinkerCard = memo(function ThinkerCard({ t }: { t: ThinkerWithSchool }) {
         </p>
         {t.quote ? (
           <blockquote
-            className="mt-4 rounded-r-sm border-l-2 pl-3 text-sm italic leading-relaxed text-text-secondary/80 line-clamp-3"
+            className="mt-4 rounded-r-sm border-l-2 pl-3 text-sm italic leading-ds-body-sm text-text-secondary/80 line-clamp-3"
             style={{
               borderLeftColor: `color-mix(in srgb, ${meta.accent} 50%, transparent)`,
               background: `linear-gradient(90deg, color-mix(in srgb, ${meta.accent} 6%, transparent) 0%, transparent 100%)`,

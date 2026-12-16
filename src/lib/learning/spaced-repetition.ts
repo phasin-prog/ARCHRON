@@ -1,8 +1,10 @@
-// Learning Logic Layer — Spaced Repetition Scheduler (PRD Sec 16.4)
-// Simplified SM-2 style interval scheduling for browser-local flashcards.
+// Learning Logic Layer — Spaced Repetition Scheduler (PRD Sec 16.4, Bible Vol.04)
+// ใช้ FSRS core (src/lib/learning/fsrs.ts) คำนวณ interval; easeFactor เก็บไว้เพื่อ
+// แสดงผล/compat กับข้อมูลเดิม ไม่ใช่ตัวขับระยะทบทวนอีกต่อไป
 
 import type { FlashcardRecord, ReviewRating } from "@/lib/persistence/indexed-db";
 import type { FlashcardSeedItem } from "@/types/content-schemas";
+import { fsrsReview, initialStability } from "./fsrs";
 
 export function seedToFlashcardRecord(seed: FlashcardSeedItem, now = new Date()): FlashcardRecord {
   const iso = now.toISOString();
@@ -28,26 +30,31 @@ export function scheduleNextReview(
   rating: ReviewRating,
   now = new Date()
 ): FlashcardRecord {
-  let { intervalDays, easeFactor, repetitions } = card;
+  let { easeFactor, repetitions } = card;
+
+  const lastHistory = card.reviewHistory[card.reviewHistory.length - 1];
+  const lastAt = lastHistory ? new Date(lastHistory.reviewedAt).getTime() : new Date(card.createdAt).getTime();
+  const elapsedDays = Math.max(0, (now.getTime() - lastAt) / (24 * 60 * 60 * 1000));
+  const prevStability = card.intervalDays > 0 ? card.intervalDays : 0;
+
+  const { stabilityDays, intervalDays: nextInterval } =
+    prevStability > 0
+      ? fsrsReview(prevStability, elapsedDays, rating)
+      : { stabilityDays: initialStability(rating), intervalDays: Math.max(1, Math.round(initialStability(rating))) };
+  const intervalDays = nextInterval;
+  void stabilityDays;
 
   if (rating === "again") {
     repetitions = 0;
-    intervalDays = 1;
     easeFactor = Math.max(1.3, easeFactor - 0.2);
   } else if (rating === "hard") {
     repetitions += 1;
-    intervalDays = repetitions === 1 ? 1 : Math.max(2, Math.round(intervalDays * 1.2));
     easeFactor = Math.max(1.3, easeFactor - 0.1);
   } else if (rating === "good") {
     repetitions += 1;
-    if (repetitions === 1) intervalDays = 1;
-    else if (repetitions === 2) intervalDays = 4;
-    else intervalDays = Math.round(intervalDays * easeFactor);
   } else {
     // easy
     repetitions += 1;
-    if (repetitions === 1) intervalDays = 3;
-    else intervalDays = Math.round(intervalDays * easeFactor * 1.3);
     easeFactor = Math.min(3.0, easeFactor + 0.1);
   }
 

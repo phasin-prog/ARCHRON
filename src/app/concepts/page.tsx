@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageScaffold } from "@/components/page-scaffold";
 import type { ConceptRegistryItem, NodeType } from "@/lib/content/core/registry";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import { ConceptsBrowser } from "@/components/concepts/concepts-browser";
 
 const NODE_TYPE_MAP: Record<string, NodeType> = {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export const revalidate = 300;
 
 export default async function ConceptsPage() {
-  const published = await getPublicEntries();
+  const published = await getPublicEntrySummaries();
   const publishedSlugs = published
     .filter((e) => e.contentType !== "article")
     .map((e) => e.slug);

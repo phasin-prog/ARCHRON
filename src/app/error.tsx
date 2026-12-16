@@ -18,7 +18,7 @@ export default function Error({
       <h2 className="font-heading text-2xl font-semibold text-text-heading">
         เกิดข้อผิดพลาด
       </h2>
-      <p className="mt-4 text-sm leading-relaxed text-text-secondary">
+      <p className="mt-4 text-sm leading-ds-body text-text-secondary">
         {error.message || "ไม่สามารถโหลดเนื้อหาได้ กรุณาลองใหม่อีกครั้ง"}
       </p>
       {error.digest && (

@@ -144,7 +144,7 @@ const ConceptCardInner = function ConceptCard({ c, hasRealContent = false }: { c
           </span>
 
           <h2
-            className={`font-serif font-bold leading-snug transition-colors duration-300 ${
+            className={`font-serif font-bold leading-ds-heading transition-colors duration-300 ${
               hasRealContent
                 ? "text-lg text-text-heading group-hover:text-accent"
                 : "text-lg text-text-secondary/60"

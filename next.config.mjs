@@ -70,6 +70,25 @@ const nextConfig = {
           },
         ],
       },
+      {
+        // Brand assets (logo SVG/JPG ถูกใช้ทุกหน้า) — cache ยาว 30 วัน
+        source: "/:file(spiral-of-becoming.svg|archron-logo.jpg)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=2592000, stale-while-revalidate=604800",
+          },
+        ],
+      },
+      {
+        source: "/manifest.webmanifest",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=86400",
+          },
+        ],
+      },
     ];
   },
 };

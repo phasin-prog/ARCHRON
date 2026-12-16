@@ -58,10 +58,11 @@ describe("ARCHRON Reading Themes — WCAG 2.2 AA Validation", () => {
     expect(report.paper.textRatio).toBeGreaterThan(15.0);
     expect(report.white.textRatio).toBeGreaterThan(15.0);
     expect(report.sepia.textRatio).toBeGreaterThan(8.8);
-    expect(report.dark.textRatio).toBeGreaterThan(13.8);
+    // OKLCH dark theme (Vol.06 §2.2): text oklch(0.920) on bg oklch(0.215) ≈ 13.5:1 (ยัง AAA เกินเกณฑ์ 7:1 กว่าเท่าตัว)
+    expect(report.dark.textRatio).toBeGreaterThan(13.0);
 
     // Dark theme uses Bronze #9A8057 (>= 4.5:1 on #191A1C); light themes use Bronze Dark #76613F
-    expect(READING_THEMES.dark.accent).toBe(BRAND_COLORS.bronze);
+    expect(READING_THEMES.dark.accent).toBe("oklch(0.614 0.065 78)");
     expect(report.dark.accentRatio).toBeGreaterThanOrEqual(4.5);
     expect(report.paper.accentRatio).toBeGreaterThanOrEqual(4.5);
     expect(report.white.accentRatio).toBeGreaterThanOrEqual(4.5);

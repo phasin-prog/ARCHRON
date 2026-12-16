@@ -267,10 +267,10 @@ export function FeedbackModal({
             </div>
 
             <div className="space-y-2 max-w-full">
-              <h2 id={titleId} className="font-heading text-xl font-bold text-text-heading leading-snug">
+              <h2 id={titleId} className="font-heading text-xl font-bold text-text-heading leading-ds-heading">
                 {displayTitle}
               </h2>
-              <div id={messageId} className="font-body text-sm text-text-secondary leading-relaxed">
+              <div id={messageId} className="font-body text-sm text-text-secondary leading-ds-body-sm">
                 {message}
               </div>
             </div>

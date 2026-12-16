@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageScaffold } from "@/components/page-scaffold";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import type { ConceptRegistryItem, NodeType } from "@/lib/content/core/registry";
 import { DiscoverGrid } from "@/components/discover/discover-grid";
 
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 export const revalidate = 300;
 
 export default async function DiscoverPage() {
-  const published = await getPublicEntries();
+  const published = await getPublicEntrySummaries();
 
   const registryItems: ConceptRegistryItem[] = published.map((e) => {
     const m = e as { mainTerm?: string; thaiName?: string; framework?: string };

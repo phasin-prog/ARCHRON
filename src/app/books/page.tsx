@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageScaffold } from "@/components/page-scaffold";
 import { EmptyState } from "@/components/empty-state";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import { BookCard } from "@/components/books/book-card";
 import { ArrowRightIcon } from "@/components/icons";
 
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export const revalidate = 300;
 
 export default async function BooksPage() {
-  const published = await getPublicEntries();
+  const published = await getPublicEntrySummaries();
   const books = published.filter((e) => e.contentType === "book");
 
   return (

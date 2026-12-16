@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArchronLogomark,
@@ -36,14 +36,44 @@ const ABOUT = [
 export function SiteFooter() {
   const [totalViews, setTotalViews] = useState<number | null>(null);
 
+  const footerRef = useRef<HTMLElement | null>(null);
+
+  // โหลดยอดผู้เยี่ยมชมเฉพาะเมื่อ footer ใกล้เข้ามาในจอ (เลื่อนการเรียก RPC
+  // ออกจากทุกหน้าแรกที่เปิด — ไม่ต้องจ่าย network + supabase client ทันที)
   useEffect(() => {
-    const supabase = createClerkSupabaseClient(async () => null);
+    const el = footerRef.current;
+    if (!el) return;
     let active = true;
-    getTotalPageViews(supabase).then((t) => {
-      if (active) setTotalViews(t);
-    });
+    const load = () => {
+      if (!active) return;
+      try {
+        const supabase = createClerkSupabaseClient(async () => null);
+        getTotalPageViews(supabase).then((t) => {
+          if (active) setTotalViews(t);
+        });
+      } catch {
+        // env ไม่พร้อม — ซ่อนยอดอย่างเงียบ ๆ ตามดีไซน์เดิม
+      }
+    };
+    if (typeof IntersectionObserver === "undefined") {
+      load();
+      return () => {
+        active = false;
+      };
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          load();
+          io.disconnect();
+        }
+      },
+      { rootMargin: "200px" },
+    );
+    io.observe(el);
     return () => {
       active = false;
+      io.disconnect();
     };
   }, []);
 
@@ -51,7 +81,7 @@ export function SiteFooter() {
     "inline-flex items-center gap-2 text-sm text-[var(--color-graphite)] transition-colors hover:text-[var(--color-ink)]";
 
   return (
-    <footer id="footer" className="relative z-10 w-full border-t border-[var(--color-line)] bg-[var(--color-paper)] py-14">
+    <footer ref={footerRef} id="footer" className="relative z-10 w-full border-t border-[var(--color-line)] bg-[var(--color-paper)] py-14">
       <div className="mx-auto grid max-w-[var(--container-main)] grid-cols-1 gap-10 px-5 sm:px-8 md:grid-cols-12 md:gap-x-12 lg:px-12">
         {/* Brand */}
         <div className="md:col-span-6">

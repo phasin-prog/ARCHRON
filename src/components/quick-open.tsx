@@ -47,6 +47,20 @@ export function QuickOpen() {
         setQuery("");
         setSelectedIndex(0);
       }
+      // "/" opens quick search too (when not typing in a field)
+      if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        const t = e.target as HTMLElement | null;
+        const typing =
+          !!t &&
+          (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
+        if (!typing) {
+          e.preventDefault();
+          ensureIndex();
+          setOpen(true);
+          setQuery("");
+          setSelectedIndex(0);
+        }
+      }
       if (e.key === "Escape" && open) {
         setOpen(false);
       }

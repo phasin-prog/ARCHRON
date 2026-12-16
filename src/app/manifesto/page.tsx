@@ -58,12 +58,12 @@ function Movement({
           <span className="text-xs font-semibold uppercase tracking-[0.18em] text-accent/70">
             {kicker}
           </span>
-          <h2 className="font-heading text-2xl font-semibold leading-snug text-text-heading md:text-3xl">
+          <h2 className="font-heading text-2xl font-semibold leading-ds-heading text-text-heading md:text-3xl">
             {title}
           </h2>
         </div>
       </div>
-      <div className="space-y-5 text-base leading-relaxed text-text-body">{children}</div>
+      <div className="space-y-5 text-base leading-ds-body-sm text-text-body">{children}</div>
     </section>
   );
 }
@@ -79,11 +79,11 @@ export default async function ManifestoPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
               ARCHRON · เจตนารมณ์
             </p>
-            <h1 className="mt-5 font-heading text-4xl font-bold leading-tight text-text-heading md:text-5xl">
+            <h1 className="mt-5 font-heading text-4xl font-bold leading-ds-h1 text-text-heading md:text-5xl">
               {dbManifesto.title}
             </h1>
           </div>
-          <div className="text-base leading-relaxed text-text-body">
+          <div className="text-base leading-ds-body-sm text-text-body">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>
               {dbManifesto.bodyMarkdown}
             </ReactMarkdown>
@@ -101,7 +101,7 @@ export default async function ManifestoPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
             ARCHRON · เจตนารมณ์
           </p>
-          <h1 className="mt-5 font-heading text-4xl font-bold leading-tight text-text-heading md:text-5xl">
+          <h1 className="mt-5 font-heading text-4xl font-bold leading-ds-h1 text-text-heading md:text-5xl">
             ปฏิญญาก่อตั้ง ARCHRON
           </h1>
           <p className="mt-4 font-heading text-base italic tracking-[0.05em] text-accent/70">
@@ -111,10 +111,10 @@ export default async function ManifestoPage() {
 
         <div className="space-y-20">
           <Movement kicker="บทนำ" title="อารัมภบท" icon={icons.preamble}>
-            <p className="font-heading text-xl leading-relaxed text-text-heading md:text-2xl">
+            <p className="font-heading text-xl leading-ds-body text-text-heading md:text-2xl">
               มนุษย์ได้สร้างอารยธรรมขึ้นจากคำถาม
             </p>
-            <div className="border-l-2 border-accent/30 pl-6 font-heading text-lg leading-relaxed text-text-heading">
+            <div className="border-l-2 border-accent/30 pl-6 font-heading text-lg leading-ds-body-sm text-text-heading">
               <p>ก่อนที่เราจะมีวิทยาศาสตร์ เรามีตำนาน</p>
               <p>ก่อนที่เราจะมีปรัชญา เรามีสัญลักษณ์</p>
               <p>ก่อนที่เราจะมีจิตวิทยา เรามีความฝัน</p>
@@ -144,7 +144,7 @@ export default async function ManifestoPage() {
               ARCHRON ไม่ได้ศึกษาจิตวิทยาเพียงอย่างเดียว ไม่ได้ศึกษาปรัชญาเพียงอย่างเดียว
               ไม่ได้ศึกษาศาสนา ประวัติศาสตร์ ภาษาศาสตร์ หรือมานุษยวิทยาเพียงอย่างเดียว
             </p>
-            <p className="font-heading text-3xl font-semibold leading-snug text-text-heading md:text-4xl">
+            <p className="font-heading text-3xl font-semibold leading-ds-body-sm text-text-heading md:text-4xl">
               เราศึกษา <span className="text-accent">มนุษย์</span>
             </p>
             <p>และทุกศาสตร์ที่เกิดจากความพยายามของมนุษย์ในการเข้าใจตนเอง</p>
@@ -156,7 +156,7 @@ export default async function ManifestoPage() {
               เรามองทุกระบบความคิด ทุกศาสนา ทุกอารยธรรม ทุกภาษา ทุกตำนาน ทุกทฤษฎี
               ในฐานะความพยายามของมนุษย์ที่จะเข้าใจความเป็นมนุษย์
             </p>
-            <blockquote className="border-l-2 border-accent/40 bg-bg-card py-5 pl-6 pr-5 font-heading text-xl leading-relaxed text-text-heading">
+            <blockquote className="border-l-2 border-accent/40 bg-bg-card py-5 pl-6 pr-5 font-heading text-xl leading-ds-body-sm text-text-heading">
               ไม่มีระบบใดสมบูรณ์ แต่ไม่มีระบบใดไร้คุณค่า
             </blockquote>
           </Movement>
@@ -198,7 +198,7 @@ export default async function ManifestoPage() {
               เพราะความรู้ที่ไม่ยอมรับการตรวจสอบ ย่อมกลายเป็นความเชื่อ
               และความเชื่อที่ไม่ยอมรับการวิพากษ์ ย่อมกลายเป็นลัทธิ
             </p>
-            <blockquote className="border-l-2 border-accent/40 bg-bg-card py-5 pl-6 pr-5 font-heading text-xl leading-relaxed text-text-heading">
+            <blockquote className="border-l-2 border-accent/40 bg-bg-card py-5 pl-6 pr-5 font-heading text-xl leading-ds-body-sm text-text-heading">
               ARCHRON จะไม่กลายเป็นลัทธิ แม้แต่ลัทธิของตัวเอง
             </blockquote>
           </Movement>
@@ -226,7 +226,7 @@ export default async function ManifestoPage() {
             <span className="mb-6 block text-xs font-semibold uppercase tracking-[0.18em] text-accent/70">
               ถ้อยแถลงปิดท้าย
             </span>
-            <div className="space-y-2 font-heading text-2xl font-medium leading-relaxed text-text-heading md:text-3xl">
+            <div className="space-y-2 font-heading text-2xl font-medium leading-ds-body-sm text-text-heading md:text-3xl">
               <p>ARCHRON ไม่ใช่ปลายทาง</p>
               <p>แต่เป็นคำชวนให้ตั้งคำถาม</p>
               <p className="text-text-secondary">ไม่ใช่เพื่อให้เชื่อ หากเพื่อให้ค้นคว้า</p>

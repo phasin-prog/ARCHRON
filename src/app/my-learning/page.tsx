@@ -194,7 +194,7 @@ export default function MyLearningPage() {
       </header>
 
       {/* No-API Local Storage Notice (PRD Sec 13.4 & 23.2) */}
-      <div className="rounded-2xl border border-accent/25 bg-accent/5 p-4 text-xs leading-relaxed text-text-body sm:text-sm">
+      <div className="rounded-2xl border border-accent/25 bg-accent/5 p-4 text-xs leading-ds-body-sm text-text-body sm:text-sm">
         <strong className="text-text-heading">การจัดเก็บข้อมูลบนอุปกรณ์ (Browser Storage):</strong>{" "}
         บุ๊กมาร์ก บันทึกส่วนตัว แฟลชการ์ด และความก้าวหน้าการเรียนทั้งหมดถูกบันทึกไว้ในเบราว์เซอร์ของอุปกรณ์นี้เท่านั้น
         ยังไม่ซิงก์ข้ามอุปกรณ์อัตโนมัติ แนะนำให้กด <strong>Export JSON</strong> เพื่อสำรองข้อมูลเป็นระยะ

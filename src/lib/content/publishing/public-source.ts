@@ -65,6 +65,28 @@ export const getPublicEntries = cache(
   ),
 );
 
+/**
+ * Summary payload สำหรับหน้า list/ดัชนี — ตัดเนื้อหายาว
+ * (bodyMarkdown/visual/technical/realWorld) ออกจาก RSC payload
+ * เก็บ bodyLength ไว้คำนวณเวลาอ่านแทน ดึงจาก full cache เดิม (300s) ไม่เพิ่ม query
+ */
+export const getPublicEntrySummaries = cache(
+  async (contentType?: string): Promise<DiscriminatedEntry[]> => {
+    const full = await getPublicEntries(contentType);
+    return full.map(
+      (e) =>
+        ({
+          ...e,
+          bodyMarkdown: undefined,
+          visualExplanation: undefined,
+          technicalMeaning: undefined,
+          realWorldExamples: undefined,
+          bodyLength: e.bodyMarkdown?.length ?? 0,
+        }) as unknown as DiscriminatedEntry,
+    );
+  },
+);
+
 export const getPublicEntryBySlug = cache(
   unstable_cache(
     async (slug: string): Promise<DiscriminatedEntry | null> => {

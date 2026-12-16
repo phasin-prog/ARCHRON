@@ -52,7 +52,7 @@ export function DefinitionBlock({
       )}
 
       {/* Definition Body */}
-      <div className="mt-3 text-sm md:text-base text-text-body leading-relaxed font-body">
+      <div className="mt-3 text-sm md:text-base text-text-body leading-ds-body-sm font-body">
         {definition}
       </div>
     </div>

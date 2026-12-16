@@ -30,7 +30,8 @@ describe("Spaced Repetition Scheduler", () => {
       baseDate
     );
     card = scheduleNextReview(card, "good", baseDate);
-    expect(card.intervalDays).toBe(1);
+    // FSRS (Bible Vol.04): initial stability ของ good = 2.4 วัน → interval รอบแรก 2 วัน (เดิม SM-2 = 1)
+    expect(card.intervalDays).toBe(2);
     expect(card.repetitions).toBe(1);
 
     card = scheduleNextReview(card, "good", baseDate);

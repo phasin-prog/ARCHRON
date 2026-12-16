@@ -113,7 +113,7 @@ export function ReadingSetCard({ set }: { set: ReadingSetItem }) {
         </div>
 
         {set.bodyMarkdown && (
-          <div className="markdown-body prose prose-invert max-w-none text-xs text-text-body/80 leading-relaxed pt-2">
+          <div className="markdown-body prose prose-invert max-w-none text-xs text-text-body/80 leading-ds-body-sm pt-2">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>
               {set.bodyMarkdown}
             </ReactMarkdown>

@@ -133,7 +133,7 @@ export function FloatingToc({ containerId = "reading-article" }: { containerId?:
               <a
                 href={`#${it.id}`}
                 onClick={(e) => handleClick(e, it.id)}
-                className={`block rounded-md px-3 py-2.5 text-sm leading-snug transition-colors ${
+                className={`block rounded-md px-3 py-2.5 text-sm leading-ds-caption transition-colors ${
                   active === it.id
                     ? "bg-accent/10 text-accent"
                     : "text-text-secondary/80 hover:bg-bg-card hover:text-text-heading"

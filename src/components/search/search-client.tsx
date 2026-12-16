@@ -146,7 +146,7 @@ const SearchResults = memo(function SearchResults({
                     const inner = (
                       <>
                         <div className="flex items-center gap-2">
-                          <span className="font-heading text-[1.05rem] text-text-heading group-hover:text-accent">
+                          <span className="font-heading text-[length:var(--type-body)] text-text-heading group-hover:text-accent">
                             {it.thaiTitle || it.title}
                           </span>
                           {it.thaiTitle && it.thaiTitle !== it.title ? (

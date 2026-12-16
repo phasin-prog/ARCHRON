@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageScaffold } from "@/components/page-scaffold";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import { ExploreHub } from "@/components/explore/explore-hub";
 
 export const metadata: Metadata = {
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export const revalidate = 300;
 
 export default async function ExplorePage() {
-  const entries = await getPublicEntries();
+  const entries = await getPublicEntrySummaries();
 
   return (
     <PageScaffold

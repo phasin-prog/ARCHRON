@@ -193,7 +193,7 @@ function getCalloutStyling(type: CalloutType) {
 
 export function CalloutBox({ type, children }: { type: CalloutType; children: ReactNode }) {
   const styling = getCalloutStyling(type);
-  return <aside className={`my-6 rounded-r-xl ${styling.border} ${styling.bg} p-4 shadow-xs transition-all sm:p-5`}><div className="mb-2 flex items-center gap-2 font-sans text-sm font-bold tracking-wide"><span className="flex h-5 w-5 items-center justify-center rounded-full bg-current/10">{resolveIconElement(styling.icon, { className: `h-3.5 w-3.5 ${styling.titleColor}` })}</span><span className={styling.titleColor}>{styling.title}</span></div><div className="font-serif text-sm leading-relaxed text-text-body/90 [&>p]:mb-2 [&>p:last-child]:mb-0">{children}</div></aside>;
+  return <aside className={`my-6 rounded-r-xl ${styling.border} ${styling.bg} p-4 shadow-xs transition-all sm:p-5`}><div className="mb-2 flex items-center gap-2 font-sans text-sm font-bold tracking-wide"><span className="flex h-5 w-5 items-center justify-center rounded-full bg-current/10">{resolveIconElement(styling.icon, { className: `h-3.5 w-3.5 ${styling.titleColor}` })}</span><span className={styling.titleColor}>{styling.title}</span></div><div className="font-serif text-sm leading-ds-body-sm text-text-body/90 [&>p]:mb-2 [&>p:last-child]:mb-0">{children}</div></aside>;
 }
 
 function renderBlockquote({ children, ...props }: React.ComponentPropsWithoutRef<"blockquote">) {
@@ -211,7 +211,7 @@ function renderBlockquote({ children, ...props }: React.ComponentPropsWithoutRef
       }
     }
   }
-  return <blockquote className="my-6 border-l-2 border-premium/50 bg-premium/5 py-3 pl-4 pr-3 font-serif italic leading-relaxed text-text-body/90" {...props}>{children}</blockquote>;
+  return <blockquote className="my-6 border-l-2 border-premium/50 bg-premium/5 py-3 pl-4 pr-3 font-serif italic leading-ds-body-sm text-text-body/90" {...props}>{children}</blockquote>;
 }
 
 type SemanticBlockName = "ThinkerCard" | "DefinitionBlock" | "BookPreview" | "SymbolCard" | "InteractiveTimeline" | "CitationNote";

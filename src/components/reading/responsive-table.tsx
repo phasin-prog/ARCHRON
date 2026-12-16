@@ -27,7 +27,7 @@ export function ResponsiveTableHeader({ children, className = "", ...props }: Th
 export function ResponsiveTableCell({ children, className = "", ...props }: TdHTMLAttributes<HTMLTableCellElement> & { children?: ReactNode }) {
   return (
     <td
-      className={`border-b border-border/50 px-4 py-3 text-sm leading-relaxed text-text-body transition-colors hover:bg-bg-elevated/20 ${className}`}
+      className={`border-b border-border/50 px-4 py-3 text-sm leading-ds-body-sm text-text-body transition-colors hover:bg-bg-elevated/20 ${className}`}
       {...props}
     >
       {children}

@@ -10,6 +10,7 @@ export {
   COLOR_USAGE_RATIO,
   CONTAINERS,
   DESIGN_BIBLE_TOKENS,
+  DOMAIN_ACCENTS_OKLCH,
   FONT_FAMILIES,
   FONT_WEIGHTS,
   FUNCTIONAL_COLORS,
@@ -29,6 +30,7 @@ export {
 export type {
   BrandColorRole,
   BreakpointId,
+  DomainAccentId,
   FunctionalColorRole,
   IconSizeRole,
   ReadingThemeId,
@@ -40,6 +42,8 @@ export {
   contrastRatio,
   hexToRgb,
   meetsWcagAA,
+  oklchToLinearRgb,
+  parseColorToRgb,
   relativeLuminance,
   validateReadingThemeContrast,
 } from "./contrast";

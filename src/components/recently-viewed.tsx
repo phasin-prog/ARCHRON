@@ -106,7 +106,7 @@ export function RecentlyViewed() {
                 </span>
               </div>
 
-              <span className="font-serif text-xl leading-snug text-text-heading transition-colors group-hover:text-accent">
+              <span className="font-serif text-xl leading-ds-caption text-text-heading transition-colors group-hover:text-accent">
                 {item.title}
               </span>
 

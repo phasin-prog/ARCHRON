@@ -106,7 +106,7 @@ export function CodeBlock({ className = "", children, showLineNumbersByDefault =
       </div>
 
       {/* Code Content */}
-      <div className="overflow-x-auto p-4 font-mono text-sm leading-relaxed text-text-heading">
+      <div className="overflow-x-auto p-4 font-mono text-sm leading-ds-body-sm text-text-heading">
         {showNumbers && lines.length > 1 ? (
           <table className="w-full border-collapse">
             <tbody>
@@ -135,7 +135,7 @@ export function CodeBlock({ className = "", children, showLineNumbersByDefault =
 // Inline Code Container สำหรับแท็ก <code> ที่ไม่ได้อยู่ใน <pre>
 export function InlineCode({ children }: { children?: ReactNode }) {
   return (
-    <code className="rounded-md border border-border/70 bg-bg-elevated/70 px-1.5 py-0.5 font-mono text-[0.88em] text-accent font-medium">
+    <code className="rounded-md border border-border/70 bg-bg-elevated/70 px-1.5 py-0.5 font-mono text-[0.88em] text-accent font-medium break-words [overflow-wrap:anywhere]">
       {children}
     </code>
   );

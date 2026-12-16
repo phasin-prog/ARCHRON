@@ -61,7 +61,7 @@ export function SkeletonGrid({ count = 6 }: { count?: number }) {
 export function SkeletonPageHeader({
   kickerWidth = "w-20",
   titleWidth = "w-48",
-  leadWidth = "w-96",
+  leadWidth = "w-full max-w-96",
 }: {
   kickerWidth?: string;
   titleWidth?: string;
@@ -106,7 +106,7 @@ export function SkeletonHomeHero() {
     <section className="flex min-h-[70vh] flex-col items-center justify-center px-6 text-center" aria-hidden="true">
       <div className="mx-auto w-full max-w-2xl space-y-6">
         <div className="mx-auto h-12 w-64 skeleton-shimmer rounded" />
-        <div className="mx-auto h-5 w-80 skeleton-shimmer rounded" />
+        <div className="mx-auto h-5 w-full max-w-80 skeleton-shimmer rounded" />
         <div className="mx-auto h-5 w-56 skeleton-shimmer rounded" />
         <div className="mx-auto mt-8 h-12 w-full max-w-md skeleton-shimmer rounded-lg" />
       </div>

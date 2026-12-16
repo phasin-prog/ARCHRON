@@ -18,7 +18,7 @@ export function PageHeader({ kicker, title, lead, breadcrumb }: PageHeaderProps)
       ) : null}
       <h1 className="mt-4 font-serif text-3xl text-text-heading md:text-4xl">{title}</h1>
       {lead ? (
-        <p className="mt-5 max-w-2xl text-base leading-relaxed text-text-body">
+        <p className="mt-5 max-w-2xl text-base leading-ds-body text-text-body">
           {lead}
         </p>
       ) : null}

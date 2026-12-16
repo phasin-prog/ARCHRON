@@ -34,7 +34,7 @@ export function Accordion({
               aria-controls={`accordion-content-${it.id}`}
               className="flex w-full items-center justify-between gap-4 p-5 text-left transition-colors hover:bg-bg-card/70"
             >
-              <span className="font-serif text-lg leading-snug text-text-heading">{it.title}</span>
+              <span className="font-serif text-lg leading-ds-caption text-text-heading">{it.title}</span>
               <span
                 className={`shrink-0 text-text-secondary/60 transition-transform duration-300 inline-flex items-center justify-center w-5 h-5 text-lg ${
                   isOpen ? "rotate-180" : ""
@@ -51,7 +51,7 @@ export function Accordion({
               }`}
             >
               <div className="overflow-hidden">
-                <div className="px-5 pb-5 text-[length:var(--type-body-sm)] leading-relaxed text-text-secondary/80">
+                <div className="px-5 pb-5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-text-secondary/80">
                   {it.content}
                 </div>
               </div>

@@ -105,6 +105,13 @@ export type ContentEntry = {
   publishedAt?: string;
   updatedAt?: string;
 
+  // Bible Vol.01 §3 — สถานะความรู้ 4 ระดับ (curator ต้องเติมเอง ไม่ default แทน)
+  epistemicStatus?:
+    | "established_knowledge"
+    | "research_interpretation"
+    | "theoretical_proposition"
+    | "archron_synthesis";
+
   // Concept Identity Block
   mainTerm?: string;
   thaiName?: string;
@@ -156,6 +163,8 @@ export type ContentEntry = {
   roots?: Roots;
   relatedCTA?: RelatedCTA;
   bodyMarkdown?: string;
+  /** ความยาวเนื้อหา (ตัวอักษร) — เติมโดย summary payload แทน bodyMarkdown เพื่อคำนวณเวลาอ่านโดยไม่ส่งเนื้อทั้งก้อน */
+  bodyLength?: number;
   coverImage?: string;
   r2ContentKey?: string;
   r2ContentUrl?: string;

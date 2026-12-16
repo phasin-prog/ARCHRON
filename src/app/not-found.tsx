@@ -1,98 +1,44 @@
-import Link from "next/link";
 import type { Metadata } from "next";
-import {
-  ArrowRightIcon,
-  BookIcon,
-  ConceptIcon,
-  ExplorerIcon,
-  HomeIcon,
-  SearchIcon,
-} from "@/components/icons";
+import Link from "next/link";
+import { ArrowRightIcon, SearchIcon } from "@/components/icons";
+import { NotFoundPlayground } from "@/components/not-found-playground";
 
 export const metadata: Metadata = {
-  title: "ไม่พบหน้าที่ต้องการ — ARCHRON",
+  title: "หน้านี้ไม่มีอะไร — ARCHRON",
+  description: "มีอะไรให้กดเล่นอยู่นะ — สนามเด็กเล่น Gestalt สั้น ๆ จาก ARCHRON",
 };
 
+// 404 ฉบับเล่นได้ — "หน้านี้ไม่มีอะไร แต่มีอะไรให้กดเล่นอยู่นะ" (แทนหน้าเดิม)
+// Gestalt playground: Similarity / Figure–Ground / Continuity / Proximity
 export default function NotFound() {
   return (
-    <main className="tpl-reference flex min-h-[70vh] flex-col items-center justify-center py-24 text-center">
-      {/* Icon */}
-      <div className="mb-8">
-        <ExplorerIcon className="h-[72px] w-[72px] text-accent/25" />
-      </div>
-
-      {/* Message */}
-      <h1 className="ds-balance font-serif text-3xl leading-ds-h1 text-text-heading sm:text-4xl">
-        ไม่พบหน้าที่ต้องการ
+    <main className="tpl-reference flex min-h-[70vh] flex-col items-center justify-center py-16 text-center">
+      <p className="ds-num text-[length:var(--type-micro)] font-medium tracking-[0.08em] text-[color:var(--color-bronze-dark)] uppercase">
+        404
+      </p>
+      <h1 className="ds-balance mt-3 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)]">
+        หน้านี้ไม่มีอะไร
       </h1>
-      <p className="mx-auto mt-4 max-w-md text-base leading-ds-body text-text-secondary/70">
-        หน้านี้อาจถูกย้าย ลบ หรือเปลี่ยนชื่อ — หรือคุณอาจพิมพ์ที่อยู่ผิด
+      <p className="mt-3 max-w-md font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-graphite)]">
+        แต่มีอะไรให้กดเล่นอยู่นะ
       </p>
 
-      {/* Suggestions */}
-      <div className="mt-10 grid gap-3 sm:grid-cols-2">
+      <NotFoundPlayground />
+
+      <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
         <Link
           href="/"
-          className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
+          className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-4 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-ink)] transition-colors duration-[var(--duration-fast)] hover:border-[var(--color-bronze)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]"
         >
-          <HomeIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
-          <div>
-            <p className="text-sm font-medium text-text-heading group-hover:text-accent">
-              กลับหน้าแรก
-            </p>
-            <p className="text-xs text-text-secondary/50">
-              เริ่มต้นสำรวจจากจุดเริ่มต้น
-            </p>
-          </div>
-          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
+          กลับหน้าแรก
+          <ArrowRightIcon className="ds-icon ds-icon-sm" />
         </Link>
-
         <Link
           href="/search"
-          className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
+          className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[var(--radius-md)] px-4 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-bronze-dark)] transition-colors duration-[var(--duration-fast)] hover:bg-[var(--color-paper)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]"
         >
-          <SearchIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
-          <div>
-            <p className="text-sm font-medium text-text-heading group-hover:text-accent">
-              ค้นหา
-            </p>
-            <p className="text-xs text-text-secondary/50">
-              ค้นแนวคิด บทความ และหน้าต่าง ๆ
-            </p>
-          </div>
-          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
-        </Link>
-
-        <Link
-          href="/concepts"
-          className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
-        >
-          <ConceptIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
-          <div>
-            <p className="text-sm font-medium text-text-heading group-hover:text-accent">
-              คลังแนวคิด
-            </p>
-            <p className="text-xs text-text-secondary/50">
-              ระบบความรู้แบบเชื่อมโยง
-            </p>
-          </div>
-          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
-        </Link>
-
-        <Link
-          href="/articles"
-          className="group flex items-center gap-3 rounded-lg border border-border/30 bg-bg-card px-5 py-4 text-left transition-all hover:border-accent/40 hover:bg-bg-card"
-        >
-          <BookIcon className="ds-icon ds-icon-lg shrink-0 text-accent/60" />
-          <div>
-            <p className="text-sm font-medium text-text-heading group-hover:text-accent">
-              บทความ
-            </p>
-            <p className="text-xs text-text-secondary/50">
-              งานอ่านที่อธิบายและตีความแนวคิด
-            </p>
-          </div>
-          <ArrowRightIcon className="ml-auto ds-icon shrink-0 text-text-secondary/30 opacity-0 transition-opacity group-hover:opacity-100" />
+          <SearchIcon className="ds-icon ds-icon-sm" />
+          ค้นหาแทน
         </Link>
       </div>
     </main>

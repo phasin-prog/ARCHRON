@@ -1,0 +1,228 @@
+{
+ "generatedAt": "2026-12-15T15:29:27.103Z",
+ "entries": [
+  {
+   "slug": "concept",
+   "layer1Canonical": {
+    "term": "Psyche",
+    "thai": "ไซคี",
+    "mainTerm": "Psyche"
+   },
+   "layer2Etymology": {
+    "originalTerm": "psukhē (Greek)",
+    "languageRoot": "Greek",
+    "roots": {
+     "etymology": "concept มาจากภาษากรีก psukhē ซึ่งเกี่ยวข้องกับลมหายใจ ชีวิต หรือวิญญาณในบางบริบทโบราณ",
+     "meaningShift": "เมื่อเข้าสู่จิตวิทยาสมัยใหม่ คำนี้ถูกใช้เพื่อพูดถึงระบบชีวิตทางจิต ไม่ใช่เพียง soul ในความหมายศาสนา",
+     "caution": "รากศัพท์ช่วยให้เห็นประวัติของคำ แต่ไม่ควรใช้แทนนิยามเชิงทฤษฎีโดยตรง"
+    }
+   },
+   "layer3Polysemy": null,
+   "layer4Collocations": null,
+   "layer5Epistemic": {
+    "epistemicStatus": null,
+    "sources": [
+     "Collected Works",
+     "การเรียบเรียงของ ARCHRON"
+    ]
+   },
+   "layer6Links": {
+    "related": [
+     "ego",
+     "unconscious",
+     "self"
+    ],
+    "retrievalPrompt": null
+   }
+  },
+  {
+   "slug": "ego",
+   "layer1Canonical": {
+    "term": "Ego",
+    "thai": "อัตตา",
+    "mainTerm": "Ego"
+   },
+   "layer2Etymology": {
+    "originalTerm": "ego (Latin)",
+    "languageRoot": "Latin",
+    "roots": {
+     "etymology": "ego เป็นคำละตินแปลว่า ฉัน",
+     "caution": "ในภาษาทั่วไป ego มักหมายถึงความถือตัว ซึ่งต่างจากความหมายเชิงเทคนิคในจิตวิทยาวิเคราะห์"
+    }
+   },
+   "layer3Polysemy": null,
+   "layer4Collocations": null,
+   "layer5Epistemic": {
+    "epistemicStatus": null,
+    "sources": [
+     "Two Essays on Analytical Psychology",
+     "การเรียบเรียงของ ARCHRON"
+    ]
+   },
+   "layer6Links": {
+    "related": [
+     "concept",
+     "persona",
+     "shadow",
+     "self"
+    ],
+    "retrievalPrompt": null
+   }
+  },
+  {
+   "slug": "persona",
+   "layer1Canonical": {
+    "term": "Persona",
+    "thai": "หน้ากากทางสังคม",
+    "mainTerm": "Persona"
+   },
+   "layer2Etymology": {
+    "originalTerm": "persona (Latin)",
+    "languageRoot": "Latin",
+    "roots": {
+     "etymology": "persona เป็นคำละติน หมายถึงหน้ากากที่นักแสดงสวมในละครกรีก-โรมัน",
+     "caution": "การโยงรากศัพท์ หน้ากาก ช่วยให้เห็นภาพ แต่ไม่ได้แปลว่า Persona เป็นเพียงการแกล้งทำเสมอไป"
+    }
+   },
+   "layer3Polysemy": null,
+   "layer4Collocations": null,
+   "layer5Epistemic": {
+    "epistemicStatus": null,
+    "sources": [
+     "Two Essays on Analytical Psychology"
+    ]
+   },
+   "layer6Links": {
+    "related": [
+     "ego",
+     "shadow",
+     "self"
+    ],
+    "retrievalPrompt": null
+   }
+  },
+  {
+   "slug": "shadow",
+   "layer1Canonical": {
+    "term": "Shadow",
+    "thai": "เงา",
+    "mainTerm": "Shadow"
+   },
+   "layer2Etymology": {
+    "originalTerm": null,
+    "languageRoot": null,
+    "roots": null
+   },
+   "layer3Polysemy": null,
+   "layer4Collocations": null,
+   "layer5Epistemic": {
+    "epistemicStatus": null,
+    "sources": [
+     "Aion",
+     "การเรียบเรียงของ ARCHRON"
+    ]
+   },
+   "layer6Links": {
+    "related": [
+     "ego",
+     "persona",
+     "self",
+     "archetype"
+    ],
+    "retrievalPrompt": null
+   }
+  },
+  {
+   "slug": "self",
+   "layer1Canonical": {
+    "term": "Self",
+    "thai": "ตัวตนทั้งหมด",
+    "mainTerm": "Self"
+   },
+   "layer2Etymology": {
+    "originalTerm": "Selbst (German)",
+    "languageRoot": "German",
+    "roots": null
+   },
+   "layer3Polysemy": null,
+   "layer4Collocations": null,
+   "layer5Epistemic": {
+    "epistemicStatus": null,
+    "sources": [
+     "Aion"
+    ]
+   },
+   "layer6Links": {
+    "related": [
+     "ego",
+     "individuation",
+     "archetype",
+     "concept"
+    ],
+    "retrievalPrompt": null
+   }
+  },
+  {
+   "slug": "archetype",
+   "layer1Canonical": {
+    "term": "Archetype",
+    "thai": "แบบฉบับดั้งเดิม",
+    "mainTerm": "Archetype"
+   },
+   "layer2Etymology": {
+    "originalTerm": "arkhetupon (Greek)",
+    "languageRoot": "Greek",
+    "roots": {
+     "etymology": "arkhetupon ภาษากรีก หมายถึง แบบแรก หรือ ต้นแบบ",
+     "caution": "archetype ไม่ใช่ภาพสำเร็จรูป การตีความเป็นภาพตายตัวเป็นความเข้าใจผิดที่พบบ่อย"
+    }
+   },
+   "layer3Polysemy": null,
+   "layer4Collocations": null,
+   "layer5Epistemic": {
+    "epistemicStatus": null,
+    "sources": [
+     "The Archetypes and the Collective Unconscious"
+    ]
+   },
+   "layer6Links": {
+    "related": [
+     "collective-unconscious",
+     "self",
+     "shadow"
+    ],
+    "retrievalPrompt": null
+   }
+  },
+  {
+   "slug": "individuation",
+   "layer1Canonical": {
+    "term": "Individuation",
+    "thai": "กระบวนการปัจเจกภาพ",
+    "mainTerm": "Individuation"
+   },
+   "layer2Etymology": {
+    "originalTerm": null,
+    "languageRoot": null,
+    "roots": null
+   },
+   "layer3Polysemy": null,
+   "layer4Collocations": null,
+   "layer5Epistemic": {
+    "epistemicStatus": null,
+    "sources": [
+     "Two Essays on Analytical Psychology",
+     "การเรียบเรียงของ ARCHRON"
+    ]
+   },
+   "layer6Links": {
+    "related": [
+     "self",
+     "ego",
+     "shadow"
+    ],
+    "retrievalPrompt": null
+   }
+  }
+ ]
+}

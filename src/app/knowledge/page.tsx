@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { PageScaffold } from "@/components/page-scaffold";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import {
   BookIcon,
   SynthesisIcon,
@@ -48,7 +48,7 @@ type ThinkerRow = {
 export type KnowledgeRow = ArticleRow | ConceptRow | ThinkerRow;
 
 export default async function KnowledgePage() {
-  const all = await getPublicEntries();
+  const all = await getPublicEntrySummaries();
   const entries = all.filter((e) => e.contentType === "article");
 
   const articles: ArticleRow[] = entries.map((e) => ({

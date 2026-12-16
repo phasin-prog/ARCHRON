@@ -181,7 +181,7 @@ export function ConstellationMindmap({
               boxShadow: focusNode.isHub ? "0 0 0 4px rgba(212,175,55,0.15)" : undefined,
             }}
           >
-            <span className="px-2 text-center font-serif text-sm leading-tight text-text-heading">
+            <span className="px-2 text-center font-serif text-sm leading-ds-h3 text-text-heading">
               {focusNode.label}
             </span>
           </span>

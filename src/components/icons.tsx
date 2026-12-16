@@ -846,10 +846,11 @@ export function LanternIcon({ className = "ds-icon ds-icon-md", style }: IconPro
 
 /* eslint-disable @next/next/no-img-element */
 // ARCHRON mark — The Spiral of Becoming (Golden Dragon Spiral)
+// SVG ตัวเดียวกัน (6KB) แทน PNG ต้นฉบับ 901KB — ลด cold-load ทุกหน้า ~150 เท่า
 export function ArchronMark({ className = "ds-icon ds-icon-md", style }: IconProps) {
   return (
     <img
-      src="/spiral_of_becoming_logo.png"
+      src="/spiral-of-becoming.svg"
       alt="Archron Mark"
       className={className}
       style={{ objectFit: "contain", ...style }}

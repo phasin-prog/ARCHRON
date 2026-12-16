@@ -64,12 +64,12 @@ export function InteractiveTimeline({ items = [] }: InteractiveTimelineProps) {
               </div>
 
               {/* Title */}
-              <h5 className="font-heading text-base md:text-lg font-semibold text-text-heading group-hover:text-accent transition-colors leading-snug">
+              <h5 className="font-heading text-base md:text-lg font-semibold text-text-heading group-hover:text-accent transition-colors leading-ds-caption">
                 {item.title}
               </h5>
 
               {/* Description */}
-              <p className="text-sm text-text-body mt-1.5 leading-relaxed">
+              <p className="text-sm text-text-body mt-1.5 leading-ds-body">
                 {item.description}
               </p>
             </div>

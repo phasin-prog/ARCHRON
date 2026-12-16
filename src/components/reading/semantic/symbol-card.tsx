@@ -73,7 +73,7 @@ export function SymbolCard({
 
           {/* Short Meaning */}
           <div className="mt-3.5 relative z-10">
-            <p className="text-sm text-text-body leading-relaxed">
+            <p className="text-sm text-text-body leading-ds-body">
               {shortMeaning}
             </p>
           </div>

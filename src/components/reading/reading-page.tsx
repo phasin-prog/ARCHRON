@@ -20,9 +20,10 @@ import {
 import { Tooltip } from "@/components/tooltip";
 import { ContentCardList } from "@/components/content-card";
 import { ReadingDock } from "@/components/reading/reading-dock";
+import { ReadingMobileBar } from "@/components/reading/reading-mobile-bar";
+import { CommentSectionGate } from "@/components/reading/comment-section-gate";
 import { ReadingExperienceSuite } from "@/components/reading/reading-experience-suite";
 import { ReadingProgress } from "@/components/reading/reading-progress";
-import { ScrollProgressBar } from "@/components/reading/scroll-progress-bar";
 import { ViewCounter } from "@/components/reading/view-counter";
 import { ReadCompletionTracker } from "@/components/reading/read-completion-tracker";
 import { FontSizeControl } from "@/components/reading/font-size-control";
@@ -230,22 +231,10 @@ export async function ReadingPage({
   const nextEntry =
     navIdx >= 0 && navIdx < navPool.length - 1 ? navPool[navIdx + 1] : null;
 
-  const totalSections = [
-    entry.visualExplanation,
-    entry.technicalMeaning,
-    entry.realWorldExamples,
-    entry.bodyMarkdown?.trim(),
-    entry.roots?.caution,
-    entry.roots && (entry.roots.etymology || entry.roots.historicalUsage || entry.roots.meaningShift),
-    entry.references.length > 0,
-    entry.relatedConcepts.length > 0,
-  ].filter(Boolean).length;
-
   return (
     <div className="mx-auto max-w-[760px] px-5 sm:px-8">
       {/* แถบความคืบหน้าการอ่าน */}
       <ReadingProgress />
-      <ScrollProgressBar totalSections={totalSections} />
 
       <main id="reading-article" className="relative z-10 w-full pb-24 pt-10">
           {/* Breadcrumb + Font Size */}
@@ -401,28 +390,22 @@ export async function ReadingPage({
           </section>
         ) : null}
 
-        {/* CTA — สนับสนุนโครงการ */}
-        <aside className="scroll-reveal mt-16 overflow-hidden rounded-md border border-border/30 bg-bg-card/50 p-7 md:p-9">
-          <div>
-            <span className="text-xs leading-ds-caption text-accent">
-              สนับสนุน ARCHRON
-            </span>
-            <h2 className="ds-balance mt-3 font-serif text-2xl leading-ds-h3 text-text-heading">
-              สนับสนุนคลังความรู้ที่คุณกำลังอ่าน
-            </h2>
-            <p className="mt-3 max-w-xl text-base leading-ds-body text-text-body">
-              ARCHRON เป็นโครงการคลังความรู้อิสระที่ยังเติบโตต่อเนื่อง — ทุกการสนับสนุนช่วยให้เราเขียนและเชื่อมโยงความรู้ได้มากขึ้น
-            </p>
-            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <Link
-                href="/support"
-                className="inline-flex items-center gap-2 rounded-sm bg-gradient-to-br from-accent to-accent px-6 py-3 text-sm font-semibold text-text-inverse transition-transform hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
-              >
-                สนับสนุนโครงการ
-                <ArrowRightIcon className="ds-icon ds-icon-sm" />
-              </Link>
-            </div>
-          </div>
+        {/* ความคิดเห็น (PRD §07) — ซ่อนตัวเองเมื่อยังไม่ตั้งค่า Clerk */}
+        <CommentSectionGate section={section} slug={entry.slug} />
+
+        {/* CTA — สนับสนุนโครงการ (การ์ดเล็ก เชิญเบา ๆ ไม่กดดัน) */}
+        <aside className="scroll-reveal mt-10 flex flex-wrap items-center gap-x-4 gap-y-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] px-4 py-3">
+          <p className="min-w-0 flex-1 text-[length:var(--type-caption)] leading-ds-body-sm text-[color:var(--color-graphite)]">
+            <span className="font-semibold text-[color:var(--color-ink)]">สนับสนุน ARCHRON</span>
+            {" — "}คลังความรู้อิสระที่ยังเติบโตต่อเนื่อง หากสะดวก ร่วมสนับสนุนได้
+          </p>
+          <Link
+            href="/support"
+            className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] px-3 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)] transition-colors duration-[var(--duration-fast)] hover:border-[var(--color-bronze)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]"
+          >
+            สนับสนุน
+            <ArrowRightIcon className="ds-icon ds-icon-xs" />
+          </Link>
         </aside>
 
         {/* สถิติผู้เยี่ยมชมต่อบทความ */}
@@ -495,6 +478,7 @@ export async function ReadingPage({
 
       {/* แถบเครื่องมือหน้าอ่าน */}
       <ReadingDock slug={entry.slug} />
+      <ReadingMobileBar slug={entry.slug} />
       <ReadingExperienceSuite
         slug={entry.slug}
         title={entry.mainTerm ?? entry.title}

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageScaffold } from "@/components/page-scaffold";
 import { EmptyState } from "@/components/empty-state";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import { getLibraryArticles } from "@/lib/content/routing";
 import { ArticlesBrowser } from "@/components/articles/articles-browser";
 import { ArrowRightIcon } from "@/components/icons";
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export const revalidate = 300;
 
 export default async function ArticlesPage() {
-  const published = await getPublicEntries();
+  const published = await getPublicEntrySummaries();
   const articles = getLibraryArticles(published);
 
   return (

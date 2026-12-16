@@ -8,6 +8,7 @@ import {
   EditIcon,
   VolumeIcon,
 } from "@/components/icons";
+import { haptic } from "@/lib/mobile/feedback";
 import {
   DEFAULT_READING_PREFS,
   loadReadingPreferences,
@@ -31,10 +32,10 @@ const THEME_STYLES: Record<
   ReadingTheme,
   { attr: "paper" | "white" | "sepia" | "dark"; bg: string; text: string; heading: string }
 > = {
-  paper: { attr: "paper", bg: "#F7F6F2", text: "#20201E", heading: "#20201E" },
-  sepia: { attr: "sepia", bg: "#F1E8D7", text: "#463C30", heading: "#2E261E" },
-  night: { attr: "dark", bg: "#191A1C", text: "#E7E5DF", heading: "#F7F6F2" },
-  contrast: { attr: "white", bg: "#FFFFFF", text: "#252525", heading: "#20201E" },
+  paper: { attr: "paper", bg: "oklch(0.971 0.008 90)", text: "oklch(0.240 0.006 95)", heading: "oklch(0.240 0.006 95)" },
+  sepia: { attr: "sepia", bg: "oklch(0.928 0.024 78)", text: "oklch(0.355 0.028 65)", heading: "oklch(0.300 0.030 65)" },
+  night: { attr: "dark", bg: "oklch(0.215 0.006 260)", text: "oklch(0.920 0.008 85)", heading: "oklch(0.971 0.008 90)" },
+  contrast: { attr: "white", bg: "oklch(0.995 0.000 0)", text: "oklch(0.260 0.000 0)", heading: "oklch(0.240 0.006 95)" },
 };
 
 export function ReadingExperienceSuite({
@@ -178,6 +179,7 @@ export function ReadingExperienceSuite({
   };
 
   const toggleBookmark = async () => {
+    haptic(10);
     if (bookmarked) {
       await deleteRecord("bookmarks", slug);
       setBookmarked(false);
@@ -240,7 +242,7 @@ export function ReadingExperienceSuite({
     <>
       {/* Resume Reading Toast */}
       {resumePct !== null && (
-        <div className="ds-num fixed bottom-16 left-1/2 z-40 flex -translate-x-1/2 items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-bronze)] bg-[var(--color-white)] px-4 py-2 text-[length:var(--type-caption)]">
+        <div className="ds-num fixed bottom-[calc(116px+env(safe-area-inset-bottom,0px))] lg:bottom-16 left-1/2 z-40 flex -translate-x-1/2 items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-bronze)] bg-[var(--color-white)] px-4 py-2 text-[length:var(--type-caption)]">
           <span className="text-[var(--color-ink)]">อ่านค้างไว้ที่ {resumePct}%</span>
           <button
             type="button"
@@ -265,7 +267,7 @@ export function ReadingExperienceSuite({
       )}
 
       {/* Editorial Reading Bar (4 Themes directly clickable + Controls, zero blur/shadow) */}
-      <div className="fixed bottom-4 left-1/2 z-40 flex max-w-[96vw] -translate-x-1/2 flex-wrap items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5">
+      <div className="fixed bottom-[calc(64px+env(safe-area-inset-bottom,0px))] left-1/2 z-40 flex max-w-[96vw] -translate-x-1/2 flex-wrap items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5 lg:bottom-4">
         {/* Direct 1-click 4 Reading Themes */}
         <div className="flex items-center gap-1 pr-1.5 border-r border-[var(--color-line)]" role="group" aria-label="เลือกธีมการอ่าน">
           {(
@@ -358,7 +360,7 @@ export function ReadingExperienceSuite({
         <div
           role="dialog"
           aria-label="ตั้งค่าการอ่าน"
-          className="ds-num fixed bottom-16 left-1/2 z-40 w-[min(92vw,420px)] -translate-x-1/2 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4"
+          className="ds-num fixed bottom-[calc(116px+env(safe-area-inset-bottom,0px))] lg:bottom-16 left-1/2 z-40 w-[min(92vw,420px)] -translate-x-1/2 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4"
         >
           <div className="flex items-center justify-between border-b border-[var(--color-line)] pb-2.5">
             <h3 className="text-[length:var(--type-body-sm)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
@@ -477,7 +479,7 @@ export function ReadingExperienceSuite({
         <div
           role="dialog"
           aria-label="บันทึกส่วนตัวสำหรับหน้านี้"
-          className="fixed bottom-16 left-1/2 z-40 max-h-[70vh] w-[min(92vw,440px)] -translate-x-1/2 overflow-y-auto rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4"
+          className="fixed bottom-[calc(116px+env(safe-area-inset-bottom,0px))] lg:bottom-16 left-1/2 z-40 max-h-[70vh] w-[min(92vw,440px)] -translate-x-1/2 overflow-y-auto rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4"
         >
           <div className="flex items-center justify-between border-b border-[var(--color-line)] pb-2.5">
             <h3 className="text-[length:var(--type-body-sm)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
@@ -541,7 +543,7 @@ export function ReadingExperienceSuite({
         <div
           role="dialog"
           aria-label="อ่านออกเสียง"
-          className="ds-num fixed bottom-16 left-1/2 z-40 w-[min(92vw,360px)] -translate-x-1/2 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-3"
+          className="ds-num fixed bottom-[calc(116px+env(safe-area-inset-bottom,0px))] lg:bottom-16 left-1/2 z-40 w-[min(92vw,360px)] -translate-x-1/2 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-3"
         >
           <div className="flex items-center justify-between border-b border-[var(--color-line)] pb-2">
             <h3 className="text-[length:var(--type-body-sm)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">

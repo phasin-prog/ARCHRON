@@ -50,6 +50,50 @@ export function hexToRgb(hex: string): RgbColor {
   };
 }
 
+const OKLCH_PATTERN =
+  /^oklch\(\s*([0-9]*\.?[0-9]+)\s+([0-9]*\.?[0-9]+)\s+([0-9]*\.?[0-9]+)(?:deg)?\s*(?:\/\s*[0-9]*\.?[0-9]+%?\s*)?\)$/i;
+
+/** OKLCH (CSS Color 4) → linear sRGB channels [0,1] (clamped to gamut). */
+export function oklchToLinearRgb(l: number, c: number, hueDeg: number): RgbColor01 {
+  const h = (hueDeg * Math.PI) / 180;
+  const a = c * Math.cos(h);
+  const b = c * Math.sin(h);
+  const l_ = l + 0.3963377774 * a + 0.2158037573 * b;
+  const m_ = l - 0.1055613458 * a - 0.0638541728 * b;
+  const s_ = l - 0.0894841775 * a - 1.2914855480 * b;
+  const l3 = l_ * l_ * l_;
+  const m3 = m_ * m_ * m_;
+  const s3 = s_ * s_ * s_;
+  const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
+  return {
+    r: clamp01(4.0767416621 * l3 - 3.3077115913 * m3 + 0.2309699292 * s3),
+    g: clamp01(-1.2684380046 * l3 + 2.6097574011 * m3 - 0.3413193965 * s3),
+    b: clamp01(-0.0041960863 * l3 - 0.7034186147 * m3 + 1.7076147010 * s3),
+  };
+}
+
+export interface RgbColor01 {
+  readonly r: number;
+  readonly g: number;
+  readonly b: number;
+}
+
+/** Parse hex or oklch() color string → 8-bit sRGB channels. */
+export function parseColorToRgb(color: string): RgbColor {
+  const trimmed = color.trim();
+  if (trimmed.startsWith("#")) return hexToRgb(trimmed);
+  const m = OKLCH_PATTERN.exec(trimmed);
+  if (!m) {
+    throw new Error(`Unsupported color "${color}". Expected #RGB, #RRGGBB, or oklch(L C H).`);
+  }
+  const lin = oklchToLinearRgb(Number(m[1]), Number(m[2]), Number(m[3]));
+  const gamma = (v: number) => {
+    const srgb = v <= 0.0031308 ? 12.92 * v : 1.055 * v ** (1 / 2.4) - 0.055;
+    return Math.round(Math.min(1, Math.max(0, srgb)) * 255);
+  };
+  return { r: gamma(lin.r), g: gamma(lin.g), b: gamma(lin.b) };
+}
+
 function linearizeChannel(channel255: number): number {
   const srgb = channel255 / 255;
   return srgb <= 0.03928 ? srgb / 12.92 : ((srgb + 0.055) / 1.055) ** 2.4;
@@ -59,7 +103,7 @@ function linearizeChannel(channel255: number): number {
  * Computes WCAG 2.2 relative luminance `L` in `[0, 1]` for a hex color.
  */
 export function relativeLuminance(hex: string): number {
-  const { r, g, b } = hexToRgb(hex);
+  const { r, g, b } = parseColorToRgb(hex);
   const rLin = linearizeChannel(r);
   const gLin = linearizeChannel(g);
   const bLin = linearizeChannel(b);

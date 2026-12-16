@@ -37,7 +37,7 @@ export class ReadingErrorBoundary extends Component<Props, State> {
           <h1 className="mt-6 font-serif text-2xl text-text-heading">
             {this.props.fallbackTitle || "เกิดข้อผิดพลาดในการโหลดเนื้อหา"}
           </h1>
-          <p className="mt-3 text-sm leading-relaxed text-text-secondary/70">
+          <p className="mt-3 text-sm leading-ds-body text-text-secondary/70">
             ไม่สามารถแสดงเนื้อหาได้ในขณะนี้ อาจเกิดจากปัญหาการเชื่อมต่อ กรุณาลองใหม่ในภายหลัง
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">

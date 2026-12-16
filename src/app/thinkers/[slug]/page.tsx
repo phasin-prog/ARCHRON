@@ -180,7 +180,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
           </div>
 
           {t.quote && (
-            <blockquote className="mt-8 border-l border-accent/50 pl-5 font-serif text-lg italic leading-relaxed text-accent">
+            <blockquote className="mt-8 border-l border-accent/50 pl-5 font-serif text-lg italic leading-ds-body-sm text-accent">
               &ldquo;{t.quote}&rdquo;
             </blockquote>
           )}
@@ -227,7 +227,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
           <div className="archron-panel mt-6 p-6">
             <ul className="space-y-3">
               {t.masterpieces.map((m) => (
-                <li key={m} className="flex items-start gap-2.5 text-sm leading-relaxed text-text-body">
+                <li key={m} className="flex items-start gap-2.5 text-sm leading-ds-body-sm text-text-body">
                   {m}
                 </li>
               ))}

@@ -1,6 +1,6 @@
 // app/sitemap.ts — ARCHRON Phase 20: SEO Sitemap Architecture
 import type { MetadataRoute } from "next";
-import { getPublicEntries, getPublicReadingSets } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries, getPublicReadingSets } from "@/lib/content/publishing/public-source";
 import { THEMES } from "@/lib/content/core/seeds/themes";
 import { isArticleRouteEntry, isConceptRouteEntry } from "@/lib/content/routing";
 
@@ -42,7 +42,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   // Published entries from DB (fallback static seed)
-  const published = await getPublicEntries();
+  const published = await getPublicEntrySummaries();
 
   // articles
   const articleRoutes = published

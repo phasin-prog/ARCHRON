@@ -66,7 +66,7 @@ const SourceCard = memo(function SourceCard({
             )}
           </div>
 
-          <h3 className="font-serif text-lg font-bold leading-snug text-text-heading group-hover:text-accent transition-colors">
+          <h3 className="font-serif text-lg font-bold leading-ds-h3 text-text-heading group-hover:text-accent transition-colors">
             {s.title}
           </h3>
 
@@ -76,7 +76,7 @@ const SourceCard = memo(function SourceCard({
             </p>
           )}
           {s.citationNote && (
-            <p className="text-xs text-text-secondary leading-relaxed bg-bg-elevated/40 p-3 rounded border border-border/10">
+            <p className="text-xs text-text-secondary leading-ds-body bg-bg-elevated/40 p-3 rounded border border-border/10">
               {s.citationNote}
             </p>
           )}

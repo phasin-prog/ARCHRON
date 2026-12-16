@@ -19,7 +19,7 @@ export function ResponsiveImage({ src, alt, title, className = "", ...props }: I
         {...props}
       />
       {captionText && (
-        <figcaption className="mt-2.5 max-w-2xl text-center text-xs italic leading-relaxed text-text-secondary">
+        <figcaption className="mt-2.5 max-w-2xl text-center text-xs italic leading-ds-body-sm text-text-secondary">
           {captionText}
         </figcaption>
       )}

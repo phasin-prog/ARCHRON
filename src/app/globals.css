@@ -16,40 +16,40 @@
 }
 
 /* Site-wide live reading theme support (Paper default) */
-html[data-reading-theme="paper"] {
-  --color-paper: #F7F6F2;
-  --color-white: #FFFFFF;
-  --color-ink: #20201E;
+[data-reading-theme="paper"] {
+  --color-paper: oklch(0.971 0.008 90);
+  --color-white: oklch(0.992 0.003 90);
+  --color-ink: oklch(0.240 0.006 95);
   --color-graphite: #454541;
   --color-stone: #8C8981;
-  --color-line: #E4E1D9;
+  --color-line: oklch(0.905 0.012 88);
 }
 
-html[data-reading-theme="white"] {
-  --color-paper: #FFFFFF;
-  --color-white: #FFFFFF;
-  --color-ink: #252525;
+[data-reading-theme="white"] {
+  --color-paper: oklch(0.995 0.000 0);
+  --color-white: oklch(0.985 0.002 90);
+  --color-ink: oklch(0.260 0.000 0);
   --color-graphite: #454541;
   --color-stone: #8C8981;
-  --color-line: #E4E1D9;
+  --color-line: oklch(0.908 0.008 90);
 }
 
-html[data-reading-theme="sepia"] {
-  --color-paper: #F1E8D7;
-  --color-white: #F7F0E2;
-  --color-ink: #463C30;
+[data-reading-theme="sepia"] {
+  --color-paper: oklch(0.928 0.024 78);
+  --color-white: oklch(0.952 0.020 80);
+  --color-ink: oklch(0.355 0.028 65);
   --color-graphite: #5C5042;
   --color-stone: #7D705F;
-  --color-line: #DDD0BA;
+  --color-line: oklch(0.858 0.028 78);
 }
 
-html[data-reading-theme="dark"] {
-  --color-paper: #191A1C;
-  --color-white: #212326;
-  --color-ink: #E7E5DF;
+[data-reading-theme="dark"] {
+  --color-paper: oklch(0.215 0.006 260);
+  --color-white: oklch(0.255 0.007 260);
+  --color-ink: oklch(0.920 0.008 85);
   --color-graphite: #C2BFB7;
   --color-stone: #8C8981;
-  --color-line: #2E3136;
+  --color-line: oklch(0.315 0.009 260);
   --color-bronze-dark: #B79C71;
   --color-input-border: #383B40;
 }
@@ -64,6 +64,7 @@ html[data-reading-theme="dark"] {
     line-height: var(--leading-body);
     -webkit-font-smoothing: antialiased;
     text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
   }
 
   h1,
@@ -99,6 +100,15 @@ html[data-reading-theme="dark"] {
 
 /* Container utility aligned with Design Bible v1.0 Swiss Grid */
 .tpl-content {
+  width: 100%;
+  max-width: var(--container-main);
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
+}
+
+/* tpl-reference ใช้ทั่วหน้า scaffold/header/nav แต่ definition หายไปหลัง migration
+   ทำให้หัวข้อชิดขอบจอที่ 320px — คืนค่าเป็น container มาตรฐานเดียวกับ tpl-content */
+.tpl-reference {
   width: 100%;
   max-width: var(--container-main);
   margin-inline: auto;
@@ -233,6 +243,24 @@ html[data-reading-theme="dark"] {
 
 .md-body strong {
   font-weight: var(--font-weight-bold);
+}
+
+/* Bible §12: clip horizontal overflow without breaking position:sticky
+   (overflow-x:hidden on html/body breaks sticky TOC/sidebar in WebKit) */
+html,
+body {
+  overflow-x: clip;
+}
+
+/* PRD §17 — Mobile Snappy Mode: below desktop, long token durations collapse
+   to fast ones so taps feel instant; spatial motion still respects the
+   reduced-motion guard below. */
+@media (max-width: 1023px) {
+  :root {
+    --duration-moderate: 150ms;
+    --duration-slow: 150ms;
+    --duration-slower: 200ms;
+  }
 }
 
 /* Intentional reduced-motion guard: disable spatial motion, preserve subtle opacity/color feedback */

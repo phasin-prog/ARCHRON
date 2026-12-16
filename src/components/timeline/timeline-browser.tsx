@@ -154,7 +154,7 @@ export function TimelineBrowser() {
                 {ev.title}
               </h3>
 
-              <p className="text-sm text-text-body/90 leading-relaxed">
+              <p className="text-sm text-text-body/90 leading-ds-body">
                 {ev.description}
               </p>
 

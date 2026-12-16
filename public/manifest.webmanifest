@@ -1,0 +1,20 @@
+{
+  "name": "ARCHRON — คลังความรู้เพื่อเข้าใจจิตใจมนุษย์",
+  "short_name": "ARCHRON",
+  "description": "คลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์ ปรัชญา และมนุษยศาสตร์ ในรูปแบบโครงข่ายความรู้",
+  "lang": "th",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F6F2",
+  "theme_color": "#F7F6F2",
+  "icons": [
+    {
+      "src": "/archron-logo.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

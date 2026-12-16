@@ -27,7 +27,7 @@ export function CitationNote({
       </span>
 
       {/* Note Content */}
-      <div className="flex-1 text-text-body leading-relaxed pt-0.5">
+      <div className="flex-1 text-text-body leading-ds-body-sm pt-0.5">
         <span>{text}</span>
 
         {/* Source URL Link */}

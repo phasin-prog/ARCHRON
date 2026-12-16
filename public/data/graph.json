@@ -1,0 +1,222 @@
+{
+ "generatedAt": "2026-12-15T15:29:27.101Z",
+ "nodes": [
+  {
+   "slug": "concept",
+   "title": "Psyche",
+   "contentType": "concept"
+  },
+  {
+   "slug": "ego",
+   "title": "Ego",
+   "contentType": "concept"
+  },
+  {
+   "slug": "persona",
+   "title": "Persona",
+   "contentType": "concept"
+  },
+  {
+   "slug": "shadow",
+   "title": "Shadow",
+   "contentType": "concept"
+  },
+  {
+   "slug": "self",
+   "title": "Self",
+   "contentType": "concept"
+  },
+  {
+   "slug": "archetype",
+   "title": "Archetype",
+   "contentType": "concept"
+  },
+  {
+   "slug": "individuation",
+   "title": "Individuation",
+   "contentType": "concept"
+  },
+  {
+   "slug": "carl-jung",
+   "title": "Carl Jung",
+   "contentType": "person"
+  },
+  {
+   "slug": "night-sea-journey",
+   "title": "การเดินทางทางทะเลในยามค่ำคืน: การเผชิญหน้ากับจิตไร้สำนึก",
+   "contentType": "article"
+  },
+  {
+   "slug": "decoding-archetypes",
+   "title": "ถอดรหัสแบบฉบับดั้งเดิม: วิธีที่ตำนานจัดรูปประสบการณ์ของเรา",
+   "contentType": "article"
+  },
+  {
+   "slug": "guide-pricing",
+   "title": "Guide Pricing",
+   "contentType": "source-note"
+  }
+ ],
+ "edges": [
+  {
+   "from": "concept",
+   "to": "ego",
+   "type": "part-of"
+  },
+  {
+   "from": "concept",
+   "to": "unconscious",
+   "type": "part-of"
+  },
+  {
+   "from": "concept",
+   "to": "self",
+   "type": "related"
+  },
+  {
+   "from": "ego",
+   "to": "concept",
+   "type": "part-of"
+  },
+  {
+   "from": "ego",
+   "to": "persona",
+   "type": "related"
+  },
+  {
+   "from": "ego",
+   "to": "shadow",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "ego",
+   "to": "self",
+   "type": "part-of"
+  },
+  {
+   "from": "persona",
+   "to": "ego",
+   "type": "related"
+  },
+  {
+   "from": "persona",
+   "to": "shadow",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "persona",
+   "to": "self",
+   "type": "part-of"
+  },
+  {
+   "from": "shadow",
+   "to": "ego",
+   "type": "related"
+  },
+  {
+   "from": "shadow",
+   "to": "persona",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "shadow",
+   "to": "self",
+   "type": "related"
+  },
+  {
+   "from": "shadow",
+   "to": "archetype",
+   "type": "related"
+  },
+  {
+   "from": "self",
+   "to": "ego",
+   "type": "part-of"
+  },
+  {
+   "from": "self",
+   "to": "individuation",
+   "type": "related"
+  },
+  {
+   "from": "self",
+   "to": "archetype",
+   "type": "related"
+  },
+  {
+   "from": "self",
+   "to": "concept",
+   "type": "related"
+  },
+  {
+   "from": "archetype",
+   "to": "collective-unconscious",
+   "type": "part-of"
+  },
+  {
+   "from": "archetype",
+   "to": "self",
+   "type": "related"
+  },
+  {
+   "from": "archetype",
+   "to": "shadow",
+   "type": "related"
+  },
+  {
+   "from": "individuation",
+   "to": "self",
+   "type": "source-of"
+  },
+  {
+   "from": "individuation",
+   "to": "ego",
+   "type": "related"
+  },
+  {
+   "from": "individuation",
+   "to": "shadow",
+   "type": "related"
+  },
+  {
+   "from": "carl-jung",
+   "to": "self",
+   "type": "source-of"
+  },
+  {
+   "from": "carl-jung",
+   "to": "shadow",
+   "type": "source-of"
+  },
+  {
+   "from": "carl-jung",
+   "to": "archetype",
+   "type": "source-of"
+  },
+  {
+   "from": "carl-jung",
+   "to": "individuation",
+   "type": "source-of"
+  },
+  {
+   "from": "night-sea-journey",
+   "to": "unconscious",
+   "type": "related"
+  },
+  {
+   "from": "night-sea-journey",
+   "to": "individuation",
+   "type": "used-in"
+  },
+  {
+   "from": "decoding-archetypes",
+   "to": "archetype",
+   "type": "related"
+  },
+  {
+   "from": "decoding-archetypes",
+   "to": "collective-unconscious",
+   "type": "part-of"
+  }
+ ]
+}

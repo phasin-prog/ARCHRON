@@ -46,7 +46,7 @@ const ExploreEntryCard = memo(function ExploreEntryCard({ entry }: { entry: Cont
             {entry.contentType === "concept" ? "แนวคิด" : "บทความ"}
           </span>
         </div>
-        <h3 className="font-serif text-lg leading-snug text-text-heading transition-colors group-hover:text-accent">
+        <h3 className="font-serif text-lg leading-ds-h3 text-text-heading transition-colors group-hover:text-accent">
           {entry.title}
         </h3>
         {entry.subtitle && (

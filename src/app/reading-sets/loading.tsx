@@ -5,7 +5,7 @@ export default function ReadingSetsLoading() {
         <div className="mb-10 space-y-3">
           <div className="h-4 w-20 animate-pulse rounded bg-surface-3" />
           <div className="h-10 w-48 animate-pulse rounded bg-surface-3" />
-          <div className="h-5 w-96 animate-pulse rounded bg-surface-3" />
+          <div className="h-5 w-full max-w-96 animate-pulse rounded bg-surface-3" />
         </div>
         <div className="space-y-4">
           {Array.from({ length: 3 }).map((_, i) => (

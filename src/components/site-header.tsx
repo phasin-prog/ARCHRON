@@ -113,7 +113,7 @@ export function SiteHeader() {
                     คลังความรู้
                     <ChevronDownIcon className="ds-icon ds-icon-xs transition-transform duration-150 group-hover:rotate-180" />
                   </Link>
-                  <div className="pointer-events-none absolute left-0 top-[calc(100%+8px)] z-50 w-[440px] rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-2 opacity-0 transition-opacity duration-150 group-hover:pointer-events-auto group-hover:opacity-100 focus-within:pointer-events-auto focus-within:opacity-100">
+                  <div className="pointer-events-none absolute left-0 top-[calc(100%+8px)] z-50 w-[440px] max-w-[calc(100vw-2rem)] rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-2 opacity-0 transition-opacity duration-150 group-hover:pointer-events-auto group-hover:opacity-100 focus-within:pointer-events-auto focus-within:opacity-100">
                     <div className="grid grid-cols-2 gap-0.5">
                       {KNOWLEDGE_SUB.map((sub) => {
                         const subActive = pathname === sub.href || pathname?.startsWith(sub.href + "/");

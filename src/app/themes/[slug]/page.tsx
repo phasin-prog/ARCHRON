@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getPublicEntries } from "@/lib/content/publishing/public-source";
+import { getPublicEntrySummaries } from "@/lib/content/publishing/public-source";
 import { THEMES, themeByKey, entriesForTheme } from "@/lib/content/core/seeds/themes";
 import { contentTypeMeta } from "@/lib/content/core/cosmology";
 import { breadcrumbLd, organizationLd } from "@/lib/content/seo/structured-data";
@@ -41,7 +41,7 @@ export default async function ThemePage({
   const theme = themeByKey(slug);
   if (!theme) notFound();
 
-  const entries = await getPublicEntries();
+  const entries = await getPublicEntrySummaries();
   const matched = entriesForTheme(entries, theme.key);
 
   const ldJson = {

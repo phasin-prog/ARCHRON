@@ -177,7 +177,7 @@ export function ExternalLinksBrowser({ categories }: { categories: ExternalCateg
                           <ExternalLinkIcon className="shrink-0 ds-icon ds-icon-sm text-text-secondary/40 transition-colors group-hover:text-accent" />
                         </div>
 
-                        <h3 className="mt-3 font-serif text-lg leading-snug text-text-heading transition-colors group-hover:text-accent">
+                        <h3 className="mt-3 font-serif text-lg leading-ds-h3 text-text-heading transition-colors group-hover:text-accent">
                           {item.title}
                         </h3>
                         <p className="mt-2 text-xs leading-ds-body text-text-body/85">

@@ -69,7 +69,7 @@ export default function AboutPage() {
               <h2 className="font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
                 {item.title}
               </h2>
-              <p className="mt-2 text-[length:var(--type-body-sm)] leading-[1.6] text-[color:var(--color-graphite)]">{item.desc}</p>
+              <p className="mt-2 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">{item.desc}</p>
             </div>
             <span className="mt-4 inline-flex items-center gap-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
               เปิดดู <ArrowRightIcon className="ds-icon ds-icon-xs" />

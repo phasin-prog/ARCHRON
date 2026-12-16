@@ -45,7 +45,7 @@ export function SealDetailModal({ seal, earnedAt, onClose }: SealDetailModalProp
         <p className="mt-4 text-sm text-text-secondary">
           {colorName} · Level {seal.level} {levelLabel && `· ${levelLabel}`}
         </p>
-        <p className="mt-4 font-serif text-sm leading-relaxed text-text-body">
+        <p className="mt-4 font-serif text-sm leading-ds-body text-text-body">
           {seal.description}
         </p>
         <p className="mt-2 text-xs text-text-secondary">

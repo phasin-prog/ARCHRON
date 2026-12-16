@@ -122,6 +122,7 @@ export type ContentEntry = {
   shortDescription?: string;
   subtitle?: string;
   series?: string;
+  chapterNumber?: number;
   volume?: string;
   aliases?: string[];
   bornYear?: string;

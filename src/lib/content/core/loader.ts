@@ -2,6 +2,7 @@ import type { ContentEntry } from "@/types/content";
 import { entrySchema, learningPathSchema, courseSchema } from "@/types/content-schemas";
 import { entries as SEED_ENTRIES } from "@/lib/content/core/seeds/entries";
 import { getWebContentEntries } from "@/lib/content/core/web-content-loader";
+import { normalizeDisciplines } from "@/lib/content/core/curriculum-series";
 import { READING_SETS } from "@/lib/content/core/seeds/reading-sets";
 import { PRD_DISCIPLINES, getPrdDisciplineBySlug, type PrdDiscipline } from "@/lib/content/core/seeds/prd-disciplines";
 import {
@@ -35,11 +36,13 @@ const FRAMEWORK_TO_DISCIPLINE: Record<string, string> = {
 };
 
 function inferDisciplines(entry: ContentEntry): string[] {
-  if (entry.discipline && entry.discipline.length > 0) return entry.discipline;
+  if (entry.discipline && entry.discipline.length > 0) {
+    return normalizeDisciplines(entry.discipline, entry.series);
+  }
   if (entry.framework && FRAMEWORK_TO_DISCIPLINE[entry.framework]) {
     return [FRAMEWORK_TO_DISCIPLINE[entry.framework]];
   }
-  return ["psychology"];
+  return normalizeDisciplines(undefined, entry.series);
 }
 
 function estimateReadingTime(entry: ContentEntry): number {

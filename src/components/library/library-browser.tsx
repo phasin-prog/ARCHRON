@@ -5,12 +5,16 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import type { ContentEntry } from "@/types/content";
 import type { PrdDiscipline } from "@/lib/content/core/seeds/prd-disciplines";
+import {
+  CURRICULUM_SERIES,
+  getCurriculumSeriesMeta,
+} from "@/lib/content/core/curriculum-series";
 import { contentEntryHref } from "@/lib/content/routing";
 import { contentTypeMeta } from "@/lib/content/core/cosmology";
 import { resolveIconElement } from "@/lib/content/core/icon-map";
 import { ArrowRightIcon, SearchIcon } from "@/components/icons";
 
-const PAGE_SIZE = 12;
+const PAGE_SIZE = 20;
 
 const DIFFICULTY_LABEL: Record<string, string> = {
   all: "ทุกระดับ",
@@ -41,25 +45,42 @@ export function LibraryBrowser({
   const searchParams = useSearchParams();
 
   const [query, setQuery] = useState(searchParams.get("q") ?? "");
+  const [series, setSeries] = useState(searchParams.get("series") ?? "all");
   const [discipline, setDiscipline] = useState(searchParams.get("discipline") ?? "all");
   const [contentType, setContentType] = useState(searchParams.get("type") ?? "all");
   const [difficulty, setDifficulty] = useState(searchParams.get("difficulty") ?? "all");
   const [topic, setTopic] = useState(searchParams.get("topic") ?? "all");
-  const [sort, setSort] = useState(searchParams.get("sort") ?? "latest");
+  const [sort, setSort] = useState(searchParams.get("sort") ?? "curriculum");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  const seriesCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    let standalone = 0;
+    for (const e of entries) {
+      if (e.status !== "published") continue;
+      if (e.series) {
+        counts.set(e.series, (counts.get(e.series) ?? 0) + 1);
+      } else {
+        standalone++;
+      }
+    }
+    return { counts, standalone, total: entries.filter((e) => e.status === "published").length };
+  }, [entries]);
 
   const allTopics = useMemo(() => {
     const set = new Set<string>();
     for (const e of entries) {
+      if (series !== "all" && series !== "core" && e.series !== series) continue;
       for (const t of e.topics ?? []) set.add(t);
     }
-    return Array.from(set).sort();
-  }, [entries]);
+    return Array.from(set).sort((a, b) => a.localeCompare(b, "th"));
+  }, [entries, series]);
 
   const syncUrl = (next: Record<string, string>) => {
     const params = new URLSearchParams();
     const merged = {
       q: query,
+      series,
       discipline,
       type: contentType,
       difficulty,
@@ -68,11 +89,12 @@ export function LibraryBrowser({
       ...next,
     };
     if (merged.q.trim()) params.set("q", merged.q.trim());
+    if (merged.series !== "all") params.set("series", merged.series);
     if (merged.discipline !== "all") params.set("discipline", merged.discipline);
     if (merged.type !== "all") params.set("type", merged.type);
     if (merged.difficulty !== "all") params.set("difficulty", merged.difficulty);
     if (merged.topic !== "all") params.set("topic", merged.topic);
-    if (merged.sort !== "latest") params.set("sort", merged.sort);
+    if (merged.sort !== "curriculum") params.set("sort", merged.sort);
     const qs = params.toString();
     router.replace(qs ? `/library?${qs}` : "/library", { scroll: false });
   };
@@ -81,6 +103,8 @@ export function LibraryBrowser({
     const q = query.trim().toLowerCase();
     const list = entries.filter((e) => {
       if (e.status !== "published") return false;
+      if (series === "core" && e.series) return false;
+      if (series !== "all" && series !== "core" && e.series !== series) return false;
       if (discipline !== "all" && !(e.discipline ?? []).includes(discipline)) return false;
       if (contentType !== "all" && e.contentType !== contentType) return false;
       if (difficulty !== "all" && e.difficulty !== difficulty) return false;
@@ -106,27 +130,114 @@ export function LibraryBrowser({
     if (sort === "title") {
       return [...list].sort((a, b) => a.title.localeCompare(b.title, "th"));
     }
-    return [...list].sort((a, b) =>
-      (b.updatedAt ?? b.publishedAt ?? "").localeCompare(a.updatedAt ?? a.publishedAt ?? "")
-    );
-  }, [entries, query, discipline, contentType, difficulty, topic, sort]);
+    if (sort === "latest") {
+      return [...list].sort((a, b) =>
+        (b.updatedAt ?? b.publishedAt ?? "").localeCompare(a.updatedAt ?? a.publishedAt ?? ""),
+      );
+    }
+    // Default "curriculum": group by series order (01..11), then chapterNumber (1..20), standalone first if viewing all
+    return [...list].sort((a, b) => {
+      const sa = getCurriculumSeriesMeta(a.series)?.order ?? 99;
+      const sb = getCurriculumSeriesMeta(b.series)?.order ?? 99;
+      if (sa !== sb) return sa - sb;
+      const ca = a.chapterNumber ?? 999;
+      const cb = b.chapterNumber ?? 999;
+      if (ca !== cb) return ca - cb;
+      return a.title.localeCompare(b.title, "th");
+    });
+  }, [entries, query, series, discipline, contentType, difficulty, topic, sort]);
 
   const visible = filtered.slice(0, visibleCount);
   const hasMore = visibleCount < filtered.length;
+  const activeSeriesMeta = getCurriculumSeriesMeta(series);
 
   const resetFilters = () => {
     setQuery("");
+    setSeries("all");
     setDiscipline("all");
     setContentType("all");
     setDifficulty("all");
     setTopic("all");
-    setSort("latest");
+    setSort("curriculum");
     setVisibleCount(PAGE_SIZE);
     router.replace("/library", { scroll: false });
   };
 
+  const selectSeries = (nextSeries: string) => {
+    setSeries(nextSeries);
+    setTopic("all");
+    setVisibleCount(PAGE_SIZE);
+    syncUrl({ series: nextSeries, topic: "all" });
+  };
+
   return (
     <div className="space-y-8">
+      {/* 11-Series Curriculum Category Shelf */}
+      <section aria-label="หมวดชุดวิชา 11 ซีรีส์" className="space-y-3">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 className="text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+            หมวดชุดวิชาหลัก 11 ซีรีส์ ({CURRICULUM_SERIES.length} ชุด · 220 บท)
+          </h2>
+          {activeSeriesMeta ? (
+            <p className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
+              ชุดที่ {activeSeriesMeta.code}: {activeSeriesMeta.thaiTitle} ({activeSeriesMeta.enTitle})
+            </p>
+          ) : null}
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => selectSeries("all")}
+            aria-pressed={series === "all"}
+            className={`ds-num inline-flex min-h-[40px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-[length:var(--type-caption)] font-medium transition-colors ${
+              series === "all"
+                ? "border-[var(--color-ink)] bg-[var(--color-ink)] text-[color:var(--color-paper)]"
+                : "border-[var(--color-line)] bg-[var(--color-white)] text-[color:var(--color-graphite)] hover:border-[var(--color-bronze)] hover:text-[color:var(--color-ink)]"
+            }`}
+          >
+            <span>ทั้งหมด</span>
+            <span className="opacity-70">{seriesCounts.total}</span>
+          </button>
+
+          {CURRICULUM_SERIES.map((s) => {
+            const active = series === s.id;
+            const count = seriesCounts.counts.get(s.id) ?? 0;
+            return (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => selectSeries(s.id)}
+                aria-pressed={active}
+                className={`ds-num inline-flex min-h-[40px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-[length:var(--type-caption)] font-medium transition-colors ${
+                  active
+                    ? "border-[var(--color-bronze-dark)] bg-[var(--color-bronze-dark)] text-[color:var(--color-white)]"
+                    : "border-[var(--color-line)] bg-[var(--color-white)] text-[color:var(--color-graphite)] hover:border-[var(--color-bronze)] hover:text-[color:var(--color-ink)]"
+                }`}
+              >
+                <span>
+                  {s.code} · {s.shortLabel}
+                </span>
+                <span className="opacity-70">{count}</span>
+              </button>
+            );
+          })}
+
+          <button
+            type="button"
+            onClick={() => selectSeries("core")}
+            aria-pressed={series === "core"}
+            className={`ds-num inline-flex min-h-[40px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-[length:var(--type-caption)] font-medium transition-colors ${
+              series === "core"
+                ? "border-[var(--color-ink)] bg-[var(--color-ink)] text-[color:var(--color-paper)]"
+                : "border-[var(--color-line)] bg-[var(--color-white)] text-[color:var(--color-graphite)] hover:border-[var(--color-bronze)] hover:text-[color:var(--color-ink)]"
+            }`}
+          >
+            <span>แนวคิดแกนหลักและเส้นทางอ่าน</span>
+            <span className="opacity-70">{seriesCounts.standalone}</span>
+          </button>
+        </div>
+      </section>
+
       {/* Filter Bar */}
       <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4">
         <div className="relative">
@@ -156,7 +267,7 @@ export function LibraryBrowser({
             }}
             className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           >
-            <option value="all">ทุกศาสตร์วิชา</option>
+            <option value="all">ทุกศาสตร์วิชา (9 ศาสตร์)</option>
             {disciplines.map((d) => (
               <option key={d.slug} value={d.slug}>
                 {d.thaiTitle} ({d.enTitle})
@@ -225,6 +336,7 @@ export function LibraryBrowser({
             }}
             className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           >
+            <option value="curriculum">เรียงตามลำดับชุดวิชาและบท</option>
             <option value="latest">เรียงตามวันที่ล่าสุด</option>
             <option value="title">เรียงตามชื่อเรื่อง (ก-ฮ / A-Z)</option>
           </select>
@@ -232,7 +344,12 @@ export function LibraryBrowser({
 
         <div className="ds-num flex items-center justify-between text-[length:var(--type-caption)] text-[color:var(--color-stone)]">
           <span>พบทั้งหมด {filtered.length} รายการ</span>
-          {(query || discipline !== "all" || contentType !== "all" || difficulty !== "all" || topic !== "all") && (
+          {(query ||
+            series !== "all" ||
+            discipline !== "all" ||
+            contentType !== "all" ||
+            difficulty !== "all" ||
+            topic !== "all") && (
             <button
               type="button"
               onClick={resetFilters}
@@ -266,6 +383,14 @@ export function LibraryBrowser({
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {visible.map((entry) => {
               const meta = contentTypeMeta(entry.contentType);
+              const seriesMeta = getCurriculumSeriesMeta(entry.series);
+              const displayTitle =
+                entry.contentType === "article"
+                  ? entry.title
+                  : entry.thaiName
+                    ? `${entry.thaiName} (${entry.title})`
+                    : entry.title;
+
               return (
                 <Link
                   key={`${entry.contentType}:${entry.slug}`}
@@ -273,11 +398,22 @@ export function LibraryBrowser({
                   className="group flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors hover:border-[var(--color-bronze)]"
                 >
                   <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="ds-num inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[length:var(--type-micro)] font-medium text-[color:var(--color-graphite)]">
-                        {resolveIconElement(meta.icon, { className: "h-3 w-3" })}
-                        {meta.label}
-                      </span>
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      {seriesMeta ? (
+                        <span className="ds-num inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-bronze)]/40 bg-[var(--color-paper)] px-2 py-0.5 text-[length:var(--type-micro)] font-medium text-[color:var(--color-bronze-dark)]">
+                          ชุดที่ {seriesMeta.code}
+                          {entry.chapterNumber
+                            ? ` · บทที่ ${String(entry.chapterNumber).padStart(2, "0")}`
+                            : ""}
+                          {" · "}
+                          {seriesMeta.shortLabel}
+                        </span>
+                      ) : (
+                        <span className="ds-num inline-flex items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[length:var(--type-micro)] font-medium text-[color:var(--color-graphite)]">
+                          {resolveIconElement(meta.icon, { className: "h-3 w-3" })}
+                          {meta.label}
+                        </span>
+                      )}
                       {entry.difficulty && (
                         <span className="ds-num text-[length:var(--type-caption)] text-[color:var(--color-stone)]">
                           {DIFFICULTY_LABEL[entry.difficulty] ?? entry.difficulty}
@@ -285,7 +421,7 @@ export function LibraryBrowser({
                       )}
                     </div>
                     <h2 className="mt-3 font-serif text-[length:var(--type-body-lg)] font-semibold leading-ds-h3 text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
-                      {entry.thaiName ? `${entry.thaiName} (${entry.title})` : entry.title}
+                      {displayTitle}
                     </h2>
                     {(entry.summary || entry.shortDescription) && (
                       <p className="mt-2 line-clamp-2 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">

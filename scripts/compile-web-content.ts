@@ -6,6 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { normalizeDisciplines } from "../src/lib/content/core/curriculum-series.ts";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const WEB_CONTENT_DIR = path.join(ROOT, "content", "web-content");
@@ -190,6 +191,11 @@ export function compileWebContent() {
 
       const statusRaw = String(meta.status ?? "published");
       const status = statusRaw === "ready-to-publish" ? "published" : statusRaw;
+      const numMatch = file.match(/^(\d+)_/);
+      const chapterNumber = numMatch ? Number.parseInt(numMatch[1], 10) : undefined;
+      const rawDisciplines = Array.isArray(meta.discipline)
+        ? meta.discipline.map(String)
+        : undefined;
 
       const entry: Record<string, unknown> = {
         ...meta,
@@ -199,7 +205,9 @@ export function compileWebContent() {
         publishedAt: meta.publishedAt ?? "2026-12-16",
         updatedAt: meta.updatedAt ?? "2026-12-16",
         language: meta.language ?? "th",
+        discipline: normalizeDisciplines(rawDisciplines, series),
         series,
+        chapterNumber,
         bodyMarkdown,
       };
 

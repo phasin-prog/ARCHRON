@@ -57,7 +57,7 @@ export function SkeletonGrid({ count = 6 }: { count?: number }) {
   );
 }
 
-// Page header skeleton — breadcrumb + kicker + title + lead
+// Page header skeleton - breadcrumb + kicker + title + lead
 export function SkeletonPageHeader({
   kickerWidth = "w-20",
   titleWidth = "w-48",
@@ -76,7 +76,7 @@ export function SkeletonPageHeader({
   );
 }
 
-// Article content skeleton — meta pills + title + byline + paragraphs
+// Article content skeleton - meta pills + title + byline + paragraphs
 export function SkeletonArticleContent() {
   return (
     <div className="mx-auto w-full max-w-3xl space-y-4" aria-hidden="true">
@@ -100,7 +100,7 @@ export function SkeletonArticleContent() {
   );
 }
 
-// Home hero skeleton — centered wordmark + subtitle + search
+// Home hero skeleton - centered wordmark + subtitle + search
 export function SkeletonHomeHero() {
   return (
     <section className="flex min-h-[70vh] flex-col items-center justify-center px-6 text-center" aria-hidden="true">
@@ -114,7 +114,7 @@ export function SkeletonHomeHero() {
   );
 }
 
-// Accordion skeleton — stack of clickable header bars
+// Accordion skeleton - stack of clickable header bars
 export function SkeletonAccordion({ count = 5 }: { count?: number }) {
   return (
     <div className="space-y-3" aria-hidden="true">
@@ -127,7 +127,7 @@ export function SkeletonAccordion({ count = 5 }: { count?: number }) {
   );
 }
 
-// Recently viewed section skeleton — horizontal card strip
+// Recently viewed section skeleton - horizontal card strip
 export function RecentlyViewedSkeleton() {
   return (
     <section className="tpl-content mt-4" aria-hidden="true">
@@ -141,7 +141,7 @@ export function RecentlyViewedSkeleton() {
   );
 }
 
-// Icon grid skeleton — small square boxes
+// Icon grid skeleton - small square boxes
 export function SkeletonIconGrid({ count = 24 }: { count?: number }) {
   return (
     <div

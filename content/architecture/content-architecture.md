@@ -1,7 +1,7 @@
-# ARCHRON — Content Architecture v0.1
+# ARCHRON - Content Architecture v0.1
 
 > Phase 3 · จัดทำโดย Orchestrator (draft) · อิง Brand v0.1 + Reading Page Template v1
-> ⚠️ draft — Content Architecture Agent (ร่วมกับ Wiki Architecture) เป็นเจ้าของจริง ให้ review เป็น v1
+> ⚠️ draft - Content Architecture Agent (ร่วมกับ Wiki Architecture) เป็นเจ้าของจริง ให้ review เป็น v1
 > content model อยู่ที่ `types/content.ts`
 
 ---
@@ -51,7 +51,7 @@
 7. ความหมายทางวิชาการ / เทคนิค
 8. แนวคิดที่เกี่ยวข้อง
 9. เอกสารอ้างอิง
-10. Roots — ที่มาของคำ / ประวัติศาสตร์
+10. Roots - ที่มาของคำ / ประวัติศาสตร์
 11. อ่านต่อ / Related Articles
 12. CTA ไป Constellation Map (ถ้ารายการเยอะ)
 
@@ -69,7 +69,7 @@
 - แต่ละ relation ต้องมี **relationType** + **reason สั้น ๆ** (ห้ามเชื่อมเพราะชื่อคล้าย)
 - relationType: prerequisite / related / contrasts-with / part-of / source-of / used-in / influenced-by
 - แบ่งกลุ่มแสดงผล: แนวคิดพื้นฐานควรอ่านก่อน · เชื่อมโดยตรง · ช่วยเปรียบเทียบ
-- **ถ้า related รวม > 6 รายการ** → แสดง 3–6 รายการสำคัญในหน้าอ่าน แล้วส่งต่อ Constellation Map (Phase 12)
+- **ถ้า related รวม > 6 รายการ** → แสดง 3-6 รายการสำคัญในหน้าอ่าน แล้วส่งต่อ Constellation Map (Phase 12)
 
 ---
 
@@ -82,7 +82,7 @@
 ---
 
 ## 7. Tags & Difficulty
-- **Tags** มีหน้าที่จริง (ค้นหา/เชื่อมโยง) เช่น jung, shadow, individuation, psychoanalysis, beginner — ห้าม tag คำสวย (deep, powerful, awakening)
+- **Tags** มีหน้าที่จริง (ค้นหา/เชื่อมโยง) เช่น jung, shadow, individuation, psychoanalysis, beginner - ห้าม tag คำสวย (deep, powerful, awakening)
 - **Difficulty:** beginner / intermediate / advanced / source-note
 
 ---
@@ -90,4 +90,4 @@
 ## 8. Main Categories (ฐานเริ่มต้น ปรับตามเนื้อหาจริง)
 Depth Psychology · Psychoanalysis · Philosophy · Symbol/Myth · Thinkers & Schools · Reading Paths · Source Notes
 
-> Category = ที่เก็บ · Reading Path = ทางเดิน — ห้ามปนกัน
+> Category = ที่เก็บ · Reading Path = ทางเดิน - ห้ามปนกัน

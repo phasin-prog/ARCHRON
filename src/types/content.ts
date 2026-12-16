@@ -1,4 +1,4 @@
-// types/content.ts — Content Model (Phase 3)
+// types/content.ts - Content Model (Phase 3)
 // อ้างอิง Content Architecture v0.1 + Reading Page Template v1
 // Concept Registry (node schema) กำหนดเต็มใน Phase 7 (Wiki Architecture)
 
@@ -105,7 +105,7 @@ export type ContentEntry = {
   publishedAt?: string;
   updatedAt?: string;
 
-  // Bible Vol.01 §3 — สถานะความรู้ 4 ระดับ (curator ต้องเติมเอง ไม่ default แทน)
+  // Bible Vol.01 §3 - สถานะความรู้ 4 ระดับ (curator ต้องเติมเอง ไม่ default แทน)
   epistemicStatus?:
     | "established_knowledge"
     | "research_interpretation"
@@ -163,7 +163,7 @@ export type ContentEntry = {
   roots?: Roots;
   relatedCTA?: RelatedCTA;
   bodyMarkdown?: string;
-  /** ความยาวเนื้อหา (ตัวอักษร) — เติมโดย summary payload แทน bodyMarkdown เพื่อคำนวณเวลาอ่านโดยไม่ส่งเนื้อทั้งก้อน */
+  /** ความยาวเนื้อหา (ตัวอักษร) - เติมโดย summary payload แทน bodyMarkdown เพื่อคำนวณเวลาอ่านโดยไม่ส่งเนื้อทั้งก้อน */
   bodyLength?: number;
   coverImage?: string;
   r2ContentKey?: string;

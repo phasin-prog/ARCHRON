@@ -23,7 +23,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const theme = themeByKey(slug);
   return {
-    title: theme ? `${theme.label} — แก่นเรื่อง — ARCHRON` : "ไม่พบแก่นเรื่อง — ARCHRON",
+    title: theme ? `${theme.label} - แก่นเรื่อง | ARCHRON` : "ไม่พบแก่นเรื่อง | ARCHRON",
     description: theme?.description,
   };
 }

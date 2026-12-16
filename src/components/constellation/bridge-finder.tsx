@@ -5,7 +5,7 @@ import { findShortestPath } from "@/lib/content/graph-path";
 import { ArrowRightIcon } from "@/components/icons";
 import { haptic } from "@/lib/mobile/feedback";
 
-// Constellation Bridge-Finder (Vol.04/07) — เลือก 2 โหนดที่เหมือนไม่เกี่ยวกัน
+// Constellation Bridge-Finder (Vol.04/07) - เลือก 2 โหนดที่เหมือนไม่เกี่ยวกัน
 // แล้วกราฟคำนวณ Shortest Epistemic Path ให้ทันทีจาก graph.json ที่คอมไพล์ตอน build
 
 interface GraphData {
@@ -61,7 +61,7 @@ export function BridgeFinder() {
         หาสะพานเชื่อมมโนทัศน์ <span className="text-[length:var(--type-micro)] font-normal text-[color:var(--color-stone)]">(Bridge-Finder)</span>
       </h2>
       <p className="mt-1 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
-        เลือก 2 โหนดที่ดูเหมือนไม่เกี่ยวกันเลย แล้วดูกราฟลากเส้นเชื่อมที่สั้นที่สุดให้ — สะพานอาจผ่านศาสตราวิชาที่คุณไม่เคยคิดจะเดินผ่าน
+        เลือก 2 โหนดที่ดูเหมือนไม่เกี่ยวกันเลย แล้วดูกราฟลากเส้นเชื่อมที่สั้นที่สุดให้ - สะพานอาจผ่านศาสตราวิชาที่คุณไม่เคยคิดจะเดินผ่าน
       </p>
 
       <div className="mt-4 grid gap-3 sm:grid-cols-[1fr_auto_1fr_auto] sm:items-end">
@@ -127,7 +127,7 @@ export function BridgeFinder() {
           </div>
         ) : (
           <p aria-live="polite" className="mt-5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
-            คู่นี้ยังไม่มีสะพานเชื่อมในคลังปัจจุบัน — ลองคู่ที่อยู่ใกล้กันกว่านี้ หรือรอดูเนื้อหาใหม่เชื่อมเข้ามา
+            คู่นี้ยังไม่มีสะพานเชื่อมในคลังปัจจุบัน - ลองคู่ที่อยู่ใกล้กันกว่านี้ หรือรอดูเนื้อหาใหม่เชื่อมเข้ามา
           </p>
         )
       ) : null}

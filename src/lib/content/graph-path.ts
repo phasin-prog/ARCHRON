@@ -1,4 +1,4 @@
-// Shortest epistemic path (Bible Vol.04/07 — Bridge-Finder) — BFS แบบ undirected
+// Shortest epistemic path (Bible Vol.04/07 - Bridge-Finder) - BFS แบบ undirected
 // บน graph.json ที่คอมไพล์ตอน build: เร็วระดับมิลลิวินาที ไม่ต้องใช้เซิร์ฟเวอร์
 
 export interface GraphEdgeRef {

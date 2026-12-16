@@ -1,6 +1,6 @@
 import { COSMOLOGY_ACCENT, type Cosmology } from "@/lib/content/core/cosmology";
 
-// VesicaPattern — พื้นหลัง vesica จาง ๆ ซ้ำเป็น grid สำหรับ section สาย
+// VesicaPattern - พื้นหลัง vesica จาง ๆ ซ้ำเป็น grid สำหรับ section สาย
 // cosmology-aware: สี pattern อ่านจาก cosmology ของ section (ผ่าน inline style)
 // server component (pure SVG + CSS, ไม่ต้อง JS) · pointer-events:none · aria-hidden
 //

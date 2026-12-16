@@ -1,4 +1,4 @@
-// lib/content/recommendations.ts — Recommendation Engine (Phase 50)
+// lib/content/recommendations.ts - Recommendation Engine (Phase 50)
 // ระบบแนะนำเนื้อหาที่เกี่ยวข้อง based on concepts, framework, difficulty
 // อ้างอิง: ROADMAP Phase 50 · Sitemap.md §/discover
 

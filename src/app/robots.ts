@@ -1,4 +1,4 @@
-// app/robots.ts — ARCHRON Phase 20: SEO Crawler Directives
+// app/robots.ts | ARCHRON Phase 20: SEO Crawler Directives
 import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";

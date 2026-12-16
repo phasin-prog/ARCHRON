@@ -38,7 +38,7 @@ export function InternalConceptLink({ slug, label }: { slug: string; label: stri
           {label}
         </Link>
 
-        {/* Glossary card — แสดงเมื่อ hover/focus ถ้ามีนิยามใน registry */}
+        {/* Glossary card - แสดงเมื่อ hover/focus ถ้ามีนิยามใน registry */}
         {g ? (
           <span
             role="tooltip"

@@ -1,4 +1,4 @@
-// Learning Logic Layer — Exercise & Knowledge Check Grading (PRD Sec 15)
+// Learning Logic Layer - Exercise & Knowledge Check Grading (PRD Sec 15)
 
 import type { ExerciseItem } from "@/types/content-schemas";
 

@@ -13,15 +13,15 @@ Friedrich Schleiermacher
 ผลงานหลัก:
 Hermeneutics and Criticism, On Religion, The Christian Faith, Dialectic
 แนวคิดสำคัญ:
-General Hermeneutics — การตีความไม่ใช่แค่เรื่องคัมภีร์ แต่ใช้กับภาษาและข้อความโดยทั่วไป
-Art of Interpretation — hermeneutics เป็นศิลปะของการเข้าใจข้อความ
-Misunderstanding as Default — ความไม่เข้าใจไม่ใช่ข้อยกเว้น แต่เป็นจุดเริ่มตามปกติของการตีความ
-Grammatical Interpretation — อ่านผ่านโครงสร้างภาษา ไวยากรณ์ ระบบคำ และบริบทภาษาร่วม
-Psychological Interpretation — อ่านผ่านบุคลิก เจตนา สไตล์ และโลกภายในของผู้เขียน
-Divinatory and Comparative Method — เข้าใจทั้งด้วยการเทียบเคียงและการคาดหยั่งเชิงสร้างสรรค์
-Hermeneutic Circle — เข้าใจส่วนย่อยผ่านภาพรวม และเข้าใจภาพรวมผ่านส่วนย่อย
-Understand Better than the Author — เป้าหมายคือเข้าใจงานให้เท่าหรือดีกว่าผู้สร้างในบางแง่
-Interpretation as Infinite Task — การตีความไม่มีจุดจบสมบูรณ์แบบง่าย ๆ
+General Hermeneutics - การตีความไม่ใช่แค่เรื่องคัมภีร์ แต่ใช้กับภาษาและข้อความโดยทั่วไป
+Art of Interpretation - hermeneutics เป็นศิลปะของการเข้าใจข้อความ
+Misunderstanding as Default - ความไม่เข้าใจไม่ใช่ข้อยกเว้น แต่เป็นจุดเริ่มตามปกติของการตีความ
+Grammatical Interpretation - อ่านผ่านโครงสร้างภาษา ไวยากรณ์ ระบบคำ และบริบทภาษาร่วม
+Psychological Interpretation - อ่านผ่านบุคลิก เจตนา สไตล์ และโลกภายในของผู้เขียน
+Divinatory and Comparative Method - เข้าใจทั้งด้วยการเทียบเคียงและการคาดหยั่งเชิงสร้างสรรค์
+Hermeneutic Circle - เข้าใจส่วนย่อยผ่านภาพรวม และเข้าใจภาพรวมผ่านส่วนย่อย
+Understand Better than the Author - เป้าหมายคือเข้าใจงานให้เท่าหรือดีกว่าผู้สร้างในบางแง่
+Interpretation as Infinite Task - การตีความไม่มีจุดจบสมบูรณ์แบบง่าย ๆ
 Schleiermacher เป็นจุดตั้งต้นสำคัญของ hermeneutics สมัยใหม่ เพราะเขาขยาย hermeneutics จากการเป็นเครื่องมือเฉพาะของพระคัมภีร์/กฎหมาย ไปสู่ universal hermeneutics ของภาษาโดยทั่วไป และเสนอว่าการตีความต้องทำทั้งด้าน grammatical และ psychological พร้อมกัน. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Schleiermacher เหมาะมากกับงานของเว็บเรื่อง อ่าน Jung/Freud/Lacan, อ่าน myth, อ่าน symbol, อ่านบทความเก่า, อ่านเสียงของผู้เขียน
@@ -31,15 +31,15 @@ Wilhelm Dilthey
 ผลงานหลัก:
 Introduction to the Human Sciences, The Formation of the Historical World in the Human Sciences, Selected Works on Hermeneutics, Poetry and Experience
 แนวคิดสำคัญ:
-Human Sciences / Geisteswissenschaften — ศาสตร์มนุษย์ต้องมีวิธีรู้ที่ต่างจากวิทยาศาสตร์ธรรมชาติ
-Understanding / Verstehen — เข้าใจชีวิตมนุษย์จากความหมายภายใน ไม่ใช่แค่อธิบายเหตุเชิงกลไก
-Explanation vs Understanding — อธิบายธรรมชาติ แต่เข้าใจชีวิตมนุษย์
-Lived Experience / Erlebnis — ประสบการณ์ที่ถูกมีชีวิตอยู่จากข้างใน
-Expression / Ausdruck — ชีวิตภายในแสดงออกผ่านภาษา ศิลปะ การกระทำ ประวัติศาสตร์
-Historical Consciousness — มนุษย์เข้าใจตนเองผ่านประวัติศาสตร์
-Hermeneutics as Foundation of Human Sciences — การตีความเป็นฐานความรู้ของ humanities/social sciences
-Life Interprets Life — ชีวิตหนึ่งเข้าใจชีวิตอีกชีวิตผ่าน expression ที่ถูกทิ้งไว้
-Contextual Meaning — ความหมายต้องอ่านผ่านโลกประวัติศาสตร์และวัฒนธรรม
+Human Sciences / Geisteswissenschaften - ศาสตร์มนุษย์ต้องมีวิธีรู้ที่ต่างจากวิทยาศาสตร์ธรรมชาติ
+Understanding / Verstehen - เข้าใจชีวิตมนุษย์จากความหมายภายใน ไม่ใช่แค่อธิบายเหตุเชิงกลไก
+Explanation vs Understanding - อธิบายธรรมชาติ แต่เข้าใจชีวิตมนุษย์
+Lived Experience / Erlebnis - ประสบการณ์ที่ถูกมีชีวิตอยู่จากข้างใน
+Expression / Ausdruck - ชีวิตภายในแสดงออกผ่านภาษา ศิลปะ การกระทำ ประวัติศาสตร์
+Historical Consciousness - มนุษย์เข้าใจตนเองผ่านประวัติศาสตร์
+Hermeneutics as Foundation of Human Sciences - การตีความเป็นฐานความรู้ของ humanities/social sciences
+Life Interprets Life - ชีวิตหนึ่งเข้าใจชีวิตอีกชีวิตผ่าน expression ที่ถูกทิ้งไว้
+Contextual Meaning - ความหมายต้องอ่านผ่านโลกประวัติศาสตร์และวัฒนธรรม
 Dilthey พยายามให้ฐานความชอบธรรมแก่ human sciences โดยไม่ลดมนุษย์ให้เป็นวัตถุแบบธรรมชาติวิทยา เขาเห็น hermeneutics เป็นวิธีรักษาความถูกต้องของ historical knowledge และ interpretation จากทั้งความตามใจแบบ romantic และ skepticism แบบไร้หลัก. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Dilthey เหมาะกับบทความเรื่อง life-expression, biography, intellectual history, Jungian thinker profiles, psychological narrative, life as text
@@ -47,17 +47,17 @@ Dilthey เหมาะกับบทความเรื่อง life-expres
 Dilthey ทำให้ชีวิตมนุษย์ไม่ใช่สิ่งที่ต้องอธิบายเหมือนกลไกเท่านั้น แต่เป็นสิ่งที่ต้องเข้าใจผ่านร่องรอย ประวัติ เรื่องเล่า และการแสดงออกของชีวิตที่เคยถูกมีอยู่จริง
 Martin Heidegger
 ผลงานหลัก:
-Being and Time, Ontology—The Hermeneutics of Facticity, Introduction to Metaphysics, Poetry, Language, Thought
+Being and Time, Ontology-The Hermeneutics of Facticity, Introduction to Metaphysics, Poetry, Language, Thought
 แนวคิดสำคัญ:
-Hermeneutics of Facticity — การตีความชีวิตที่ถูกโยนมาในเงื่อนไขจริง
-Understanding as Existential Structure — มนุษย์ไม่ได้ตีความเป็นบางครั้ง แต่มนุษย์เป็นสิ่งมีอยู่ที่ตีความอยู่แล้ว
-Fore-structure of Understanding — ความเข้าใจมี pre-understanding อยู่ก่อน
-Dasein as Self-interpreting — Dasein เข้าใจตนเองผ่านความเป็นไปได้ของชีวิต
-Being-in-the-world — ความหมายเกิดในโลกที่เราอยู่ ไม่ใช่ในหัวล้วน ๆ
-Language as House of Being — ภาษาคือบ้านของ Being
-Interpretation before Theory — ก่อนมีทฤษฎี เราอยู่ในโลกที่มีความหมายอยู่แล้ว
-Hermeneutic Circle as Ontological — วงจรการตีความไม่ใช่แค่เทคนิคอ่าน แต่เป็นโครงสร้างของการดำรงอยู่
-Facticity and Projection — เราถูกโยนมา แต่ก็ฉายความเป็นไปได้ของตนไปข้างหน้า
+Hermeneutics of Facticity - การตีความชีวิตที่ถูกโยนมาในเงื่อนไขจริง
+Understanding as Existential Structure - มนุษย์ไม่ได้ตีความเป็นบางครั้ง แต่มนุษย์เป็นสิ่งมีอยู่ที่ตีความอยู่แล้ว
+Fore-structure of Understanding - ความเข้าใจมี pre-understanding อยู่ก่อน
+Dasein as Self-interpreting - Dasein เข้าใจตนเองผ่านความเป็นไปได้ของชีวิต
+Being-in-the-world - ความหมายเกิดในโลกที่เราอยู่ ไม่ใช่ในหัวล้วน ๆ
+Language as House of Being - ภาษาคือบ้านของ Being
+Interpretation before Theory - ก่อนมีทฤษฎี เราอยู่ในโลกที่มีความหมายอยู่แล้ว
+Hermeneutic Circle as Ontological - วงจรการตีความไม่ใช่แค่เทคนิคอ่าน แต่เป็นโครงสร้างของการดำรงอยู่
+Facticity and Projection - เราถูกโยนมา แต่ก็ฉายความเป็นไปได้ของตนไปข้างหน้า
 Heidegger เปลี่ยน hermeneutics จาก “วิธีตีความข้อความ” ไปเป็น “โครงสร้างของการมีอยู่ของมนุษย์” โดยใน Being and Time เขาใช้ hermeneutics เพื่อวิเคราะห์ Dasein ในฐานะสิ่งมีอยู่ที่ตีความตนเองและโลกอยู่แล้ว ไม่ใช่ subject กลาง ๆ ที่ค่อยไปอ่านความหมายทีหลัง. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Heidegger เหมาะกับบทความเรื่อง self-interpretation, existential meaning, thrownness, life narrative, meaning-world, interpretation as being
@@ -67,15 +67,15 @@ Hans-Georg Gadamer
 ผลงานหลัก:
 Truth and Method, Philosophical Hermeneutics, Reason in the Age of Science, The Relevance of the Beautiful
 แนวคิดสำคัญ:
-Philosophical Hermeneutics — hermeneutics เป็นปรัชญาของความเข้าใจ ไม่ใช่แค่ method
-Prejudice / Vorurteil — อคติก่อนความเข้าใจไม่ใช่แย่เสมอไป แต่เป็นเงื่อนไขที่ทำให้เข้าใจได้
-Tradition — เราเข้าใจผ่านประเพณี ภาษา และประวัติศาสตร์ที่สืบมา
-Historically Effected Consciousness / Wirkungsgeschichtliches Bewusstsein — เราถูกประวัติศาสตร์มีผลต่อเรา แม้ไม่รู้ตัว
-Fusion of Horizons — ความเข้าใจเกิดเมื่อ horizon ของเราและของข้อความ/อดีตเข้าปะทะและหลอมขยายกัน
-Application — การเข้าใจไม่แยกจากการนำความหมายมาใช้ในปัจจุบัน
-Dialogue — ความเข้าใจเกิดแบบบทสนทนา ไม่ใช่การครอบครองความหมายฝ่ายเดียว
-Truth beyond Method — ความจริงบางชนิดในศิลปะ ประวัติศาสตร์ ภาษา ไม่ถูกจับได้หมดด้วย method วิทยาศาสตร์
-Question and Answer Logic — ข้อความตอบคำถามบางอย่าง และผู้อ่านต้องเรียนรู้คำถามนั้น
+Philosophical Hermeneutics - hermeneutics เป็นปรัชญาของความเข้าใจ ไม่ใช่แค่ method
+Prejudice / Vorurteil - อคติก่อนความเข้าใจไม่ใช่แย่เสมอไป แต่เป็นเงื่อนไขที่ทำให้เข้าใจได้
+Tradition - เราเข้าใจผ่านประเพณี ภาษา และประวัติศาสตร์ที่สืบมา
+Historically Effected Consciousness / Wirkungsgeschichtliches Bewusstsein - เราถูกประวัติศาสตร์มีผลต่อเรา แม้ไม่รู้ตัว
+Fusion of Horizons - ความเข้าใจเกิดเมื่อ horizon ของเราและของข้อความ/อดีตเข้าปะทะและหลอมขยายกัน
+Application - การเข้าใจไม่แยกจากการนำความหมายมาใช้ในปัจจุบัน
+Dialogue - ความเข้าใจเกิดแบบบทสนทนา ไม่ใช่การครอบครองความหมายฝ่ายเดียว
+Truth beyond Method - ความจริงบางชนิดในศิลปะ ประวัติศาสตร์ ภาษา ไม่ถูกจับได้หมดด้วย method วิทยาศาสตร์
+Question and Answer Logic - ข้อความตอบคำถามบางอย่าง และผู้อ่านต้องเรียนรู้คำถามนั้น
 Gadamer เป็นตัวหลักของ contemporary hermeneutics และเขายืนยันว่าความเข้าใจมีประสบการณ์ของความจริงที่ต่างจากความรู้แบบวิทยาศาสตร์สมัยใหม่ เขาวิจารณ์ “prejudice against prejudice” ของยุค Enlightenment และเสนอว่า tradition กับ prejudice บางชนิดเป็นเงื่อนไขของความเข้าใจ ไม่ใช่สิ่งที่ต้องลบทิ้งทั้งหมด. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Gadamer เหมาะกับบทความเรื่อง อ่าน Jung แบบ dialogical, อ่านอดีตโดยไม่คิดว่าตัวเองไร้อคติ, tradition, interpretation as conversation
@@ -85,33 +85,33 @@ Paul Ricoeur
 ผลงานหลัก:
 Freud and Philosophy, The Symbolism of Evil, The Rule of Metaphor, Time and Narrative, Oneself as Another, Interpretation Theory, Memory, History, Forgetting
 แนวคิดสำคัญ:
-Hermeneutics of Suspicion — การตีความแบบสงสัย ว่าความหมายตรงหน้าอาจปิดบังแรงลึก เช่น Freud, Marx, Nietzsche
-Hermeneutics of Restoration / Faith — การตีความที่เปิดความหมายเชิงสัญลักษณ์และคืนพลังให้ข้อความ
-Symbol Gives Rise to Thought — สัญลักษณ์ทำให้ความคิดเกิดขึ้น ไม่ใช่แค่แทนความหมายเดิม
-Text as Autonomous — ข้อความเมื่อถูกเขียนแล้วมีชีวิตเกินเจตนาผู้เขียน
-Distanciation — ระยะห่างจากผู้เขียนและบริบทเดิมทำให้เกิดความหมายใหม่
-Narrative Identity — ตัวตนถูกเข้าใจผ่านเรื่องเล่าที่เชื่อมความต่อเนื่องและการเปลี่ยนแปลง
-Metaphor as Redescription — อุปมาไม่ใช่ของประดับ แต่ทำให้โลกถูกอธิบายใหม่
-Time and Narrative — มนุษย์เข้าใจเวลาและชีวิตผ่านเรื่องเล่า
-Self as Another — ตัวตนมีความเป็นอื่นอยู่ในตัวเอง
+Hermeneutics of Suspicion - การตีความแบบสงสัย ว่าความหมายตรงหน้าอาจปิดบังแรงลึก เช่น Freud, Marx, Nietzsche
+Hermeneutics of Restoration / Faith - การตีความที่เปิดความหมายเชิงสัญลักษณ์และคืนพลังให้ข้อความ
+Symbol Gives Rise to Thought - สัญลักษณ์ทำให้ความคิดเกิดขึ้น ไม่ใช่แค่แทนความหมายเดิม
+Text as Autonomous - ข้อความเมื่อถูกเขียนแล้วมีชีวิตเกินเจตนาผู้เขียน
+Distanciation - ระยะห่างจากผู้เขียนและบริบทเดิมทำให้เกิดความหมายใหม่
+Narrative Identity - ตัวตนถูกเข้าใจผ่านเรื่องเล่าที่เชื่อมความต่อเนื่องและการเปลี่ยนแปลง
+Metaphor as Redescription - อุปมาไม่ใช่ของประดับ แต่ทำให้โลกถูกอธิบายใหม่
+Time and Narrative - มนุษย์เข้าใจเวลาและชีวิตผ่านเรื่องเล่า
+Self as Another - ตัวตนมีความเป็นอื่นอยู่ในตัวเอง
 Ricoeur เสนอ “ทางยาว” ของการเข้าใจตนเอง คือ self-understanding ต้องผ่านภาษา สัญลักษณ์ ข้อความ ประวัติศาสตร์ ความขัดแย้งของการตีความ และศาสตร์อื่น ๆ ไม่ใช่ลัดตรงเข้าไปหา self แบบบริสุทธิ์ทันที; hermeneutics ของเขาจึงเชื่อม phenomenology, psychoanalysis, structuralism, metaphor, narrative และ ethics เข้าด้วยกัน. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Ricoeur สำคัญสุด ๆ กับเว็บเรา เพราะใช้ได้กับ Freud/Jung/Lacan, symbol, evil, narrative self, dream, metaphor, article writing
 ประโยคใช้งานเว็บ:
-Ricoeur ทำให้สัญลักษณ์ไม่ใช่คำตอบสำเร็จรูป แต่เป็นสิ่งที่บังคับให้ความคิดเริ่มเดิน — เพราะบางความจริงต้องปรากฏเป็นภาพ เรื่องเล่า และอุปมาก่อนที่เราจะคิดมันเป็นประโยคตรง ๆ ได้
+Ricoeur ทำให้สัญลักษณ์ไม่ใช่คำตอบสำเร็จรูป แต่เป็นสิ่งที่บังคับให้ความคิดเริ่มเดิน - เพราะบางความจริงต้องปรากฏเป็นภาพ เรื่องเล่า และอุปมาก่อนที่เราจะคิดมันเป็นประโยคตรง ๆ ได้
 Jürgen Habermas
 ผลงานหลัก:
 Knowledge and Human Interests, The Theory of Communicative Action, Moral Consciousness and Communicative Action, Between Facts and Norms, On the Logic of the Social Sciences
 แนวคิดสำคัญ:
-Critical Hermeneutics — การตีความต้องวิจารณ์อำนาจ อุดมการณ์ และการบิดเบือนการสื่อสาร
-Knowledge and Human Interests — ความรู้เกี่ยวข้องกับผลประโยชน์/ความสนใจพื้นฐานของมนุษย์
-Communicative Action — การสื่อสารที่มุ่งความเข้าใจร่วม ไม่ใช่แค่ควบคุมผลลัพธ์
-Distorted Communication — การสื่อสารถูกบิดโดยอำนาจ อุดมการณ์ หรือเงื่อนไขสังคม
-Emancipatory Interest — ความรู้บางแบบมีเป้าหมายปลดปล่อยจากการครอบงำ
-Discourse Ethics — บรรทัดฐานควรถูกทดสอบในกระบวนการสนทนาที่เสรีและเท่าเทียม
-Critique of Gadamer — tradition ไม่ควรถูกเชื่อใจเกินไป เพราะ tradition อาจมีอำนาจและการครอบงำฝังอยู่
-Psychoanalysis as Critical Hermeneutics — Freud เป็นตัวอย่างของการตีความที่ปลดปล่อยจาก self-deception
-Public Reason — เหตุผลสาธารณะและประชาธิปไตยผ่านการสื่อสาร
+Critical Hermeneutics - การตีความต้องวิจารณ์อำนาจ อุดมการณ์ และการบิดเบือนการสื่อสาร
+Knowledge and Human Interests - ความรู้เกี่ยวข้องกับผลประโยชน์/ความสนใจพื้นฐานของมนุษย์
+Communicative Action - การสื่อสารที่มุ่งความเข้าใจร่วม ไม่ใช่แค่ควบคุมผลลัพธ์
+Distorted Communication - การสื่อสารถูกบิดโดยอำนาจ อุดมการณ์ หรือเงื่อนไขสังคม
+Emancipatory Interest - ความรู้บางแบบมีเป้าหมายปลดปล่อยจากการครอบงำ
+Discourse Ethics - บรรทัดฐานควรถูกทดสอบในกระบวนการสนทนาที่เสรีและเท่าเทียม
+Critique of Gadamer - tradition ไม่ควรถูกเชื่อใจเกินไป เพราะ tradition อาจมีอำนาจและการครอบงำฝังอยู่
+Psychoanalysis as Critical Hermeneutics - Freud เป็นตัวอย่างของการตีความที่ปลดปล่อยจาก self-deception
+Public Reason - เหตุผลสาธารณะและประชาธิปไตยผ่านการสื่อสาร
 ในภาพรวมของ contemporary hermeneutics, Habermas สำคัญในฐานะฝ่าย critical theory ที่ท้าทาย Gadamer ว่าการเข้าใจผ่าน tradition ยังไม่พอ เพราะ tradition อาจเป็นที่พักของอำนาจและ ideology การตีความจึงต้องมีมิติวิพากษ์และปลดปล่อยด้วย. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Habermas เหมาะกับบทความเรื่อง ideology, psychoanalysis, distorted communication, AI discourse, public reason, interpretation and power

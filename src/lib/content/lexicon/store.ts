@@ -1,7 +1,7 @@
-// Lexicon Store (Bible Vol.03) — แหล่งจัดเก็บคำศัพท์บัญญัติ 6 ชั้น
+// Lexicon Store (Bible Vol.03) - แหล่งจัดเก็บคำศัพท์บัญญัติ 6 ชั้น
 // แปลง ContentEntry (concept/term) เป็น LexiconEntry โดยตรงจากข้อมูลที่มีจริง
 // ชั้นที่ข้อมูลยังไม่มี (polysemy/collocations/retrievalPrompt) = null อย่างซื่อตรง
-// ห้ามแต่งเนื้อหาเติมเอง — curator เติมผ่าน seed fields ในอนาคต
+// ห้ามแต่งเนื้อหาเติมเอง - curator เติมผ่าน seed fields ในอนาคต
 
 import type { ContentEntry, RelationType } from "@/types/content";
 import type { EpistemicStatus } from "@/lib/content/taxonomy/registry";

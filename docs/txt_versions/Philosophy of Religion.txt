@@ -17,15 +17,15 @@ Augustine / Augustine of Hippo
 ผลงานหลัก:
 Confessions, City of God, On Free Choice of the Will, On the Trinity, Enchiridion
 แนวคิดสำคัญ:
-Interior Turn — หันเข้าสู่ชีวิตภายในเพื่อค้นหา God และ truth
-Restless Heart — หัวใจมนุษย์ไม่สงบจนกว่าจะพักใน God
-Memory and Inner Life — ความทรงจำเป็นพื้นที่ลึกของ self และ God-seeking
-Evil as Privation — ความชั่วไม่ใช่ substance เทียบเท่าความดี แต่เป็นการขาด/บกพร่องของ good
-Free Will and Sin — เจตจำนงเสรีสัมพันธ์กับบาป ความผิด และความรับผิดชอบ
-Grace — มนุษย์ไม่เยียวยาตนเองได้ด้วยกำลังตนทั้งหมด ต้องอาศัย grace
-Original Sin — ความบิดเบี้ยวของเจตจำนงมนุษย์ในประวัติศาสตร์ความรอด
-Two Cities — เมืองของพระเจ้าและเมืองของโลกในฐานะทิศทางรักสองแบบ
-Love as Ordering Principle — มนุษย์ถูกจัดรูปโดยสิ่งที่ตนรัก
+Interior Turn - หันเข้าสู่ชีวิตภายในเพื่อค้นหา God และ truth
+Restless Heart - หัวใจมนุษย์ไม่สงบจนกว่าจะพักใน God
+Memory and Inner Life - ความทรงจำเป็นพื้นที่ลึกของ self และ God-seeking
+Evil as Privation - ความชั่วไม่ใช่ substance เทียบเท่าความดี แต่เป็นการขาด/บกพร่องของ good
+Free Will and Sin - เจตจำนงเสรีสัมพันธ์กับบาป ความผิด และความรับผิดชอบ
+Grace - มนุษย์ไม่เยียวยาตนเองได้ด้วยกำลังตนทั้งหมด ต้องอาศัย grace
+Original Sin - ความบิดเบี้ยวของเจตจำนงมนุษย์ในประวัติศาสตร์ความรอด
+Two Cities - เมืองของพระเจ้าและเมืองของโลกในฐานะทิศทางรักสองแบบ
+Love as Ordering Principle - มนุษย์ถูกจัดรูปโดยสิ่งที่ตนรัก
 เหมาะกับเว็บเรา:
 Augustine เหมาะมากกับบทความเรื่อง guilt, confession, inner life, sin, love, memory, moral struggle, religious self-examination
 ประโยคใช้งานเว็บ:
@@ -34,15 +34,15 @@ Thomas Aquinas
 ผลงานหลัก:
 Summa Theologiae, Summa Contra Gentiles, De Ente et Essentia, Commentary on Aristotle
 แนวคิดสำคัญ:
-Faith and Reason — ศรัทธากับเหตุผลไม่จำเป็นต้องเป็นศัตรูกัน
-Five Ways — แนวทางพิสูจน์การมีอยู่ของ God เช่น motion, causation, contingency, degrees, teleology
-Act and Potency — ความเป็นจริงผ่านภาวะ actual และ potential
-Essence and Existence — ในสิ่งสร้าง essence กับ existence แยกกัน แต่ใน God เป็นหนึ่ง
-God as Ipsum Esse Subsistens — God ในฐานะ Being itself / act of existing itself
-Natural Law — กฎศีลธรรมที่สัมพันธ์กับธรรมชาติและเหตุผล
-Analogy of Being — ภาษาเกี่ยวกับ God ไม่ใช่ univocal หรือ equivocal ล้วน แต่เป็น analogical
-Soul as Form of Body — วิญญาณเป็น form ของร่าง ไม่ใช่ผีที่ติดอยู่ในเครื่องจักร
-Beatific Vision — จุดหมายสูงสุดของมนุษย์คือการเห็น God
+Faith and Reason - ศรัทธากับเหตุผลไม่จำเป็นต้องเป็นศัตรูกัน
+Five Ways - แนวทางพิสูจน์การมีอยู่ของ God เช่น motion, causation, contingency, degrees, teleology
+Act and Potency - ความเป็นจริงผ่านภาวะ actual และ potential
+Essence and Existence - ในสิ่งสร้าง essence กับ existence แยกกัน แต่ใน God เป็นหนึ่ง
+God as Ipsum Esse Subsistens - God ในฐานะ Being itself / act of existing itself
+Natural Law - กฎศีลธรรมที่สัมพันธ์กับธรรมชาติและเหตุผล
+Analogy of Being - ภาษาเกี่ยวกับ God ไม่ใช่ univocal หรือ equivocal ล้วน แต่เป็น analogical
+Soul as Form of Body - วิญญาณเป็น form ของร่าง ไม่ใช่ผีที่ติดอยู่ในเครื่องจักร
+Beatific Vision - จุดหมายสูงสุดของมนุษย์คือการเห็น God
 Philosophy of religion ต้องเผชิญปัญหาเรื่องภาษาเกี่ยวกับ divine ว่าเราพูดถึง God อย่างไรโดยไม่ลด God ให้เป็นมนุษย์ และไม่ทำให้ภาษาศาสนากลายเป็นสิ่งที่พูดอะไรไม่ได้เลย; Aquinas สำคัญมากตรงแนวคิด analogical language และการผสาน Aristotelian metaphysics เข้ากับ theology. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Aquinas เหมาะกับบทความเรื่อง soul, natural law, God as Being, teleology, virtue, body-soul, theology of personhood
@@ -52,14 +52,14 @@ Anselm of Canterbury
 ผลงานหลัก:
 Proslogion, Monologion, Cur Deus Homo
 แนวคิดสำคัญ:
-Faith Seeking Understanding — ศรัทธาที่แสวงหาความเข้าใจ
-Ontological Argument — การโต้แย้งเรื่อง God จาก concept ของ “that than which nothing greater can be conceived”
-God as Necessary Being — God ในฐานะสิ่งที่ไม่อาจคิดว่าไม่มีได้
-Reason within Faith — เหตุผลทำงานภายในสนามของศรัทธา
-Atonement Theory — ความรอดและการชดใช้ในกรอบคริสต์ศาสนา
-Divine Greatness — ความยิ่งใหญ่สูงสุดของ God
-Prayer as Thinking — การคิดเชิงปรัชญาใน Proslogion มีรูปแบบคล้ายคำอธิษฐาน
-Modal Reasoning — งานของ Anselm ต่อมาถูกตีความด้วย modal logic ในยุคสมัยใหม่
+Faith Seeking Understanding - ศรัทธาที่แสวงหาความเข้าใจ
+Ontological Argument - การโต้แย้งเรื่อง God จาก concept ของ “that than which nothing greater can be conceived”
+God as Necessary Being - God ในฐานะสิ่งที่ไม่อาจคิดว่าไม่มีได้
+Reason within Faith - เหตุผลทำงานภายในสนามของศรัทธา
+Atonement Theory - ความรอดและการชดใช้ในกรอบคริสต์ศาสนา
+Divine Greatness - ความยิ่งใหญ่สูงสุดของ God
+Prayer as Thinking - การคิดเชิงปรัชญาใน Proslogion มีรูปแบบคล้ายคำอธิษฐาน
+Modal Reasoning - งานของ Anselm ต่อมาถูกตีความด้วย modal logic ในยุคสมัยใหม่
 เหมาะกับเว็บเรา:
 Anselm เหมาะกับบทความเรื่อง faith and reason, prayer as thought, God-concept, necessary being, limits of concept
 ประโยคใช้งานเว็บ:
@@ -68,14 +68,14 @@ Søren Kierkegaard
 ผลงานหลัก:
 Fear and Trembling, Philosophical Fragments, Concluding Unscientific Postscript, The Sickness Unto Death, Works of Love
 แนวคิดสำคัญ:
-Subjective Truth — ความจริงทางศาสนาไม่ได้เป็นแค่ proposition แต่ต้องถูกใช้ชีวิต
-Leap of Faith — ศรัทธาเป็นการกระโดดที่เหตุผลสากลพาไปไม่ถึง
-Knight of Faith — ผู้ดำรงอยู่ใน paradox ของศรัทธา
-Teleological Suspension of the Ethical — ศรัทธาอาจทำให้ความสัมพันธ์กับ God เกินกรอบ ethical universal
-Anxiety and Freedom — ความวิตกเกี่ยวข้องกับเสรีภาพและความเป็นไปได้
-Despair before God — self ไม่สัมพันธ์กับตนอย่างถูกต้องต่อหน้า God
-Single Individual — ปัจเจกเดี่ยวต่อหน้า God
-Christendom Critique — วิจารณ์ศาสนาแบบสังคมที่ทำให้ศรัทธากลายเป็นพิธีว่าง
+Subjective Truth - ความจริงทางศาสนาไม่ได้เป็นแค่ proposition แต่ต้องถูกใช้ชีวิต
+Leap of Faith - ศรัทธาเป็นการกระโดดที่เหตุผลสากลพาไปไม่ถึง
+Knight of Faith - ผู้ดำรงอยู่ใน paradox ของศรัทธา
+Teleological Suspension of the Ethical - ศรัทธาอาจทำให้ความสัมพันธ์กับ God เกินกรอบ ethical universal
+Anxiety and Freedom - ความวิตกเกี่ยวข้องกับเสรีภาพและความเป็นไปได้
+Despair before God - self ไม่สัมพันธ์กับตนอย่างถูกต้องต่อหน้า God
+Single Individual - ปัจเจกเดี่ยวต่อหน้า God
+Christendom Critique - วิจารณ์ศาสนาแบบสังคมที่ทำให้ศรัทธากลายเป็นพิธีว่าง
 เหมาะกับเว็บเรา:
 Kierkegaard เหมาะกับบทความเรื่อง faith crisis, despair, spiritual individuality, anxiety, religious authenticity
 ประโยคใช้งานเว็บ:
@@ -84,30 +84,30 @@ William James
 ผลงานหลัก:
 The Varieties of Religious Experience, The Will to Believe, Pragmatism, Essays in Radical Empiricism
 แนวคิดสำคัญ:
-Religious Experience — ศาสนาควรถูกศึกษาจากประสบการณ์มีชีวิต ไม่ใช่แค่ dogma
-The Will to Believe — บางคำถามสำคัญ มีชีวิต และบังคับเลือก อาจต้องตัดสินก่อนหลักฐานสมบูรณ์
-Mysticism — ประสบการณ์ลึกลับมีลักษณะ ineffability, noetic quality, transiency, passivity
-Healthy-mindedness / Sick Soul — ท่าทีทางศาสนาต่อความชั่วและทุกข์มีหลายแบบ
-Conversion — การเปลี่ยนศูนย์กลางชีวิตทางศาสนา
-Pragmatic Test of Religion — ดูผลของความเชื่อในชีวิต ไม่ใช่แค่หลักฐานนามธรรม
-Pluralism — ประสบการณ์ศาสนาไม่ได้ยุบเหลือระบบเดียว
-Religion as Personal Experience — ศาสนาเริ่มจากชีวิตภายในของบุคคลจริง
+Religious Experience - ศาสนาควรถูกศึกษาจากประสบการณ์มีชีวิต ไม่ใช่แค่ dogma
+The Will to Believe - บางคำถามสำคัญ มีชีวิต และบังคับเลือก อาจต้องตัดสินก่อนหลักฐานสมบูรณ์
+Mysticism - ประสบการณ์ลึกลับมีลักษณะ ineffability, noetic quality, transiency, passivity
+Healthy-mindedness / Sick Soul - ท่าทีทางศาสนาต่อความชั่วและทุกข์มีหลายแบบ
+Conversion - การเปลี่ยนศูนย์กลางชีวิตทางศาสนา
+Pragmatic Test of Religion - ดูผลของความเชื่อในชีวิต ไม่ใช่แค่หลักฐานนามธรรม
+Pluralism - ประสบการณ์ศาสนาไม่ได้ยุบเหลือระบบเดียว
+Religion as Personal Experience - ศาสนาเริ่มจากชีวิตภายในของบุคคลจริง
 เหมาะกับเว็บเรา:
 James เหมาะกับบทความเรื่อง religious experience, conversion, spiritual crisis, mystical experience, faith and psychology
 ประโยคใช้งานเว็บ:
-William James ทำให้ศาสนาไม่ใช่แค่ชุดคำสอน แต่เป็นประสบการณ์ที่เปลี่ยนแรงโน้มถ่วงของชีวิต — บางคนไม่ได้เชื่อเพราะชนะข้อโต้แย้ง แต่เพราะชีวิตทั้งชีวิตถูกจัดรูปใหม่หลังการพบสิ่งศักดิ์สิทธิ์
+William James ทำให้ศาสนาไม่ใช่แค่ชุดคำสอน แต่เป็นประสบการณ์ที่เปลี่ยนแรงโน้มถ่วงของชีวิต - บางคนไม่ได้เชื่อเพราะชนะข้อโต้แย้ง แต่เพราะชีวิตทั้งชีวิตถูกจัดรูปใหม่หลังการพบสิ่งศักดิ์สิทธิ์
 Paul Tillich
 ผลงานหลัก:
 Systematic Theology, The Courage to Be, Dynamics of Faith, Theology of Culture
 แนวคิดสำคัญ:
-Ultimate Concern — ศรัทธาคือภาวะที่มนุษย์ถูกครอบงำโดย concern สูงสุด
-God beyond Theism — God ไม่ใช่ being หนึ่งในบรรดา beings แต่เป็น ground of being
-Courage to Be — ความกล้าที่จะมีอยู่ท่ามกลาง anxiety, guilt, meaninglessness
-Existential Anxiety — ความวิตกเรื่อง fate/death, guilt/condemnation, emptiness/meaninglessness
-Symbolic Language — ภาษาเกี่ยวกับ God ทำงานแบบ symbol ไม่ใช่ literal statement ทั้งหมด
-Method of Correlation — theology ตอบคำถาม existential ของมนุษย์ผ่าน symbol ทางศาสนา
-Faith and Doubt — doubt ไม่ใช่ศัตรูภายนอกของ faith แต่เป็นองค์ประกอบใน faith ที่มีชีวิต
-Culture as Form of Religion — ศาสนาและวัฒนธรรมสัมพันธ์กันลึก
+Ultimate Concern - ศรัทธาคือภาวะที่มนุษย์ถูกครอบงำโดย concern สูงสุด
+God beyond Theism - God ไม่ใช่ being หนึ่งในบรรดา beings แต่เป็น ground of being
+Courage to Be - ความกล้าที่จะมีอยู่ท่ามกลาง anxiety, guilt, meaninglessness
+Existential Anxiety - ความวิตกเรื่อง fate/death, guilt/condemnation, emptiness/meaninglessness
+Symbolic Language - ภาษาเกี่ยวกับ God ทำงานแบบ symbol ไม่ใช่ literal statement ทั้งหมด
+Method of Correlation - theology ตอบคำถาม existential ของมนุษย์ผ่าน symbol ทางศาสนา
+Faith and Doubt - doubt ไม่ใช่ศัตรูภายนอกของ faith แต่เป็นองค์ประกอบใน faith ที่มีชีวิต
+Culture as Form of Religion - ศาสนาและวัฒนธรรมสัมพันธ์กันลึก
 เหมาะกับเว็บเรา:
 Tillich เหมาะกับบทความเรื่อง meaning crisis, anxiety, faith, symbol, God beyond object, courage, spiritual depression
 ประโยคใช้งานเว็บ:
@@ -116,14 +116,14 @@ Alvin Plantinga
 ผลงานหลัก:
 God and Other Minds, The Nature of Necessity, God, Freedom, and Evil, Warranted Christian Belief
 แนวคิดสำคัญ:
-Reformed Epistemology — ความเชื่อใน God อาจเป็น properly basic belief ได้
-Free Will Defense — การมีอยู่ของ evil อาจเข้ากันได้เชิงตรรกะกับ God ผู้ทรงดีและทรงอำนาจ
-Modal Ontological Argument — ใช้ modal logic วิเคราะห์ necessary being
-Warrant — สิ่งที่ทำให้ true belief กลายเป็น knowledge
-Proper Function — ความรู้สัมพันธ์กับ cognitive faculties ที่ทำงานอย่างถูกต้อง
-Defeater — สิ่งที่ทำลาย warrant ของความเชื่อ
-Faith and Rationality — ศรัทธาไม่จำเป็นต้องเป็น irrational เพียงเพราะไม่ได้พิสูจน์แบบ foundationalism
-Religious Belief as Rational — ปกป้อง rationality ของ theistic belief
+Reformed Epistemology - ความเชื่อใน God อาจเป็น properly basic belief ได้
+Free Will Defense - การมีอยู่ของ evil อาจเข้ากันได้เชิงตรรกะกับ God ผู้ทรงดีและทรงอำนาจ
+Modal Ontological Argument - ใช้ modal logic วิเคราะห์ necessary being
+Warrant - สิ่งที่ทำให้ true belief กลายเป็น knowledge
+Proper Function - ความรู้สัมพันธ์กับ cognitive faculties ที่ทำงานอย่างถูกต้อง
+Defeater - สิ่งที่ทำลาย warrant ของความเชื่อ
+Faith and Rationality - ศรัทธาไม่จำเป็นต้องเป็น irrational เพียงเพราะไม่ได้พิสูจน์แบบ foundationalism
+Religious Belief as Rational - ปกป้อง rationality ของ theistic belief
 ในปัญหา evil มีความต่างสำคัญระหว่าง defense กับ theodicy: defense ไม่จำเป็นต้องอธิบายเหตุผลจริงของ God แต่พยายามแสดงว่า God กับ evil ไม่ขัดกันเชิงตรรกะ ส่วน theodicy พยายามเสนอเหตุผลว่าทำไม God จึงอนุญาต evil. SEP แยกความต่างนี้ชัดมาก และ Plantinga สำคัญตรง free will defense. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Plantinga เหมาะกับบทความเรื่อง faith and rationality, evil, free will, epistemic warrant, belief, religious knowledge
@@ -133,14 +133,14 @@ John Hick
 ผลงานหลัก:
 Evil and the God of Love, Faith and Knowledge, An Interpretation of Religion, Death and Eternal Life
 แนวคิดสำคัญ:
-Soul-making Theodicy — โลกเป็นสนามที่มนุษย์เติบโตทางวิญญาณผ่านเสรีภาพ ความท้าทาย และทุกข์
-Irenaean Theodicy — evil ถูกเข้าใจในกรอบการพัฒนาจาก immature creature ไปสู่ likeness of God
-Religious Pluralism — ศาสนาต่าง ๆ อาจเป็นการตอบสนองต่อ Real จากกรอบวัฒนธรรมต่างกัน
-The Real — ultimate reality ที่ปรากฏผ่าน tradition ต่าง ๆ
-Epistemic Distance — โลกมีระยะห่างพอให้ศรัทธาและเสรีภาพเป็นไปได้
-Eschatological Verification — ความเชื่อบางอย่างอาจตรวจสอบได้หลังความตาย ในกรอบคิดของ Hick
-Faith as Interpretation — ศรัทธาคือการตีความประสบการณ์ในโลก
-Religious Ambiguity — โลกเปิดต่อทั้ง theistic และ non-theistic interpretation
+Soul-making Theodicy - โลกเป็นสนามที่มนุษย์เติบโตทางวิญญาณผ่านเสรีภาพ ความท้าทาย และทุกข์
+Irenaean Theodicy - evil ถูกเข้าใจในกรอบการพัฒนาจาก immature creature ไปสู่ likeness of God
+Religious Pluralism - ศาสนาต่าง ๆ อาจเป็นการตอบสนองต่อ Real จากกรอบวัฒนธรรมต่างกัน
+The Real - ultimate reality ที่ปรากฏผ่าน tradition ต่าง ๆ
+Epistemic Distance - โลกมีระยะห่างพอให้ศรัทธาและเสรีภาพเป็นไปได้
+Eschatological Verification - ความเชื่อบางอย่างอาจตรวจสอบได้หลังความตาย ในกรอบคิดของ Hick
+Faith as Interpretation - ศรัทธาคือการตีความประสบการณ์ในโลก
+Religious Ambiguity - โลกเปิดต่อทั้ง theistic และ non-theistic interpretation
 Soul-making theodicy ของ Hick เป็นหนึ่งใน response สำคัญต่อ problem of evil โดยเสนอว่าโลกที่มีทุกข์และอุปสรรคอาจเป็นสภาพแวดล้อมสำหรับการเติบโตทางวิญญาณและ character มากกว่าโลกที่มนุษย์ถูกสร้างให้ดีสำเร็จตั้งแต่ต้น. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Hick เหมาะกับบทความเรื่อง suffering, soul-making, spiritual growth, evil, religious pluralism, life as formation
@@ -150,15 +150,15 @@ Simone Weil
 ผลงานหลัก:
 Gravity and Grace, Waiting for God, The Need for Roots, Oppression and Liberty, Notebooks
 แนวคิดสำคัญ:
-Attention — attention คือรูปสูงของความรักและการเปิดต่อความจริง
-Affliction / Malheur — ความทุกข์ลึกที่ทำลายโลก ความหมาย และตัวตน
-Decreation — การลด self-centered ego เพื่อเปิดต่อ God
-Gravity and Grace — ชีวิตถูกดึงด้วยแรงโน้มถ่วงของ necessity แต่ grace เปิดสิ่งที่ ego ควบคุมไม่ได้
-Waiting for God — ศรัทธาในฐานะการรอ ไม่ใช่การครอบครอง
-Rootedness — มนุษย์ต้องการรากทางสังคม วัฒนธรรม และจิตวิญญาณ
-Obligation before Rights — หน้าที่ต่อมนุษย์อาจมาก่อนภาษาสิทธิ
-Compassion and Attention to Suffering — การมองทุกข์ของผู้อื่นโดยไม่กลืนหรือใช้มัน
-Mysticism and Justice — ความลึกทางศาสนาแยกจากความยุติธรรมไม่ได้
+Attention - attention คือรูปสูงของความรักและการเปิดต่อความจริง
+Affliction / Malheur - ความทุกข์ลึกที่ทำลายโลก ความหมาย และตัวตน
+Decreation - การลด self-centered ego เพื่อเปิดต่อ God
+Gravity and Grace - ชีวิตถูกดึงด้วยแรงโน้มถ่วงของ necessity แต่ grace เปิดสิ่งที่ ego ควบคุมไม่ได้
+Waiting for God - ศรัทธาในฐานะการรอ ไม่ใช่การครอบครอง
+Rootedness - มนุษย์ต้องการรากทางสังคม วัฒนธรรม และจิตวิญญาณ
+Obligation before Rights - หน้าที่ต่อมนุษย์อาจมาก่อนภาษาสิทธิ
+Compassion and Attention to Suffering - การมองทุกข์ของผู้อื่นโดยไม่กลืนหรือใช้มัน
+Mysticism and Justice - ความลึกทางศาสนาแยกจากความยุติธรรมไม่ได้
 เหมาะกับเว็บเรา:
 Weil สำคัญมากกับบทความเรื่อง suffering, attention, grace, affliction, moral seriousness, spiritual poverty, compassion without possession
 ประโยคใช้งานเว็บ:

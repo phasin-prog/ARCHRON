@@ -1,7 +1,7 @@
-// FSRS-4.5 core math (Bible Vol.04 §3) — deterministic, local-only, zero deps.
+// FSRS-4.5 core math (Bible Vol.04 §3) - deterministic, local-only, zero deps.
 // สูตรแกนจากคัมภีร์: R(t,S) = (1 + t/(9S))^-1 ; Interval(S,R) = 9S(1/R - 1)
 // การอัปเดต Stability เป็นกฎ deterministic ของเราเอง (เอกสารกำกับใน VOL09 ว่า
-// เป็นสูตรที่ตรวจสอบได้ด้วย test) — ไม่ได้อ้างว่าเป็นน้ำหนักทางการค้า FSRS ต้นฉบับ
+// เป็นสูตรที่ตรวจสอบได้ด้วย test) - ไม่ได้อ้างว่าเป็นน้ำหนักทางการค้า FSRS ต้นฉบับ
 
 export type ReviewGrade = "again" | "hard" | "good" | "easy";
 
@@ -33,7 +33,7 @@ export function initialStability(grade: ReviewGrade): number {
 }
 
 /**
- * อัปเดต Stability หลังทบทวน — deterministic:
+ * อัปเดต Stability หลังทบทวน - deterministic:
  * - again: ลดลงเหลือ 35% ของเดิม (พื้นอย่างน้อย 0.5 วัน)
  * - hard/good/easy: ขยายตามเกรด โดย path ยาก (R ต่ำ = เกือบลืมแล้วกดได้) เพิ่มมากกว่า
  */

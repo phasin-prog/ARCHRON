@@ -25,10 +25,10 @@ export async function generateMetadata({
   const { slug } = await params;
   const entry = await getPublicEntryBySlug(slug);
   if (entry) {
-    if (!isConceptRouteEntry(entry)) return { title: "ไม่พบหน้า — ARCHRON" };
+    if (!isConceptRouteEntry(entry)) return { title: "ไม่พบหน้า | ARCHRON" };
     return generatePageMetadata(entry);
   }
-  return { title: "ไม่พบหน้า — ARCHRON" };
+  return { title: "ไม่พบหน้า | ARCHRON" };
 }
 
 export default async function ConceptNodePage({

@@ -1,6 +1,6 @@
 import type { ConceptEntry, PersonEntry, ArticleEntry, DiscriminatedEntry } from "@/types/content";
 
-// Phase 13 — Initial Content Seed
+// Phase 13 - Initial Content Seed
 // slug ทุกตัวตรงกับ concept-registry เพื่อให้ related links, backlinks และ node pages เชื่อมกันจริง
 export const entries: DiscriminatedEntry[] = [
   {
@@ -386,7 +386,7 @@ export const entries: DiscriminatedEntry[] = [
         priceNote: "(ผ่านพ้นกำหนดราคาทดลอง 249 บาท เมื่อ 30 มิ.ย. 69)",
         includedItems: [
           { bold: "เซสชันสัมภาษณ์ออนไลน์ 90 นาที", detail: "แบบส่วนตัว 1-on-1 ผ่าน Video Conference" },
-          { bold: "รายงานสรุปรายบุคคล 2–3 หน้า", detail: "จัดส่งผ่าน PDF และบันทึกใน Client Portal" },
+          { bold: "รายงานสรุปรายบุคคล 2-3 หน้า", detail: "จัดส่งผ่าน PDF และบันทึกใน Client Portal" },
           { bold: "วิเคราะห์ Function Stack & Stress Loop", detail: "เพื่อการตระหนักรู้และนำไปพัฒนาต่อ" },
           { bold: "เปิดพื้นที่ติดตามผล", detail: "สอบถามข้อสงสัยเพิ่มเติมหลังอ่านรายงานได้โดยตรง" },
         ],

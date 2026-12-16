@@ -10,15 +10,15 @@ Charles Sanders Peirce
 ผลงานหลัก:
 How to Make Our Ideas Clear, The Fixation of Belief, Collected Papers, Writings of Charles S. Peirce
 แนวคิดสำคัญ:
-Pragmatic Maxim — ความหมายของแนวคิดต้องดูจากผลเชิงปฏิบัติที่พึงคาดได้
-Inquiry — การสืบค้นเริ่มจาก doubt และมุ่งไปสู่ belief ที่มั่นคงกว่า
-Fallibilism — ความรู้มนุษย์ผิดได้เสมอ
-Community of Inquiry — ความจริงไม่ใช่ของ ego เดี่ยว แต่เกิดในชุมชนผู้สืบค้นระยะยาว
-Abduction — การตั้งสมมติฐานอธิบายที่ดีที่สุดเบื้องต้น
-Deduction / Induction / Abduction — เหตุผลสามรูปแบบในการสืบค้น
-Semiotics — sign, object, interpretant
-Firstness / Secondness / Thirdness — หมวดพื้นฐานของประสบการณ์และความสัมพันธ์
-Anti-Cartesianism — ไม่เริ่มจาก subject ที่แยกขาด แต่เริ่มจาก inquiry, sign, community และ practice
+Pragmatic Maxim - ความหมายของแนวคิดต้องดูจากผลเชิงปฏิบัติที่พึงคาดได้
+Inquiry - การสืบค้นเริ่มจาก doubt และมุ่งไปสู่ belief ที่มั่นคงกว่า
+Fallibilism - ความรู้มนุษย์ผิดได้เสมอ
+Community of Inquiry - ความจริงไม่ใช่ของ ego เดี่ยว แต่เกิดในชุมชนผู้สืบค้นระยะยาว
+Abduction - การตั้งสมมติฐานอธิบายที่ดีที่สุดเบื้องต้น
+Deduction / Induction / Abduction - เหตุผลสามรูปแบบในการสืบค้น
+Semiotics - sign, object, interpretant
+Firstness / Secondness / Thirdness - หมวดพื้นฐานของประสบการณ์และความสัมพันธ์
+Anti-Cartesianism - ไม่เริ่มจาก subject ที่แยกขาด แต่เริ่มจาก inquiry, sign, community และ practice
 Peirce ใช้ pragmatic maxim เพื่อทำให้แนวคิดชัดขึ้นโดยถามว่า ถ้าแนวคิดนั้นจริง มันจะสร้างผลแตกต่างอะไรในประสบการณ์หรือการกระทำ และเขายังสำคัญมากกับ semiotics และ logic of inquiry โดยเฉพาะ abduction ซึ่งเป็นการตั้งสมมติฐานเพื่อเปิดทางให้ความคิดใหม่เกิดขึ้น. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Peirce เหมาะกับบทความเรื่อง การตรวจแนวคิด, source discipline, symbolic interpretation, AI fact-checking, abduction ในการอ่านฝัน/สัญลักษณ์
@@ -28,15 +28,15 @@ William James
 ผลงานหลัก:
 Pragmatism, The Principles of Psychology, The Varieties of Religious Experience, Essays in Radical Empiricism, The Will to Believe, A Pluralistic Universe
 แนวคิดสำคัญ:
-Pragmatic Method — ตัดข้อถกเถียงนามธรรมด้วยการถามว่าแตกต่างในทางปฏิบัติไหม
-Radical Empiricism — ประสบการณ์รวมความสัมพันธ์ ไม่ใช่แค่ข้อมูลโดด ๆ
-Stream of Consciousness — จิตสำนึกเป็นกระแส ไม่ใช่กล่องเก็บความคิด
-Cash Value of Ideas — แนวคิดมีมูลค่าเมื่อมันทำงานในประสบการณ์จริง
-Pluralism — ความจริงไม่จำเป็นต้องถูกรวมเป็นระบบเดียวหมด
-Will to Believe — บางความเชื่อที่มีชีวิต บังคับให้เลือก และสำคัญ อาจต้องตัดสินก่อนหลักฐานสมบูรณ์
-Religious Experience — ศาสนาควรถูกศึกษาในฐานะประสบการณ์มีชีวิต
-Truth as Verification Process — ความจริงเกี่ยวข้องกับการถูกทำให้จริง/ตรวจสอบในประสบการณ์
-Temperament in Philosophy — ปรัชญาไม่เคยแยกจากอารมณ์พื้นฐานของผู้คิดทั้งหมด
+Pragmatic Method - ตัดข้อถกเถียงนามธรรมด้วยการถามว่าแตกต่างในทางปฏิบัติไหม
+Radical Empiricism - ประสบการณ์รวมความสัมพันธ์ ไม่ใช่แค่ข้อมูลโดด ๆ
+Stream of Consciousness - จิตสำนึกเป็นกระแส ไม่ใช่กล่องเก็บความคิด
+Cash Value of Ideas - แนวคิดมีมูลค่าเมื่อมันทำงานในประสบการณ์จริง
+Pluralism - ความจริงไม่จำเป็นต้องถูกรวมเป็นระบบเดียวหมด
+Will to Believe - บางความเชื่อที่มีชีวิต บังคับให้เลือก และสำคัญ อาจต้องตัดสินก่อนหลักฐานสมบูรณ์
+Religious Experience - ศาสนาควรถูกศึกษาในฐานะประสบการณ์มีชีวิต
+Truth as Verification Process - ความจริงเกี่ยวข้องกับการถูกทำให้จริง/ตรวจสอบในประสบการณ์
+Temperament in Philosophy - ปรัชญาไม่เคยแยกจากอารมณ์พื้นฐานของผู้คิดทั้งหมด
 James เสนอ pragmatism เป็นวิธีคลี่ข้อถกเถียงที่ไม่จบ โดยถามว่าถ้าความเห็นหนึ่งถูก อีกความเห็นหนึ่งผิด จะมีผลต่างอะไรต่อประสบการณ์และการปฏิบัติจริงหรือไม่ และเขายังเสนอ radical empiricism ซึ่งมองว่าความสัมพันธ์ระหว่างสิ่งต่าง ๆ เป็นส่วนหนึ่งของประสบการณ์จริง ไม่ใช่สิ่งที่จิตเติมทีหลัง. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 James เหมาะกับบทความเรื่อง consciousness, religious experience, practical truth, lived experience, plural psyche, ความจริงที่เปลี่ยนชีวิต
@@ -46,15 +46,15 @@ John Dewey
 ผลงานหลัก:
 Democracy and Education, Experience and Nature, Art as Experience, Human Nature and Conduct, The Public and Its Problems, Logic: The Theory of Inquiry
 แนวคิดสำคัญ:
-Experience as Transaction — ประสบการณ์คือการปฏิสัมพันธ์ระหว่างสิ่งมีชีวิตกับสิ่งแวดล้อม
-Inquiry as Problem-solving — ความคิดเกิดเมื่อ habit เดิมสะดุดและต้องแก้ปัญหา
-Learning by Doing — เรียนรู้ผ่านการลงมือ ทำ ทดลอง และสะท้อนผล
-Democracy as Way of Life — ประชาธิปไตยไม่ใช่แค่ระบอบ แต่เป็นวิถีการอยู่ร่วมและเรียนรู้ร่วม
-Education as Growth — การศึกษาไม่ใช่การยัดข้อมูล แต่คือการสร้างความสามารถเติบโตต่อ
-Habit — นิสัยเป็นโครงสร้างของการกระทำและการปรับตัว
-Instrumentalism — idea เป็นเครื่องมือในการจัดการสถานการณ์
-Art as Experience — ศิลปะไม่ใช่วัตถุแยกจากชีวิต แต่เป็นประสบการณ์ที่มีความสมบูรณ์
-Public and Communication — สาธารณะเกิดเมื่อผลของการกระทำร่วมต้องถูกสื่อสารและจัดการร่วมกัน
+Experience as Transaction - ประสบการณ์คือการปฏิสัมพันธ์ระหว่างสิ่งมีชีวิตกับสิ่งแวดล้อม
+Inquiry as Problem-solving - ความคิดเกิดเมื่อ habit เดิมสะดุดและต้องแก้ปัญหา
+Learning by Doing - เรียนรู้ผ่านการลงมือ ทำ ทดลอง และสะท้อนผล
+Democracy as Way of Life - ประชาธิปไตยไม่ใช่แค่ระบอบ แต่เป็นวิถีการอยู่ร่วมและเรียนรู้ร่วม
+Education as Growth - การศึกษาไม่ใช่การยัดข้อมูล แต่คือการสร้างความสามารถเติบโตต่อ
+Habit - นิสัยเป็นโครงสร้างของการกระทำและการปรับตัว
+Instrumentalism - idea เป็นเครื่องมือในการจัดการสถานการณ์
+Art as Experience - ศิลปะไม่ใช่วัตถุแยกจากชีวิต แต่เป็นประสบการณ์ที่มีความสมบูรณ์
+Public and Communication - สาธารณะเกิดเมื่อผลของการกระทำร่วมต้องถูกสื่อสารและจัดการร่วมกัน
 ใน SEP ภาพรวมของ pragmatism อธิบายว่า Dewey พัฒนาแนวคิด experience แบบไม่แยกผู้รู้จากโลก แต่เน้นการ transacting กับธรรมชาติ/สิ่งแวดล้อม และ Britannica ก็วาง Dewey เป็นหนึ่งในนักคิดคลาสสิกที่ทำให้ pragmatism ขยายไปสู่การศึกษา ประชาธิปไตย และการทดลองทางสังคม. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Dewey เหมาะสุด ๆ กับโปรเจกต์ของสินเรื่อง ลด AI, กลับมาคิดเอง, ทำ Obsidian/Wiki เป็นระบบฝึกคิด, เว็บเป็นพื้นที่เรียนรู้ ไม่ใช่คลังบทความ
@@ -64,15 +64,15 @@ George Herbert Mead
 ผลงานหลัก:
 Mind, Self, and Society, The Philosophy of the Present, Movements of Thought in the Nineteenth Century
 แนวคิดสำคัญ:
-Social Self — self เกิดจากปฏิสัมพันธ์ทางสังคม ไม่ใช่ก้อนภายในที่มีอยู่ก่อน
-Significant Symbols — สัญลักษณ์/คำพูดที่มีความหมายร่วมในปฏิสัมพันธ์
-Role-taking — การรับบทบาทของผู้อื่น
-Generalized Other — ท่าทีของชุมชนที่ถูก internalized เข้ามาใน self
-I / Me — “I” คือด้านตอบสนอง สร้างสรรค์ คาดเดายาก; “Me” คือด้านที่รับท่าทีของสังคม
-Mind as Social Process — mind เกิดผ่านภาษา gesture และ interaction
-Self-consciousness — เกิดเมื่อเราสามารถเป็น object ให้ตัวเองได้ผ่านสายตาผู้อื่น
-Symbolic Interactionism — รากสำคัญของการมองตัวตนผ่านสัญลักษณ์และปฏิสัมพันธ์
-Present as Emergent — ปัจจุบันเป็นพื้นที่ที่สิ่งใหม่เกิดขึ้นจากความสัมพันธ์ของอดีตกับการกระทำ
+Social Self - self เกิดจากปฏิสัมพันธ์ทางสังคม ไม่ใช่ก้อนภายในที่มีอยู่ก่อน
+Significant Symbols - สัญลักษณ์/คำพูดที่มีความหมายร่วมในปฏิสัมพันธ์
+Role-taking - การรับบทบาทของผู้อื่น
+Generalized Other - ท่าทีของชุมชนที่ถูก internalized เข้ามาใน self
+I / Me - “I” คือด้านตอบสนอง สร้างสรรค์ คาดเดายาก; “Me” คือด้านที่รับท่าทีของสังคม
+Mind as Social Process - mind เกิดผ่านภาษา gesture และ interaction
+Self-consciousness - เกิดเมื่อเราสามารถเป็น object ให้ตัวเองได้ผ่านสายตาผู้อื่น
+Symbolic Interactionism - รากสำคัญของการมองตัวตนผ่านสัญลักษณ์และปฏิสัมพันธ์
+Present as Emergent - ปัจจุบันเป็นพื้นที่ที่สิ่งใหม่เกิดขึ้นจากความสัมพันธ์ของอดีตกับการกระทำ
 Mead พัฒนา theory of mind/self ในสาย pragmatist social psychology โดยมองว่า mind และ self-consciousness เกิดจากปฏิสัมพันธ์ทางสังคม ผ่าน gesture และ significant symbols เช่น ภาษา; เขาจึงเป็นตัวสำคัญสำหรับการอ่าน self ในฐานะสิ่งที่เกิดร่วมกับผู้อื่น ไม่ใช่สิ่งโดดเดี่ยวในหัว. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Mead เหมาะกับบทความเรื่อง Persona, social self, generalized other, shame, role, identity, AI companionship, community feedback
@@ -82,15 +82,15 @@ Richard Rorty
 ผลงานหลัก:
 Philosophy and the Mirror of Nature, Consequences of Pragmatism, Contingency, Irony, and Solidarity, Objectivity, Relativism, and Truth, Philosophy and Social Hope, Achieving Our Country
 แนวคิดสำคัญ:
-Anti-representationalism — ความรู้ไม่ใช่กระจกสะท้อนโลกแบบตรง ๆ
-Critique of Epistemology — วิจารณ์ปรัชญาที่หมกมุ่นกับฐานความรู้สุดท้าย
-Vocabulary — มนุษย์อยู่และคิดผ่านชุดภาษาที่ใช้บรรยายโลก
-Redescription — การเปลี่ยนคำบรรยายคือการเปลี่ยนโลกที่เราอยู่
-Contingency — ภาษา ตัวตน และสังคมไม่ได้มีฐานนิรันดร์
-Irony — การรู้ว่าภาษาและความเชื่อของตนอาจถูก redescribe ได้
-Solidarity — ความก้าวหน้าทางศีลธรรมคือการขยายวง “พวกเรา” ให้รวมผู้ทุกข์ที่เคยมองไม่เห็น
-Liberal Utopia — สังคมที่ลด cruelty และเปิดพื้นที่ให้การสร้างตน
-Philosophy as Cultural Politics — ปรัชญาเป็นการแทรกแซงวัฒนธรรม ไม่ใช่แค่ค้นฐานนิรันดร์ของความจริง
+Anti-representationalism - ความรู้ไม่ใช่กระจกสะท้อนโลกแบบตรง ๆ
+Critique of Epistemology - วิจารณ์ปรัชญาที่หมกมุ่นกับฐานความรู้สุดท้าย
+Vocabulary - มนุษย์อยู่และคิดผ่านชุดภาษาที่ใช้บรรยายโลก
+Redescription - การเปลี่ยนคำบรรยายคือการเปลี่ยนโลกที่เราอยู่
+Contingency - ภาษา ตัวตน และสังคมไม่ได้มีฐานนิรันดร์
+Irony - การรู้ว่าภาษาและความเชื่อของตนอาจถูก redescribe ได้
+Solidarity - ความก้าวหน้าทางศีลธรรมคือการขยายวง “พวกเรา” ให้รวมผู้ทุกข์ที่เคยมองไม่เห็น
+Liberal Utopia - สังคมที่ลด cruelty และเปิดพื้นที่ให้การสร้างตน
+Philosophy as Cultural Politics - ปรัชญาเป็นการแทรกแซงวัฒนธรรม ไม่ใช่แค่ค้นฐานนิรันดร์ของความจริง
 Rorty เป็นนักคิด neopragmatist ที่โจมตีภาพความรู้แบบ “กระจกสะท้อนธรรมชาติ” และเสนอให้เข้าใจปรัชญาในฐานะการปรับ vocabulary, redescription และ cultural politics มากกว่าการหาฐานความรู้สุดท้าย; SEP ระบุว่าแกนสำคัญของเขาคือการวิจารณ์ representationalism และการขยาย solidarity ผ่านการฝึกความไวต่อความทุกข์ของผู้อื่น. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Rorty เหมาะกับบทความเรื่อง AI language, writing style, redescription, narrative self, anti-foundationalism, public philosophy
@@ -100,15 +100,15 @@ Cornel West
 ผลงานหลัก:
 The American Evasion of Philosophy, Race Matters, Democracy Matters, The Ethical Dimensions of Marxist Thought, Prophetic Fragments, Black Prophetic Fire
 แนวคิดสำคัญ:
-Prophetic Pragmatism — pragmatism ที่เชื่อมความจริงเชิงปฏิบัติ จริยธรรม ศาสนา การเมือง และการปลดปล่อย
-Race, Class, Justice — อ่านอเมริกาผ่านเชื้อชาติ ชนชั้น และอำนาจ
-Tragicomic Hope — ความหวังที่ไม่ไร้เดียงสา เพราะรู้จักความทุกข์และโศกนาฏกรรม
-Democratic Faith — ประชาธิปไตยเป็นวิถีชีวิต ไม่ใช่แค่กลไกรัฐ
-Public Philosophy — ปรัชญาต้องพูดกับสาธารณะ ไม่ใช่อยู่แต่ในมหาวิทยาลัย
-Nihilism in Black America — วิเคราะห์ความสิ้นหวังที่เกิดจากความจน การเหยียดผิว และการสูญเสียความหมาย
-Love and Justice — ความรักต้องสัมพันธ์กับความยุติธรรม ไม่ใช่ความรู้สึกส่วนตัว
-Blues Sensibility — การรักษาศักดิ์ศรีและเสียงท่ามกลางความทุกข์
-Prophetic Critique — วิจารณ์อำนาจด้วยเสียงที่ผูกกับความจริง ความรัก และความยุติธรรม
+Prophetic Pragmatism - pragmatism ที่เชื่อมความจริงเชิงปฏิบัติ จริยธรรม ศาสนา การเมือง และการปลดปล่อย
+Race, Class, Justice - อ่านอเมริกาผ่านเชื้อชาติ ชนชั้น และอำนาจ
+Tragicomic Hope - ความหวังที่ไม่ไร้เดียงสา เพราะรู้จักความทุกข์และโศกนาฏกรรม
+Democratic Faith - ประชาธิปไตยเป็นวิถีชีวิต ไม่ใช่แค่กลไกรัฐ
+Public Philosophy - ปรัชญาต้องพูดกับสาธารณะ ไม่ใช่อยู่แต่ในมหาวิทยาลัย
+Nihilism in Black America - วิเคราะห์ความสิ้นหวังที่เกิดจากความจน การเหยียดผิว และการสูญเสียความหมาย
+Love and Justice - ความรักต้องสัมพันธ์กับความยุติธรรม ไม่ใช่ความรู้สึกส่วนตัว
+Blues Sensibility - การรักษาศักดิ์ศรีและเสียงท่ามกลางความทุกข์
+Prophetic Critique - วิจารณ์อำนาจด้วยเสียงที่ผูกกับความจริง ความรัก และความยุติธรรม
 Cornel West เป็นนักปรัชญา นักวิจารณ์สังคม และนักกิจกรรมการเมืองอเมริกัน งานของเขาเชื่อม American pragmatism, Christian moral sensibility, democratic socialism และประเด็น race/class/justice โดย Race Matters เป็นงานสำคัญที่วิเคราะห์วิกฤตทางเชื้อชาติ ความยากจน และความสิ้นหวังในสหรัฐฯ. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 West เหมาะกับบทความเรื่อง public philosophy, justice, spirituality with teeth, social suffering, moral courage, voice of the oppressed

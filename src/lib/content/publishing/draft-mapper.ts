@@ -24,7 +24,7 @@ export function draftToRow(
     : null;
 
   return {
-    // id omitted deliberately — let PostgreSQL auto-generate via gen_random_uuid().
+    // id omitted deliberately - let PostgreSQL auto-generate via gen_random_uuid().
     // ON CONFLICT (slug) handles the match/update without needing a client id.
     slug: d.slug,
     title: d.title,

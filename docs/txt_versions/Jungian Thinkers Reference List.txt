@@ -114,10 +114,10 @@ Joseph Campbell
 งานสำคัญ:
 The Hero with a Thousand Faces
 The Masks of God
-4. Ego–Self, Individuation, Religion, Alchemy
+4. Ego-Self, Individuation, Religion, Alchemy
 Edward F. Edinger
-บทบาท: หนึ่งในผู้อธิบาย Jung ได้คมที่สุด โดยเฉพาะ ego–Self axis
-แกนความคิด: ego–Self relation, individuation, religious function, alchemy, biblical symbolism
+บทบาท: หนึ่งในผู้อธิบาย Jung ได้คมที่สุด โดยเฉพาะ ego-Self axis
+แกนความคิด: ego-Self relation, individuation, religious function, alchemy, biblical symbolism
 งานสำคัญ:
 Ego and Archetype
 The Creation of Consciousness
@@ -666,12 +666,12 @@ James Hollis
 Thomas Singer
 Stanton Marlan
 Level 4: Specialized Fields
-John Beebe — typology
-Lionel Corbett — religion and psyche
-Sylvia Brinton Perera — feminine descent and shadow
-Nathan Schwartz-Salant — alchemy and analytic field
-Joseph Cambray — synchronicity and complexity
-Fanny Brewster — race and cultural complex
+John Beebe - typology
+Lionel Corbett - religion and psyche
+Sylvia Brinton Perera - feminine descent and shadow
+Nathan Schwartz-Salant - alchemy and analytic field
+Joseph Cambray - synchronicity and complexity
+Fanny Brewster - race and cultural complex
 19. Short Tier List for Website Reference
 Essential
 Carl Gustav Jung

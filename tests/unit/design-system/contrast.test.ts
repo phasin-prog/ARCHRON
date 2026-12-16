@@ -45,7 +45,7 @@ describe("WCAG 2.2 Contrast Math Primitives", () => {
   });
 });
 
-describe("ARCHRON Reading Themes — WCAG 2.2 AA Validation", () => {
+describe("ARCHRON Reading Themes - WCAG 2.2 AA Validation", () => {
   it("passes WCAG 2.2 AA (>= 4.5:1) across all 4 themes for primary, muted, and accent text", () => {
     const report = validateReadingThemeContrast();
 
@@ -70,7 +70,7 @@ describe("ARCHRON Reading Themes — WCAG 2.2 AA Validation", () => {
   });
 });
 
-describe("ARCHRON Brand & Functional Colors — WCAG 2.2 AA Compliance", () => {
+describe("ARCHRON Brand & Functional Colors - WCAG 2.2 AA Compliance", () => {
   it.each([
     { name: "Success", hex: FUNCTIONAL_COLORS.success },
     { name: "Danger", hex: FUNCTIONAL_COLORS.danger },

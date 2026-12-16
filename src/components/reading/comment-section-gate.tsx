@@ -3,7 +3,7 @@
 import { Component, type ReactNode } from "react";
 import dynamic from "next/dynamic";
 
-// CommentSection ใช้ Clerk hooks (useAuth/useUser) — render นอก ClerkProvider
+// CommentSection ใช้ Clerk hooks (useAuth/useUser) - render นอก ClerkProvider
 // จะ throw ทันที หน้านี้เป็น public/SSR จึงห่อด้วย boundary ที่ fallback เป็น
 // "ไม่มีส่วนคอมเมนต์" แทนการพังทั้งหน้า (PRD §07 Comments: graceful degrade)
 const CommentSection = dynamic(

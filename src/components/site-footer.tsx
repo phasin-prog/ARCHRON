@@ -7,7 +7,6 @@ import {
   ManifestoIcon,
   ArrowUpIcon,
   ExplorerIcon,
-  ZeroApiShieldIcon,
 } from "@/components/icons";
 
 const HUBS = [
@@ -46,12 +45,8 @@ export function SiteFooter() {
             </span>
           </h6>
           <p className="max-w-md font-serif text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
-            สำนักศึกษามนุษย์ข้ามศาสตร์ — เชื่อมจิตวิทยา ปรัชญา ประวัติศาสตร์ ภาษา และวิทยาศาสตร์ว่าด้วยมนุษย์เข้าด้วยกันอย่างแยกแยะแหล่งที่มาและสถานะความรู้
+            สำนักศึกษามนุษย์ข้ามศาสตร์ เชื่อมจิตวิทยา ปรัชญา ประวัติศาสตร์ ภาษา และวิทยาศาสตร์ว่าด้วยมนุษย์เข้าด้วยกันอย่างแยกแยะแหล่งที่มาและสถานะความรู้
           </p>
-          <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1 text-[length:var(--type-micro)] font-medium text-[color:var(--color-graphite)]">
-            <ZeroApiShieldIcon className="ds-icon ds-icon-xs text-[color:var(--color-bronze-dark)]" />
-            <span>100% Zero-API Sovereign Local-First · 0 External Requests</span>
-          </div>
         </div>
 
         {/* 6 Hubs */}
@@ -107,7 +102,7 @@ export function SiteFooter() {
       </div>
 
       <div className="mx-auto mt-10 flex max-w-[var(--container-main)] flex-wrap items-center justify-between gap-4 border-t border-[var(--color-line)] px-5 pt-6 text-[length:var(--type-micro)] text-[color:var(--color-stone)] sm:px-8 lg:px-12">
-        <p>© {new Date().getFullYear()} ARCHRON PROTOKALIA — Local-First Sovereign Knowledge Archive</p>
+        <p>© {new Date().getFullYear()} ARCHRON PROTOKALIA คลังความรู้เพื่อเข้าใจธรรมชาติมนุษย์</p>
         <p>ไม่มีการเก็บข้อมูลส่วนตัวบนเซิร์ฟเวอร์ · ไม่ใช่เครื่องมือวินิจฉัยทางการแพทย์</p>
       </div>
     </footer>

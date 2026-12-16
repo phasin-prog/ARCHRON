@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { ArrowRightIcon } from "@/components/icons";
 
-// ปุ่มเลื่อนขึ้นบนสุด (Back to Top) — โผล่เมื่อ scroll ลงพอประมาณ, มีทุกหน้า (อยู่ใน layout)
+// ปุ่มเลื่อนขึ้นบนสุด (Back to Top) - โผล่เมื่อ scroll ลงพอประมาณ, มีทุกหน้า (อยู่ใน layout)
 export function ScrollToTop() {
   const pathname = usePathname();
   const [show, setShow] = useState(false);

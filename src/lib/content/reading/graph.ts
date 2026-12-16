@@ -1,4 +1,4 @@
-// lib/content/graph.ts — Constellation graph adapter (server-safe, ไม่มี "use client")
+// lib/content/graph.ts - Constellation graph adapter (server-safe, ไม่มี "use client")
 // สร้างกราฟความสัมพันธ์จากข้อมูลจริง: nodes = concept-registry, edges = entries.relatedConcepts (+relatedCTA soft)
 import { colors } from "@/lib/content/utils/colors";
 import {
@@ -44,7 +44,7 @@ export const NODE_TYPE_LABEL: Record<NodeType, string> = {
   term: "คำศัพท์",
 };
 
-// ARCHRON Color Cosmology — สีโหนดตามสถานะการสืบค้น (เข้มพอให้คอนทราสต์บน Humanitas)
+// ARCHRON Color Cosmology - สีโหนดตามสถานะการสืบค้น (เข้มพอให้คอนทราสต์บน Humanitas)
 export const NODE_TYPE_COLOR: Record<NodeType, string> = {
   concept: colors.steelBlue, // Psyche , โลกภายใน/การวิเคราะห์
   person: colors.sageDarker, // Mercurius , บทสนทนา/การแปรเปลี่ยน
@@ -153,7 +153,7 @@ export function buildGraph(entries: ContentEntry[]): GraphData {
   return { nodes: [...nodes.values()], edges };
 }
 
-// ── Local Graph (B2) — กราฟย่อยรายโหนด: โหนดเป้าหมาย + เพื่อนบ้านโดยตรง ──────────
+// ── Local Graph (B2) - กราฟย่อยรายโหนด: โหนดเป้าหมาย + เพื่อนบ้านโดยตรง ──────────
 // สร้างจาก entry.relatedConcepts โดยตรง (ไม่ต้องโหลด entries ทั้งหมด) + ดึงชื่อ/ชนิดจาก registry
 export type LocalGraphNode = {
   slug: string;

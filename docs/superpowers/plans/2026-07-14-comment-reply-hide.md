@@ -1,4 +1,4 @@
-# Comment Reply, Hide & Delete — Implementation Plan
+# Comment Reply, Hide & Delete - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -10,7 +10,7 @@
 
 ## Global Constraints
 
-- Thai-first UI — all labels in Thai, no EN route/locale switcher
+- Thai-first UI - all labels in Thai, no EN route/locale switcher
 - Design tokens: `--color-bg`, `--color-text-heading`, `--color-text-body`, `--color-text-secondary`, `--color-accent`, `--color-border`, `--color-error`
 - Motion: `transform`/`opacity` only, respect `prefers-reduced-motion`
 - Data flow: public reads via `createServerSupabase()` (anon), writes via `getAuthedSupabase()` (service-role with manual ownership check)
@@ -19,7 +19,7 @@
 
 ---
 
-### Task 1: Database Migration — `parent_id` + RPC
+### Task 1: Database Migration - `parent_id` + RPC
 
 **Files:**
 - Modify: `supabase/SYNC_ALL.sql`
@@ -59,7 +59,7 @@ Add the function at the end of the file (before the grants section):
 
 ```sql
 -- =========================================================
--- RPC: get_comment_subtree — recursive CTE for reply threads
+-- RPC: get_comment_subtree - recursive CTE for reply threads
 -- =========================================================
 create or replace function get_comment_subtree(root_id uuid)
 returns setof public.comments as $$
@@ -77,7 +77,7 @@ $$ language sql stable;
 - [ ] **Step 4: Apply migration to Supabase**
 
 ```bash
-# Run via Supabase CLI or SQL editor — the ALTER is idempotent (if not exists)
+# Run via Supabase CLI or SQL editor - the ALTER is idempotent (if not exists)
 # If using Supabase CLI:
 npx supabase db push
 ```
@@ -99,7 +99,7 @@ git commit -m "feat: add parent_id column, index, and get_comment_subtree RPC fo
 
 ---
 
-### Task 2: Data Layer — `comments-db.ts`
+### Task 2: Data Layer - `comments-db.ts`
 
 **Files:**
 - Modify: `src/lib/content/community/comments-db.ts`
@@ -264,7 +264,7 @@ git commit -m "feat: add countReplies, fetchSubtree, hideComment, parent_id supp
 
 ---
 
-### Task 3: Server Actions — `comments-actions.ts`
+### Task 3: Server Actions - `comments-actions.ts`
 
 **Files:**
 - Modify: `src/lib/content/community/comments-actions.ts`
@@ -272,7 +272,7 @@ git commit -m "feat: add countReplies, fetchSubtree, hideComment, parent_id supp
 **Interfaces:**
 - Consumes: `countReplies`, `fetchSubtree`, `hideComment` from `comments-db`, `getAuthedSupabase` from `server-auth`
 - Produces: `countRepliesAction(parentId): Promise<number>`, `fetchSubtreeAction(rootId): Promise<Comment[]>`, `hideCommentAction(id): Promise<{ error }>`
-- Modifies: `addCommentAction(section, slug, body, parentId?)` — accepts optional `parentId`
+- Modifies: `addCommentAction(section, slug, body, parentId?)` - accepts optional `parentId`
 
 - [ ] **Step 1: Add `countRepliesAction`**
 
@@ -377,16 +377,16 @@ git commit -m "feat: add countRepliesAction, fetchSubtreeAction, hideCommentActi
 
 ---
 
-### Task 4: UI — Rewrite `CommentSection` with Reply, Hide, Recursive Tree
+### Task 4: UI - Rewrite `CommentSection` with Reply, Hide, Recursive Tree
 
 **Files:**
 - Modify: `src/components/reading/comment-section.tsx`
 
 **Interfaces:**
 - Consumes: `Comment` type from `comments-db`, `countRepliesAction`, `fetchSubtreeAction`, `hideCommentAction`, `addCommentAction` (with parentId), `deleteCommentAction` from `comments-actions`
-- Produces: `CommentSection({ section, slug })` — full comment UI with reply, hide, and confirm-delete
+- Produces: `CommentSection({ section, slug })` - full comment UI with reply, hide, and confirm-delete
 
-- [ ] **Step 1: Rewrite `comment-section.tsx` — full file**
+- [ ] **Step 1: Rewrite `comment-section.tsx` - full file**
 
 Replace the entire content of `src/components/reading/comment-section.tsx`:
 
@@ -705,7 +705,7 @@ export function CommentSection({ section, slug }: { section: string; slug: strin
         ) : null}
       </h2>
       <p className="mt-2 text-sm leading-relaxed text-text-secondary/70">
-        แลกเปลี่ยนความเข้าใจอย่างมีเหตุผลและให้เกียรติกัน — โปรดอ้างอิงแหล่งที่มาเมื่อยกข้อเท็จจริง
+        แลกเปลี่ยนความเข้าใจอย่างมีเหตุผลและให้เกียรติกัน - โปรดอ้างอิงแหล่งที่มาเมื่อยกข้อเท็จจริง
       </p>
 
       <div className="mt-6">
@@ -778,7 +778,7 @@ export function CommentSection({ section, slug }: { section: string; slug: strin
           <p className="text-sm text-text-secondary/75">ยังไม่เปิดระบบความคิดเห็นในขณะนี้</p>
         ) : comments.length === 0 ? (
           <p className="text-sm text-text-secondary/75">
-            ยังไม่มีความคิดเห็น — เป็นคนแรกที่ร่วมอภิปราย
+            ยังไม่มีความคิดเห็น - เป็นคนแรกที่ร่วมอภิปราย
           </p>
         ) : (
           comments.map((c) => (
@@ -824,7 +824,7 @@ git commit -m "feat: rewrite CommentSection with recursive reply, hide, confirm-
 
 ---
 
-### Task 5: Admin Page — Show Reply Indicator
+### Task 5: Admin Page - Show Reply Indicator
 
 **Files:**
 - Modify: `src/app/studio/comments/page.tsx`

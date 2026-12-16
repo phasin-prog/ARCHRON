@@ -20,9 +20,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const path = getLearningPathBySlug(slug);
-  if (!path) return { title: "ไม่พบเส้นทางการเรียนรู้ — ARCHRON" };
+  if (!path) return { title: "ไม่พบเส้นทางการเรียนรู้ | ARCHRON" };
   return {
-    title: `${path.title} — ARCHRON Learning`,
+    title: `${path.title} | ARCHRON Learning`,
     description: path.description,
   };
 }

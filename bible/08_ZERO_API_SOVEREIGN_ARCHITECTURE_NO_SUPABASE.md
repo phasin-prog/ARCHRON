@@ -1,8 +1,8 @@
-# VOLUME 08 — Zero-API Sovereign Web Engineering Architecture (No Supabase)
+# VOLUME 08 - Zero-API Sovereign Web Engineering Architecture (No Supabase)
 ## สถาปัตยกรรมเว็บอธิปไตยแบบ Zero-API, ยกเลิก Supabase ถาวร, ต้นทุนเซิร์ฟเวอร์ $0/เดือน
 
 > **ประกาศสถาปัตยกรรมสำคัญ:**
-> **Supabase ถูกยกเลิกจากการใช้งานอย่างถาวร** เช่นเดียวกับ `@clerk/nextjs`, `@aws-sdk/client-s3`, `resend`, และ External LLM/Search APIs ทั้งหมด — `Archron Protokalia` จะทำงานแบบ **100% Sovereign Zero-API Local-First**
+> **Supabase ถูกยกเลิกจากการใช้งานอย่างถาวร** เช่นเดียวกับ `@clerk/nextjs`, `@aws-sdk/client-s3`, `resend`, และ External LLM/Search APIs ทั้งหมด - `Archron Protokalia` จะทำงานแบบ **100% Sovereign Zero-API Local-First**
 
 ---
 
@@ -11,7 +11,7 @@
 | มิติเปรียบเทียบ | สถาปัตยกรรมเดิม (Supabase + Clerk + S3 + External API) | สถาปัตยกรรมใหม่ (Sovereign Zero-API Local-First) |
 | :--- | :--- | :--- |
 | **ต้นทุนรายเดือน (Cost)** | ค่า Pro Plan / Auth MAU / Bandwidth / Overages เพิ่มตามจำนวนคนอ่าน (แพงและไม่ยั่งยืนสำหรับคลังความรู้) | **`$0 / เดือน`** (โฮสต์ไฟล์ Static บน Cloudflare Pages / GitHub Pages / Vercel Free ได้ไม่จำกัด) |
-| **ความเร็วในการตอบสนอง (Latency)** | ต้องรอ Network Round-Trip 80–400ms+ ต่อ Query และ Cold Start | **`< 5–15ms`** (ข้อมูลถูกคอมไพล์เป็น Static JSON + อ่านจาก Memory/IndexedDB ในเครื่อง) |
+| **ความเร็วในการตอบสนอง (Latency)** | ต้องรอ Network Round-Trip 80-400ms+ ต่อ Query และ Cold Start | **`< 5-15ms`** (ข้อมูลถูกคอมไพล์เป็น Static JSON + อ่านจาก Memory/IndexedDB ในเครื่อง) |
 | **ความเป็นส่วนตัวและ PDPA** | ข้อมูลส่วนตัวและผลการสำรวจจิตใจถูกส่งไปเก็บบน Cloud Server ภายนอก เสี่ยงรั่วไหลและมีภาระ PDPA สูง | **Zero Server-Side PII** ข้อมูลผู้เรียน 100% อยู่ในเครื่องผู้ใช้ ไม่เคยวิ่งผ่านเครือข่าย |
 | **ความยั่งยืนระยะยาว (Longevity)** | ถ้าหยุดจ่ายเงินหรือผู้ให้บริการเปลี่ยนราคา/ปิดตัว เว็บพังทั้งระบบ | **100-Year Archival Resilience** เนื้อหาเป็น Git-backed Markdown/MDX + Static Bundle ทำงานได้แม้ไม่มีเน็ต |
 | **การสอนคนทำเว็บ (Builder Pedagogy)** | นักพัฒนาพึ่งพา Vendor Lock-in ไม่เข้าใจพื้นฐาน Data Structures และ Browser APIs | นักพัฒนาได้เรียนรู้ **Build-Time AST Compilers, BM25, WebWorkers, IndexedDB, OPFS, WebCrypto** อย่างถ่องแท้ |
@@ -52,5 +52,5 @@
 - **`WebCrypto` Portable Vault (`.archron-vault`):** เข้ารหัสด้วย **PBKDF2 (SHA-256, 310,000 iterations) + AES-256-GCM** ให้ผู้ใช้ Export/Import ข้อมูลข้ามเครื่องได้เองโดยไม่ต้องมีบัญชี Cloud
 
 ### Layer 4: Security & Offline PWA
-- **Strict CSP:** `default-src 'self'; connect-src 'self'; font-src 'self'; script-src 'self';` — บล็อกการยิง Request ออกนอกโดเมนในระดับ Browser Engine
+- **Strict CSP:** `default-src 'self'; connect-src 'self'; font-src 'self'; script-src 'self';` - บล็อกการยิง Request ออกนอกโดเมนในระดับ Browser Engine
 - **Service Worker (`public/sw.js`):** Cache App Shell และ `public/data/*.json` ให้ใช้งานได้เต็มรูปแบบแม้ไม่มีอินเทอร์เน็ต

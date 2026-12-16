@@ -1,7 +1,7 @@
-# VOLUME 04 — Pedagogy, Critical Thinking & Zero-API Experimental Labs
+# VOLUME 04 - Pedagogy, Critical Thinking & Zero-API Experimental Labs
 ## สถาปัตยกรรมการสอนแบบ *เข้าใจ → คิด → ทดลอง → สะท้อนผล* (Understand → Think → Experiment → Reflect)
 
-> **บทนำ:** *"ไม่ใช่อ่านเพื่อจำ แต่เรียนรู้เพื่อเข้าใจ คิดเป็น ทดลองได้ และรู้จักจุดบอดของตัวเอง"* — เล่มนี้วางรากฐานจาก **Learning Sciences**, **Constructivism**, **Transformative Learning**, **Deliberate Practice**, และ **Predictive Processing** เพื่อเปลี่ยนหน้าเว็บทุกหน้าให้เป็นห้องปฏิบัติการทางความคิด (โดยไม่ใช้ AI API)
+> **บทนำ:** *"ไม่ใช่อ่านเพื่อจำ แต่เรียนรู้เพื่อเข้าใจ คิดเป็น ทดลองได้ และรู้จักจุดบอดของตัวเอง"* - เล่มนี้วางรากฐานจาก **Learning Sciences**, **Constructivism**, **Transformative Learning**, **Deliberate Practice**, และ **Predictive Processing** เพื่อเปลี่ยนหน้าเว็บทุกหน้าให้เป็นห้องปฏิบัติการทางความคิด (โดยไม่ใช้ AI API)
 
 ---
 
@@ -25,7 +25,7 @@
 1. **Cognitive Bias & Base-Rate Lab (ห้องทดลองอคติและความโง่เชิงสถิติ):**
    - จำลองโจทย์ *Base-Rate Neglect*, *Conjunction Fallacy*, และ *Framing Effect* ให้ผู้ใช้ลองตัดสินใจจริง แล้วคำนวณความคลาดเคลื่อนเทียบกับ Bayes' Theorem ทันที
 2. **Gestalt & Color Relativity Sandbox (ห้องทดลองการรับรู้ภาพและสี):**
-   - จำลองภาพลวงตา *Albers Interaction of Color* (สีเดียวกันบนพื้นต่างกัน) และ *Proximity vs. Similarity Competition* ให้ผู้ใช้ลากปรับระยะห่าง/สีเอง — **สอนทั้งผู้เรียนจิตวิทยาและคนทำ UI**
+   - จำลองภาพลวงตา *Albers Interaction of Color* (สีเดียวกันบนพื้นต่างกัน) และ *Proximity vs. Similarity Competition* ให้ผู้ใช้ลากปรับระยะห่าง/สีเอง - **สอนทั้งผู้เรียนจิตวิทยาและคนทำ UI**
 3. **Socratic Fallacy & Rhetoric Debugger (ห้องทดลองจับผิดเหตุผลวิบัติ):**
    - แสดงย่อหน้าตัวอย่างที่มี *Ad Hominem*, *Strawman*, *Slippery Slope*, หรือ *Post Hoc* ให้ผู้เรียนคลิกไฮไลต์จุดที่ตรรกะพัง แล้วเทียบกับเฉลยเชิงโครงสร้าง
 4. **Predictive-Error Reflection Lab (ห้องทดลองการคาดการณ์ของสมอง):**
@@ -40,7 +40,7 @@
 1. **FSRS-4.5 (Free Spaced Repetition Scheduler):**
    - คำนวณความน่าจะเป็นในการจำได้ $R(t, S) = \left(1 + \frac{t}{9S}\right)^{-1}$ และช่วงเวลาทบทวน $\text{Interval}(S, R_{\text{target}}) = 9S \left(\frac{1}{R_{\text{target}}} - 1\right)$ ใน `IndexedDB`
 2. **Metacognitive Calibration Score (JOL vs. Recall):**
-   - ก่อนกดดูเฉลย ผู้ใช้เลื่อนแถบ **Judgment of Learning (JOL: 0–100%)** จากนั้นประเมินว่าตนตอบถูกหรือพลาด เพื่อสร้าง **Calibration Curve** แสดงว่าผู้ใช้มัก "มั่นใจเกินจริง (Overconfident)" หรือ "ประเมินตนเองต่ำเกินไป (Underconfident)" ในศาสตร์ใด
+   - ก่อนกดดูเฉลย ผู้ใช้เลื่อนแถบ **Judgment of Learning (JOL: 0-100%)** จากนั้นประเมินว่าตนตอบถูกหรือพลาด เพื่อสร้าง **Calibration Curve** แสดงว่าผู้ใช้มัก "มั่นใจเกินจริง (Overconfident)" หรือ "ประเมินตนเองต่ำเกินไป (Underconfident)" ในศาสตร์ใด
 
 ---
 

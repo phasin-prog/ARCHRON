@@ -1,4 +1,4 @@
-// lib/content/timeline.ts — ARCHRON Phase 17: Timeline System
+// lib/content/timeline.ts | ARCHRON Phase 17: Timeline System
 // ระบบลำดับเวลาและยุคสมัยทางปัญญา (Intellectual Epochs & Historical Timeline)
 
 export type EpochKey =
@@ -39,35 +39,35 @@ export const INTELLECTUAL_EPOCHS: IntellectualEpoch[] = [
     key: "enlightenment",
     label: "ยุคแห่งเหตุผลและการตื่นรู้",
     enLabel: "Enlightenment & Rationalism",
-    years: "1500–1800 CE",
+    years: "1500-1800 CE",
     description: "การกำเนิดของปรัชญาสมัยใหม่ การตั้งคำถามต่อตัวตน (Cogito) และขอบเขตของเหตุผล",
   },
   {
     key: "nineteenth",
     label: "ศตวรรษที่ 19 และวิกฤตความหมาย",
     enLabel: "19th Century & Existential Roots",
-    years: "1800–1895 CE",
+    years: "1800-1895 CE",
     description: "การท้าทายศีลธรรมดั้งเดิมโดย Nietzsche, Schopenhauer และการเตรียมปูทางสู่จิตใต้สำนึก",
   },
   {
     key: "early-depth",
     label: "รุ่งอรุณแห่งจิตวิทยาเชิงลึก",
     enLabel: "Birth of Depth Psychology",
-    years: "1895–1939 CE",
+    years: "1895-1939 CE",
     description: "การค้นพบจิตไร้สำนึก การก่อตั้งสำนักจิตวิเคราะห์โดย Freud, Jung และ Adler",
   },
   {
     key: "mid-century",
     label: "ยุคหลังสงครามและการตระหนักรู้ตัวตน",
     enLabel: "Existential & Humanistic Era",
-    years: "1940–1980 CE",
+    years: "1940-1980 CE",
     description: "ปรัชญาอัตถิภาวนิยม (Heidegger, Sartre) และจิตวิทยาแนวมนุษยนิยม (Rogers, Maslow)",
   },
   {
     key: "contemporary",
     label: "ยุคร่วมสมัยและปัญญาประดิษฐ์",
     enLabel: "Contemporary & Cognitive Era",
-    years: "1980–Present",
+    years: "1980-Present",
     description: "การบูรณาการประสาทวิทยาศาสตร์ จิตวิทยาความรู้ความเข้าใจ และคำถามต่อจิตสำนึกในยุค AI",
   },
 ];

@@ -1,4 +1,4 @@
-// ARCHRON Color System — Single JS Source of Truth
+// ARCHRON Color System - Single JS Source of Truth
 // Must stay in sync with app/globals.css @theme block
 // ใช้ใน JS/TS contexts ที่ var(--color-*) ใช้ไม่ได้
 

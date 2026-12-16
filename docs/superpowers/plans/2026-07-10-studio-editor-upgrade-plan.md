@@ -11,7 +11,7 @@
 ## Global Constraints
 
 - All icons from `src/components/icons.tsx` (60+ SVG icons, 1.5px stroke, round caps/joins, currentColor, no fill)
-- EditorIcon maps Material Symbols names (from cosmology.ts) to actual SVG components — not Material Symbols font/ligatures
+- EditorIcon maps Material Symbols names (from cosmology.ts) to actual SVG components - not Material Symbols font/ligatures
 - No changes to global chrome (site-header, site-footer, app/layout, app/template)
 - Editor draft state, server actions, URL params remain in orchestrator (page.tsx)
 - All UI text in Thai (ยกเว้น proper nouns และศัพท์วิชาการ)
@@ -128,8 +128,8 @@ git commit -m "feat(studio): add editor CSS variables for input/contrast theming
 - Modify: `src/lib/content/publish-validation.ts`
 
 **Interfaces:**
-- Consumes: `getPublishChecklist(d: EditorDraft)` — old signature
-- Produces: `getPublishChecklist(d: EditorDraft, contentType: string)` — new signature
+- Consumes: `getPublishChecklist(d: EditorDraft)` - old signature
+- Produces: `getPublishChecklist(d: EditorDraft, contentType: string)` - new signature
 
 - [ ] **Step 1: Update `getPublishChecklist` to accept `contentType` and return type-aware items**
 
@@ -483,8 +483,8 @@ export function PublishChecklist({ items, deadLinks, publishTried }: Props) {
       {publishTried && (
         <p className={`mt-4 text-sm ${ready && deadLinks.length === 0 ? "text-success" : "text-error"}`}>
           {ready && deadLinks.length === 0
-            ? "พร้อมเผยแพร่ — กดปุ่ม \"เผยแพร่\" ด้านบน"
-            : "ยังเผยแพร่ไม่ได้ — ทำรายการที่ยังไม่ผ่าน / แก้ลิงก์เสียให้ครบ"}
+            ? "พร้อมเผยแพร่ - กดปุ่ม \"เผยแพร่\" ด้านบน"
+            : "ยังเผยแพร่ไม่ได้ - ทำรายการที่ยังไม่ผ่าน / แก้ลิงก์เสียให้ครบ"}
         </p>
       )}
     </div>
@@ -896,7 +896,7 @@ export function EditorForm({
       {/* Roots */}
       {show.roots && (
         <section id="roots" className="space-y-4" data-section="roots">
-          <h2 className="font-serif text-xl text-text-heading">Roots — ที่มาของคำ</h2>
+          <h2 className="font-serif text-xl text-text-heading">Roots - ที่มาของคำ</h2>
           <div><Label htmlFor="entry-roots-etymology">รากศัพท์ (Etymology)</Label><textarea id="entry-roots-etymology" className={textareaClass} rows={2} value={draft.rootsEtymology} onChange={(e) => onChange("rootsEtymology", e.target.value)} /></div>
           <div><Label htmlFor="entry-roots-meaning-shift">การเปลี่ยนความหมาย</Label><textarea id="entry-roots-meaning-shift" className={textareaClass} rows={2} value={draft.rootsMeaningShift} onChange={(e) => onChange("rootsMeaningShift", e.target.value)} /></div>
           <div><Label htmlFor="entry-roots-caution">ข้อควรระวัง</Label><textarea id="entry-roots-caution" className={textareaClass} rows={2} value={draft.rootsCaution} onChange={(e) => onChange("rootsCaution", e.target.value)} placeholder="อย่าใช้รากศัพท์แทนนิยามทฤษฎี" /></div>
@@ -1169,7 +1169,7 @@ export default function StudioEditorPage() {
     if (!userId) { showError("ยังไม่ได้เข้าสู่ระบบ"); return; }
     if (!canSave) { showError("ต้องมี Title และ Slug ก่อนเผยแพร่"); return; }
     if (!canPublish(getPublishChecklist(draft, draft.contentType))) {
-      showError("ยังเผยแพร่ไม่ได้ — ทำรายการใน Publish Checklist ให้ครบก่อน");
+      showError("ยังเผยแพร่ไม่ได้ - ทำรายการใน Publish Checklist ให้ครบก่อน");
       return;
     }
     if (deadLinks.length > 0) {
@@ -1335,7 +1335,7 @@ git commit -m "refactor(studio): rewrite editor page as orchestrator with decomp
 
 ---
 
-### Task 12: SearchableSelect — Use EditorIcon
+### Task 12: SearchableSelect - Use EditorIcon
 
 **Files:**
 - Modify: `src/components/studio/searchable-select.tsx`
@@ -1361,7 +1361,7 @@ Make sure to import `EditorIcon`:
 import { EditorIcon } from "@/components/studio/editor-icon";
 ```
 
-Also remove the `OptionMeta` type's unused `icon` field if it's only used by EditorIcon now — actually keep it since `meta()` functions in `cosmology.ts` return it.
+Also remove the `OptionMeta` type's unused `icon` field if it's only used by EditorIcon now - actually keep it since `meta()` functions in `cosmology.ts` return it.
 
 - [ ] **Step 2: Commit**
 
@@ -1372,7 +1372,7 @@ git commit -m "feat(studio): replace diamond ◆ with EditorIcon in SearchableSe
 
 ---
 
-### Task 13: SearchableMultiSelect — Use EditorIcon
+### Task 13: SearchableMultiSelect - Use EditorIcon
 
 **Files:**
 - Modify: `src/components/studio/searchable-multi-select.tsx`
@@ -1384,7 +1384,7 @@ Replace line 35:
 <EditorIcon name="close" className="h-3 w-3 text-accent/70 hover:text-accent" />
 ```
 
-Wait — there's no CloseIcon in the icon map. Let me check... I'll add `close` to the EditorIcon map. Actually, let me add `✕` is just a text character. Let me keep it simple and just use a better ✕ or use the CloseIcon which is at `icons.tsx:277`.
+Wait - there's no CloseIcon in the icon map. Let me check... I'll add `close` to the EditorIcon map. Actually, let me add `✕` is just a text character. Let me keep it simple and just use a better ✕ or use the CloseIcon which is at `icons.tsx:277`.
 
 Let me add `close` → CloseIcon mapping to EditorIcon.
 
@@ -1415,7 +1415,7 @@ git commit -m "feat(studio): add close icon mapping, use EditorIcon in Searchabl
 
 ---
 
-### Task 14: ContentTypeSelector — Use EditorIcon
+### Task 14: ContentTypeSelector - Use EditorIcon
 
 **Files:**
 - Modify: `src/components/studio/content-type-selector.tsx`
@@ -1437,7 +1437,7 @@ Replace → arrow (line 130):
 <EditorIcon name="arrow_right" className="h-[1em] w-[1em]" />
 ```
 
-Add `arrow_right` to EditorIcon ICON_MAP — use ArrowRightIcon from icons.tsx.
+Add `arrow_right` to EditorIcon ICON_MAP - use ArrowRightIcon from icons.tsx.
 
 - [ ] **Step 2: Commit**
 
@@ -1448,7 +1448,7 @@ git commit -m "feat(studio): replace emoji with EditorIcon in ContentTypeSelecto
 
 ---
 
-### Task 15: Studio Pages — Icon Migration
+### Task 15: Studio Pages - Icon Migration
 
 **Files:**
 - Modify: `src/app/studio/page.tsx`

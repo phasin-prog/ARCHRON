@@ -1,4 +1,4 @@
-# Code Quality · SEO · Studio — Major Overhaul Implementation Plan
+# Code Quality · SEO · Studio - Major Overhaul Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -11,7 +11,7 @@
 ## Global Constraints
 
 - ห้ามแตะ global chrome (`site-header.tsx`, `site-footer.tsx`, `app/layout.tsx`, `app/template.tsx`) ยกเว้น Slice 4 SEO metadata
-- ห้ามเปลี่ยน DB schema — เปลี่ยนแค่ mapper layer
+- ห้ามเปลี่ยน DB schema - เปลี่ยนแค่ mapper layer
 - ห้ามเปลี่ยน brand identity, color palette, Thai-first policy
 - ทุก commit ต้องผ่าน `npm run lint` + `npm run build`
 - Studio draft ของผู้เขียนต้องไม่หลุด public (RLS เดิมต้องยังทำงาน)
@@ -229,7 +229,7 @@ npm run lint
 ```
 Expected: PASS (green, no errors)
 
-- [ ] **Step 3: Update `src/types/content.ts` — add discriminated union types derived from Zod**
+- [ ] **Step 3: Update `src/types/content.ts` - add discriminated union types derived from Zod**
 
 Keep existing types (ArticleStatus, ContentType, Difficulty, RelationType, SourceType, RelatedConcept, SourceItem, Roots, RelatedCTA) and add the new discriminated union types derived from Zod schemas:
 
@@ -242,7 +242,7 @@ import type {
 } from "@/types/content-schemas";
 
 // Keep existing ContentEntry (flat) for backward compat during migration
-// — will be removed after all consumers migrate
+// - will be removed after all consumers migrate
 
 // New discriminated union types
 export type ConceptEntry = z.infer<typeof conceptSchema>;
@@ -511,7 +511,7 @@ export function rowToEntry(r: EntryRow): DiscriminatedEntry {
 npm run lint
 npm run build
 ```
-Expected: both PASS — `rowToEntry` now returns `DiscriminatedEntry`
+Expected: both PASS - `rowToEntry` now returns `DiscriminatedEntry`
 
 - [ ] **Step 3: Commit**
 
@@ -534,7 +534,7 @@ git commit -m "feat(mapper): rowToEntry returns discriminated union per contentT
 Replace the flat `entries: ContentEntry[]` with discriminated entries. Each entry gets its correct type literal:
 
 ```ts
-// src/lib/content/entries.ts — partial rewrite (example for first 2 entries)
+// src/lib/content/entries.ts - partial rewrite (example for first 2 entries)
 import type { ConceptEntry, DiscriminatedEntry } from "@/types/content";
 
 export const entries: DiscriminatedEntry[] = [
@@ -652,7 +652,7 @@ git commit -m "feat(public-source): return discriminated union types"
 - [ ] **Step 1: Add type-specific fields to `EditorDraft` in `publish-validation.ts`**
 
 ```ts
-// src/lib/content/publish-validation.ts — extend EditorDraft
+// src/lib/content/publish-validation.ts - extend EditorDraft
 export type EditorDraft = {
   id: string;
   title: string;
@@ -726,7 +726,7 @@ export const EMPTY_DRAFT: EditorDraft = {
 - [ ] **Step 3: Update `draftToRow` in `draft-mapper.ts` to include all new fields**
 
 ```ts
-// src/lib/content/draft-mapper.ts — update draftToRow return
+// src/lib/content/draft-mapper.ts - update draftToRow return
 return {
   id: d.id || undefined,
   slug: d.slug, title: d.title,
@@ -769,7 +769,7 @@ return {
 - [ ] **Step 4: Update `entryToDraft` in `draft-mapper.ts` for full field mapping**
 
 ```ts
-// src/lib/content/draft-mapper.ts — update entryToDraft
+// src/lib/content/draft-mapper.ts - update entryToDraft
 export function entryToDraft(entry: DiscriminatedEntry): EditorDraft {
   const base = {
     id: entry.id ?? "", title: entry.title ?? "", slug: entry.slug ?? "",
@@ -873,7 +873,7 @@ git commit -m "feat(draft): add per-type fields to EditorDraft + full mapper sup
 Replace all `ContentEntry` with `DiscriminatedEntry`. Where type-specific fields are accessed, use type narrowing:
 
 ```tsx
-// src/components/reading/reading-page.tsx — add type import
+// src/components/reading/reading-page.tsx - add type import
 import type { DiscriminatedEntry, isConcept, isPerson } from "@/types/content";
 
 export function ReadingPage({ entry, section, atmosphere }: {
@@ -888,7 +888,7 @@ export function ReadingPage({ entry, section, atmosphere }: {
 }
 ```
 
-- [ ] **Step 2: Update all `[slug]/page.tsx` files — change import and type annotation**
+- [ ] **Step 2: Update all `[slug]/page.tsx` files - change import and type annotation**
 
 ```tsx
 // src/app/articles/[slug]/page.tsx
@@ -896,7 +896,7 @@ import type { DiscriminatedEntry } from "@/types/content";
 // ... rest same, getPublicEntryBySlug now returns DiscriminatedEntry | null
 ```
 
-- [ ] **Step 3: Update all list pages — change iteration type**
+- [ ] **Step 3: Update all list pages - change iteration type**
 
 ```tsx
 // Example: components that render ContentCard with entry
@@ -954,7 +954,7 @@ git commit -m "feat(lib): create content library module directories"
 ### Task 2.2: Move files into modules
 
 **Files:**
-- Move 43 files into target directories (no code changes — pure file moves with import path updates)
+- Move 43 files into target directories (no code changes - pure file moves with import path updates)
 
 | Source | Target |
 |---|---|
@@ -1354,7 +1354,7 @@ export function EditorBasicInfo({
 
 - [ ] **Step 2: Create remaining section components**
 
-Create `editor-concept-fields.tsx`, `editor-person-fields.tsx`, `editor-book-fields.tsx`, `editor-school-fields.tsx`, `editor-body.tsx`, `editor-relations.tsx`, `editor-cta.tsx`, `editor-publish-panel.tsx`, `editor-dashboard.tsx` following the same pattern — each receives only the fields it needs.
+Create `editor-concept-fields.tsx`, `editor-person-fields.tsx`, `editor-book-fields.tsx`, `editor-school-fields.tsx`, `editor-body.tsx`, `editor-relations.tsx`, `editor-cta.tsx`, `editor-publish-panel.tsx`, `editor-dashboard.tsx` following the same pattern - each receives only the fields it needs.
 
 - [ ] **Step 3: Create barrel export**
 
@@ -1526,14 +1526,14 @@ import type { DiscriminatedEntry } from "@/types/content";
 import { isConcept, isPerson, isBook, isSchool } from "@/types/content";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://archron.org";
-const SITE_NAME = "ARCHRON — คลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์";
+const SITE_NAME = "ARCHRON - คลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์";
 
 function descriptionFor(entry: DiscriminatedEntry): string {
   if (isConcept(entry)) return entry.shortDescription;
-  if (isPerson(entry)) return entry.shortDescription ?? `${entry.mainTerm} — นักคิดในคลัง ARCHRON`;
-  if (isBook(entry)) return entry.shortDescription ?? `${entry.title} — หนังสือในคลัง ARCHRON`;
-  if (isSchool(entry)) return entry.shortDescription ?? `สำนักคิด ${entry.title} — ARCHRON`;
-  return `"${entry.title}" ในคลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์ — ARCHRON`;
+  if (isPerson(entry)) return entry.shortDescription ?? `${entry.mainTerm} - นักคิดในคลัง ARCHRON`;
+  if (isBook(entry)) return entry.shortDescription ?? `${entry.title} - หนังสือในคลัง ARCHRON`;
+  if (isSchool(entry)) return entry.shortDescription ?? `สำนักคิด ${entry.title} | ARCHRON`;
+  return `"${entry.title}" ในคลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์ | ARCHRON`;
 }
 
 function ogTypeFor(entry: DiscriminatedEntry): string {
@@ -1549,7 +1549,7 @@ function slugFor(entry: DiscriminatedEntry): string {
 }
 
 export function generatePageMetadata(entry: DiscriminatedEntry): Metadata {
-  const title = `${entry.title} — ARCHRON`;
+  const title = `${entry.title} | ARCHRON`;
   const description = descriptionFor(entry);
   const slug = slugFor(entry);
 
@@ -1734,7 +1734,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const entry = await getPublicEntryBySlug(slug);
-  if (!entry) return { title: "ไม่พบหน้า — ARCHRON" };
+  if (!entry) return { title: "ไม่พบหน้า | ARCHRON" };
   return generatePageMetadata(entry);
 }
 
@@ -2070,7 +2070,7 @@ git commit -m "feat(cache): add layered data access with React cache + unstable_
 - [ ] **Step 1: Add Suspense wrapper to `articles/[slug]/page.tsx`**
 
 ```tsx
-// src/app/articles/[slug]/page.tsx — replace default export
+// src/app/articles/[slug]/page.tsx - replace default export
 import { Suspense } from "react";
 import { ArticleSkeleton } from "@/components/skeleton";
 
@@ -2361,7 +2361,7 @@ git add .github/workflows/ci.yml
 git commit -m "feat(ci): add lint + types + unit + build workflow"
 ```
 
-### Task 6.3: Final verification — lint, build, test all green
+### Task 6.3: Final verification - lint, build, test all green
 
 - [ ] **Step 1: Run full verification**
 
@@ -2377,5 +2377,5 @@ Expected: all three PASS with clean output
 
 ```bash
 git add -A
-git commit -m "chore: final verification pass — lint, build, tests all green"
+git commit -m "chore: final verification pass - lint, build, tests all green"
 ```

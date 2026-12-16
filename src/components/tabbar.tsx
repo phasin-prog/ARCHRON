@@ -13,10 +13,10 @@ import { haptic } from "@/lib/mobile/feedback";
 
 type Item = { href: string; label: string; Icon: React.ComponentType<{ className?: string }> };
 
-// Mobile Bottom Tab Bar — 5 destinations max (mobile-app-design hard rule).
+// Mobile Bottom Tab Bar - 5 destinations max (mobile-app-design hard rule).
 // Center = home (brand mark). Hidden in Studio (writing surface) and on
 // reading detail pages, where ReadingMobileBar takes the bottom slot instead
-// (one bottom bar at a time — Gestalt Prägnanz / single focal region).
+// (one bottom bar at a time - Gestalt Prägnanz / single focal region).
 const ITEMS: Item[] = [
   { href: "/library", label: "คลัง", Icon: KnowledgeHubIcon },
   { href: "/lexicon", label: "ศัพท์", Icon: TermIcon },

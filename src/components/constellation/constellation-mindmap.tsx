@@ -13,7 +13,7 @@ import {
 } from "@/lib/content/reading/graph";
 import { ArrowRightIcon, SearchIcon } from "@/components/icons";
 
-// ARCHRON Color Cosmology — สีเส้นความสัมพันธ์ตามสถานะการสืบค้น
+// ARCHRON Color Cosmology - สีเส้นความสัมพันธ์ตามสถานะการสืบค้น
 const RELATION_COLOR: Record<RelationType, string> = {
   prerequisite: "var(--color-premium)",
   "part-of": "var(--color-premium)",
@@ -240,7 +240,7 @@ export function ConstellationMindmap({
 
         {neighbors.length === 0 ? (
           <p className="absolute left-1/2 top-[64%] w-full -translate-x-1/2 text-center text-sm text-text-secondary/55">
-            แนวคิดนี้ยังไม่มีความเชื่อมโยงในระบบ — ลองค้นหาแนวคิดอื่น
+            แนวคิดนี้ยังไม่มีความเชื่อมโยงในระบบ - ลองค้นหาแนวคิดอื่น
           </p>
         ) : null}
 

@@ -1,4 +1,4 @@
-# VOLUME 09 — Quality Gates, Pre-Launch Checklist & Master Roadmap
+# VOLUME 09 - Quality Gates, Pre-Launch Checklist & Master Roadmap
 ## วิศวกรรมคุณภาพ เกณฑ์ทดสอบอัตโนมัติ และแผนแม่บทการพัฒนา 5 ระยะ (Documentation Only)
 
 > **หมายเหตุสำคัญ:** เอกสารเล่มนี้เป็น **แม่บทกำกับคุณภาพและลำดับขั้นการพัฒนา** (ไม่มีการแก้ไขโค้ดจริงในขั้นตอนนี้) เพื่อให้ทีมพัฒนาหรือ AI Engineer นำไปปฏิบัติตามทีละระยะได้อย่างแม่นยำ
@@ -31,7 +31,7 @@
 6. นโยบายความเป็นส่วนตัว Local-First / Zero-Server PII ชัดเจน
 7. เครื่องมือวัดผลแสดงคำเตือนขอบเขตและค่า $SE(\theta)$
 8. ไม่นำข้อมูลผู้ใช้ไปโฆษณาหรือขายต่อ
-9. ผ่านการตรวจ Thai-First Readability (`letter-spacing: 0`, `line-height: 1.75–1.85`)
+9. ผ่านการตรวจ Thai-First Readability (`letter-spacing: 0`, `line-height: 1.75-1.85`)
 10. ผ่านการตรวจ Contrast APCA / WCAG ครบทั้ง 4 ธีม
 11. ผ่าน Keyboard Navigation และ Focus Visible
 12. รองรับ `prefers-reduced-motion`
@@ -41,7 +41,7 @@
 
 ---
 
-## 3. Master Implementation Roadmap (5 Phases — Blueprint)
+## 3. Master Implementation Roadmap (5 Phases - Blueprint)
 
 | ระยะ | ชื่อระยะ | เป้าหมายและไฟล์เป้าหมายใน `Archron Protokalia` | เกณฑ์ผ่าน (Exit Gate) |
 | :-: | :--- | :--- | :--- |

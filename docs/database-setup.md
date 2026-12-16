@@ -1,4 +1,4 @@
-# Archron — Database Setup Guide
+# Archron - Database Setup Guide
 
 > รันทั้งหมดนี้ใน **Supabase Dashboard → SQL Editor → New Query → Run**
 > ปลอดภัยที่จะรันซ้ำ (uses IF NOT EXISTS / DROP ... IF EXISTS)
@@ -15,7 +15,7 @@ create extension if not exists "pgcrypto";
 
 ## 2. Tables
 
-### entries — เนื้อหาหลัก (articles, concepts, etc.)
+### entries - เนื้อหาหลัก (articles, concepts, etc.)
 
 ```sql
 create table if not exists public.entries (
@@ -60,7 +60,7 @@ create table if not exists public.entries (
 );
 ```
 
-### entry_revisions — version history
+### entry_revisions - version history
 
 ```sql
 create table if not exists public.entry_revisions (
@@ -73,7 +73,7 @@ create table if not exists public.entry_revisions (
 );
 ```
 
-### profiles — reader/writer profile
+### profiles - reader/writer profile
 
 ```sql
 create table if not exists public.profiles (
@@ -350,7 +350,7 @@ grant select on public.page_views to anon, authenticated;
 
 ## 9. Clerk JWT Setup (Supabase Dashboard)
 
-### Step 1 — Clerk Dashboard
+### Step 1 - Clerk Dashboard
 
 ไปที่ **Clerk Dashboard → Configure → JWT Templates → New**
 
@@ -363,7 +363,7 @@ Claims:
   "role": "authenticated"
 ```
 
-### Step 2 — Supabase Dashboard
+### Step 2 - Supabase Dashboard
 
 ไปที่ **Supabase Dashboard → Authentication → Providers → Add Clerk**
 
@@ -380,7 +380,7 @@ JWKS URL: https://definite-bedbug-44.clerk.accounts.dev/.well-known/jwks.json
 
 ```sql
 -- =========================================================
--- Archron — Full Database Schema
+-- Archron - Full Database Schema
 -- =========================================================
 create extension if not exists "pgcrypto";
 

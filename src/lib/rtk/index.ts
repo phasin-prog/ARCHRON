@@ -1,4 +1,4 @@
-// RTK — Zero-API local utilities barrel export
+// RTK - Zero-API local utilities barrel export
 export * from "./types";
 export { estimateTokens } from "./tokens";
 export { chunkByHeading } from "./chunker";

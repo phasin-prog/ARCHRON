@@ -5,7 +5,7 @@ import { LibraryBrowser } from "@/components/library/library-browser";
 import { Breadcrumb } from "@/components/breadcrumb";
 
 export const metadata: Metadata = {
-  title: "คลังความรู้ (Library) — ARCHRON",
+  title: "คลังความรู้ (Library) | ARCHRON",
   description: "สำรวจบทความ แนวคิด หนังสือ เส้นทางการอ่าน และแหล่งอ้างอิงทั้งหมดในคลังความรู้ ARCHRON",
 };
 

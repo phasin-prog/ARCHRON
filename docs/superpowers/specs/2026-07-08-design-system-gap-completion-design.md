@@ -1,15 +1,15 @@
-# Design System Gap Completion — ARCHRON
+# Design System Gap Completion | ARCHRON
 
 Version: 1.0
 Date: 2026-07-08
-Status: Draft — pending user review
+Status: Draft - pending user review
 Approach: A (Gap-driven completion)
 
 ---
 
 ## Context
 
-ARCHRON ปัจจุบันถูกพอร์ต design system จาก "Archron Humanizer" monorepo ไปแล้วเป็นส่วนใหญ่ — สี light mode, knowledge category colors, custom SVG icons, Playfair/Cinzel/Inter/Noto Serif Thai fonts ล้วนมีแล้ว — แต่ AGENTS.md ล้าสมัยและ design docs ของ Humanizer มีรายละเอียดที่ยังไม่ถูก implement ครบ
+ARCHRON ปัจจุบันถูกพอร์ต design system จาก "Archron Humanizer" monorepo ไปแล้วเป็นส่วนใหญ่ - สี light mode, knowledge category colors, custom SVG icons, Playfair/Cinzel/Inter/Noto Serif Thai fonts ล้วนมีแล้ว - แต่ AGENTS.md ล้าสมัยและ design docs ของ Humanizer มีรายละเอียดที่ยังไม่ถูก implement ครบ
 
 เอกสารฉบับนี้ครอบคลุม gap ทั้งหมดที่ต้องปิด แบ่งเป็น 5 phases ตามลำดับ dependency
 
@@ -19,12 +19,12 @@ ARCHRON ปัจจุบันถูกพอร์ต design system จาก
 |---|---|
 | โครงสร้างโปรเจกต์ | Next.js app เดี่ยว (คงไว้) |
 | เนื้อหา | ไทย (คง Thai-first ไว้) |
-| Routes | คง routes เดิม — ไม่เพิ่ม/ไม่เปลี่ยนชื่อ |
-| สี | ระบบสีเดียว (light mode) ตาม docs ใหม่ — Primary Blue `#5F8DCE`, Premium Gold `#B89A63` |
+| Routes | คง routes เดิม - ไม่เพิ่ม/ไม่เปลี่ยนชื่อ |
+| สี | ระบบสีเดียว (light mode) ตาม docs ใหม่ - Primary Blue `#5F8DCE`, Premium Gold `#B89A63` |
 | Typography | Playfair (อังกฤษ/ชื่อเฉพาะ) + Noto Serif Thai (หัวข้อไทย) + Inter (UI) + Lora (body ภาษาไทย/อังกฤษ) |
-| Icons | คง custom SVG ปัจจุบัน (45 ตัว) — เติมที่ขาด + ถอด Material Symbols |
+| Icons | คง custom SVG ปัจจุบัน (45 ตัว) - เติมที่ขาด + ถอด Material Symbols |
 | MDX | เฉพาะหน้า static (ไม่ใช่ DB-backed) |
-| Academic Seals | UI เท่านั้น — ไม่แตะ DB schema |
+| Academic Seals | UI เท่านั้น - ไม่แตะ DB schema |
 | UI labels | แปลไทย (Thai-first ยังอำ้ง) |
 
 ---
@@ -37,7 +37,7 @@ ARCHRON ปัจจุบันถูกพอร์ต design system จาก
 **เป้าหมาย:** `--color-accent: #5F8DCE` (Blue primary) ตาม homepage-implementation.md
 
 **ไฟล์ที่แก้:**
-- `app/globals.css` — เปลี่ยนค่า `--color-accent`, `--color-accent-hover`, `--color-accent-subtle`
+- `app/globals.css` - เปลี่ยนค่า `--color-accent`, `--color-accent-hover`, `--color-accent-subtle`
 
 ```css
 /* Before */
@@ -58,12 +58,12 @@ ARCHRON ปัจจุบันถูกพอร์ต design system จาก
 --color-premium-subtle: #F5EFE5;
 ```
 
-**ผลกระทบ:** ทุก component ที่ใช้ `text-accent`, `border-accent`, `bg-accent` จะเปลี่ยนสีอัตโนมัติ — ไม่ต้องแก้ component files
+**ผลกระทบ:** ทุก component ที่ใช้ `text-accent`, `border-accent`, `bg-accent` จะเปลี่ยนสีอัตโนมัติ - ไม่ต้องแก้ component files
 
 **ตรวจสอบหลังแก้:**
 - `npm run build` เขียว
 - สี link/active/hover เป็นน้ำเงินแทนน้ำตาล
-- ความสว่าง (contrast) ยังผ่าน WCAG AA (4.5:1) — `#5F8DCE` บน `#FAF8F5` = 3.2:1 (ต้องเช็ค — อาจต้องเข้มขึ้นเป็น `#4A7AB8` สำหรับ body text links)
+- ความสว่าง (contrast) ยังผ่าน WCAG AA (4.5:1) - `#5F8DCE` บน `#FAF8F5` = 3.2:1 (ต้องเช็ค - อาจต้องเข้มขึ้นเป็น `#4A7AB8` สำหรับ body text links)
 
 ### 1b. เพิ่ม Lora Font + เปลี่ยน Body เป็น Serif
 
@@ -72,7 +72,7 @@ ARCHRON ปัจจุบันถูกพอร์ต design system จาก
 
 **ไฟล์ที่แก้:**
 
-1. `app/layout.tsx` — เพิ่ม Lora font loader:
+1. `app/layout.tsx` - เพิ่ม Lora font loader:
 ```typescript
 import { Lora } from "next/font/google";
 
@@ -85,12 +85,12 @@ const lora = Lora({
 });
 ```
 
-2. `app/globals.css` — เปลี่ยน `--font-body`:
+2. `app/globals.css` - เปลี่ยน `--font-body`:
 ```css
 /* Before */
 --font-body: var(--font-inter), var(--font-noto-sans-thai), ...;
 
-/* After — Body = serif (Lora + Noto Serif Thai สำรองไทย) */
+/* After - Body = serif (Lora + Noto Serif Thai สำรองไทย) */
 --font-body: var(--font-lora), var(--font-noto-serif-thai), "Lora",
   "Noto Serif Thai", Georgia, serif;
 
@@ -99,10 +99,10 @@ const lora = Lora({
   "Noto Sans Thai", system-ui, sans-serif;
 ```
 
-3. `app/globals.css` — เปลี่ยน `body` ให้ใช้ `--font-body` (serif) และเพิ่ม class `.font-ui` สำหรับ UI elements:
+3. `app/globals.css` - เปลี่ยน `body` ให้ใช้ `--font-body` (serif) และเพิ่ม class `.font-ui` สำหรับ UI elements:
 ```css
 body {
-  font-family: var(--font-body); /* serif — เนื้อหา */
+  font-family: var(--font-body); /* serif - เนื้อหา */
 }
 
 /* UI elements ใช้ sans */
@@ -116,22 +116,22 @@ nav, button, input, select, textarea, .badge, .chip, .tag, label {
 ### 1c. ถอด Material Symbols ออก
 
 **สถานะปัจจุบัน:** `app/layout.tsx` บรรทัด 103-106 โหลด Material Symbols Outlined จาก Google Fonts
-**เป้าหมาย:** ถอดออก — ใช้ custom SVG icons เท่านั้น
+**เป้าหมาย:** ถอดออก - ใช้ custom SVG icons เท่านั้น
 
 **ไฟล์ที่แก้:**
-- `app/layout.tsx` — ลบ `<link rel="stylesheet" href="...Material+Symbols...">`
+- `app/layout.tsx` - ลบ `<link rel="stylesheet" href="...Material+Symbols...">`
 - ค้นหา `material-symbols` หรือ `class="material-symbols"` ใน codebase และแทนที่ด้วย custom icon components
 
 ### 1d. ไอคอนที่ขาด + IconBox
 
-**สถานะปัจจุบัน:** 45 custom SVG icons ใน `components/icons.tsx` — ขาด 2 ตัวเทียบกับ Humanizer 47 + ไม่มี `IconBox` container
+**สถานะปัจจุบัน:** 45 custom SVG icons ใน `components/icons.tsx` - ขาด 2 ตัวเทียบกับ Humanizer 47 + ไม่มี `IconBox` container
 
 **ไอคอนที่ขาด (เทียบ Humanizer):**
-- `CollectionIcon` — 4-square grid (สำหรับ Collection object type)
-- `NotificationIcon` — bell (สำหรับ notifications)
+- `CollectionIcon` - 4-square grid (สำหรับ Collection object type)
+- `NotificationIcon` - bell (สำหรับ notifications)
 
-**ไอคอนที่มีเกิน (เฉพาะ Archon — คงไว้):**
-- `ArchronMark`, `ArchronLogomark`, `KnowledgeHubIcon`, `ManifestoIcon`, `ScholarIcon`, `SynthesisIcon`, `RealExampleIcon`, `SourceRefIcon`, `RootIcon`, `AuthorPenIcon`, `VisualMeaningIcon`, `GridIcon`, `PathIcon`, `TermIcon`, `SourceIcon`, `ExternalLinkIcon`, `HelpIcon`, `HeartIcon`, `LoginIcon`, `LogoutIcon`, `CalendarIcon`, `ClockIcon`, `ViewBadgeIcon` — คงไว้ทั้งหมด (ใช้ใน routes จริง)
+**ไอคอนที่มีเกิน (เฉพาะ Archon - คงไว้):**
+- `ArchronMark`, `ArchronLogomark`, `KnowledgeHubIcon`, `ManifestoIcon`, `ScholarIcon`, `SynthesisIcon`, `RealExampleIcon`, `SourceRefIcon`, `RootIcon`, `AuthorPenIcon`, `VisualMeaningIcon`, `GridIcon`, `PathIcon`, `TermIcon`, `SourceIcon`, `ExternalLinkIcon`, `HelpIcon`, `HeartIcon`, `LoginIcon`, `LogoutIcon`, `CalendarIcon`, `ClockIcon`, `ViewBadgeIcon` - คงไว้ทั้งหมด (ใช้ใน routes จริง)
 
 **สร้าง `IconBox` component:**
 ```typescript
@@ -150,7 +150,7 @@ interface IconBoxProps {
 **สถานะปัจจุบัน:** มี `/preview-cards` route อยู่แล้ว
 **เป้าหมาย:** อัปเดตหรือสร้างใหม่ที่ `/icons` สำหรับดูไอคอนทั้งหมด
 
-**สร้าง:** `app/icons/page.tsx` — แสดงไอคอนทั้งหมด พร้อม search, size selector, variant selector
+**สร้าง:** `app/icons/page.tsx` - แสดงไอคอนทั้งหมด พร้อม search, size selector, variant selector
 
 ---
 
@@ -179,9 +179,9 @@ interface IconBoxProps {
 - แผนที่ความสัมพันธ์ (`/constellation`) → footer หรือ /knowledge sub-page
 
 **ไฟล์ที่แก้:**
-- `components/site-header.tsx` — ลด NAV array เป็น 5 รายการ
-- `components/site-footer.tsx` — เพิ่มลิงก์ที่ย้ายมา
-- `components/tabbar.tsx` — ปรับ bottom nav ให้ตรง (4 items: ค้นหา, สำรวจ, สนับสนุน, โปรไฟล์)
+- `components/site-header.tsx` - ลด NAV array เป็น 5 รายการ
+- `components/site-footer.tsx` - เพิ่มลิงก์ที่ย้ายมา
+- `components/tabbar.tsx` - ปรับ bottom nav ให้ตรง (4 items: ค้นหา, สำรวจ, สนับสนุน, โปรไฟล์)
 
 ### 2b. Homepage Restructure
 
@@ -227,17 +227,17 @@ interface IconBoxProps {
 - symbol parallax (Ψ Φ Ω Α Χ)
 - LayerBadge
 - TimelineConstellation
-- 3 pillars (เสาหลัก) — ย้ายไี่ยหรือถอด
+- 3 pillars (เสาหลัก) - ย้ายไี่ยหรือถอด
 
 **สิ่งที่คงไว้:**
 - RecentlyViewed (ใช้เป็น "อ่านต่อ" สำหรับผู้ใช้ล็อกอิน)
 - DisciplineCard (ใช้เป็น "ความรู้ล่าสุด" หรือ "คู่มือแนะนำ")
-- LoopCarousel — ประเมินใหม่ว่าเข้าที่ในโครงใหม่หรือไม่
+- LoopCarousel - ประเมินใหม่ว่าเข้าที่ในโครงใหม่หรือไม่
 
 **ไฟล์ที่แก้:**
-- `app/page.tsx` — เขียนใหม่ตามโครง homepage-rule
-- `components/hero/vesica-pattern.tsx` — ประเมินใหม่ (อาจถอด)
-- `components/layer-badge.tsx` — ประเมินใหม่ (อาจถอดจาก homepage)
+- `app/page.tsx` - เขียนใหม่ตามโครง homepage-rule
+- `components/hero/vesica-pattern.tsx` - ประเมินใหม่ (อาจถอด)
+- `components/layer-badge.tsx` - ประเมินใหม่ (อาจถอดจาก homepage)
 
 ---
 
@@ -249,7 +249,7 @@ interface IconBoxProps {
 
 **ขั้นตอน:**
 1. `npm install @next/mdx @mdx-js/loader @mdx-js/react @types/mdx`
-2. `next.config.mjs` — เพิ่ม MDX plugin:
+2. `next.config.mjs` - เพิ่ม MDX plugin:
 ```javascript
 import createMDX from '@next/mdx'
 
@@ -261,7 +261,7 @@ const withMDX = createMDX({})
 
 export default withMDX(nextConfig)
 ```
-3. `tsconfig.json` — เพิ่ม `".mdx"` ใน `allowExtensions` หรือเพิ่ม declaration file
+3. `tsconfig.json` - เพิ่ม `".mdx"` ใน `allowExtensions` หรือเพิ่ม declaration file
 
 ### 3b. แปลงหน้า Static เป็น .mdx
 
@@ -269,15 +269,15 @@ export default withMDX(nextConfig)
 
 | หน้า | ปัจจุบัน | เป้าหมาย | เหตุ |
 |---|---|---|---|
-| `/manifesto` | DB-backed (getPublicEntryBySlug) | **ไม่แปลง** — เนื้อหาจาก DB ไม่ใช่ไฟล์ static |
-| `/faq` | lib/content/faq.ts (structured Q&A) | **ไม่แปลง** — เป็น structured data ใช้ Accordion ไม่ใช่พยางค์ |
-| `/guide` | page.tsx (service description) | **แปลง** — เป็นพยางค์อธิบายบริการ Jungian Type Analysis |
-| `/support` | page.tsx (Covenant/Companion) | **แปลง** — เป็นพยางค์อธิบายการสนับสนุน |
-| `/manifesto` (ถ้ามี static version) | — | พิจารณาสร้าง `.mdx` สำรองถ้า DB ไม่พร้อมใช้งาน |
+| `/manifesto` | DB-backed (getPublicEntryBySlug) | **ไม่แปลง** - เนื้อหาจาก DB ไม่ใช่ไฟล์ static |
+| `/faq` | lib/content/faq.ts (structured Q&A) | **ไม่แปลง** - เป็น structured data ใช้ Accordion ไม่ใช่พยางค์ |
+| `/guide` | page.tsx (service description) | **แปลง** - เป็นพยางค์อธิบายบริการ Jungian Type Analysis |
+| `/support` | page.tsx (Covenant/Companion) | **แปลง** - เป็นพยางค์อธิบายการสนับสนุน |
+| `/manifesto` (ถ้ามี static version) | - | พิจารณาสร้าง `.mdx` สำรองถ้า DB ไม่พร้อมใช้งาน |
 
 **สร้างไฟล์:**
-- `app/guide/page.mdx` — แทน `app/guide/page.tsx`
-- `app/support/page.mdx` — แทน `app/support/page.tsx`
+- `app/guide/page.mdx` - แทน `app/guide/page.tsx`
+- `app/support/page.mdx` - แทน `app/support/page.tsx`
 
 **โครงไฟล์ .mdx:**
 ```mdx
@@ -312,9 +312,9 @@ import { PageScaffold } from "@/components/page-scaffold"
 **โครงสร้างไฟล์:**
 ```
 components/seals/
-├── seal-icon.tsx          (base SVG component — shape + symbol + color)
+├── seal-icon.tsx          (base SVG component - shape + symbol + color)
 ├── seal-data.ts           (seal definitions: id, name, description, shape, color, level, category)
-├── seal-gallery.tsx       (grid view — earned + locked)
+├── seal-gallery.tsx       (grid view - earned + locked)
 ├── seal-detail-modal.tsx  (detail modal)
 └── seal-notification.tsx  (silent notification)
 ```
@@ -332,26 +332,26 @@ interface AcademicSeal {
   level: 1 | 2 | 3 | 4 | 5 | 6 | 7 | null;
   category: "progression" | "domain" | "time" | "support";
   requirement: string;   // ไทย
-  isLocked: boolean;     // UI เท่านั้น — ไม่มี DB
+  isLocked: boolean;     // UI เท่านั้น - ไม่มี DB
 }
 ```
 
 **15 ตรา:**
-1. The Seeker (Slate, Circle) — ผู้แสวงหา
-2. The Reader (Slate, Circle) — ผู้อ่าน
-3. The Collector (Slate, Hexagon) — ผู้รวบรวม
-4. The Scholar (Blue, Octagon) — นักวิชาการ
-5. The Analyst (Blue, Diamond) — นักวิเคราะห์
-6. The Explorer (Blue, Circle) — ผู้สำรวจ
-7. The Archivist (Blue, Hexagon) — ผู้จัดเก็บ
-8. The Cartographer (Blue, Hexagon) — ผู้ทำแผนที่
-9. The Curator (Silver, Octagon) — ผู้ดูแล
-10. The Sage (Silver, Diamond) — ผู้รอบรู้
-11. The Navigator (Silver, Circle) — ผู้นำทาง
-12. The Luminary (Silver, Circle) — ผู้ส่องสว่าง
-13. The Architect (Gold, Octagon) — ผู้สร้างสรรค์
-14. The Companion (Gold, Compass) — ผู้ร่วมเดินทาง
-15. The Patron (Gold, Diamond) — ผู้อุปถัมภ์
+1. The Seeker (Slate, Circle) - ผู้แสวงหา
+2. The Reader (Slate, Circle) - ผู้อ่าน
+3. The Collector (Slate, Hexagon) - ผู้รวบรวม
+4. The Scholar (Blue, Octagon) - นักวิชาการ
+5. The Analyst (Blue, Diamond) - นักวิเคราะห์
+6. The Explorer (Blue, Circle) - ผู้สำรวจ
+7. The Archivist (Blue, Hexagon) - ผู้จัดเก็บ
+8. The Cartographer (Blue, Hexagon) - ผู้ทำแผนที่
+9. The Curator (Silver, Octagon) - ผู้ดูแล
+10. The Sage (Silver, Diamond) - ผู้รอบรู้
+11. The Navigator (Silver, Circle) - ผู้นำทาง
+12. The Luminary (Silver, Circle) - ผู้ส่องสว่าง
+13. The Architect (Gold, Octagon) - ผู้สร้างสรรค์
+14. The Companion (Gold, Compass) - ผู้ร่วมเดินทาง
+15. The Patron (Gold, Diamond) - ผู้อุปถัมภ์
 
 **Spec ตาม ACADEMIC-SEALS-DESIGN.md:**
 - Flat SVG, outline only, 2px stroke
@@ -450,7 +450,7 @@ export default function Error({
 | Skip-to-content | มี (`SkipToContent`) | ตรวจสอบว่าเป็น first focusable |
 | `aria-live` regions | ไม่มี | เพิ่มใน notification, loading states |
 | Touch targets 44×44 | ไม่แน่ใจ | ตรวจสอบ mobile |
-| Color contrast | ต้องตรวจใหม่หลังเปลี่ยน primary | `#5F8DCE` บน `#FAF8F5` — ตรวจ 4.5:1 |
+| Color contrast | ต้องตรวจใหม่หลังเปลี่ยน primary | `#5F8DCE` บน `#FAF8F5` - ตรวจ 4.5:1 |
 
 ---
 
@@ -504,16 +504,16 @@ export default function Error({
 | #2 ห้ามแตะ global chrome | ต้องแก้ site-header, site-footer, layout.tsx | ผู้ใช้ยินยอมแล้ว (เป็นเนื้องาน) |
 | #3 ห้ามแต่งข้อมมขึ้นเอง | Seal names/descriptions มาจาก ACADEMIC-SEALS-DESIGN.md | ใช้ข้อมูลจาก docs ไม่งอกแต่ง |
 | #4 คง Thai-first | UI labels แปลไทย | เก็บ English เฉพาะชื่อเฉพาะ (ARCHRON, seal names) |
-| #5 คง identity | เปลี่ยนสีจาก brown → blue | ผู้ใช้ยินยอม — เป็นการปรับตาม docs |
+| #5 คง identity | เปลี่ยนสีจาก brown → blue | ผู้ใช้ยินยอม - เป็นการปรับตาม docs |
 | #6 งานหลายขั้น | 5 phases, ~20 ไฟล์ | ผู้ใช้อนุมัติแผนแล้ว |
-| #7 ห้ามแก้ schema | Academic Seals UI เท่านั้น — ไม่สร้าง DB table | ไม่แตะ supabase/schema.sql |
+| #7 ห้ามแก้ schema | Academic Seals UI เท่านั้น - ไม่สร้าง DB table | ไม่แตะ supabase/schema.sql |
 | #9 ห้าม commit ถ้า build/lint ไม่เขียว | ทุก phase ต้องผ่าน `npm run build` + `npm run lint` | ตรวจสอบก่อน commit |
 
 ---
 
 ## AGENTS.md Update
 
-AGENTS.md ปัจจุบันล้าสมัยอย่างหนัก — อธิบาย deep-navy/gold/Material Symbols ที่ไม่ตรงจริง หลังจบงานทั้ง 5 phases ต้องอัปเดต:
+AGENTS.md ปัจจุบันล้าสมัยอย่างหนัก - อธิบาย deep-navy/gold/Material Symbols ที่ไม่ตรงจริง หลังจบงานทั้ง 5 phases ต้องอัปเดต:
 
 - สี: deep-navy/gold → light mode + Blue primary + Premium Gold
 - ฟอนต์: Noto Serif Thai/IBM Plex Sans Thai → Playfair/Lora/Inter/Noto Serif Thai/Noto Sans Thai/Cinzel

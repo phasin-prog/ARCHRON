@@ -9,8 +9,8 @@
 **Tech Stack:** Next.js 16 · React 19 · Tailwind v4 · CSS custom properties
 
 **Global Constraints:**
-- Thai-first UI — all text content stays Thai
-- Dark mode only — no light mode changes
+- Thai-first UI - all text content stays Thai
+- Dark mode only - no light mode changes
 - No HTML/JSX structure changes unless specified (CSS-only where possible)
 - `npm run build` must pass after every task
 - Keep `.archron-card` class name for backward compat (components use it widely)
@@ -33,7 +33,7 @@
 After the `@theme` block (after line ~109), add before `@layer base`:
 
 ```css
-/* ── Z-index Scale (รวมศูนย์ — ห้ามใช้ magic numbers) ─────── */
+/* ── Z-index Scale (รวมศูนย์ - ห้ามใช้ magic numbers) ─────── */
 :root {
   --z-base:    0;
   --z-surface: 10;
@@ -76,7 +76,7 @@ git commit -m "feat(z-index): add centralized z-index scale, migrate overlays an
 
 ---
 
-### Task 2: Atmosphere System — CSS restructure (globals.css)
+### Task 2: Atmosphere System - CSS restructure (globals.css)
 
 **Files:**
 - Modify: `app/globals.css`
@@ -99,7 +99,7 @@ Delete lines 979-1138 (`.hero-grid-3d` and all BEM children + vignette + keyfram
 - `@keyframes hero-grid-drift { ... }`
 - `@media (prefers-reduced-motion: reduce) { .hero-grid-3d__* }`
 
-Also remove the tablet/mobile overrides for hero-grid-3d at lines 1141-1152 (tablet block) and 1154-1210 (mobile block for hero-grid-3d parts only — keep mobile overrides for other elements).
+Also remove the tablet/mobile overrides for hero-grid-3d at lines 1141-1152 (tablet block) and 1154-1210 (mobile block for hero-grid-3d parts only - keep mobile overrides for other elements).
 
 - [ ] **Step 3: Simplify `.archron-card` base**
 
@@ -149,7 +149,7 @@ body::before {
 
 - [ ] **Step 6: Simplify `.atmo-base`**
 
-Replace `.atmo-base` block (lines 1249-1271) — remove `::before` and `::after` pseudo-elements, keep only:
+Replace `.atmo-base` block (lines 1249-1271) - remove `::before` and `::after` pseudo-elements, keep only:
 
 ```css
 .atmo-base {
@@ -159,10 +159,10 @@ Replace `.atmo-base` block (lines 1249-1271) — remove `::before` and `::after`
 
 - [ ] **Step 7: Simplify existing atmosphere variant CSS**
 
-Replace the atmosphere variants block (lines 1276-1357) — remove `::before`/`::after` overrides and `> .relative.z-10::before` patterns. Keep only:
+Replace the atmosphere variants block (lines 1276-1357) - remove `::before`/`::after` overrides and `> .relative.z-10::before` patterns. Keep only:
 
 ```css
-/* Grand Reading Hall (Home) — warm gold pulse */
+/* Grand Reading Hall (Home) - warm gold pulse */
 .atmo-observatory {
   --cosmology-accent: #C79A4A;
 }
@@ -174,7 +174,7 @@ Replace the atmosphere variants block (lines 1276-1357) — remove `::before`/`:
     radial-gradient(900px 560px at 50% -8%, color-mix(in srgb, var(--color-burnished-gold) 20%, transparent), transparent 60%);
 }
 
-/* Scriptorium (Articles) — psyche wash */
+/* Scriptorium (Articles) - psyche wash */
 .atmo-magazine {
   --cosmology-accent: #6E93A8;
 }
@@ -186,7 +186,7 @@ Replace the atmosphere variants block (lines 1276-1357) — remove `::before`/`:
     radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--color-psyche) 10%, transparent) 0%, transparent 60%);
 }
 
-/* Catalog Hall (Concepts) — cool slate + aisle light */
+/* Catalog Hall (Concepts) - cool slate + aisle light */
 .atmo-dictionary {
   --cosmology-accent: #6E93A8;
 }
@@ -325,11 +325,11 @@ In each file, replace `atmo-base atmo-VARIANT` with just `atmo-VARIANT`:
 - [ ] **Step 5: Remove texture classes from remaining pages**
 
 Remove `texture-parchment`, `texture-glow-gold`, `texture-grain`, `texture-vignette`, `texture-paper` from:
-- `app/thinkers/page.tsx` — remove `texture-parchment`, `texture-glow-gold`
-- `app/schools/page.tsx` — remove `texture-parchment`, `texture-glow-gold`, `texture-grain`, `texture-vignette`
-- `app/articles/page.tsx` — remove `texture-grain`, `texture-glow-gold`
-- `app/concepts/page.tsx` — remove `texture-paper`
-- `app/reading-page.tsx` — remove `texture-grain` (if present on `.reading-page`)
+- `app/thinkers/page.tsx` - remove `texture-parchment`, `texture-glow-gold`
+- `app/schools/page.tsx` - remove `texture-parchment`, `texture-glow-gold`, `texture-grain`, `texture-vignette`
+- `app/articles/page.tsx` - remove `texture-grain`, `texture-glow-gold`
+- `app/concepts/page.tsx` - remove `texture-paper`
+- `app/reading-page.tsx` - remove `texture-grain` (if present on `.reading-page`)
 
 - [ ] **Step 6: Verify build**
 
@@ -416,7 +416,7 @@ git commit -m "refactor(texture): keep only grain + vignette, remove unused text
 Replace entire file content:
 
 ```css
-/* Layout Templates — 3 archetypes */
+/* Layout Templates - 3 archetypes */
 :root {
   --width-reading: 760px;
   --width-reference: 980px;
@@ -426,7 +426,7 @@ Replace entire file content:
 .layout { min-height: 100vh; display: flex; flex-direction: column; }
 .layout-main { flex: 1; width: 100%; }
 
-/* Reading (760px) — articles, concepts */
+/* Reading (760px) - articles, concepts */
 .tpl-reading {
   max-width: var(--width-reading);
   margin-left: auto; margin-right: auto;
@@ -436,7 +436,7 @@ Replace entire file content:
   .tpl-reading { padding: 0 24px; }
 }
 
-/* Reference (980px) — lists, search, index pages */
+/* Reference (980px) - lists, search, index pages */
 .tpl-reference {
   max-width: var(--width-reference);
   margin-left: auto; margin-right: auto;
@@ -449,7 +449,7 @@ Replace entire file content:
   .tpl-reference { padding: 0 48px; }
 }
 
-/* Dashboard (1280px) — studio, timeline */
+/* Dashboard (1280px) - studio, timeline */
 .tpl-dashboard {
   max-width: var(--width-dashboard);
   margin-left: auto; margin-right: auto;
@@ -512,7 +512,7 @@ Keep only:
 
 - [ ] **Step 2: Strip `rhythm.css`**
 
-Remove `.reading-rhythm` block (lines 107-199) — this is covered by `.md-body` in `typography.css`.
+Remove `.reading-rhythm` block (lines 107-199) - this is covered by `.md-body` in `typography.css`.
 
 Keep all other rhythm utilities.
 
@@ -538,7 +538,7 @@ git commit -m "refactor(css): remove prose, reading-rhythm, container-variants (
 **Files:**
 - Modify: `app/cards.css`
 
-- [ ] **Step 1: Simplify `cards.css` — content card variants**
+- [ ] **Step 1: Simplify `cards.css` - content card variants**
 
 Keep the 7 content type variant classes (article, concept, person, book, school, symbol, term) but strip all `::before`/`::after` pseudo-elements from them.
 
@@ -555,11 +555,11 @@ Replace each variant block to remove `::before`/`::after`. Example for `--articl
 }
 ```
 
-Apply same treatment to all 7 variants — remove `::before`, `::after`, and any `::before:hover`, `::after:hover` blocks.
+Apply same treatment to all 7 variants - remove `::before`, `::after`, and any `::before:hover`, `::after:hover` blocks.
 
 Also remove:
 - `.card-article`, `.card-concept`, `.card-thinker`, `.card-school`, `.card-book` (legacy class blocks, lines 245-249)
-- `.card-selected`, `.card-interactive`, `.card-header`, `.card-icon`, `.card-title`, `.card-subtitle`, `.card-body`, `.card-footer`, `.card-grid`, `.card-stat`, `.card-stat-value`, `.card-stat-label`, `.card-skeleton`, `.card-skeleton-text`, `.card-skeleton-title`, `.card-skeleton-icon` (lines 272-406 — not referenced anywhere)
+- `.card-selected`, `.card-interactive`, `.card-header`, `.card-icon`, `.card-title`, `.card-subtitle`, `.card-body`, `.card-footer`, `.card-grid`, `.card-stat`, `.card-stat-value`, `.card-stat-label`, `.card-skeleton`, `.card-skeleton-text`, `.card-skeleton-title`, `.card-skeleton-icon` (lines 272-406 - not referenced anywhere)
 
 - [ ] **Step 2: Add `.card-panel` alias**
 
@@ -642,7 +642,7 @@ git commit -m "refactor(components): empty HeroGrid3D, simplify SymbolicBackgrou
 
 ---
 
-### Task 9: Final file cleanup — responsive.css + globals.css
+### Task 9: Final file cleanup - responsive.css + globals.css
 
 **Files:**
 - Modify: `app/responsive.css`
@@ -650,15 +650,15 @@ git commit -m "refactor(components): empty HeroGrid3D, simplify SymbolicBackgrou
 
 - [ ] **Step 1: Clean `responsive.css`**
 
-Remove only the unused animation overrides — `.animate-float`, `.animate-orbit`, `.animate-pulse-soft` (lines ~154-158). Keep all mobile overrides for `.archron-card`, `.archron-panel`, `backdrop-blur`, `scroll-reveal`, `.section-hero`.
+Remove only the unused animation overrides - `.animate-float`, `.animate-orbit`, `.animate-pulse-soft` (lines ~154-158). Keep all mobile overrides for `.archron-card`, `.archron-panel`, `backdrop-blur`, `scroll-reveal`, `.section-hero`.
 
-Remove lines 228-259 (`.heading-responsive`, `.mobile-tab-bar` — not used).
+Remove lines 228-259 (`.heading-responsive`, `.mobile-tab-bar` - not used).
 
-- [ ] **Step 2: Clean `globals.css`** — remove `symbolic-bg` CSS
+- [ ] **Step 2: Clean `globals.css`** - remove `symbolic-bg` CSS
 
 Since we simplified `SymbolicBackground`, the CSS is still needed for the single symbol. Keep `.symbolic-bg` and `.symbolic-bg__item` CSS as-is but reduce the nth-child rules. Delete lines 1387-1402 (nth-child overrides for position/size/opacity) and lines 1404-1417 (the `@keyframes sym-float`).
 
-Actually, keep the keyframes — the single symbol still needs to float. Just remove the nth-child overrides that aren't needed.
+Actually, keep the keyframes - the single symbol still needs to float. Just remove the nth-child overrides that aren't needed.
 
 - [ ] **Step 3: Verify build**
 

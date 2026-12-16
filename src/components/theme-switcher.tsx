@@ -26,7 +26,7 @@ const THEMES: {
 
 /**
  * Editorial Contrast Icon button that slides down 4 miniature Reading Page icons
- * (Paper, White, Sepia, Dark) — zero text labels, adapts to active theme.
+ * (Paper, White, Sepia, Dark) - zero text labels, adapts to active theme.
  */
 export function ThemeSwitcher({ className = "" }: { className?: string }) {
   const [activeTheme, setActiveTheme] = useState<ReadingTheme>(

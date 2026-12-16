@@ -697,4 +697,4 @@ create policy "Admins only can modify system settings"
 * ดัชนี `audit_logs_action_actor_idx` ช่วยตรวจสอบความรับผิดชอบของนักเขียนทุกคนได้อย่างทันควัน
 
 ### 10. Future Expansion Notes
-* ตาราง `audit_logs` รองรับการทำ Partitioning บน PostgreSQL เพื่อรองรับฐานข้อมูลขนาดใหญ่เมื่อประวัติการบันทึกเติบโตในระยะยาว 5–10 ปีข้างหน้า
+* ตาราง `audit_logs` รองรับการทำ Partitioning บน PostgreSQL เพื่อรองรับฐานข้อมูลขนาดใหญ่เมื่อประวัติการบันทึกเติบโตในระยะยาว 5-10 ปีข้างหน้า

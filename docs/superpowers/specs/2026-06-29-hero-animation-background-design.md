@@ -1,4 +1,4 @@
-# ARCHRON — Hero Animation + Cosmology Background (Design Spec)
+# ARCHRON - Hero Animation + Cosmology Background (Design Spec)
 
 > วันที่: 2026-06-29
 > ขอบเขต: Hero animation (vesica unity) + Background pattern สำหรับ section สาย (แนวคิด/สำนัก)
@@ -9,7 +9,7 @@
 
 ## 1. เป้าหมาย
 
-- **Hero animation**: vesica logomark (วงรอบ + สองวงซ้อน + จุดศูนย์กลาง) เคลื่อนไหวสื่อ "unity ของศาสตร์" — สองวงค่อย ๆ ซ้อนกันจนเกิดจุดตัด → จุดศูนย์สว่างขึ้น (loop ช้า ๆ)
+- **Hero animation**: vesica logomark (วงรอบ + สองวงซ้อน + จุดศูนย์กลาง) เคลื่อนไหวสื่อ "unity ของศาสตร์" - สองวงค่อย ๆ ซ้อนกันจนเกิดจุดตัด → จุดศูนย์สว่างขึ้น (loop ช้า ๆ)
 - **Background pattern สาย**: vesica จาง ๆ ซ้ำเป็น pattern สำหรับ section สาย สีเปลี่ยนตาม cosmology (แนวคิด = Psyche, สำนัก = Mercurius) อ่านจาก `--cosmology-accent`
 
 ## 2. สถาปัตยกรรม
@@ -32,13 +32,13 @@ app/page.tsx                ← แทรก <VesicaUnity> ที่ hero + <Ves
 - ไม่มี metadata convention / `ImageResponse` มาเกี่ยว → type-safe โดยธรรมชาติ
 - ref ใช้ `useRef<SVGSVGElement>(null)` ไม่เรียก `.current` ตอน render
 
-## 4. VesicaUnity — Hero animation (GSAP)
+## 4. VesicaUnity - Hero animation (GSAP)
 
 **โครงสร้าง SVG** (reuse โครงจาก `<ArchronLogomark>` viewBox 0 0 48 48):
-- วงรอบใหญ่ (อารยธรรม) — คงที่, opacity 0.4
-- วงซ้าย + วงขวา (ศาสตร์สองสาย) — เริ่มแยก ค่อย ๆ เคลื่อนเข้าหา → ซ้อน
-- จุดศูนย์กลาง (มนุษย์/unity) — pulse สว่างเมื่อวงซ้อนกัน
-- จุดบน/ล่าง (ขอบเขต) — คงที่
+- วงรอบใหญ่ (อารยธรรม) - คงที่, opacity 0.4
+- วงซ้าย + วงขวา (ศาสตร์สองสาย) - เริ่มแยก ค่อย ๆ เคลื่อนเข้าหา → ซ้อน
+- จุดศูนย์กลาง (มนุษย์/unity) - pulse สว่างเมื่อวงซ้อนกัน
+- จุดบน/ล่าง (ขอบเขต) - คงที่
 
 **Timeline (loop ช้า ~6s):**
 1. สองวงอยู่ไกลกัน (offset ±8px)
@@ -47,9 +47,9 @@ app/page.tsx                ← แทรก <VesicaUnity> ที่ hero + <Ves
 4. คงสถานะ unity ~1.5s
 5. ค่อย ๆ แยก กลับเริ่มใหม่
 
-**สี:** ใช้ `--cosmology-accent` (default Sapientia) ผ่าน `currentColor` หรือ inline style — สอดคล้อง Dynamic Colour
+**สี:** ใช้ `--cosmology-accent` (default Sapientia) ผ่าน `currentColor` หรือ inline style - สอดคล้อง Dynamic Colour
 
-## 5. VesicaPattern — Background pattern สาย
+## 5. VesicaPattern - Background pattern สาย
 
 **โครงสร้าง:** SVG vesica เล็ก ๆ จาง ๆ (opacity 0.04-0.08) เรียงเป็น grid ครอบ section
 
@@ -69,7 +69,7 @@ app/page.tsx                ← แทรก <VesicaUnity> ที่ hero + <Ves
 - `prefers-reduced-motion: reduce` → GSAP timeline ปิด (แสดงสถานะสุดท้าย static), pattern คงที่
 - animation เฉพาะ `transform`/`opacity` (compositor-friendly)
 
-## 7. Implementation Plan — 3 ขั้น
+## 7. Implementation Plan - 3 ขั้น
 
 1. สร้าง `VesicaUnity` (client, GSAP) + `VesicaPattern` (server, SVG)
 2. เพิ่ม CSS สนับสนุน + reduced-motion guard ใน globals.css

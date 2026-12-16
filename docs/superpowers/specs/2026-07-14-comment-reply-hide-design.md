@@ -1,6 +1,6 @@
 # Comment System: Reply, Hide & Delete
 
-> Design spec — 14 ก.ค. 2026
+> Design spec - 14 ก.ค. 2026
 
 ## Summary
 
@@ -37,15 +37,15 @@ RETURNS SETOF comments AS $$
 $$ LANGUAGE sql STABLE;
 ```
 
-Recursive CTE ดึง subtree ทั้งหมด (เฉพาะ visible) — ใช้ตอนกด "ดูคำตอบ"
+Recursive CTE ดึง subtree ทั้งหมด (เฉพาะ visible) - ใช้ตอนกด "ดูคำตอบ"
 
-**RLS — ไม่ต้องแก้**: ฟังก์ชันเรียกผ่าน service-role (auth layer) เหมือน action อื่น
+**RLS - ไม่ต้องแก้**: ฟังก์ชันเรียกผ่าน service-role (auth layer) เหมือน action อื่น
 
 ---
 
 ## 2. Data Layer
 
-### `lib/content/community/comments-db.ts` — เพิ่ม
+### `lib/content/community/comments-db.ts` - เพิ่ม
 
 ```typescript
 // นับ replies ที่ visible ของ parent ใด ๆ
@@ -58,7 +58,7 @@ fetchSubtree(supabase, rootId: string): Promise<Comment[]>
 hideComment(supabase, id: string, userId: string): Promise<{ error }>
 ```
 
-### `lib/content/community/comments-actions.ts` — เพิ่ม 3 server actions
+### `lib/content/community/comments-actions.ts` - เพิ่ม 3 server actions
 
 ```typescript
 countRepliesAction(parentId: string): Promise<number>
@@ -71,25 +71,25 @@ hideCommentAction(id: string): Promise<{ error: string | null }>
 
 ### แก้ไขของเดิม
 
-- `addCommentAction` — เพิ่ม parameter `parentId?: string` → insert เป็น reply
-- `deleteCommentAction` — ไม่เปลี่ยน (cascade จัดการเอง)
-- `listComments`, `listCommentsAction` — ไม่เปลี่ยน (ยัง return เฉพาะ root)
+- `addCommentAction` - เพิ่ม parameter `parentId?: string` → insert เป็น reply
+- `deleteCommentAction` - ไม่เปลี่ยน (cascade จัดการเอง)
+- `listComments`, `listCommentsAction` - ไม่เปลี่ยน (ยัง return เฉพาะ root)
 
 ---
 
 ## 3. UI Components
 
-### `CommentSection` — แก้จากของเดิม
+### `CommentSection` - แก้จากของเดิม
 
 | ส่วน | การเปลี่ยนแปลง |
 |---|---|
 | Root comments | render ผ่าน `CommentItem` component (recursive) |
 | State | `expandedReplies: Set<string>` (parent ไหนโหลด subtree แล้ว) |
-| State | `replyingTo: string \| null` (กำลังตอบกลับ comment ไหน — เปิด inline form ทีละอัน) |
+| State | `replyingTo: string \| null` (กำลังตอบกลับ comment ไหน - เปิด inline form ทีละอัน) |
 | `handleHide(id)` | เรียก `hideCommentAction` → reload |
 | `handleDelete(id)` | `window.confirm("ลบความคิดเห็นนี้ใช่หรือไม่? การลบจะลบคำตอบทั้งหมดด้วย")` → เรียก `deleteCommentAction` |
 
-### `CommentItem` — recursive component ใหม่
+### `CommentItem` - recursive component ใหม่
 
 ```
 CommentItem({ comment, depth, currentUserId, onRefresh })
@@ -132,13 +132,13 @@ CommentItem({ comment, depth, currentUserId, onRefresh })
 2. ได้ subtree แบบ flat → group ตาม `parent_id` ใน client
 3. render `CommentItem` recursive ด้วย depth+1
 
-### `ReplyForm` — form เล็กสำหรับตอบกลับ
+### `ReplyForm` - form เล็กสำหรับตอบกลับ
 
 - textarea 2 rows (max 500 ตัวอักษร)
 - ปุ่มส่ง + ยกเลิก
 - อยู่ใต้ comment ที่กำลังตอบกลับ ใน `<article>` เดียวกัน
 
-### Signed-out state — แก้ลิงก์
+### Signed-out state - แก้ลิงก์
 
 - `href="/th/login"` → ใช้ Clerk modal หรือชี้ไปที่ sign-in (link ปัจจุบันอาจเสีย)
 
@@ -169,9 +169,9 @@ CommentItem({ comment, depth, currentUserId, onRefresh })
 
 | กรณี | พฤติกรรม |
 |---|---|
-| ลบ parent | `ON DELETE CASCADE` — ลูกลบทั้งหมด, ไม่มี orphan |
+| ลบ parent | `ON DELETE CASCADE` - ลูกลบทั้งหมด, ไม่มี orphan |
 | ซ่อน parent | ลูกยัง visible แต่จะถูกกรองออกเพราะ parent ไม่อยู่ใน visible list (ลูกหลานที่ยัง visible แต่ parent hidden → ไม่แสดงใน UI, แอดมินยังเห็นใน moderation) |
 | ตอบกลับตัวเอง | ได้ (ไม่มีข้อห้าม) |
-| parent ถูกลบไปแล้ว (race condition) | `parent_id` FK → insert จะ fail (referential integrity) — UI reload ใหม่ |
-| กด "ดูคำตอบ" แล้วมีคนเพิ่ม reply ใหม่ | จำนวนอาจเปลี่ยนหลัง fetch — refresh ได้ด้วยการ reload page |
+| parent ถูกลบไปแล้ว (race condition) | `parent_id` FK → insert จะ fail (referential integrity) - UI reload ใหม่ |
+| กด "ดูคำตอบ" แล้วมีคนเพิ่ม reply ใหม่ | จำนวนอาจเปลี่ยนหลัง fetch - refresh ได้ด้วยการ reload page |
 | รายงาน abuse | ไม่มีใน scope นี้ (ใช้ช่องทางที่มีอยู่แล้ว/ติดต่อแอดมิน) |

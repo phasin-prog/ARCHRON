@@ -12,16 +12,16 @@ Aristotle
 ผลงานหลัก:
 Nicomachean Ethics, Eudemian Ethics, Politics, De Anima, Metaphysics, Physics, Categories, Poetics, Rhetoric
 แนวคิดสำคัญ:
-Eudaimonia — ชีวิตที่ดี / flourishing / การงอกงามของมนุษย์
-Arete — คุณธรรม / excellence / ความเป็นเลิศของชีวิต
-Telos — จุดหมาย ปลายทาง หรือภาวะสมบูรณ์ของสิ่งหนึ่ง
-Phronesis — practical wisdom / ปัญญาในการตัดสินใจชีวิตจริง
-Habit / Hexis — คุณธรรมไม่ได้เกิดจากความรู้เฉย ๆ แต่เกิดจากการฝึกซ้ำจนเป็นลักษณะนิสัย
-Golden Mean — คุณธรรมคือภาวะเหมาะสมระหว่าง “เกิน” กับ “ขาด”
-Four Causes — material, formal, efficient, final cause
-Soul as form of body — soul ไม่ใช่ผีในร่าง แต่เป็นรูปแบบ/หลักชีวิตของสิ่งมีชีวิต
-Potentiality / Actuality — สิ่งหนึ่งมีศักยภาพ และค่อย ๆ กลายเป็นความเป็นจริงผ่านการพัฒนา
-Entelechy — ภาวะที่สิ่งหนึ่งบรรลุรูปแบบหรือจุดหมายในตัวมันเอง
+Eudaimonia - ชีวิตที่ดี / flourishing / การงอกงามของมนุษย์
+Arete - คุณธรรม / excellence / ความเป็นเลิศของชีวิต
+Telos - จุดหมาย ปลายทาง หรือภาวะสมบูรณ์ของสิ่งหนึ่ง
+Phronesis - practical wisdom / ปัญญาในการตัดสินใจชีวิตจริง
+Habit / Hexis - คุณธรรมไม่ได้เกิดจากความรู้เฉย ๆ แต่เกิดจากการฝึกซ้ำจนเป็นลักษณะนิสัย
+Golden Mean - คุณธรรมคือภาวะเหมาะสมระหว่าง “เกิน” กับ “ขาด”
+Four Causes - material, formal, efficient, final cause
+Soul as form of body - soul ไม่ใช่ผีในร่าง แต่เป็นรูปแบบ/หลักชีวิตของสิ่งมีชีวิต
+Potentiality / Actuality - สิ่งหนึ่งมีศักยภาพ และค่อย ๆ กลายเป็นความเป็นจริงผ่านการพัฒนา
+Entelechy - ภาวะที่สิ่งหนึ่งบรรลุรูปแบบหรือจุดหมายในตัวมันเอง
 Aristotle มอง ethics ไม่ใช่วิชาทฤษฎีล้วน แต่เป็นศาสตร์ที่ศึกษาเพื่อ “ทำให้ชีวิตดีขึ้น” โดยมีแกนคือ human well-being, virtue, habit, friendship, pleasure, honor และ practical judgment ที่ต้องใช้ในสถานการณ์จริง ไม่ใช่แค่สูตรศีลธรรมสำเร็จรูป (Stanford Encyclopedia of Philosophy)
 ส่วนเรื่อง teleology และ four causes สำคัญมาก เพราะ Aristotle มองว่าการเข้าใจสิ่งหนึ่งต้องรู้หลายมิติของเหตุ ไม่ใช่แค่ “อะไรทำให้เกิด” แต่รวมถึง “มันเป็นอะไร”, “ประกอบจากอะไร”, “ถูกทำให้เกิดอย่างไร”, และ “มุ่งไปสู่อะไร” (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
@@ -32,14 +32,14 @@ Thomas Aquinas
 ผลงานหลัก:
 Summa Theologiae, Summa Contra Gentiles, Commentary on Aristotle’s Nicomachean Ethics, De Veritate, De Malo
 แนวคิดสำคัญ:
-Christian Aristotelianism — เอา Aristotle มาผสานกับ Christian theology
-Natural Law — กฎธรรมชาติในฐานะเหตุผลเชิงศีลธรรมที่มนุษย์เข้าถึงได้
-Human flourishing under God — ชีวิตที่ดีของมนุษย์สัมพันธ์กับพระเจ้า ความดี และจุดหมายสูงสุด
-Cardinal Virtues — prudence, justice, courage, temperance
-Theological Virtues — faith, hope, charity
-Practical Reason — เหตุผลที่ใช้ตัดสินการกระทำ
-Common Good — ความดีร่วมของชุมชน
-Law and Morality — กฎหมายควรสัมพันธ์กับเหตุผล ความดีร่วม และความยุติธรรม
+Christian Aristotelianism - เอา Aristotle มาผสานกับ Christian theology
+Natural Law - กฎธรรมชาติในฐานะเหตุผลเชิงศีลธรรมที่มนุษย์เข้าถึงได้
+Human flourishing under God - ชีวิตที่ดีของมนุษย์สัมพันธ์กับพระเจ้า ความดี และจุดหมายสูงสุด
+Cardinal Virtues - prudence, justice, courage, temperance
+Theological Virtues - faith, hope, charity
+Practical Reason - เหตุผลที่ใช้ตัดสินการกระทำ
+Common Good - ความดีร่วมของชุมชน
+Law and Morality - กฎหมายควรสัมพันธ์กับเหตุผล ความดีร่วม และความยุติธรรม
 Aquinas รับแกน Aristotle เรื่อง virtue, practical reason และ mean แต่ขยายให้เข้ากับ natural law, Christian theology และ common good โดย SEP อธิบายว่า Aquinas มอง moral philosophy เป็นการคิดอย่างกว้างที่สุดว่าเราควรเลือกทำอะไร เมื่อมองชีวิตทั้งชีวิตเป็นสนามของโอกาสและความรับผิดชอบ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Aquinas เหมาะกับบทความเรื่อง guilt, sin, moral responsibility, law, conscience, virtue, common good, inner conflict between desire and reason
@@ -52,14 +52,14 @@ Alasdair MacIntyre
 ผลงานหลัก:
 After Virtue, Whose Justice? Which Rationality?, Three Rival Versions of Moral Enquiry, Dependent Rational Animals, Ethics in the Conflicts of Modernity
 แนวคิดสำคัญ:
-Revival of Virtue Ethics — ฟื้น virtue ethics ในโลกสมัยใหม่
-Critique of Modern Moral Fragmentation — ศีลธรรมสมัยใหม่แตกเป็นชิ้น ๆ เพราะหลุดจาก telos และ tradition
-Emotivism — ภาษาศีลธรรมจำนวนมากกลายเป็นการแสดงอารมณ์/รสนิยม มากกว่าความจริงร่วม
-Practice — กิจกรรมที่มีมาตรฐานภายใน เช่น ดนตรี หมากรุก การแพทย์ งานเขียน
-Internal Goods — คุณค่าภายในของ practice ที่เข้าใจได้เฉพาะผ่านการฝึกจริง
-Tradition — เหตุผลทางศีลธรรมไม่ได้ลอยกลางอากาศ แต่อยู่ในประวัติศาสตร์และชุมชน
-Narrative Unity of Life — ชีวิตมนุษย์ต้องถูกเข้าใจเป็นเรื่องเล่าที่มีทิศทาง
-Dependent Rational Animals — มนุษย์เป็นสัตว์มีเหตุผลที่เปราะบาง พึ่งพา และต้องการชุมชน
+Revival of Virtue Ethics - ฟื้น virtue ethics ในโลกสมัยใหม่
+Critique of Modern Moral Fragmentation - ศีลธรรมสมัยใหม่แตกเป็นชิ้น ๆ เพราะหลุดจาก telos และ tradition
+Emotivism - ภาษาศีลธรรมจำนวนมากกลายเป็นการแสดงอารมณ์/รสนิยม มากกว่าความจริงร่วม
+Practice - กิจกรรมที่มีมาตรฐานภายใน เช่น ดนตรี หมากรุก การแพทย์ งานเขียน
+Internal Goods - คุณค่าภายในของ practice ที่เข้าใจได้เฉพาะผ่านการฝึกจริง
+Tradition - เหตุผลทางศีลธรรมไม่ได้ลอยกลางอากาศ แต่อยู่ในประวัติศาสตร์และชุมชน
+Narrative Unity of Life - ชีวิตมนุษย์ต้องถูกเข้าใจเป็นเรื่องเล่าที่มีทิศทาง
+Dependent Rational Animals - มนุษย์เป็นสัตว์มีเหตุผลที่เปราะบาง พึ่งพา และต้องการชุมชน
 MacIntyre เป็นตัวหลักของ neo-Aristotelian ethics ยุคใหม่ โดย After Virtue วิจารณ์ศีลธรรมสมัยใหม่ว่าแตกออกจากรากของ tradition และ telos จนภาษาศีลธรรมจำนวนมากเหลือเพียงการปะทะกันของจุดยืน เขาเสียชีวิตในปี 2025 อายุ 96 ปี และถูกพูดถึงอย่างกว้างขวางว่าเป็นหนึ่งในผู้มีอิทธิพลสูงต่อ virtue ethics ร่วมสมัย (Guardian)
 เหมาะกับเว็บเรา:
 MacIntyre เหมาะมากกับโปรเจกต์ของสินเรื่อง กลับมาคิดเอง / ลด AI / สร้างระบบฝึกตน / ทำเว็บให้เป็น practice จริง
@@ -72,12 +72,12 @@ Martha Nussbaum
 ผลงานหลัก:
 The Fragility of Goodness, The Therapy of Desire, Love’s Knowledge, Upheavals of Thought, Frontiers of Justice, Creating Capabilities
 แนวคิดสำคัญ:
-Capabilities Approach — ความยุติธรรมควรวัดจากสิ่งที่คน “สามารถเป็นและทำได้จริง”
-Human Flourishing — ชีวิตที่ดีต้องดูเงื่อนไขจริงของมนุษย์ ไม่ใช่แค่หลักการนามธรรม
-Fragility of Goodness — ความดีเปราะบาง เพราะชีวิตมนุษย์ขึ้นกับโชค ความสูญเสีย ร่างกาย และสังคม
-Emotion and Reason — อารมณ์ไม่ใช่ศัตรูของเหตุผล แต่อาจมีโครงสร้างเชิงคุณค่า
-Literature and Moral Imagination — วรรณกรรมช่วยขยาย moral perception
-Dignity — ศักดิ์ศรีมนุษย์ในฐานะสิ่งที่สังคมต้องจัดเงื่อนไขรองรับ
+Capabilities Approach - ความยุติธรรมควรวัดจากสิ่งที่คน “สามารถเป็นและทำได้จริง”
+Human Flourishing - ชีวิตที่ดีต้องดูเงื่อนไขจริงของมนุษย์ ไม่ใช่แค่หลักการนามธรรม
+Fragility of Goodness - ความดีเปราะบาง เพราะชีวิตมนุษย์ขึ้นกับโชค ความสูญเสีย ร่างกาย และสังคม
+Emotion and Reason - อารมณ์ไม่ใช่ศัตรูของเหตุผล แต่อาจมีโครงสร้างเชิงคุณค่า
+Literature and Moral Imagination - วรรณกรรมช่วยขยาย moral perception
+Dignity - ศักดิ์ศรีมนุษย์ในฐานะสิ่งที่สังคมต้องจัดเงื่อนไขรองรับ
 Capability Approach ซึ่ง Sen เป็นผู้บุกเบิกและ Nussbaum เป็นผู้พัฒนาสำคัญ มอง well-being ผ่าน capabilities และ functionings คือสิ่งที่มนุษย์มีโอกาสทำ/เป็นได้จริง ไม่ใช่แค่ทรัพยากรที่มีหรือความสุขเชิงอารมณ์ SEP ระบุว่าแนวทางนี้ให้ความสำคัญกับ freedom to achieve well-being และความสามารถจริงของคนในการเปลี่ยนทรัพยากรเป็นชีวิตที่มีคุณค่า (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Nussbaum เหมาะกับบทความเรื่อง human dignity, flourishing, vulnerability, emotion, moral imagination, justice, disability, social condition, education
@@ -91,12 +91,12 @@ Philippa Foot
 Virtues and Vices, Natural Goodness, Moral Dilemmas
 บทความสำคัญ: “The Problem of Abortion and the Doctrine of the Double Effect”
 แนวคิดสำคัญ:
-Natural Goodness — ความดีของสิ่งมีชีวิตต้องเข้าใจจากรูปแบบชีวิตของมัน
-Virtue as corrective disposition — คุณธรรมเป็นลักษณะนิสัยที่แก้แนวโน้มเสียบางอย่างของมนุษย์
-Moral Objectivity — ปกป้องความเป็นจริงของศีลธรรมจาก noncognitivism
-Trolley Problem — ตัวอย่างคลาสสิกของปัญหาการกระทำ การฆ่า การปล่อยให้ตาย และผลลัพธ์
-Virtues and Human Life — คุณธรรมสัมพันธ์กับเงื่อนไขของชีวิตมนุษย์จริง ๆ
-Justice and Charity — คุณธรรมสำคัญในความสัมพันธ์กับผู้อื่น
+Natural Goodness - ความดีของสิ่งมีชีวิตต้องเข้าใจจากรูปแบบชีวิตของมัน
+Virtue as corrective disposition - คุณธรรมเป็นลักษณะนิสัยที่แก้แนวโน้มเสียบางอย่างของมนุษย์
+Moral Objectivity - ปกป้องความเป็นจริงของศีลธรรมจาก noncognitivism
+Trolley Problem - ตัวอย่างคลาสสิกของปัญหาการกระทำ การฆ่า การปล่อยให้ตาย และผลลัพธ์
+Virtues and Human Life - คุณธรรมสัมพันธ์กับเงื่อนไขของชีวิตมนุษย์จริง ๆ
+Justice and Charity - คุณธรรมสำคัญในความสัมพันธ์กับผู้อื่น
 SEP ระบุว่า Foot มีบทบาทสำคัญในการฟื้น virtue ethics แบบร่วมสมัย และเป็นที่รู้จักทั้งจากงานเรื่อง moral psychology, metaethics, applied ethics และการคิดค้น Trolley Problem โดยงานช่วงหลังของเธอพัฒนาแนวคิด Natural Goodness ว่าความดีทางศีลธรรมต้องโยงกับสิ่งที่ทำให้มนุษย์เป็นมนุษย์ที่ดีในฐานะสิ่งมีชีวิตแบบหนึ่ง (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Foot เหมาะกับบทความเรื่อง instinct, human nature, moral psychology, natural norm, conscience, moral dilemma, ethical choice

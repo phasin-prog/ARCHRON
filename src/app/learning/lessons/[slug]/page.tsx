@@ -28,9 +28,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const found = findLessonBySlug(slug);
-  if (!found) return { title: "ไม่พบบทเรียน — ARCHRON" };
+  if (!found) return { title: "ไม่พบบทเรียน | ARCHRON" };
   return {
-    title: `${found.lesson.title} — ARCHRON Learning`,
+    title: `${found.lesson.title} | ARCHRON Learning`,
     description: found.lesson.summary,
   };
 }
@@ -81,7 +81,7 @@ export default async function LessonDetailPage({
           <ul className="mt-3 space-y-1.5 text-sm text-text-secondary">
             {lesson.references.map((ref, i) => (
               <li key={i}>
-                • {ref.author ? `${ref.author} — ` : ""}
+                • {ref.author ? `${ref.author} - ` : ""}
                 <span className="text-text-heading">{ref.title}</span>
               </li>
             ))}

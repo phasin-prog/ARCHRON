@@ -1,15 +1,15 @@
-# SEP Color System Blend — ARCHRON
+# SEP Color System Blend | ARCHRON
 
 Version: 1.0
 Date: 2026-07-10
-Status: Draft — pending user review
-Approach: A (SEP Academia — Full palette integration)
+Status: Draft - pending user review
+Approach: A (SEP Academia - Full palette integration)
 
 ---
 
 ## Context
 
-Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Archon project — every page, every structure, every system — while preserving Archon's existing identity (กลิ่นอาย).
+Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Archon project - every page, every structure, every system - while preserving Archon's existing identity (กลิ่นอาย).
 
 **Source materials:**
 - SEP design system tokens (extracted)
@@ -27,13 +27,13 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 | Text | SEP: heading `#000000`, body `#505050`, secondary `#666666` |
 | Border | SEP `#D7D5D3` แทน Archon `#8C8478` |
 | Elevated surface | SEP `#EDEBE9` แทน Archon `#F1EBE1` |
-| Approach | A (SEP Academia) — Full palette integration |
+| Approach | A (SEP Academia) - Full palette integration |
 | Phases | Phase 1 (foundation tokens) → Phase 2 (visual QA + component fine-tune) |
 
 **สิ่งที่คงไว้ (กลิ่นอาย Archon):**
-- Thai-first UI — ภาษาไทย, `lang="th"`
+- Thai-first UI - ภาษาไทย, `lang="th"`
 - Font stack: Cormorant Garamond + Noto Serif Thai (heading), IBM Plex Sans Thai + Inter (body), Inter + Noto Sans Thai (UI), Cinzel (wordmark)
-- Custom SVG icons — 47 ตัว, 2px stroke, 24×24, currentColor
+- Custom SVG icons - 47 ตัว, 2px stroke, 24×24, currentColor
 - Knowledge category colors (12 colors + cosmology palette)
 - Premium Gold `#B89A63`
 - 12 Discipline identity tokens
@@ -42,7 +42,7 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 - Spacing scale (8pt grid), radius scale, elevation scale
 - Motion tokens, z-index scale, opacity scale
 - Component CSS language (archron-btn, archron-card, archron-tab, etc.)
-- Focus First philosophy — flat background, no gradients under text
+- Focus First philosophy - flat background, no gradients under text
 
 ---
 
@@ -50,7 +50,7 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 
 ### ไฟล์ที่แก้
 
-**`src/app/globals.css`** — เฉพาะ `@theme` block (ประมาณ 15 ค่า)
+**`src/app/globals.css`** - เฉพาะ `@theme` block (ประมาณ 15 ค่า)
 
 ### Token Map
 
@@ -59,8 +59,8 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 | `--color-bg` | `#FAF6F0` | `#F9F5F3` | SEP warm cream (peach/warm pink tint) |
 | `--color-bg-card` | `#FFFFFF` | `#FFFFFF` | คงเดิม |
 | `--color-bg-elevated` | `#F1EBE1` | `#EDEBE9` | SEP surface |
-| `--color-border` | `#8C8478` | `#D7D5D3` | SEP border — อ่อนลง minimal |
-| `--color-text-heading` | `#25231F` | `#000000` | SEP pure black — contrast สูง |
+| `--color-border` | `#8C8478` | `#D7D5D3` | SEP border - อ่อนลง minimal |
+| `--color-text-heading` | `#25231F` | `#000000` | SEP pure black - contrast สูง |
 | `--color-text-body` | `#5C5852` | `#505050` | SEP body gray |
 | `--color-text-secondary` | `#756E68` | `#666666` | SEP meta |
 | `--color-text-inverse` | `#FFFFFF` | `#FFFFFF` | คงเดิม |
@@ -68,7 +68,7 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 | `--color-accent-hover` | `#123F6B` | `#6B1010` | Darker Cardinal |
 | `--color-accent-on-bg` | `#1C5D99` | `#8C1515` | Same as accent |
 | `--color-accent-subtle` | mix(blue 15%) | mix(red 15%, white) | Auto via color-mix |
-| `--color-accent-knowledge` | `#2F3A5A` | `#3A3A5A` | Deep indigo — ปรับเล็กน้อย |
+| `--color-accent-knowledge` | `#2F3A5A` | `#3A3A5A` | Deep indigo - ปรับเล็กน้อย |
 | `--color-accent-wisdom` | `#C2A46E` | `#C2A46E` | คงเดิม |
 | `--color-accent-mind` | `#7E9B8F` | `#7E9B8F` | คงเดิม |
 | `--color-accent-spirit` | `#7A657F` | `#7A657F` | คงเดิม |
@@ -104,7 +104,7 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 
 ### Auto-propagation
 
-ทุก component CSS ที่ใช้ `var(--color-*)` จะอัปเดตอัตโนมัติ — ไม่ต้องแก้ไฟล์ component:
+ทุก component CSS ที่ใช้ `var(--color-*)` จะอัปเดตอัตโนมัติ - ไม่ต้องแก้ไฟล์ component:
 
 | CSS file | จำนวน references | Auto-update? |
 |---|---|---|
@@ -138,7 +138,7 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 
 หลังเปลี่ยน tokens ใน Phase 1 ให้ตรวจสอบ:
 
-1. **ทุกหน้า** — เปิดดู visual regression:
+1. **ทุกหน้า** - เปิดดู visual regression:
    - `/` (homepage)
    - `/articles`, `/articles/[slug]`
    - `/concepts`, `/concepts/[slug]`
@@ -156,10 +156,10 @@ Apply the Stanford Encyclopedia of Philosophy (SEP) color system across the Arch
 
 2. **สิ่งที่ต้องเช็ค:**
    - Cardinal red accent ไม่ overpowering เกินไป (ถ้าแรงไป → ปรับ `--color-accent-subtle` opacity)
-   - Border `#D7D5D3` — ดูจางไปบน bg `#F9F5F3` หรือไม่ (diff ~2% — minimal border สวย)
-   - Heading `#000000` — contrast ดี แต่กลิ่นอบอุ่นเดิมอาจลด → ถ้าต้องการ warmth ให้คง `#25231F` หรือใช้ `#1A1A1A`
-   - `.archron-card:hover` — glow accent ใช้ Cardinal red แทน blue — อาจโดดเด่นกว่าเดิม
-   - Glass-nav border-bottom — `color-mix(in srgb, var(--color-accent) 18%, transparent)` — Cardinal red tint อาจเห็นชัดกว่า blue
+   - Border `#D7D5D3` - ดูจางไปบน bg `#F9F5F3` หรือไม่ (diff ~2% - minimal border สวย)
+   - Heading `#000000` - contrast ดี แต่กลิ่นอบอุ่นเดิมอาจลด → ถ้าต้องการ warmth ให้คง `#25231F` หรือใช้ `#1A1A1A`
+   - `.archron-card:hover` - glow accent ใช้ Cardinal red แทน blue - อาจโดดเด่นกว่าเดิม
+   - Glass-nav border-bottom - `color-mix(in srgb, var(--color-accent) 18%, transparent)` - Cardinal red tint อาจเห็นชัดกว่า blue
 
 ### Possible Adjustments
 
@@ -188,11 +188,11 @@ npm run lint     # ต้องเขียว
 | Guardrail | Status |
 |---|---|
 | #1 ทำเฉพาะที่สั่ง | ✅ เปลี่ยนเฉพาะสีตามที่ตกลง |
-| #2 ห้ามแตะ global chrome | ✅ Site-header/footer/layout ไม่เปลี่ยน — แค่ token color |
+| #2 ห้ามแตะ global chrome | ✅ Site-header/footer/layout ไม่เปลี่ยน - แค่ token color |
 | #3 ห้ามแต่งข้อมูลขึ้นเอง | ✅ ค่าสีมาจาก SEP design system tokens |
-| #4 คง Thai-first | ✅ UI labels ไม่เปลี่ยน — แค่สี |
+| #4 คง Thai-first | ✅ UI labels ไม่เปลี่ยน - แค่สี |
 | #5 คง identity | ✅ ฟอนต์/icons/knowledge palette/components/thai คงเดิม |
-| #6 งานหลายขั้น | ✅ 2 phases — แยก foundation → QA |
+| #6 งานหลายขั้น | ✅ 2 phases - แยก foundation → QA |
 | #7 ห้ามแก้ schema | ✅ ไม่แตะ DB |
 | #9 ห้าม commit ถ้า build/lint ไม่เขียว | ✅ ตรวจสอบก่อน commit |
 
@@ -201,4 +201,4 @@ npm run lint     # ต้องเขียว
 ## Future Considerations
 
 - SEP ยังมี typographic scale (11px-41px), 4pt grid, shadow system ที่อาจ blend ในอนาคต
-- SEP's Cardinal red shadow — `rgb(115, 15, 15) 0px 10px 10px 0px` — ยังไม่ได้ใช้ (keep standard elevation)
+- SEP's Cardinal red shadow - `rgb(115, 15, 15) 0px 10px 10px 0px` - ยังไม่ได้ใช้ (keep standard elevation)

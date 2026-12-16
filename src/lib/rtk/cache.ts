@@ -1,4 +1,4 @@
-// RTK cache layer — wraps Upstash Redis under the "rtk:" namespace
+// RTK cache layer - wraps Upstash Redis under the "rtk:" namespace
 // Separate from archron:cache: to isolate RTK keys.
 
 import {
@@ -62,7 +62,7 @@ export async function invalidateRTK(slug?: string): Promise<void> {
   if (!hasRedis()) return;
 
   if (!slug) {
-    // Full reindex — wipe everything
+    // Full reindex - wipe everything
     await redisDelPattern("rtk:*");
     return;
   }
@@ -72,7 +72,7 @@ export async function invalidateRTK(slug?: string): Promise<void> {
     redisDel(RTK_KEYS.lib(slug)),
     redisDelPattern("rtk:search:*"),
     redisDelPattern("rtk:recent:*"),
-    // related keys have varying limits — pattern delete for this slug
+    // related keys have varying limits - pattern delete for this slug
     redisDelPattern(`rtk:related:${slug}:*`),
   ]);
 }

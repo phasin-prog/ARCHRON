@@ -11,19 +11,19 @@ Buddhist Philosophy / Buddhist Psychology
 Buddhism เป็นทั้งศาสนาและปรัชญาที่พัฒนาจากคำสอนของพระพุทธเจ้าในอินเดียโบราณ และแพร่กระจายไปทั่วเอเชีย ก่อนเข้าสู่โลกตะวันตกในยุคสมัยใหม่ แกนที่ใช้กับเว็บเราได้มากคือ Four Noble Truths, Eightfold Path, dependent origination, no-self และการฝึกจิตเพื่อลดทุกข์ ไม่ใช่แค่ระบบความเชื่อเชิงศาสนาอย่างเดียว (Encyclopedia Britannica)
 The Buddha / Early Buddhist Thought
 ผลงานหลัก / แหล่งหลัก:
-Pāli Canon / Tipiṭaka — โดยเฉพาะ Sutta Piṭaka, Vinaya Piṭaka, Abhidhamma Piṭaka
+Pāli Canon / Tipiṭaka - โดยเฉพาะ Sutta Piṭaka, Vinaya Piṭaka, Abhidhamma Piṭaka
 หมายเหตุ: พระพุทธเจ้าไม่ได้ “เขียนหนังสือ” ในความหมายแบบนักปรัชญาตะวันตก แต่คำสอนถูกสืบทอดและจัดหมวดในพระไตรปิฎก
 แนวคิดสำคัญ:
-Dukkha — ทุกข์ / ความไม่พอ / ความบีบคั้นของชีวิตที่ยึดมั่น
-Anicca — ความไม่เที่ยง
-Anattā / Anātman — ไม่มี self ถาวรที่เป็นแก่นแท้
-Pratītyasamutpāda / Paṭiccasamuppāda — ปฏิจจสมุปบาท / dependent origination
-Five Aggregates / Khandha — รูป เวทนา สัญญา สังขาร วิญญาณ
-Craving / Taṇhā — ความอยากที่ผูกจิตเข้ากับทุกข์
-Clinging / Upādāna — การยึดมั่นถือมั่น
-Nirvāṇa / Nibbāna — ความดับของทุกข์และเชื้อไฟแห่งตัณหา
-Mindfulness / Sati — การระลึกรู้
-Eightfold Path — ทางฝึกชีวิต จิต เหตุผล การกระทำ และปัญญา
+Dukkha - ทุกข์ / ความไม่พอ / ความบีบคั้นของชีวิตที่ยึดมั่น
+Anicca - ความไม่เที่ยง
+Anattā / Anātman - ไม่มี self ถาวรที่เป็นแก่นแท้
+Pratītyasamutpāda / Paṭiccasamuppāda - ปฏิจจสมุปบาท / dependent origination
+Five Aggregates / Khandha - รูป เวทนา สัญญา สังขาร วิญญาณ
+Craving / Taṇhā - ความอยากที่ผูกจิตเข้ากับทุกข์
+Clinging / Upādāna - การยึดมั่นถือมั่น
+Nirvāṇa / Nibbāna - ความดับของทุกข์และเชื้อไฟแห่งตัณหา
+Mindfulness / Sati - การระลึกรู้
+Eightfold Path - ทางฝึกชีวิต จิต เหตุผล การกระทำ และปัญญา
 เหมาะกับเว็บเรา:
 นี่คือฐานของบทความเรื่อง ego, suffering, craving, self-construction, mindfulness, psychological liberation
 พุทธคิดต่างจาก Vedanta ตรงที่ไม่ได้บอกว่า ego ปลอมแล้วมี Self แท้ถาวร ซ่อนอยู่ข้างหลัง แต่ผลักคำถามไปไกลกว่า:
@@ -36,14 +36,14 @@ Nāgārjuna
 Mūlamadhyamakakārikā / Fundamental Verses on the Middle Way, Vigrahavyāvartanī, Śūnyatāsaptati, Yuktiṣaṣṭikā
 หมายเหตุ: งานบางชิ้นมีปัญหาเรื่อง attribution ต้องเช็กแยกเป็นรายชิ้น
 แนวคิดสำคัญ:
-Madhyamaka — ทางสายกลางเชิงปรัชญา
-Śūnyatā — ความว่าง / emptiness
-Niḥsvabhāva — ไม่มี intrinsic nature / ไม่มีแก่นสาระโดยตัวเอง
-Dependent Origination = Emptiness — สิ่งใดเกิดโดยอาศัยเหตุปัจจัย สิ่งนั้นว่างจากตัวตนโดยตัวเอง
-Two Truths — conventional truth / ultimate truth
-Critique of Essence — วิจารณ์ความคิดว่าสิ่งต่าง ๆ มี essence ถาวร
-Anti-Reification — แม้แต่ “ความว่าง” ก็ห้ามยึดเป็นสิ่งสูงสุด
-Middle Way between Eternalism and Nihilism — ไม่ใช่ทั้งมีถาวร และไม่ใช่ไม่มีอะไรเลย
+Madhyamaka - ทางสายกลางเชิงปรัชญา
+Śūnyatā - ความว่าง / emptiness
+Niḥsvabhāva - ไม่มี intrinsic nature / ไม่มีแก่นสาระโดยตัวเอง
+Dependent Origination = Emptiness - สิ่งใดเกิดโดยอาศัยเหตุปัจจัย สิ่งนั้นว่างจากตัวตนโดยตัวเอง
+Two Truths - conventional truth / ultimate truth
+Critique of Essence - วิจารณ์ความคิดว่าสิ่งต่าง ๆ มี essence ถาวร
+Anti-Reification - แม้แต่ “ความว่าง” ก็ห้ามยึดเป็นสิ่งสูงสุด
+Middle Way between Eternalism and Nihilism - ไม่ใช่ทั้งมีถาวร และไม่ใช่ไม่มีอะไรเลย
 Nāgārjuna ถูกยกให้เป็นหนึ่งในนักปรัชญาพุทธที่สำคัญที่สุดหลังพระพุทธเจ้า และเป็นแกนของ Madhyamaka โดย SEP อธิบายว่าความคิดของเขาหมุนรอบ śūnyatā หรือความว่างจาก svabhāva ซึ่งแปลได้ใกล้ ๆ ว่า intrinsic nature / inherent existence / essence (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Nāgārjuna สำคัญมากกับบทความเรื่อง ego, essence, identity, projection, symbolic interpretation, emptiness, anti-dogmatism
@@ -56,15 +56,15 @@ Vasubandhu
 ผลงานหลัก:
 Abhidharmakośabhāṣya, Viṃśatikā, Triṃśikā, Karmasiddhiprakaraṇa, Pañcaskandhaka
 แนวคิดสำคัญ:
-Abhidharma Systematization — จัดระบบองค์ประกอบของประสบการณ์และจิตอย่างละเอียด
-Five Aggregates — วิเคราะห์ตัวตนเป็นขันธ์
-Momentariness — สิ่งต่าง ๆ โดยเฉพาะกระบวนการจิต เกิดดับเป็นขณะ
-Karma and Continuity — อธิบายความต่อเนื่องของชีวิตโดยไม่ต้องมี self ถาวร
-Yogācāra / Consciousness Analysis — วิเคราะห์ความสัมพันธ์ระหว่างจิต การรับรู้ และวัตถุ
-Representation-only / Vijñaptimātra — สิ่งที่เรารับรู้ถูกให้ผ่านโครงสร้างของ consciousness
-Storehouse Consciousness / Ālayavijñāna — ฐานสะสมเมล็ดพันธุ์กรรมและแนวโน้มจิต
-Three Natures — imagined, dependent, perfected nature
-Vasubandhu เป็นนักปรัชญาพุทธช่วงคริสต์ศตวรรษที่ 4–5 ที่สำคัญมากทั้งใน Abhidharma และ Yogācāra; SEP ระบุว่า Abhidharmakośabhāṣya เป็นแหล่งสำคัญมากสำหรับการเข้าใจ non-Mahāyāna Buddhist philosophy ในโลกทิเบตและเอเชียตะวันออก ส่วนงาน Yogācāra ของเขาก็กลายเป็นมาตรฐานสำคัญของสำนักนี้ (Stanford Encyclopedia of Philosophy)
+Abhidharma Systematization - จัดระบบองค์ประกอบของประสบการณ์และจิตอย่างละเอียด
+Five Aggregates - วิเคราะห์ตัวตนเป็นขันธ์
+Momentariness - สิ่งต่าง ๆ โดยเฉพาะกระบวนการจิต เกิดดับเป็นขณะ
+Karma and Continuity - อธิบายความต่อเนื่องของชีวิตโดยไม่ต้องมี self ถาวร
+Yogācāra / Consciousness Analysis - วิเคราะห์ความสัมพันธ์ระหว่างจิต การรับรู้ และวัตถุ
+Representation-only / Vijñaptimātra - สิ่งที่เรารับรู้ถูกให้ผ่านโครงสร้างของ consciousness
+Storehouse Consciousness / Ālayavijñāna - ฐานสะสมเมล็ดพันธุ์กรรมและแนวโน้มจิต
+Three Natures - imagined, dependent, perfected nature
+Vasubandhu เป็นนักปรัชญาพุทธช่วงคริสต์ศตวรรษที่ 4-5 ที่สำคัญมากทั้งใน Abhidharma และ Yogācāra; SEP ระบุว่า Abhidharmakośabhāṣya เป็นแหล่งสำคัญมากสำหรับการเข้าใจ non-Mahāyāna Buddhist philosophy ในโลกทิเบตและเอเชียตะวันออก ส่วนงาน Yogācāra ของเขาก็กลายเป็นมาตรฐานสำคัญของสำนักนี้ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Vasubandhu เหมาะกับบทความเรื่อง self as process, unconscious tendency, karmic pattern, perception, memory, consciousness, mental construction
 ประโยคใช้งานเว็บ:
@@ -74,14 +74,14 @@ Asaṅga
 Mahāyānasaṃgraha, Abhidharmasamuccaya, Yogācārabhūmi
 หมายเหตุ: งานบางชุดเกี่ยวข้องกับประเพณี Maitreya-Asaṅga และต้องอ่านเรื่อง attribution อย่างระวัง
 แนวคิดสำคัญ:
-Yogācāra — สำนักวิเคราะห์ consciousness และเส้นทางปฏิบัติของ Mahāyāna
-Ālayavijñāna — storehouse consciousness
-Kliṣṭamanas — defiled mind / จิตที่ยึดฐานลึกเป็น “ฉัน”
-Three Natures / Trisvabhāva — imagined, dependent, perfected
-Bodhisattva Path — เส้นทางพระโพธิสัตว์
-Compassion and Wisdom — กรุณากับปัญญาต้องไปด้วยกัน
-Consciousness Transformation — การหลุดพ้นคือการแปรสภาพของ consciousness
-Meditative Phenomenology — วิเคราะห์ประสบการณ์ภายในของผู้ปฏิบัติอย่างละเอียด
+Yogācāra - สำนักวิเคราะห์ consciousness และเส้นทางปฏิบัติของ Mahāyāna
+Ālayavijñāna - storehouse consciousness
+Kliṣṭamanas - defiled mind / จิตที่ยึดฐานลึกเป็น “ฉัน”
+Three Natures / Trisvabhāva - imagined, dependent, perfected
+Bodhisattva Path - เส้นทางพระโพธิสัตว์
+Compassion and Wisdom - กรุณากับปัญญาต้องไปด้วยกัน
+Consciousness Transformation - การหลุดพ้นคือการแปรสภาพของ consciousness
+Meditative Phenomenology - วิเคราะห์ประสบการณ์ภายในของผู้ปฏิบัติอย่างละเอียด
 Yogācāra เป็นหนึ่งในสองสายปรัชญา Mahāyāna สำคัญคู่กับ Madhyamaka และ SEP ระบุว่าสำนักนี้พัฒนาแนวคิดเด่นอย่าง mind-only, three natures, eightfold consciousness, defiled mind และ store consciousness ซึ่งมีอิทธิพลต่ออินเดีย จีน ญี่ปุ่น และทิเบตอย่างมาก (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Asaṅga เหมาะกับบทความเรื่อง deep mind, unconscious tendency, ego-making, compassion, consciousness transformation
@@ -94,15 +94,15 @@ Buddhaghosa
 ผลงานหลัก:
 Visuddhimagga / The Path of Purification และคัมภีร์อรรถกถาภาษาบาลีจำนวนมาก
 แนวคิดสำคัญ:
-Theravāda Systematization — จัดระบบคำสอนเถรวาทอย่างละเอียด
-Sīla / Samādhi / Paññā — ศีล สมาธิ ปัญญา
-Path of Purification — เส้นทางชำระจิต
-Meditation Objects — กรรมฐานหลายประเภท
-Jhāna — สมาธิระดับลึก
-Insight / Vipassanā — การเห็นไตรลักษณ์
-Abhidhamma Psychology — วิเคราะห์จิต เจตสิก รูป นิพพาน
-Mental Factors — แยกองค์ประกอบของจิตอย่างเป็นระบบ
-Purification of View — การชำระความเห็นผิดเกี่ยวกับ self และโลก
+Theravāda Systematization - จัดระบบคำสอนเถรวาทอย่างละเอียด
+Sīla / Samādhi / Paññā - ศีล สมาธิ ปัญญา
+Path of Purification - เส้นทางชำระจิต
+Meditation Objects - กรรมฐานหลายประเภท
+Jhāna - สมาธิระดับลึก
+Insight / Vipassanā - การเห็นไตรลักษณ์
+Abhidhamma Psychology - วิเคราะห์จิต เจตสิก รูป นิพพาน
+Mental Factors - แยกองค์ประกอบของจิตอย่างเป็นระบบ
+Purification of View - การชำระความเห็นผิดเกี่ยวกับ self และโลก
 Britannica อธิบายว่า Visuddhimagga เป็นงานสรุปและอธิบายคำสอนของสำนัก Mahāvihāra ในเถรวาทอย่างเป็นระบบ เขียนโดย Buddhaghosa ในคริสต์ศตวรรษที่ 5 และจัดเนื้อหาใหญ่ภายใต้ sīla, samādhi, paññā พร้อมอธิบายเทคนิคสมาธิและหลักคำสอนเถรวาทจำนวนมาก (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Buddhaghosa เหมาะมากกับบทความเรื่อง Buddhist psychology, meditation map, purification, attention, affect, mental factors, insight
@@ -112,14 +112,14 @@ Dignāga
 ผลงานหลัก:
 Pramāṇasamuccaya, Ālambanaparīkṣā, Hetucakra
 แนวคิดสำคัญ:
-Buddhist Epistemology — ญาณวิทยาพุทธ
-Pramāṇa — แหล่งความรู้ที่เชื่อถือได้
-Perception / Pratyakṣa — การรับรู้ตรงแบบไม่ผ่าน conceptual construction
-Inference / Anumāṇa — การอนุมาน
-Apoha Theory — ความหมายของคำเกิดจากการแยกออก / exclusion
-Conceptual Construction — ความคิดและภาษาสร้าง universals ที่ไม่ได้มีอยู่แบบตรง ๆ ใน reality
-Logic and Debate — วางรากตรรกะพุทธแบบเข้ม
-Nominalist Tendency — ระวังการยึด universal เป็นสิ่งจริง
+Buddhist Epistemology - ญาณวิทยาพุทธ
+Pramāṇa - แหล่งความรู้ที่เชื่อถือได้
+Perception / Pratyakṣa - การรับรู้ตรงแบบไม่ผ่าน conceptual construction
+Inference / Anumāṇa - การอนุมาน
+Apoha Theory - ความหมายของคำเกิดจากการแยกออก / exclusion
+Conceptual Construction - ความคิดและภาษาสร้าง universals ที่ไม่ได้มีอยู่แบบตรง ๆ ใน reality
+Logic and Debate - วางรากตรรกะพุทธแบบเข้ม
+Nominalist Tendency - ระวังการยึด universal เป็นสิ่งจริง
 Dignāga เป็นรากของสาย Buddhist epistemology ที่ต่อมาพัฒนาโดย Dharmakīrti โดย SEP อธิบายว่าในสาย Dignāga-Dharmakīrti มีแหล่งความรู้หลักสองชนิดคือ perception และ inference; perception เป็น non-conceptual ส่วน inference เป็น conceptual และ linguistic (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Dignāga เหมาะกับบทความเรื่อง perception, concept, language, naming, projection, AI language, symbolic interpretation
@@ -129,14 +129,14 @@ Dharmakīrti
 ผลงานหลัก:
 Pramāṇavārttika, Pramāṇaviniścaya, Nyāyabindu, Hetubindu, Saṃbandhaparīkṣā, Vādanyāya
 แนวคิดสำคัญ:
-Refinement of Buddhist Logic — พัฒนาตรรกะและญาณวิทยาพุทธอย่างเข้ม
-Perception and Inference — แยกการรับรู้ตรงกับการคิดอนุมาน
-Momentary Particulars — สิ่งจริงในระดับหนึ่งคือ particulars ที่มี causal power และเกิดดับ
-Conceptual Fiction — universal เป็น fiction ที่จำเป็นต่อภาษาและความคิด
-Apoha Reinterpreted — ความหมายของ concept เกิดจาก exclusion และความสัมพันธ์เชิงเหตุ
-Causal Efficacy — สิ่งจริงต้องมีพลังเชิงเหตุ
-Proof and Debate — วางมาตรฐานเหตุผล ข้อพิสูจน์ และการโต้แย้ง
-Buddhist Nominalism — ต้านการยึด concept เป็น reality
+Refinement of Buddhist Logic - พัฒนาตรรกะและญาณวิทยาพุทธอย่างเข้ม
+Perception and Inference - แยกการรับรู้ตรงกับการคิดอนุมาน
+Momentary Particulars - สิ่งจริงในระดับหนึ่งคือ particulars ที่มี causal power และเกิดดับ
+Conceptual Fiction - universal เป็น fiction ที่จำเป็นต่อภาษาและความคิด
+Apoha Reinterpreted - ความหมายของ concept เกิดจาก exclusion และความสัมพันธ์เชิงเหตุ
+Causal Efficacy - สิ่งจริงต้องมีพลังเชิงเหตุ
+Proof and Debate - วางมาตรฐานเหตุผล ข้อพิสูจน์ และการโต้แย้ง
+Buddhist Nominalism - ต้านการยึด concept เป็น reality
 SEP อธิบายว่าสาย Dignāga-Dharmakīrti ยอมรับว่าสิ่งที่ real ในระดับหนึ่งคือ particular ที่มี causal powers ส่วน universals เป็นสิ่งสมมติหรือ fiction ที่จำเป็นต่อความคิดและภาษา ไม่ใช่สิ่งจริงแบบเดียวกับ particulars (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Dharmakīrti ดีมากกับบทความเรื่อง truth, perception, concept, cognitive distortion, overgeneralization, category error, language discipline
@@ -146,15 +146,15 @@ Tsongkhapa
 ผลงานหลัก:
 Lamrim Chenmo / Great Treatise on the Stages of the Path to Enlightenment, Ocean of Reasoning, Essence of True Eloquence, Three Principal Aspects of the Path
 แนวคิดสำคัญ:
-Gelug Madhyamaka — วางระบบ Madhyamaka ในทิเบตอย่างทรงอิทธิพล
-Prāsaṅgika Interpretation — อ่าน Nāgārjuna ผ่าน Candrakīrti
-Emptiness and Dependent Origination — ความว่างกับปฏิจจสมุปบาทต้องเข้าใจคู่กัน
-Avoiding Nihilism — ความว่างไม่ใช่ไม่มีอะไรเลย
-Conventional Validity — โลก conventional ยังทำงานได้
-Lamrim — ลำดับขั้นของเส้นทางปฏิบัติ
-Union of Wisdom and Method — ปัญญากับวิธีปฏิบัติ/กรุณาต้องไปด้วยกัน
-Reasoning as Practice — เหตุผลไม่ใช่ของแห้ง แต่เป็นเครื่องมือทำลายความยึดผิด
-Tsongkhapa เป็นนักปรัชญาทิเบตสำคัญมากในศตวรรษที่ 14–15 และเป็นศูนย์กลางของ Gelug; SEP ระบุว่าเขาเสนอ Middle Way ที่อิง Nāgārjuna และได้รับอิทธิพลจากสายตรรกะ-ญาณวิทยาอินเดียของ Dignāga และ Dharmakīrti (Stanford Encyclopedia of Philosophy)
+Gelug Madhyamaka - วางระบบ Madhyamaka ในทิเบตอย่างทรงอิทธิพล
+Prāsaṅgika Interpretation - อ่าน Nāgārjuna ผ่าน Candrakīrti
+Emptiness and Dependent Origination - ความว่างกับปฏิจจสมุปบาทต้องเข้าใจคู่กัน
+Avoiding Nihilism - ความว่างไม่ใช่ไม่มีอะไรเลย
+Conventional Validity - โลก conventional ยังทำงานได้
+Lamrim - ลำดับขั้นของเส้นทางปฏิบัติ
+Union of Wisdom and Method - ปัญญากับวิธีปฏิบัติ/กรุณาต้องไปด้วยกัน
+Reasoning as Practice - เหตุผลไม่ใช่ของแห้ง แต่เป็นเครื่องมือทำลายความยึดผิด
+Tsongkhapa เป็นนักปรัชญาทิเบตสำคัญมากในศตวรรษที่ 14-15 และเป็นศูนย์กลางของ Gelug; SEP ระบุว่าเขาเสนอ Middle Way ที่อิง Nāgārjuna และได้รับอิทธิพลจากสายตรรกะ-ญาณวิทยาอินเดียของ Dignāga และ Dharmakīrti (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Tsongkhapa เหมาะกับบทความเรื่อง emptiness without nihilism, rigorous interpretation, practice path, reasoning and meditation
 ประโยคใช้งานเว็บ:
@@ -163,14 +163,14 @@ Thich Nhat Hanh
 ผลงานหลัก:
 The Miracle of Mindfulness, The Heart of the Buddha’s Teaching, Interbeing, Peace Is Every Step, Being Peace, The Heart of Understanding
 แนวคิดสำคัญ:
-Mindfulness in Daily Life — สติในชีวิตประจำวัน
-Interbeing — สิ่งทั้งหลาย inter-are / อิงอาศัยกันในการมีอยู่
-Engaged Buddhism — พุทธที่เข้าไปสัมพันธ์กับสังคม การเมือง สันติภาพ และความยุติธรรม
-Compassionate Presence — การอยู่ตรงนั้นกับทุกข์ของตนและผู้อื่น
-Deep Listening — ฟังอย่างลึก
-Mindful Breathing — ลมหายใจเป็นฐานของการกลับมาอยู่กับปัจจุบัน
-Non-duality of Self and World — ตัวเราไม่แยกขาดจากโลก
-Healing through Awareness — การรู้ตัวอย่างอ่อนโยนเป็นฐานของการเยียวยา
+Mindfulness in Daily Life - สติในชีวิตประจำวัน
+Interbeing - สิ่งทั้งหลาย inter-are / อิงอาศัยกันในการมีอยู่
+Engaged Buddhism - พุทธที่เข้าไปสัมพันธ์กับสังคม การเมือง สันติภาพ และความยุติธรรม
+Compassionate Presence - การอยู่ตรงนั้นกับทุกข์ของตนและผู้อื่น
+Deep Listening - ฟังอย่างลึก
+Mindful Breathing - ลมหายใจเป็นฐานของการกลับมาอยู่กับปัจจุบัน
+Non-duality of Self and World - ตัวเราไม่แยกขาดจากโลก
+Healing through Awareness - การรู้ตัวอย่างอ่อนโยนเป็นฐานของการเยียวยา
 Britannica ระบุว่า Engaged Buddhism เป็นพัฒนาการสำคัญของพุทธยุคสมัยใหม่ โดย Thich Nhat Hanh เป็นหนึ่งในบุคคลสำคัญที่ทำให้พุทธธรรมสัมพันธ์กับสันติภาพ ความยุติธรรม และกิจกรรมทางสังคมการเมือง (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Thich Nhat Hanh เหมาะกับบทความเรื่อง mindfulness, trauma, everyday suffering, compassion, interdependence, social healing, gentle practice

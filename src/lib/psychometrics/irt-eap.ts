@@ -1,4 +1,4 @@
-// IRT 2PL / EAP estimator (Bible Vol.05 §3) — deterministic pure math, local-only.
+// IRT 2PL / EAP estimator (Bible Vol.05 §3) - deterministic pure math, local-only.
 // Prior N(0,1), grid quadrature Q=41 จุดบน [-4, +4] ตามคัมภีร์
 // ผลลัพธ์ต้องแสดง θ พร้อม SE(θ) เสมอ (กฎข้อ 2 ของ Vol.05) และเป็น Non-Diagnostic
 

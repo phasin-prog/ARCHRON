@@ -8,13 +8,13 @@ Al-Farabi
 ผลงานหลัก:
 The Virtuous City, The Political Regime, The Attainment of Happiness, The Enumeration of the Sciences, The Book of Letters, The Great Book of Music
 แนวคิดสำคัญ:
-Second Teacher — ถูกเรียกว่า “ครูคนที่สอง” ต่อจาก Aristotle
-Virtuous City — เมืองที่ดีต้องจัดระเบียบชีวิตมนุษย์ไปสู่ความสุขสูงสุด
-Philosopher-Prophet-Ruler — ผู้นำสูงสุดต้องรวมปัญญา ปรัชญา จินตนาการ และการปกครอง
-Happiness / Saʿāda — ความสุขสูงสุดไม่ใช่ความพอใจ แต่คือความสมบูรณ์ของ intellect
-Active Intellect — ปัญญากระทำการที่เชื่อมมนุษย์กับความรู้สากล
-Religion as Symbolic Representation — ศาสนาแสดงความจริงเชิงปรัชญาในรูปภาพ สัญลักษณ์ และภาษาที่คนทั่วไปเข้าใจได้
-Philosophy and Society — ความรู้สูงสุดต้องมีรูปทางสังคม ไม่ใช่หลบอยู่ในหัวนักปรัชญาคนเดียว
+Second Teacher - ถูกเรียกว่า “ครูคนที่สอง” ต่อจาก Aristotle
+Virtuous City - เมืองที่ดีต้องจัดระเบียบชีวิตมนุษย์ไปสู่ความสุขสูงสุด
+Philosopher-Prophet-Ruler - ผู้นำสูงสุดต้องรวมปัญญา ปรัชญา จินตนาการ และการปกครอง
+Happiness / Saʿāda - ความสุขสูงสุดไม่ใช่ความพอใจ แต่คือความสมบูรณ์ของ intellect
+Active Intellect - ปัญญากระทำการที่เชื่อมมนุษย์กับความรู้สากล
+Religion as Symbolic Representation - ศาสนาแสดงความจริงเชิงปรัชญาในรูปภาพ สัญลักษณ์ และภาษาที่คนทั่วไปเข้าใจได้
+Philosophy and Society - ความรู้สูงสุดต้องมีรูปทางสังคม ไม่ใช่หลบอยู่ในหัวนักปรัชญาคนเดียว
 Al-Farabi เป็นนักคิดสำคัญยุคต้นของ falsafa และ SEP ระบุว่าเขามีความสนใจหลักสองด้านคือ philosophy/logic และ music โดยงาน Great Book of Music เป็นงานดนตรีวิทยายุคกลางที่สำคัญมากในโลกอิสลาม เขายังเป็นนักคิดคนแรก ๆ ในโลกอิสลามที่พัฒนา philosophy of society and religion อย่างจริงจัง (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Al-Farabi ดีมากกับบทความเรื่อง symbolic religion, political psyche, collective imagination, wisdom and leadership, image as translation of truth
@@ -24,15 +24,15 @@ Avicenna / Ibn Sina
 ผลงานหลัก:
 The Book of Healing / al-Shifāʾ, The Canon of Medicine, The Salvation / al-Najāt, Pointers and Reminders / al-Ishārāt wa-l-Tanbīhāt, The Book of Knowledge
 แนวคิดสำคัญ:
-Necessary Existent — สิ่งจำเป็นต้องมีอยู่ เป็นฐานของสิ่ง contingent ทั้งหมด
-Essence / Existence Distinction — สิ่งหนึ่ง “คืออะไร” กับ “มีอยู่จริง” ไม่ใช่เรื่องเดียวกัน
-Flying Man / Floating Man — thought experiment เรื่อง self-awareness ของ soul
-Soul as Immaterial Substance — soul มีความเป็นอิสระจากร่างในระดับสำคัญ
-Internal Senses — common sense, imagination, estimation, memory ฯลฯ
-Wahm / Estimation — ความสามารถรับรู้ “ความหมาย” หรือ intention ที่ไม่ใช่ข้อมูลประสาทสัมผัสตรง ๆ
-Active Intellect — แหล่งของ intelligible forms และเงื่อนไขของความรู้
-Prophecy and Imagination — prophet มี imaginative faculty ที่สามารถทำให้ความจริงสากลปรากฏเป็นภาพเฉพาะได้
-Intuition / ḥads — ความสามารถเห็นแกนเหตุผลหรือ middle term ได้อย่างฉับพลัน
+Necessary Existent - สิ่งจำเป็นต้องมีอยู่ เป็นฐานของสิ่ง contingent ทั้งหมด
+Essence / Existence Distinction - สิ่งหนึ่ง “คืออะไร” กับ “มีอยู่จริง” ไม่ใช่เรื่องเดียวกัน
+Flying Man / Floating Man - thought experiment เรื่อง self-awareness ของ soul
+Soul as Immaterial Substance - soul มีความเป็นอิสระจากร่างในระดับสำคัญ
+Internal Senses - common sense, imagination, estimation, memory ฯลฯ
+Wahm / Estimation - ความสามารถรับรู้ “ความหมาย” หรือ intention ที่ไม่ใช่ข้อมูลประสาทสัมผัสตรง ๆ
+Active Intellect - แหล่งของ intelligible forms และเงื่อนไขของความรู้
+Prophecy and Imagination - prophet มี imaginative faculty ที่สามารถทำให้ความจริงสากลปรากฏเป็นภาพเฉพาะได้
+Intuition / ḥads - ความสามารถเห็นแกนเหตุผลหรือ middle term ได้อย่างฉับพลัน
 Avicenna สำคัญมากกับ philosophy of mind ในโลกอิสลาม เพราะเขาวาง soul เป็น substance ที่มี self-consciousness และไม่ยุบลงเป็นร่างกาย; SEP อธิบายว่า thought experiment แบบ “คนลอยอยู่ในอากาศ” ของเขามีเป้าหมายเพื่อแสดงว่า soul รู้การมีอยู่ของตนได้โดยไม่ต้องอาศัยประสบการณ์ทางประสาทสัมผัส (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Avicenna คือเหมืองทองของบทความเรื่อง self-awareness, soul, imagination, inner senses, intuition, prophecy, image, symbolic cognition
@@ -45,13 +45,13 @@ Al-Ghazali
 ผลงานหลัก:
 The Incoherence of the Philosophers, The Deliverance from Error, The Revival of the Religious Sciences, The Niche of Lights, The Aims of the Philosophers, The Alchemy of Happiness
 แนวคิดสำคัญ:
-Critique of Falsafa — วิจารณ์นักปรัชญาสาย Avicenna/Al-Farabi ในจุด metaphysics สำคัญ
-Occasionalism / Divine Causality — ความเป็นเหตุเป็นผลของโลกขึ้นกับพระเจ้า ไม่ใช่ necessity เชิงธรรมชาติแบบปิดตาย
-Limits of Reason — เหตุผลสำคัญ แต่ไม่ใช่เครื่องมือเดียวที่เข้าถึงความจริงสูงสุด
-Sufi Certainty — ความรู้บางชนิดต้องผ่านการแปรสภาพของชีวิต ไม่ใช่แค่ argument
-Spiritual Psychology — โรคของหัวใจ ความปรารถนา ความหลง และการชำระตน
-Light Metaphor — ความรู้ในฐานะแสงที่เปิดเผยระดับของความจริง
-Inner Reform — การเปลี่ยนชีวิตภายในสำคัญกว่าการชนะข้อถกเถียง
+Critique of Falsafa - วิจารณ์นักปรัชญาสาย Avicenna/Al-Farabi ในจุด metaphysics สำคัญ
+Occasionalism / Divine Causality - ความเป็นเหตุเป็นผลของโลกขึ้นกับพระเจ้า ไม่ใช่ necessity เชิงธรรมชาติแบบปิดตาย
+Limits of Reason - เหตุผลสำคัญ แต่ไม่ใช่เครื่องมือเดียวที่เข้าถึงความจริงสูงสุด
+Sufi Certainty - ความรู้บางชนิดต้องผ่านการแปรสภาพของชีวิต ไม่ใช่แค่ argument
+Spiritual Psychology - โรคของหัวใจ ความปรารถนา ความหลง และการชำระตน
+Light Metaphor - ความรู้ในฐานะแสงที่เปิดเผยระดับของความจริง
+Inner Reform - การเปลี่ยนชีวิตภายในสำคัญกว่าการชนะข้อถกเถียง
 Al-Ghazali เป็นนักปรัชญา นักเทววิทยา นักกฎหมาย และ mystic ที่ทรงอิทธิพลมากใน Sunni Islam; SEP ระบุว่า The Incoherence of the Philosophers วิจารณ์ 20 ประเด็นของ falsafa แต่ไม่ได้แปลว่าเขาทำลายปรัชญา ตรงกันข้าม การรับ demonstration และ logic ของเขาช่วยทำให้ epistemology และ metaphysics ในโลกอิสลามละเอียดขึ้นกว่าเดิม (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Al-Ghazali เหมาะกับบทความเรื่อง crisis of knowledge, spiritual doubt, purification, ego, heart, self-deception, faith after skepticism
@@ -61,13 +61,13 @@ Averroes / Ibn Rushd
 ผลงานหลัก:
 The Decisive Treatise, The Incoherence of the Incoherence, Long/Middle/Short Commentaries on Aristotle, Commentary on Plato’s Republic, Colliget
 แนวคิดสำคัญ:
-Aristotelian Demonstration — ปรัชญาต้องใช้เหตุผลเชิงสาธิตอย่างเข้มงวด
-Truth Does Not Contradict Truth — ความจริงทางเหตุผลกับความจริงทางศาสนาไม่ควรขัดกันจริง
-Philosophy and Law — การใช้ปรัชญาอาจเป็นหน้าที่ของผู้มีความสามารถทางเหตุผล
-Interpretation / Taʾwīl — หากข้อความศาสนาดูขัดกับ demonstration ต้องตีความเชิงลึก
-Defense of Philosophy — ปกป้องปรัชญาจากคำวิจารณ์ของ Al-Ghazali
-Aristotle as Guide — ยืนยันบทบาทของ Aristotle ในฐานะแม่แบบของ rational inquiry
-Levels of Discourse — คนต่างระดับความเข้าใจต้องใช้วิธีสื่อสารต่างกัน: rhetoric, dialectic, demonstration
+Aristotelian Demonstration - ปรัชญาต้องใช้เหตุผลเชิงสาธิตอย่างเข้มงวด
+Truth Does Not Contradict Truth - ความจริงทางเหตุผลกับความจริงทางศาสนาไม่ควรขัดกันจริง
+Philosophy and Law - การใช้ปรัชญาอาจเป็นหน้าที่ของผู้มีความสามารถทางเหตุผล
+Interpretation / Taʾwīl - หากข้อความศาสนาดูขัดกับ demonstration ต้องตีความเชิงลึก
+Defense of Philosophy - ปกป้องปรัชญาจากคำวิจารณ์ของ Al-Ghazali
+Aristotle as Guide - ยืนยันบทบาทของ Aristotle ในฐานะแม่แบบของ rational inquiry
+Levels of Discourse - คนต่างระดับความเข้าใจต้องใช้วิธีสื่อสารต่างกัน: rhetoric, dialectic, demonstration
 Ibn Rushd เป็นนักปรัชญา แพทย์ และผู้พิพากษาชาว Andalusia; SEP ระบุว่าเขาเชื่อมั่นว่า philosophy สามารถให้ demonstrative certainty ในหลายด้าน และปรัชญาควรมีบทบาทภายใน religious inquiry ไม่ใช่เป็นคู่แข่งของศาสนา ใน Decisive Treatise เขายืนยันหลักว่า “truth does not oppose truth” (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Averroes เหมาะกับบทความเรื่อง reason vs faith, interpretation, law, rational discipline, reading scripture, philosophy as duty
@@ -77,14 +77,14 @@ Ibn Arabi
 ผลงานหลัก:
 The Meccan Openings / al-Futūḥāt al-Makkiyya, The Bezels of Wisdom / Fuṣūṣ al-Ḥikam, Tarjumān al-Ashwāq
 แนวคิดสำคัญ:
-Wahdat al-Wujūd — unity of being / เอกภาพของการมีอยู่
-Divine Names — โลกทั้งโลกคือการปรากฏของพระนามต่าง ๆ
-Self-Disclosure / Tajallī — ความจริงเปิดเผยตนเองในรูปแบบนับไม่ถ้วน
-Perfect Human / al-Insān al-Kāmil — มนุษย์สมบูรณ์ในฐานะกระจกสะท้อนความจริงทั้งหมด
-Khayāl / Imagination — imagination เป็นอวัยวะรับรู้ความจริง ไม่ใช่การเพ้อฝัน
-Heart / Qalb — หัวใจเป็นที่ตั้งของการรับรู้ที่แปรเปลี่ยนได้
-He / Not He — สิ่งต่าง ๆ เป็นทั้งการเปิดเผยและการปิดบัง Real
-Imaginal Vision — การเห็นเชิงสัญลักษณ์ที่ไม่ใช่แค่ subjective fantasy
+Wahdat al-Wujūd - unity of being / เอกภาพของการมีอยู่
+Divine Names - โลกทั้งโลกคือการปรากฏของพระนามต่าง ๆ
+Self-Disclosure / Tajallī - ความจริงเปิดเผยตนเองในรูปแบบนับไม่ถ้วน
+Perfect Human / al-Insān al-Kāmil - มนุษย์สมบูรณ์ในฐานะกระจกสะท้อนความจริงทั้งหมด
+Khayāl / Imagination - imagination เป็นอวัยวะรับรู้ความจริง ไม่ใช่การเพ้อฝัน
+Heart / Qalb - หัวใจเป็นที่ตั้งของการรับรู้ที่แปรเปลี่ยนได้
+He / Not He - สิ่งต่าง ๆ เป็นทั้งการเปิดเผยและการปิดบัง Real
+Imaginal Vision - การเห็นเชิงสัญลักษณ์ที่ไม่ใช่แค่ subjective fantasy
 Ibn Arabi สำคัญมากกับสาย imaginal world เพราะ SEP อธิบายว่า imagination หรือ khayāl มีบทบาทใหญ่ในงานของเขา และเขามักวิจารณ์นักปรัชญากับนักเทววิทยาที่ไม่ยอมรับความสำคัญทางความรู้ของ imagination; ในภาพของเขา heart มี “สองตา” คือ reason และ imagination ถ้าใช้ตาข้างเดียว การรับรู้จะบิดเบี้ยว (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Ibn Arabi คือแกนของบทความเรื่อง symbolic imagination, imaginal world, dream, divine image, archetypal seeing, heart, mystical psychology
@@ -94,14 +94,14 @@ Suhrawardi
 ผลงานหลัก:
 The Philosophy of Illumination / Ḥikmat al-Ishrāq, Intimations, The Book of Radiance, Symbolic and Visionary Treatises
 แนวคิดสำคัญ:
-Illuminationism / Ishrāq — ปรัชญาแห่งการส่องสว่าง
-Ontology of Light — ความจริงถูกเข้าใจผ่านลำดับชั้นของแสง
-Knowledge by Presence / ʿIlm Ḥuḍūrī — ความรู้แบบปรากฏต่อหน้าโดยตรง
-Critique of Peripatetic Definition — ไม่พอใจกับความรู้ที่อาศัยนิยามและตรรกะอย่างเดียว
-World of Images / ʿĀlam al-Mithāl — โลกภาพกึ่งกลางระหว่าง intelligible กับ material
-Visionary Knowledge — ความรู้แบบเห็น ไม่ใช่แค่คิด
-Light-Soul — soul รับรู้ความจริงในฐานะแสง
-Philosophy + Spiritual Exercise — ความรู้ต้องอาศัยทั้ง reasoning และการฝึกภายใน
+Illuminationism / Ishrāq - ปรัชญาแห่งการส่องสว่าง
+Ontology of Light - ความจริงถูกเข้าใจผ่านลำดับชั้นของแสง
+Knowledge by Presence / ʿIlm Ḥuḍūrī - ความรู้แบบปรากฏต่อหน้าโดยตรง
+Critique of Peripatetic Definition - ไม่พอใจกับความรู้ที่อาศัยนิยามและตรรกะอย่างเดียว
+World of Images / ʿĀlam al-Mithāl - โลกภาพกึ่งกลางระหว่าง intelligible กับ material
+Visionary Knowledge - ความรู้แบบเห็น ไม่ใช่แค่คิด
+Light-Soul - soul รับรู้ความจริงในฐานะแสง
+Philosophy + Spiritual Exercise - ความรู้ต้องอาศัยทั้ง reasoning และการฝึกภายใน
 Suhrawardi เป็นผู้ก่อตั้งสาย Illuminationist หรือ ishraqi; SEP อธิบายว่าเขาวิจารณ์ Avicennan Peripateticism และเสนอทั้ง epistemology/metaphysics แบบใหม่ โดยเน้น presential knowledge, ontology of lights และ world of images ที่ Henry Corbin เรียกว่า mundus imaginalis (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Suhrawardi สำคัญมากสำหรับ Jung + Corbin + tarot + dream + active imagination เพราะเขาให้ภาษากับพื้นที่ที่ไม่ใช่แค่ “วัตถุจริง” และไม่ใช่แค่ “จินตนาการปลอม”
@@ -111,20 +111,20 @@ Mulla Sadra
 ผลงานหลัก:
 The Transcendent Wisdom in the Four Journeys of the Intellect / al-Asfār al-Arbaʿa, al-Mabdaʾ wa-l-Maʿād, al-Shawāhid al-Rubūbiyya, al-Mashāʿir
 แนวคิดสำคัญ:
-Transcendent Theosophy / Ḥikmat al-Mutaʿāliyah — สังเคราะห์ Peripatetic philosophy, Illuminationism, Sufism และ Shi‘i theology
-Primacy of Existence / Aṣālat al-Wujūd — existence เป็นจริงก่อน essence
-Gradation of Being / Tashkīk al-Wujūd — existence มีระดับความเข้ม-อ่อน
-Substantial Motion / al-Ḥaraka al-Jawhariyya — ความเปลี่ยนแปลงเกิดใน substance เอง ไม่ใช่แค่ accident
-Soul’s Becoming — soul เกิดในความสัมพันธ์กับร่าง แต่ค่อย ๆ เป็น immaterial ผ่านการพัฒนา
-Knowledge by Presence — ความรู้บางชนิดคือการมีอยู่ร่วม/ปรากฏตรง ไม่ใช่ representation
-Four Journeys — การเดินทางของ intellect/soul ผ่านระดับของ being
-Dynamic Ontology — ความจริงไม่ใช่ก้อนนิ่ง แต่เป็น movement ของ existence
+Transcendent Theosophy / Ḥikmat al-Mutaʿāliyah - สังเคราะห์ Peripatetic philosophy, Illuminationism, Sufism และ Shi‘i theology
+Primacy of Existence / Aṣālat al-Wujūd - existence เป็นจริงก่อน essence
+Gradation of Being / Tashkīk al-Wujūd - existence มีระดับความเข้ม-อ่อน
+Substantial Motion / al-Ḥaraka al-Jawhariyya - ความเปลี่ยนแปลงเกิดใน substance เอง ไม่ใช่แค่ accident
+Soul’s Becoming - soul เกิดในความสัมพันธ์กับร่าง แต่ค่อย ๆ เป็น immaterial ผ่านการพัฒนา
+Knowledge by Presence - ความรู้บางชนิดคือการมีอยู่ร่วม/ปรากฏตรง ไม่ใช่ representation
+Four Journeys - การเดินทางของ intellect/soul ผ่านระดับของ being
+Dynamic Ontology - ความจริงไม่ใช่ก้อนนิ่ง แต่เป็น movement ของ existence
 Mulla Sadra ถูกมองว่าเป็นนักปฏิวัติ metaphysics ในโลกอิสลาม เพราะเขาวาง doctrine เรื่อง primacy of existence และ substantial motion อย่างเป็นระบบ; SEP อธิบายว่าในระบบของเขา essence เป็นวิธีที่จิตกำหนดหรือจับ reality แต่ existence คือสิ่งที่มี priority ทาง ontology และความจริงมีลักษณะ dynamic/process มากกว่าคงที่แบบ category ตายตัว (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Mulla Sadra เข้ากับ Transformative Psyche Dynamics Theory มาก เพราะเขาอ่าน reality เป็น process / motion / intensification of existence
 นี่เอาไปเชื่อม psyche as becoming ได้สวยมาก
 ประโยคใช้งานเว็บ:
-Mulla Sadra ทำให้การมีอยู่ไม่ใช่สภาพนิ่ง แต่เป็นการเข้มขึ้น เคลื่อนขึ้น และแปรสภาพจากระดับหนึ่งสู่อีกระดับหนึ่ง — เหมือน soul ที่ไม่ได้ถูกสร้างเสร็จตั้งแต่ต้น แต่ค่อย ๆ กลายเป็นตัวเองผ่านการเดินทางของ existence
+Mulla Sadra ทำให้การมีอยู่ไม่ใช่สภาพนิ่ง แต่เป็นการเข้มขึ้น เคลื่อนขึ้น และแปรสภาพจากระดับหนึ่งสู่อีกระดับหนึ่ง - เหมือน soul ที่ไม่ได้ถูกสร้างเสร็จตั้งแต่ต้น แต่ค่อย ๆ กลายเป็นตัวเองผ่านการเดินทางของ existence
 นักคิดเสริมที่ควรเก็บไว้ในสายนี้
 Al-Kindi
 ควรมี เพราะ:
@@ -273,7 +273,7 @@ Al-Farabi: ศาสนาเป็นภาษาสัญลักษณ์ข
 Al-Ghazali vs Averroes: เหตุผลควรไปได้ไกลแค่ไหน
 Truth does not oppose truth: Averroes กับการตีความ
 Avicenna: Necessary Existent กับคำถามเรื่อง being
-ปรัชญาอิสลามไม่ได้ตายหลัง Ghazali — มันเปลี่ยนรูปและลึกขึ้น
+ปรัชญาอิสลามไม่ได้ตายหลัง Ghazali - มันเปลี่ยนรูปและลึกขึ้น
 สำหรับ TPDT / Process Psyche
 Mulla Sadra กับ psyche as substantial motion
 Existence ก่อน essence: ตัวตนไม่ใช่นิยาม แต่เป็นการมีอยู่ที่กำลังแปร

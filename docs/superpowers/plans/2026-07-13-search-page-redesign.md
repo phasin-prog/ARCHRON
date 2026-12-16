@@ -4,14 +4,14 @@
 
 **Goal:** Redesign the `/search` page components in `search-client.tsx` to the Alexandria Library scholarly reading desk style.
 
-**Architecture:** Single-file change to `src/components/search/search-client.tsx` — style-only rewrite of `SearchBar`, `TypeFilters`, and `SearchResults` memos. No logic changes, no new files, no new dependencies.
+**Architecture:** Single-file change to `src/components/search/search-client.tsx` - style-only rewrite of `SearchBar`, `TypeFilters`, and `SearchResults` memos. No logic changes, no new files, no new dependencies.
 
 **Tech Stack:** React 19 + Tailwind v4 + TypeScript. Uses existing design tokens from `globals.css` (SEP palette: `--color-accent #8C1515`, warm neutrals).
 
 ## Global Constraints
 
 - Thai-first: all UI text stays in Thai
-- Use existing design tokens only (`--color-bg`, `--color-accent`, etc.) — no hardcoded colors
+- Use existing design tokens only (`--color-bg`, `--color-accent`, etc.) - no hardcoded colors
 - No logic changes to search, filtering, or ranking
 - Keep all existing prop types and interfaces
 - Icons from `@/components/icons` only (SearchIcon, CloseIcon, ExternalLinkIcon)
@@ -52,7 +52,7 @@ w-full bg-transparent text-lg font-ui text-text-heading placeholder:text-text-se
 
 - [ ] **Step 3: Add clear button animation**
 
-Add animate-presence wrapper for the clear button — on mount: `animate-in fade-in zoom-in-90 duration-200`, on unmount: `animate-out fade-out zoom-out-90 duration-200`. Keep the same hover/click styles.
+Add animate-presence wrapper for the clear button - on mount: `animate-in fade-in zoom-in-90 duration-200`, on unmount: `animate-out fade-out zoom-out-90 duration-200`. Keep the same hover/click styles.
 
 - [ ] **Step 4: Run lint to verify**
 
@@ -230,7 +230,7 @@ Expected: no errors
 Replace:
 ```tsx
 <p className="text-sm text-text-secondary/60">
-  พิมพ์คำค้น เช่น &ldquo;เงา&rdquo;, &ldquo;Jung&rdquo;, &ldquo;ปรัชญา&rdquo;, &ldquo;IPA&rdquo; — ค้นได้ทั้งแนวคิด บทความ ทรัพยากรภายนอก และหน้าต่าง ๆ
+  พิมพ์คำค้น เช่น &ldquo;เงา&rdquo;, &ldquo;Jung&rdquo;, &ldquo;ปรัชญา&rdquo;, &ldquo;IPA&rdquo; - ค้นได้ทั้งแนวคิด บทความ ทรัพยากรภายนอก และหน้าต่าง ๆ
 </p>
 ```
 with:
@@ -268,7 +268,7 @@ with:
 </div>
 ```
 
-Note: The empty state needs `setQuery` — pass it down through `SearchResults` props from `SearchClient`.
+Note: The empty state needs `setQuery` - pass it down through `SearchResults` props from `SearchClient`.
 
 - [ ] **Step 3: Update SearchResults props**
 

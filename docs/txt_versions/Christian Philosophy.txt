@@ -8,15 +8,15 @@ Augustine
 ผลงานหลัก:
 Confessions, City of God, On Free Choice of the Will, On the Trinity, On Christian Doctrine, Enchiridion
 แนวคิดสำคัญ:
-Confession — การสารภาพไม่ใช่แค่บอกความผิด แต่คือการเปิดชีวิตภายในต่อความจริง
-Interior Life — หันกลับเข้าด้านในเพื่อพบความจริง ความจำ ความปรารถนา และพระเจ้า
-Restless Soul — จิตมนุษย์กระสับกระส่ายเพราะยังไม่พบสิ่งที่ยึดได้จริง
-Free Will — เจตจำนงเสรีเกี่ยวข้องกับความดี ความชั่ว และความรับผิด
-Evil as Privation — ความชั่วไม่ใช่สาระหนึ่งต่างหาก แต่คือการขาด/บิดเบี้ยวของความดี
-Original Sin — มนุษย์มีบาดแผลทางเจตจำนง ไม่ได้เป็นกลางอย่างบริสุทธิ์
-Grace — มนุษย์ไม่อาจเยียวยาตัวเองได้หมดด้วยเหตุผลหรือวินัยล้วน ๆ
-Memory — ความทรงจำเป็นพื้นที่ลึกของตัวตนและความสัมพันธ์กับพระเจ้า
-Two Cities — เมืองของพระเจ้า vs เมืองโลก ในฐานะ orientation ของความรัก
+Confession - การสารภาพไม่ใช่แค่บอกความผิด แต่คือการเปิดชีวิตภายในต่อความจริง
+Interior Life - หันกลับเข้าด้านในเพื่อพบความจริง ความจำ ความปรารถนา และพระเจ้า
+Restless Soul - จิตมนุษย์กระสับกระส่ายเพราะยังไม่พบสิ่งที่ยึดได้จริง
+Free Will - เจตจำนงเสรีเกี่ยวข้องกับความดี ความชั่ว และความรับผิด
+Evil as Privation - ความชั่วไม่ใช่สาระหนึ่งต่างหาก แต่คือการขาด/บิดเบี้ยวของความดี
+Original Sin - มนุษย์มีบาดแผลทางเจตจำนง ไม่ได้เป็นกลางอย่างบริสุทธิ์
+Grace - มนุษย์ไม่อาจเยียวยาตัวเองได้หมดด้วยเหตุผลหรือวินัยล้วน ๆ
+Memory - ความทรงจำเป็นพื้นที่ลึกของตัวตนและความสัมพันธ์กับพระเจ้า
+Two Cities - เมืองของพระเจ้า vs เมืองโลก ในฐานะ orientation ของความรัก
 Augustine สำคัญมากตรงที่เขาเอา Platonism/Neoplatonism มาผ่านประสบการณ์คริสต์ และเปลี่ยนปรัชญาให้เป็นการสำรวจชีวิตภายในอย่างเจ็บจริง โดยเฉพาะเรื่อง will, evil, desire และการที่มนุษย์รู้สิ่งดีแต่ยังทำสิ่งที่บิดเบี้ยวได้ SEP อธิบายว่า Augustine ปฏิเสธความชั่วในฐานะ substance และรับแนวคิดว่า evil คือ privation/corruption of goodness (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Augustine คือฐานของบทความเรื่อง guilt, shame, confession, self-deception, desire, sin, evil, divided will, inner life
@@ -26,16 +26,16 @@ Thomas Aquinas
 ผลงานหลัก:
 Summa Theologiae, Summa Contra Gentiles, De Veritate, De Malo, Commentary on Aristotle’s Nicomachean Ethics, Commentary on Aristotle’s De Anima
 แนวคิดสำคัญ:
-Faith and Reason — ศรัทธาและเหตุผลไม่จำเป็นต้องเป็นศัตรูกัน
-Natural Law — มนุษย์เข้าถึงหลักศีลธรรมบางอย่างได้ผ่านเหตุผล
-Virtue — คุณธรรมคือ disposition ที่มั่นคงของ character
-Prudence / Practical Reason — ปัญญาปฏิบัติที่ใช้จัดการชีวิตจริง
-Cardinal Virtues — prudence, justice, fortitude, temperance
-Theological Virtues — faith, hope, charity
-Essence and Existence — สิ่งหนึ่ง “เป็นอะไร” กับ “มีอยู่” ไม่ใช่เรื่องเดียวกัน
-Analogy of Being — ภาษาที่พูดถึงพระเจ้าไม่ใช่ตรงตัวแบบเดียวกับสิ่งสร้าง
-Common Good — ความดีร่วมของชุมชน
-Law as Ordinance of Reason — กฎหมายควรสัมพันธ์กับเหตุผล ความดีร่วม และผู้มีอำนาจชอบธรรม
+Faith and Reason - ศรัทธาและเหตุผลไม่จำเป็นต้องเป็นศัตรูกัน
+Natural Law - มนุษย์เข้าถึงหลักศีลธรรมบางอย่างได้ผ่านเหตุผล
+Virtue - คุณธรรมคือ disposition ที่มั่นคงของ character
+Prudence / Practical Reason - ปัญญาปฏิบัติที่ใช้จัดการชีวิตจริง
+Cardinal Virtues - prudence, justice, fortitude, temperance
+Theological Virtues - faith, hope, charity
+Essence and Existence - สิ่งหนึ่ง “เป็นอะไร” กับ “มีอยู่” ไม่ใช่เรื่องเดียวกัน
+Analogy of Being - ภาษาที่พูดถึงพระเจ้าไม่ใช่ตรงตัวแบบเดียวกับสิ่งสร้าง
+Common Good - ความดีร่วมของชุมชน
+Law as Ordinance of Reason - กฎหมายควรสัมพันธ์กับเหตุผล ความดีร่วม และผู้มีอำนาจชอบธรรม
 Aquinas รับ Aristotle เข้าสู่เทววิทยาคริสต์อย่างเป็นระบบ โดยเฉพาะ ethics, natural law, virtue, practical reason และ common good; SEP ระบุว่าใน Aquinas คุณธรรมคือองค์ประกอบของคนที่มี character ดี และ law ต้องเป็นเรื่องของเหตุผลเพื่อความดีร่วม ไม่ใช่คำสั่งลอย ๆ ของอำนาจ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Aquinas เหมาะกับบทความเรื่อง conscience, virtue, guilt, law, responsibility, reason and desire, moral order, common good
@@ -45,12 +45,12 @@ Anselm
 ผลงานหลัก:
 Proslogion, Monologion, Cur Deus Homo, De Veritate, De Libertate Arbitrii
 แนวคิดสำคัญ:
-Faith Seeking Understanding — ศรัทธาที่ไม่ปิดเหตุผล แต่แสวงหาความเข้าใจ
-Ontological Argument — การพยายามพิสูจน์พระเจ้าจากแนวคิดเรื่อง “สิ่งซึ่งไม่มีสิ่งใดยิ่งใหญ่กว่าให้คิดได้”
-Divine Necessity — พระเจ้าในฐานะความจำเป็นสูงสุด
-Truth — ความจริงเชื่อมกับความถูกต้องของความคิด ภาษา และการดำรงอยู่
-Freedom of Will — เสรีภาพไม่ใช่แค่เลือกอะไรก็ได้ แต่คือความสามารถที่จะรักษาความเที่ยงธรรมของเจตจำนง
-Atonement / Satisfaction — การไถ่บาปในฐานะการฟื้นระเบียบทางศีลธรรม
+Faith Seeking Understanding - ศรัทธาที่ไม่ปิดเหตุผล แต่แสวงหาความเข้าใจ
+Ontological Argument - การพยายามพิสูจน์พระเจ้าจากแนวคิดเรื่อง “สิ่งซึ่งไม่มีสิ่งใดยิ่งใหญ่กว่าให้คิดได้”
+Divine Necessity - พระเจ้าในฐานะความจำเป็นสูงสุด
+Truth - ความจริงเชื่อมกับความถูกต้องของความคิด ภาษา และการดำรงอยู่
+Freedom of Will - เสรีภาพไม่ใช่แค่เลือกอะไรก็ได้ แต่คือความสามารถที่จะรักษาความเที่ยงธรรมของเจตจำนง
+Atonement / Satisfaction - การไถ่บาปในฐานะการฟื้นระเบียบทางศีลธรรม
 Anselm เป็นตัวหลักของ ontological argument ยุคกลาง โดย SEP สรุปว่า argument แบบนี้พยายามอนุมานการมีอยู่ของพระเจ้าจาก premises ที่ไม่ได้มาจากการสังเกตโลก แต่จากเหตุผลหรือแนวคิดล้วน ๆ และ Anselm คือผู้เสนอรูปแบบแรกและโด่งดังที่สุดใน Proslogion (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Anselm เหมาะกับบทความเรื่อง faith/reason, truth, will, guilt, debt, moral repair, symbolic logic of salvation
@@ -60,13 +60,13 @@ Bonaventure
 ผลงานหลัก:
 The Journey of the Mind into God, Breviloquium, Commentary on the Sentences, Collations on the Six Days, The Soul’s Journey into God
 แนวคิดสำคัญ:
-Itinerarium Mentis in Deum — การเดินทางของจิตเข้าสู่พระเจ้า
-Divine Illumination — จิตมนุษย์ต้องอาศัยแสงแห่งความจริงที่สูงกว่าตน
-Exemplarism — สิ่งสร้างสะท้อนแบบอย่างในพระปัญญาพระเจ้า
-Vestiges of God — โลกภายนอกเป็นร่องรอยของพระเจ้า
-Ascent through Creation — ประสาทสัมผัส โลก และสิ่งสร้างเป็นทางไต่ขึ้นสู่ความจริง
-Affective Knowledge — ความรู้ไม่ได้มีแต่การคิด แต่เกี่ยวกับความรักและการแปรสภาพของหัวใจ
-Franciscan Spirituality — ความยากจน ความถ่อม และความรักต่อสิ่งสร้าง
+Itinerarium Mentis in Deum - การเดินทางของจิตเข้าสู่พระเจ้า
+Divine Illumination - จิตมนุษย์ต้องอาศัยแสงแห่งความจริงที่สูงกว่าตน
+Exemplarism - สิ่งสร้างสะท้อนแบบอย่างในพระปัญญาพระเจ้า
+Vestiges of God - โลกภายนอกเป็นร่องรอยของพระเจ้า
+Ascent through Creation - ประสาทสัมผัส โลก และสิ่งสร้างเป็นทางไต่ขึ้นสู่ความจริง
+Affective Knowledge - ความรู้ไม่ได้มีแต่การคิด แต่เกี่ยวกับความรักและการแปรสภาพของหัวใจ
+Franciscan Spirituality - ความยากจน ความถ่อม และความรักต่อสิ่งสร้าง
 Bonaventure เป็นนักคิด Franciscan สำคัญของศตวรรษที่ 13 ทั้งเป็น master of theology ที่ Paris และผู้นำคณะ Franciscan; เขาเด่นมากกับ The Journey of the Mind into God ซึ่งเป็นงานคลาสสิกเชิงปรัชญา เทววิทยา และจิตวิญญาณ (Stanford Encyclopedia of Philosophy) เขายังพยายามสังเคราะห์ Augustinian divine illumination กับ Aristotelian abstraction โดยไม่ตัดบทบาทของปัญญามนุษย์ทิ้ง (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Bonaventure เหมาะกับบทความเรื่อง symbol, sacred nature, contemplative perception, imaginal ascent, soul journey, beauty of creation
@@ -76,14 +76,14 @@ Meister Eckhart
 ผลงานหลัก:
 German Sermons, Latin Sermons, Parisian Questions, Commentary on John, Commentary on Exodus, Book of Divine Consolation
 แนวคิดสำคัญ:
-Ground of the Soul — พื้นลึกของวิญญาณ
-Birth of the Word in the Soul — พระวจนะเกิดในวิญญาณมนุษย์
-Detachment / Gelassenheit — การปล่อยวางระดับลึก ไม่ใช่แค่ไม่ยึดติดแบบผิว ๆ
-God and Godhead — ความต่างระหว่างพระเจ้าในฐานะที่เราพูดถึงได้ กับความลึกที่เกินภาษา
-Negative Theology — ยิ่งเข้าใกล้พระเจ้า ภาษายิ่งต้องรู้ขอบเขตของตัวเอง
-Without Why — การดำรงอยู่/การกระทำที่ไม่ถูกขับด้วยผลประโยชน์ของ ego
-Inner Poverty — ความว่างจากการยึดตนเอง
-Images for De-imaging — ใช้ภาพเพื่อพาจิตพ้นการติดภาพ
+Ground of the Soul - พื้นลึกของวิญญาณ
+Birth of the Word in the Soul - พระวจนะเกิดในวิญญาณมนุษย์
+Detachment / Gelassenheit - การปล่อยวางระดับลึก ไม่ใช่แค่ไม่ยึดติดแบบผิว ๆ
+God and Godhead - ความต่างระหว่างพระเจ้าในฐานะที่เราพูดถึงได้ กับความลึกที่เกินภาษา
+Negative Theology - ยิ่งเข้าใกล้พระเจ้า ภาษายิ่งต้องรู้ขอบเขตของตัวเอง
+Without Why - การดำรงอยู่/การกระทำที่ไม่ถูกขับด้วยผลประโยชน์ของ ego
+Inner Poverty - ความว่างจากการยึดตนเอง
+Images for De-imaging - ใช้ภาพเพื่อพาจิตพ้นการติดภาพ
 SEP เตือนดีมากว่า Eckhart มักถูกทำให้เป็น “mystic guru” แบบตื้น ๆ ทั้งที่จริงเขาเป็นทั้งนักปรัชญา นักเทววิทยา นักเทศน์ และ master ทางวิชาการของยุคกลาง งานของเขาซับซ้อนมากเรื่อง language, analogy, intellect, soul’s ground และการ “birthing the Word” ในวิญญาณ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Eckhart เหมาะกับบทความเรื่อง inner emptiness, ego release, apophatic psyche, symbolic silence, spiritual detachment, Self vs God-image
@@ -93,13 +93,13 @@ Duns Scotus
 ผลงานหลัก:
 Ordinatio, Reportatio Parisiensis, Quaestiones Quodlibetales, Questions on the Metaphysics of Aristotle
 แนวคิดสำคัญ:
-Univocity of Being — คำว่า being ใช้กับพระเจ้าและสิ่งสร้างได้ในความหมายร่วมบางระดับ
-Haecceity / Thisness — ความเป็น “สิ่งนี้” ที่ทำให้สิ่งหนึ่งเป็นตัวมันเองอย่างเฉพาะ
-Formal Distinction — ความต่างเชิงรูปแบบที่ไม่ใช่แยกเป็นสองสิ่งจริง ๆ
-Primacy of Will — เจตจำนงมีบทบาทสำคัญมากในเสรีภาพและศีลธรรม
-Individuation — ปัญหาว่าสิ่งหนึ่งเป็นปัจเจกได้อย่างไร
-Intuitive Cognition — ความรู้แบบรับรู้สิ่งเฉพาะหน้าในฐานะมีอยู่
-Divine Freedom — พระเจ้าไม่ใช่แค่ necessity แบบระบบปิด แต่มีเสรีภาพ
+Univocity of Being - คำว่า being ใช้กับพระเจ้าและสิ่งสร้างได้ในความหมายร่วมบางระดับ
+Haecceity / Thisness - ความเป็น “สิ่งนี้” ที่ทำให้สิ่งหนึ่งเป็นตัวมันเองอย่างเฉพาะ
+Formal Distinction - ความต่างเชิงรูปแบบที่ไม่ใช่แยกเป็นสองสิ่งจริง ๆ
+Primacy of Will - เจตจำนงมีบทบาทสำคัญมากในเสรีภาพและศีลธรรม
+Individuation - ปัญหาว่าสิ่งหนึ่งเป็นปัจเจกได้อย่างไร
+Intuitive Cognition - ความรู้แบบรับรู้สิ่งเฉพาะหน้าในฐานะมีอยู่
+Divine Freedom - พระเจ้าไม่ใช่แค่ necessity แบบระบบปิด แต่มีเสรีภาพ
 Scotus เป็นหนึ่งในสามยักษ์ใหญ่ของ High Middle Ages คู่กับ Aquinas และ Ockham; SEP จัดหัวข้อใหญ่ของเขาไว้ทั้ง divine infinity/univocity, metaphysics, universals/individuation, intuitive cognition และ ethics of will/freedom (Stanford Encyclopedia of Philosophy) ส่วนคำว่า haecceity หรือ thisness ถูกเสนอโดย Scotus เพื่ออธิบายหลักที่ทำให้สิ่งหนึ่งเป็น “สิ่งนี้” ไม่ใช่แค่สมาชิกหนึ่งของชนิดเดียวกัน (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Scotus เหมาะกับบทความเรื่อง individuality, identity, uniqueness, personhood, will, individuation, thisness
@@ -109,14 +109,14 @@ William of Ockham
 ผลงานหลัก:
 Summa Logicae, Ordinatio / Commentary on the Sentences, Quodlibetal Questions, Dialogus
 แนวคิดสำคัญ:
-Nominalism — ปฏิเสธ universals ในฐานะสิ่งมีอยู่จริงนอกจิต
-Ockham’s Razor — อย่าเพิ่ม entities โดยไม่จำเป็น
-Mental Language — ความคิดมีโครงสร้างคล้ายภาษาในจิต
-Supposition Theory — ทฤษฎีว่าคำในประโยค “ยืนแทน” สิ่งใด
-Ontological Parsimony — ลดภาระอภิปรัชญาที่ไม่จำเป็น
-Divine Voluntarism — เน้นพระประสงค์/เสรีภาพของพระเจ้า
-Logic and Semantics — ความหมาย ภาษา ตรรกะ และการอ้างถึง
-Political Theology — วิจารณ์อำนาจสถาบันศาสนาในบางบริบท
+Nominalism - ปฏิเสธ universals ในฐานะสิ่งมีอยู่จริงนอกจิต
+Ockham’s Razor - อย่าเพิ่ม entities โดยไม่จำเป็น
+Mental Language - ความคิดมีโครงสร้างคล้ายภาษาในจิต
+Supposition Theory - ทฤษฎีว่าคำในประโยค “ยืนแทน” สิ่งใด
+Ontological Parsimony - ลดภาระอภิปรัชญาที่ไม่จำเป็น
+Divine Voluntarism - เน้นพระประสงค์/เสรีภาพของพระเจ้า
+Logic and Semantics - ความหมาย ภาษา ตรรกะ และการอ้างถึง
+Political Theology - วิจารณ์อำนาจสถาบันศาสนาในบางบริบท
 Ockham เป็นหนึ่งในนักคิดเด่นที่สุดของ High Middle Ages และเป็นที่รู้จักมากเรื่อง nominalism กับ Ockham’s Razor; SEP อธิบายว่า nominalism ของเขารวมทั้งการปฏิเสธ metaphysical universals และการลด ontology ให้ประหยัดที่สุดเท่าที่มีเหตุผลพอ (Stanford Encyclopedia of Philosophy) แต่ต้องระวังว่า formulation ยอดฮิตของ Razor ไม่ได้อยู่ในถ้อยคำตรงตัวของ Ockham และ Razor ไม่ได้อนุญาตให้ “ปฏิเสธสิ่งหนึ่ง” ทันที แต่อย่างมากคือให้ระงับการตั้งสมมติฐานนั้นเมื่อยังไม่มีเหตุผลจำเป็นพอ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Ockham เหมาะกับบทความเรื่อง language, concept, naming, overinterpretation, theory discipline, AI slop, symbolic interpretation, metaphysical humility

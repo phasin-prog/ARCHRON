@@ -21,7 +21,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "ปฏิญญาก่อตั้ง ARCHRON | ARCHRON",
   description:
-    "ปฏิญญาก่อตั้งของ ARCHRON สำนักศึกษามนุษย์ — เจตนารมณ์ว่าด้วยการเชื่อมศาสตร์ที่ถูกแยกขาด การปกป้องความซื่อสัตย์ทางปัญญา และการแสวงหาความเข้าใจที่ไม่สิ้นสุด",
+    "ปฏิญญาก่อตั้งของ ARCHRON สำนักศึกษามนุษย์ - เจตนารมณ์ว่าด้วยการเชื่อมศาสตร์ที่ถูกแยกขาด การปกป้องความซื่อสัตย์ทางปัญญา และการแสวงหาความเข้าใจที่ไม่สิ้นสุด",
 };
 
 const icons = {
@@ -178,7 +178,7 @@ export default async function ManifestoPage() {
                 "การลดทอนมนุษย์ให้เหลือเพียงสูตรเดียว",
               ].map((x) => (
                 <li key={x} className="flex gap-3">
-                  <span className="select-none text-accent">—</span>
+                  <span className="select-none text-accent">-</span>
                   <span>เราปฏิเสธ{x}</span>
                 </li>
               ))}

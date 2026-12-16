@@ -1,4 +1,4 @@
-// Thai-aware tokenizer (Bible Vol.03 §2.1 / Vol.09 §1.1) — ใช้ Intl.Segmenter
+// Thai-aware tokenizer (Bible Vol.03 §2.1 / Vol.09 §1.1) - ใช้ Intl.Segmenter
 // ของเบราว์เซอร์/Node เอง ไม่พึ่ง API ภายนอก ตัดคำไทยติดกันได้แม่นยำกว่าการเว้นวรรค
 
 export function segmentThai(text: string): string[] {

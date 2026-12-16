@@ -21,7 +21,7 @@ export type ContextMenuItem = {
 
 type Pos = { x: number; y: number };
 
-// ContextMenu — เมนูลัดแบบ wiki (คลิกขวา desktop / กดค้าง touch)
+// ContextMenu - เมนูลัดแบบ wiki (คลิกขวา desktop / กดค้าง touch)
 // ปิดเมื่อ: คลิกนอก · Esc · scroll · resize · clamp ไม่ให้ล้นจอ · กัน click ซ้อนหลัง long-press
 // motion: ใช้ .menu-in เดิม (transform/opacity + เคารพ prefers-reduced-motion)
 export const ContextMenu = memo(function ContextMenu({

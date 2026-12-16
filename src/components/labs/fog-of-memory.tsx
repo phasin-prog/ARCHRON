@@ -6,7 +6,7 @@ import { putRecord } from "@/lib/persistence/indexed-db";
 import { scheduleNextReview, seedToFlashcardRecord } from "@/lib/learning/spaced-repetition";
 import { haptic } from "@/lib/mobile/feedback";
 
-// Fog of Memory (Vol.04 ขั้น Reflect/Retain + Retrieval Practice — Bjork)
+// Fog of Memory (Vol.04 ขั้น Reflect/Retain + Retrieval Practice - Bjork)
 // หมอกปิดศัพท์แกนกลางในย่อหน้าที่เคยอ่าน → นึกในหัวก่อน → ปัดหมอก → ประเมินตนเอง
 // ผลถูกบันทึกเข้าคิวทบทวน FSRS ใน IndexedDB อัตโนมัติ (flashcards store)
 
@@ -17,10 +17,10 @@ interface FogTerm {
 }
 
 const TERMS: readonly FogTerm[] = [
-  { id: "consciousness", term: "จิตสำนึก", back: "ส่วนของจิตที่รู้ตัวและรับรู้ได้ในขณะนั้น — ชั้นบนของภูเขาน้ำแข็งทางจิต" },
-  { id: "self", term: "ตัวฉัน", back: "ความรู้สึกว่าเป็น ‘ตัวเรา’ ที่ต่อเนื่อง — ภาพลักษณ์ที่อัตตาสร้างและยึดไว้" },
-  { id: "ego", term: "อัตตา (Ego)", back: "ศูนย์กลางของจิตสำนึกในกรอบ Jung — ตัวแทนของบุคลิกทั้งหมดที่รู้ตัว ไม่ใช่ความหยิ่ง" },
-  { id: "shadow", term: "เงา", back: "ส่วนที่อัตตาปฏิเสธและกดทับไว้ — มักถูกฉายออกไปเห็นในคนอื่นก่อนเห็นในตัวเอง" },
+  { id: "consciousness", term: "จิตสำนึก", back: "ส่วนของจิตที่รู้ตัวและรับรู้ได้ในขณะนั้น - ชั้นบนของภูเขาน้ำแข็งทางจิต" },
+  { id: "self", term: "ตัวฉัน", back: "ความรู้สึกว่าเป็น ‘ตัวเรา’ ที่ต่อเนื่อง - ภาพลักษณ์ที่อัตตาสร้างและยึดไว้" },
+  { id: "ego", term: "อัตตา (Ego)", back: "ศูนย์กลางของจิตสำนึกในกรอบ Jung - ตัวแทนของบุคลิกทั้งหมดที่รู้ตัว ไม่ใช่ความหยิ่ง" },
+  { id: "shadow", term: "เงา", back: "ส่วนที่อัตตาปฏิเสธและกดทับไว้ - มักถูกฉายออกไปเห็นในคนอื่นก่อนเห็นในตัวเอง" },
 ];
 
 // ย่อหน้า: ข้อความสลับ [termId] เป็นตำแหน่งศัพท์ที่ถูกหมอกปิด
@@ -29,7 +29,7 @@ const PARAGRAPH: readonly string[] = [
   "จิตสำนึก",
   " เป็นส่วนที่บุคคลรู้สึกว่าเป็น",
   "ตัวฉัน",
-  " ในชีวิตประจำวัน — ขณะเดียวกัน ส่วนที่มันปฏิเสธจะถูกกดลงไปเป็น",
+  " ในชีวิตประจำวัน - ขณะเดียวกัน ส่วนที่มันปฏิเสธจะถูกกดลงไปเป็น",
   "เงา",
   " และมักโผล่มาให้เห็นในตัวคนอื่นก่อนเสมอ",
 ];
@@ -64,7 +64,7 @@ export function FogOfMemory() {
       await putRecord("flashcards", scheduled);
       setSaved(true);
     } catch {
-      // IndexedDB ไม่พร้อม — การเล่นไม่ควรพัง เพียงไม่บันทึกคิว
+      // IndexedDB ไม่พร้อม - การเล่นไม่ควรพัง เพียงไม่บันทึกคิว
     }
   };
 
@@ -74,7 +74,7 @@ export function FogOfMemory() {
         หมอกความจำ <span className="text-[length:var(--type-micro)] font-normal text-[color:var(--color-stone)]">(Fog of Memory)</span>
       </h3>
       <p className="mt-1 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
-        นึกกลไกในหัวก่อนแตะปัดหมอก — การนึกเองก่อนเห็นคำตอบ (Retrieval Practice) จำได้ทนกว่าอ่านซ้ำ
+        นึกกลไกในหัวก่อนแตะปัดหมอก - การนึกเองก่อนเห็นคำตอบ (Retrieval Practice) จำได้ทนกว่าอ่านซ้ำ
       </p>
 
       <p className="mt-4 font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-ink)]">
@@ -105,7 +105,7 @@ export function FogOfMemory() {
         {TERMS.filter((t) => revealed.has(t.id)).map((term) => (
           <div key={term.id} className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] p-3" aria-live="polite">
             <p className="text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)]">
-              <span className="font-semibold">{term.term}</span> — {term.back}
+              <span className="font-semibold">{term.term}</span> - {term.back}
             </p>
             <div className="mt-2 flex flex-wrap gap-2">
               <button
@@ -113,14 +113,14 @@ export function FogOfMemory() {
                 onClick={() => void grade(term, true)}
                 className="inline-flex min-h-[44px] items-center rounded-[var(--radius-md)] bg-[var(--color-ink)] px-3 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-paper)] transition-opacity duration-[var(--duration-fast)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]"
               >
-                นึกถูก — เข้าคิวทบทวน
+                นึกถูก - เข้าคิวทบทวน
               </button>
               <button
                 type="button"
                 onClick={() => void grade(term, false)}
                 className="inline-flex min-h-[44px] items-center rounded-[var(--radius-md)] border border-[var(--color-line)] px-3 text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)] transition-colors duration-[var(--duration-fast)] hover:border-[var(--color-bronze)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]"
               >
-                นึกไม่ถูก — ทบทวนเร็วขึ้น
+                นึกไม่ถูก - ทบทวนเร็วขึ้น
               </button>
             </div>
           </div>
@@ -129,7 +129,7 @@ export function FogOfMemory() {
 
       {saved ? (
         <p aria-live="polite" className="mt-3 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
-          บันทึกเข้าคิวทบทวน FSRS ในเครื่องแล้ว — ไปดูต่อได้ที่{" "}
+          บันทึกเข้าคิวทบทวน FSRS ในเครื่องแล้ว - ไปดูต่อได้ที่{" "}
           <Link href="/learning/flashcards" className="font-medium text-[color:var(--color-bronze-dark)] underline underline-offset-4">
             บัตรทบทวน
           </Link>

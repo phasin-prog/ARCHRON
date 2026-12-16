@@ -21,7 +21,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const entry = await getPublicEntryBySlug(slug);
-  if (!entry || !isArticleRouteEntry(entry)) return { title: "ไม่พบหน้า — ARCHRON" };
+  if (!entry || !isArticleRouteEntry(entry)) return { title: "ไม่พบหน้า | ARCHRON" };
   return generatePageMetadata(entry);
 }
 

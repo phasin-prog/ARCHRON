@@ -3,7 +3,7 @@
 @import "../design-system/tailwind-bridge.css";
 
 /* ============================================================================
-   ARCHRON Design Bible & Design System v1.0 — Global Entry
+   ARCHRON Design Bible & Design System v1.0 - Global Entry
    ----------------------------------------------------------------------------
    Pure Design Bible v1.0 tokens & editorial styles.
    Legacy tokens, gradients, glassmorphism, and decorative effects removed.
@@ -15,9 +15,9 @@
   --font-mono: var(--font-ibm-plex-mono), monospace;
 }
 
-/* Site-wide live reading theme support (Paper default — Bible Vol.06 Pure OKLCH + APCA) */
+/* Site-wide live reading theme support (Paper default - Bible Vol.06 Pure OKLCH + APCA) */
 :root {
-  /* 9 Dynamic Domain Accents in OKLCH (Vol.06 §2.3 — <=5% viewport chromatic budget) */
+  /* 9 Dynamic Domain Accents in OKLCH (Vol.06 §2.3 - <=5% viewport chromatic budget) */
   --color-domain-psychology: oklch(0.46 0.14 292);
   --color-domain-philosophy: oklch(0.45 0.13 265);
   --color-domain-history: oklch(0.48 0.09 72);
@@ -133,7 +133,7 @@
 }
 
 /* tpl-reference ใช้ทั่วหน้า scaffold/header/nav แต่ definition หายไปหลัง migration
-   ทำให้หัวข้อชิดขอบจอที่ 320px — คืนค่าเป็น container มาตรฐานเดียวกับ tpl-content */
+   ทำให้หัวข้อชิดขอบจอที่ 320px - คืนค่าเป็น container มาตรฐานเดียวกับ tpl-content */
 .tpl-reference {
   width: 100%;
   max-width: var(--container-main);
@@ -147,7 +147,7 @@
   margin-inline: auto;
 }
 
-/* Reading Grid — sidebar collapse adjustments */
+/* Reading Grid - sidebar collapse adjustments */
 @media (min-width: 1024px) {
   .reading-grid:has([data-collapsed-sidebar="left"]) {
     grid-template-columns: auto minmax(0px, 760px) 1fr;
@@ -278,7 +278,7 @@ body {
   overflow-x: clip;
 }
 
-/* PRD §17 — Mobile Snappy Mode: below desktop, long token durations collapse
+/* PRD §17 - Mobile Snappy Mode: below desktop, long token durations collapse
    to fast ones so taps feel instant; spatial motion still respects the
    reduced-motion guard below. */
 @media (max-width: 1023px) {

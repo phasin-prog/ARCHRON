@@ -1,24 +1,24 @@
-# Icon Duotone + Facebook-Style Tabbar — Implementation Plan
+# Icon Duotone + Facebook-Style Tabbar - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Replace 17 standard stroke icons with Phosphor duotone, rewrite 7 Archron-identity icons as filled duotone SVG, and redesign mobile tabbar to Facebook-style clean.
 
-**Architecture:** Hybrid approach — 7 custom icons rewritten inline in `icons.tsx` using filled duotone SVG, 17 standard icons delegated to `@phosphor-icons/react` via `phosphor-map.tsx`. Consumer API unchanged (`import { X } from "@/components/icons"`). Tabbar gets minimal Facebook-style redesign.
+**Architecture:** Hybrid approach - 7 custom icons rewritten inline in `icons.tsx` using filled duotone SVG, 17 standard icons delegated to `@phosphor-icons/react` via `phosphor-map.tsx`. Consumer API unchanged (`import { X } from "@/components/icons"`). Tabbar gets minimal Facebook-style redesign.
 
 **Tech Stack:** React 19, TypeScript, Tailwind v4, `@phosphor-icons/react` (MIT, tree-shakeable)
 
 ## Global Constraints
 
-- Thai-first UI — all labels in Thai
+- Thai-first UI - all labels in Thai
 - Duotone icon: primary shape fill 100% opacity, detail shape fill ~40% opacity, both `currentColor`
-- 51 consumer files must NOT change — imports stay `from "@/components/icons"`
-- TypeScript strict — no `any`
+- 51 consumer files must NOT change - imports stay `from "@/components/icons"`
+- TypeScript strict - no `any`
 - ESLint flat config pass
 - Build must pass: `npm run build`
 - Commit: push to `main`, concise Thai/English commit messages
 - `pb-28` on body stays (tabbar height unchanged)
-- Tabbar: `max-lg:flex lg:hidden` — visible only on mobile
+- Tabbar: `max-lg:flex lg:hidden` - visible only on mobile
 
 ---
 
@@ -65,9 +65,9 @@ git commit -m "chore: install @phosphor-icons/react for duotone icons"
 Create `src/components/phosphor-map.tsx`:
 
 ```tsx
-// Phosphor duotone icon mappings — standard UI icons
+// Phosphor duotone icon mappings - standard UI icons
 // Each maps an Archron icon name to a Phosphor duotone variant
-// Props passthrough: className, style — consumer API unchanged
+// Props passthrough: className, style - consumer API unchanged
 
 import type { IconProps } from "@/components/icons";
 import {
@@ -171,12 +171,12 @@ Expected: no errors.
 
 ```bash
 git add src/components/phosphor-map.tsx
-git commit -m "feat: add phosphor-map — 17 standard icons as Phosphor duotone"
+git commit -m "feat: add phosphor-map - 17 standard icons as Phosphor duotone"
 ```
 
 ---
 
-### Task 3: Update icons.tsx — remove 17 standard, rewrite 7 custom to filled duotone, re-export phosphor
+### Task 3: Update icons.tsx - remove 17 standard, rewrite 7 custom to filled duotone, re-export phosphor
 
 **Files:**
 - Modify: `src/components/icons.tsx`
@@ -194,30 +194,30 @@ git commit -m "feat: add phosphor-map — 17 standard icons as Phosphor duotone"
 - [ ] **Step 1: Delete 17 icon function bodies from icons.tsx**
 
 Delete the following functions:
-- `ConceptIcon` (lines 71–82)
-- `PersonIcon` (lines 84–92)
-- `BookIcon` (lines 94–102)
-- `SearchIcon` (lines 163–171)
-- `MenuIcon` (lines 173–182)
-- `ArrowRightIcon` (lines 184–200)
-- `ManifestoIcon` (lines 220–232)
-- `QuoteIcon` (lines 234–243)
-- `ExternalLinkIcon` (lines 245–255)
-- `HelpIcon` (lines 257–267)
-- `HeartIcon` (lines 269–275)
-- `CloseIcon` (lines 277–286)
-- `LoginIcon` (lines 288–298)
-- `EditIcon` (lines 300–309)
-- `LogoutIcon` (lines 311–323)
-- `ChevronDownIcon` (lines 654–659)
-- `HistoryIcon` (lines 380–389)
+- `ConceptIcon` (lines 71-82)
+- `PersonIcon` (lines 84-92)
+- `BookIcon` (lines 94-102)
+- `SearchIcon` (lines 163-171)
+- `MenuIcon` (lines 173-182)
+- `ArrowRightIcon` (lines 184-200)
+- `ManifestoIcon` (lines 220-232)
+- `QuoteIcon` (lines 234-243)
+- `ExternalLinkIcon` (lines 245-255)
+- `HelpIcon` (lines 257-267)
+- `HeartIcon` (lines 269-275)
+- `CloseIcon` (lines 277-286)
+- `LoginIcon` (lines 288-298)
+- `EditIcon` (lines 300-309)
+- `LogoutIcon` (lines 311-323)
+- `ChevronDownIcon` (lines 654-659)
+- `HistoryIcon` (lines 380-389)
 
 - [ ] **Step 2: Add re-export block at top of icons.tsx**
 
 Insert after the `IconProps` type export (after line 4), before any function:
 
 ```tsx
-// Standard UI icons — delegated to Phosphor duotone
+// Standard UI icons - delegated to Phosphor duotone
 export {
   SearchIcon,
   MenuIcon,
@@ -241,7 +241,7 @@ export {
 
 - [ ] **Step 3: Rewrite ArchronMark to filled duotone**
 
-Replace the `ArchronMark` function body (lines 24–46) with:
+Replace the `ArchronMark` function body (lines 24-46) with:
 
 ```tsx
 export function ArchronMark({ className = "h-5 w-5" }: IconProps) {
@@ -256,7 +256,7 @@ export function ArchronMark({ className = "h-5 w-5" }: IconProps) {
 
 - [ ] **Step 4: Rewrite ArchronLogomark to filled duotone**
 
-Replace the `ArchronLogomark` function body (lines 50–69) with:
+Replace the `ArchronLogomark` function body (lines 50-69) with:
 
 ```tsx
 export function ArchronLogomark({ className = "h-7 w-7" }: IconProps) {
@@ -275,7 +275,7 @@ export function ArchronLogomark({ className = "h-7 w-7" }: IconProps) {
 
 - [ ] **Step 5: Rewrite KnowledgeHubIcon to filled duotone**
 
-Replace the `KnowledgeHubIcon` function body (lines 202–218) with:
+Replace the `KnowledgeHubIcon` function body (lines 202-218) with:
 
 ```tsx
 export function KnowledgeHubIcon({ className = "h-5 w-5" }: IconProps) {
@@ -297,7 +297,7 @@ export function KnowledgeHubIcon({ className = "h-5 w-5" }: IconProps) {
 
 - [ ] **Step 6: Rewrite SynthesisIcon to filled duotone**
 
-Replace the `SynthesisIcon` function body (lines 590–599) with:
+Replace the `SynthesisIcon` function body (lines 590-599) with:
 
 ```tsx
 export function SynthesisIcon({ className = "h-5 w-5" }: IconProps) {
@@ -313,7 +313,7 @@ export function SynthesisIcon({ className = "h-5 w-5" }: IconProps) {
 
 - [ ] **Step 7: Rewrite PathIcon to filled duotone**
 
-Replace the `PathIcon` function body (lines 150–161) with:
+Replace the `PathIcon` function body (lines 150-161) with:
 
 ```tsx
 export function PathIcon({ className = "h-5 w-5" }: IconProps) {
@@ -331,7 +331,7 @@ export function PathIcon({ className = "h-5 w-5" }: IconProps) {
 
 - [ ] **Step 8: Rewrite RootIcon to filled duotone**
 
-Replace the `RootIcon` function body (lines 544–555) with:
+Replace the `RootIcon` function body (lines 544-555) with:
 
 ```tsx
 export function RootIcon({ className = "h-5 w-5" }: IconProps) {
@@ -347,7 +347,7 @@ export function RootIcon({ className = "h-5 w-5" }: IconProps) {
 
 - [ ] **Step 9: Rewrite SchoolIcon to filled duotone**
 
-Replace the `SchoolIcon` function body (lines 104–116) with:
+Replace the `SchoolIcon` function body (lines 104-116) with:
 
 ```tsx
 export function SchoolIcon({ className = "h-5 w-5" }: IconProps) {
@@ -388,14 +388,14 @@ git commit -m "refactor: rewrite 7 custom icons to filled duotone, delegate 17 s
 
 ---
 
-### Task 4: Rewrite tabbar.tsx — Facebook-style clean
+### Task 4: Rewrite tabbar.tsx - Facebook-style clean
 
 **Files:**
 - Modify: `src/components/tabbar.tsx`
 
 **Interfaces:**
 - Consumes: Duotone icons from `@/components/icons` (Task 3)
-- Produces: Facebook-style tabbar — white background, thin top border, duotone icons with labels, static (no scroll-hide, no tap animation)
+- Produces: Facebook-style tabbar - white background, thin top border, duotone icons with labels, static (no scroll-hide, no tap animation)
 
 - [ ] **Step 1: Rewrite tabbar.tsx**
 
@@ -496,7 +496,7 @@ Expected: no errors.
 
 ```bash
 git add src/components/tabbar.tsx
-git commit -m "refactor: Facebook-style mobile tabbar — white bg, thin border, duotone icons, static"
+git commit -m "refactor: Facebook-style mobile tabbar - white bg, thin border, duotone icons, static"
 ```
 
 ---

@@ -1,4 +1,4 @@
-// lib/content/faq.ts — คำถามที่พบบ่อย (อิงจุดยืน/อัตลักษณ์โครงการที่กำหนดไว้)
+// lib/content/faq.ts - คำถามที่พบบ่อย (อิงจุดยืน/อัตลักษณ์โครงการที่กำหนดไว้)
 export type FaqItem = { id: string; q: string; a: string };
 
 export const FAQ: FaqItem[] = [

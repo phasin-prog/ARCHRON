@@ -1,12 +1,12 @@
 /* ============================================================================
-   ARCHRON Design Bible v1.0 — §06 Gestalt Design System
+   ARCHRON Design Bible v1.0 - §06 Gestalt Design System
    ----------------------------------------------------------------------------
    Opt-in utilities encoding the 8 Gestalt laws (Bible §06). No element
    restyling: apply classes to layout wrappers only. Pair with tokens.css
-   spacing scale — proximity is expressed ONLY through these gaps.
+   spacing scale - proximity is expressed ONLY through these gaps.
    ============================================================================ */
 
-/* 1. Proximity — related items close (--space-2/3), groups far (--space-6/12).
+/* 1. Proximity - related items close (--space-2/3), groups far (--space-6/12).
    Never uniform gaps across a whole region. */
 .ds-stack-tight {
   display: flex;
@@ -37,7 +37,7 @@
   gap: var(--space-2);
 }
 
-/* 4. Continuity — one left axis for headings/body/references. */
+/* 4. Continuity - one left axis for headings/body/references. */
 .ds-axis {
   text-align: left;
 }
@@ -45,7 +45,7 @@
   min-width: 0;
 }
 
-/* 5. Closure — a single hairline implies the boundary; do not box every item. */
+/* 5. Closure - a single hairline implies the boundary; do not box every item. */
 .ds-rule {
   border: 0;
   border-top: 1px solid var(--color-line);
@@ -55,7 +55,7 @@
   border-top-color: var(--color-bronze);
 }
 
-/* 6. Common Region — ONE bounded surface per meaning-group (never nest >2). */
+/* 6. Common Region - ONE bounded surface per meaning-group (never nest >2). */
 .ds-region {
   background-color: var(--color-white);
   border: 1px solid var(--color-line);
@@ -66,13 +66,13 @@
   border-radius: var(--radius-md);
 }
 
-/* 3. Figure–Ground — Paper ground, Ink/White figure. Never type on imagery. */
+/* 3. Figure-Ground - Paper ground, Ink/White figure. Never type on imagery. */
 .ds-ground {
   background-color: var(--color-paper);
   color: var(--color-ink);
 }
 
-/* 8. Prägnanz — one focal point per region: children marked secondary recede
+/* 8. Prägnanz - one focal point per region: children marked secondary recede
    until interaction. Color alone never carries grouping (7. Connectedness):
    pair any accent with position, rule or label. */
 .ds-secondary {
@@ -82,7 +82,7 @@
   color: var(--color-ink);
 }
 
-/* 7. Connectedness leader — thin connector for breadcrumb/timeline/graph rows. */
+/* 7. Connectedness leader - thin connector for breadcrumb/timeline/graph rows. */
 .ds-connector {
   display: inline-flex;
   align-items: center;

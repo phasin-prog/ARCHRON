@@ -5,7 +5,7 @@ import { saveCalibrationRecord } from "@/lib/learning/calibration";
 import { LockIcon } from "@/components/icons";
 import { haptic } from "@/lib/mobile/feedback";
 
-// Prediction Lock (Bible Vol.04 §1-2 ขั้น Think) — ทายก่อนเห็นเฉลย + ลง JOL
+// Prediction Lock (Bible Vol.04 §1-2 ขั้น Think) - ทายก่อนเห็นเฉลย + ลง JOL
 // แล้วค่อยปลดล็อก: สร้าง Prediction Error ให้สมองแก้โมเดล (Pretesting Effect)
 
 interface Scenario {
@@ -24,28 +24,28 @@ const SCENARIOS: readonly Scenario[] = [
     prompt:
       "‘มดิ’ หงุดหงิดเพื่อนร่วมงานที่ ‘ชอบแย่งซีน’ มากผิดปกติ ทั้งที่เรื่องก็ไม่ได้ใหญ่… ในกรอบจิตวิทยาวิเคราะห์ อะไรอธิบายแรงหงุดหงิดเกินเหตุนี้ได้ตรงที่สุด?",
     options: [
-      { id: "projection", label: "การฉายภาพ (Projection) — ความอยากเด่นที่ตัวเองกดไว้ ถูกเห็นชัดในตัวเพื่อน", correct: true },
-      { id: "sublimation", label: "การยกระดับแรงขับ (Sublimation) — เปลี่ยนแรงขับไปทำสิ่งสร้างสรรค์" },
+      { id: "projection", label: "การฉายภาพ (Projection) - ความอยากเด่นที่ตัวเองกดไว้ ถูกเห็นชัดในตัวเพื่อน", correct: true },
+      { id: "sublimation", label: "การยกระดับแรงขับ (Sublimation) - เปลี่ยนแรงขับไปทำสิ่งสร้างสรรค์" },
       { id: "rationalization", label: "การหาเหตุผลเข้าข้างตัวเอง (Rationalization)" },
-      { id: "regression", label: "การถดถอย (Regression) — กลับไปพฤติกรรมเด็ก" },
+      { id: "regression", label: "การถดถอย (Regression) - กลับไปพฤติกรรมเด็ก" },
     ],
     explanation:
-      "แรงกระแทกทางอารมณ์ที่มากเกินเหตุการณ์มักชี้ว่าเรื่องนั้นแตะปมที่เราปฏิเสธในตัวเอง — Jung เรียกกลไกนี้ว่า Projection: เราเห็น ‘ความอยากเด่น’ ในเพื่อนชัด เพราะมันคือส่วนที่เรากดทับไว้ในเงาของตัวเอง ไม่ใช่เพราะเพื่อนแย่จริงตามสัดส่วน",
+      "แรงกระแทกทางอารมณ์ที่มากเกินเหตุการณ์มักชี้ว่าเรื่องนั้นแตะปมที่เราปฏิเสธในตัวเอง - Jung เรียกกลไกนี้ว่า Projection: เราเห็น ‘ความอยากเด่น’ ในเพื่อนชัด เพราะมันคือส่วนที่เรากดทับไว้ในเงาของตัวเอง ไม่ใช่เพราะเพื่อนแย่จริงตามสัดส่วน",
     biasName: "Projection (การฉายภาพเงาของตัวเองออกไป)",
   },
   {
     id: "base-rate-cab",
     topic: "อคติเชิงสถิติ (Base-Rate)",
     prompt:
-      "เมืองหนึ่ง รถแท็กซี่ 85% เป็นสีเขียว 15% เป็นสีน้ำเงิน พยานเห็นเหตุการณ์ตอนกลางคืนยืนยันว่า ‘คันที่ชนเป็นสีน้ำเงิน’ และพยานเชื่อถือได้ 80% — โอกาสที่รถคันนั้นเป็นสีน้ำเงินจริง คือเท่าไร?",
+      "เมืองหนึ่ง รถแท็กซี่ 85% เป็นสีเขียว 15% เป็นสีน้ำเงิน พยานเห็นเหตุการณ์ตอนกลางคืนยืนยันว่า ‘คันที่ชนเป็นสีน้ำเงิน’ และพยานเชื่อถือได้ 80% - โอกาสที่รถคันนั้นเป็นสีน้ำเงินจริง คือเท่าไร?",
     options: [
-      { id: "p80", label: "80% — พยานแม่น 80% ก็ต้องตามนั้น" },
-      { id: "p95", label: "95% — พยานมั่นใจขนาดนั้น" },
+      { id: "p80", label: "80% - พยานแม่น 80% ก็ต้องตามนั้น" },
+      { id: "p95", label: "95% - พยานมั่นใจขนาดนั้น" },
       { id: "p41", label: "ประมาณ 41%", correct: true },
-      { id: "p15", label: "15% — ตามสัดส่วนรถน้ำเงินในเมือง" },
+      { id: "p15", label: "15% - ตามสัดส่วนรถน้ำเงินในเมือง" },
     ],
     explanation:
-      "Bayes: P(น้ำเงิน|พยานว่าน้ำเงิน) = (0.15×0.80) / (0.15×0.80 + 0.85×0.20) = 0.12/0.29 ≈ 41% — สมองมักทิ้ง Base Rate (รถน้ำเงินมีน้อยตั้งแต่ต้น) แล้วเชื่อพยานตรง ๆ นี่คือ Base-Rate Neglect",
+      "Bayes: P(น้ำเงิน|พยานว่าน้ำเงิน) = (0.15×0.80) / (0.15×0.80 + 0.85×0.20) = 0.12/0.29 ≈ 41% - สมองมักทิ้ง Base Rate (รถน้ำเงินมีน้อยตั้งแต่ต้น) แล้วเชื่อพยานตรง ๆ นี่คือ Base-Rate Neglect",
     biasName: "Base-Rate Neglect (ทิ้งอัตราฐาน ทิ้งบริบทเดิม)",
   },
 ];
@@ -157,7 +157,7 @@ export function PredictionLock() {
       ) : (
         <div className="mt-5" aria-live="polite">
           <p className={`text-[length:var(--type-body-sm)] font-semibold leading-ds-body-sm ${isCorrect ? "text-[color:var(--color-success)]" : "text-[color:var(--color-danger)]"}`}>
-            {isCorrect ? `ทายถูก — กับดักที่ซ่อนอยู่คือ ${scenario.biasName}` : `ทายพลาด — สมองเพิ่งถูก${scenario.biasName}หลอกให้เห็นแล้ว`}
+            {isCorrect ? `ทายถูก - กับดักที่ซ่อนอยู่คือ ${scenario.biasName}` : `ทายพลาด - สมองเพิ่งถูก${scenario.biasName}หลอกให้เห็นแล้ว`}
           </p>
           <p className="mt-2 font-serif text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-graphite)]">
             {scenario.explanation}

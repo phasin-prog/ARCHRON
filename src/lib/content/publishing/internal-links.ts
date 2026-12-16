@@ -1,6 +1,6 @@
 import { conceptRegistry, resolveConcept } from "@/lib/content/core/registry";
 
-// Phase 10 — Internal link suggestion + Obsidian-like [[ ]] parsing
+// Phase 10 - Internal link suggestion + Obsidian-like [[ ]] parsing
 
 export type LinkSuggestion = {
   term: string;

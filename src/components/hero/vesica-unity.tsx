@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { useIsomorphicLayoutEffect } from "@/lib/hooks/use-isomorphic-layout-effect";
 import { gsap } from "gsap";
 
-// VesicaUnity — vesica logomark เคลื่อนไหวด้วย GSAP สื่อ "unity ของศาสตร์"
+// VesicaUnity - vesica logomark เคลื่อนไหวด้วย GSAP สื่อ "unity ของศาสตร์"
 // สองวง (ศาสตร์สองสาย) ค่อย ๆ เคลื่อนเข้าหา → ซ้อนกัน → จุดศูนย์ (มนุษย์) สว่างขึ้น
 // loop ช้า ~6s · เคารพ prefers-reduced-motion (ปิด timeline แสดงสถานะสุดท้าย)
 //
@@ -69,15 +69,15 @@ export function VesicaUnity({ className }: Props) {
       stroke="currentColor"
       aria-hidden="true"
     >
-      {/* วงรอบใหญ่ (อารยธรรม) — คงที่ */}
+      {/* วงรอบใหญ่ (อารยธรรม) - คงที่ */}
       <circle cx="24" cy="24" r="21" strokeWidth="1" opacity="0.35" />
-      {/* จุดบน/ล่าง (ขอบเขต) — คงที่ */}
+      {/* จุดบน/ล่าง (ขอบเขต) - คงที่ */}
       <circle cx="24" cy="3.5" r="1.3" fill="currentColor" stroke="none" opacity="0.7" />
       <circle cx="24" cy="44.5" r="1.3" fill="currentColor" stroke="none" opacity="0.7" />
-      {/* สองวงซ้อน (ศาสตร์สองสาย) — เคลื่อนไหว */}
+      {/* สองวงซ้อน (ศาสตร์สองสาย) - เคลื่อนไหว */}
       <circle className="vu-circle-left" cx="17.5" cy="24" r="12.5" strokeWidth="1.4" />
       <circle className="vu-circle-right" cx="30.5" cy="24" r="12.5" strokeWidth="1.4" />
-      {/* จุดศูนย์กลาง (มนุษย์/unity) — pulse */}
+      {/* จุดศูนย์กลาง (มนุษย์/unity) - pulse */}
       <circle className="vu-center" cx="24" cy="24" r="2.6" fill="currentColor" stroke="none" />
     </svg>
   );

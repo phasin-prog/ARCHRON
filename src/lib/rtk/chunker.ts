@@ -1,7 +1,7 @@
 import type { RawChunk } from "./types";
 import { estimateTokens } from "./tokens";
 
-const MERGE_THRESHOLD = 150; // tokens — chunks smaller than this merge into previous
+const MERGE_THRESHOLD = 150; // tokens - chunks smaller than this merge into previous
 
 type Segment = {
   heading: string | null;
@@ -31,7 +31,7 @@ function splitSegments(markdown: string): Segment[] {
       current.lines.push(line);
     }
   }
-  // Push the last segment (even if empty lines only — filtered later)
+  // Push the last segment (even if empty lines only - filtered later)
   if (current.lines.length > 0 || current.heading !== null) {
     segments.push(current);
   }
@@ -57,7 +57,7 @@ export function chunkByHeading(markdown: string): RawChunk[] {
   // Re-index chunkNo after filtering
   chunks.forEach((c, i) => (c.chunkNo = i));
 
-  // Merge tiny chunks (< MERGE_THRESHOLD tokens) into the previous chunk —
+  // Merge tiny chunks (< MERGE_THRESHOLD tokens) into the previous chunk -
   // but only when the previous chunk is itself substantial (>= threshold).
   // This absorbs a tiny "tail" fragment into a real section without collapsing
   // a run of small sections into one (which would destroy heading structure).

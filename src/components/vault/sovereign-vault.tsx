@@ -81,7 +81,7 @@ export function SovereignVault() {
   const handleSaveProfile = () => {
     try {
       window.localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(profile));
-      setStatus({ kind: "ok", text: "บันทึกข้อมูลโปรไฟล์ลงในเครื่องนี้เรียบร้อย (0 bytes ส่งออกนอกเครื่อง)" });
+      setStatus({ kind: "ok", text: "บันทึกข้อมูลโปรไฟล์ลงในอุปกรณ์นี้เรียบร้อย" });
     } catch {
       setStatus({ kind: "err", text: "ไม่สามารถบันทึกข้อมูลลง LocalStorage ได้" });
     }
@@ -105,7 +105,7 @@ export function SovereignVault() {
       a.download = `archron-backup-${new Date().toISOString().slice(0, 10)}.archron-vault`;
       a.click();
       URL.revokeObjectURL(url);
-      setStatus({ kind: "ok", text: "ส่งออกไฟล์เข้ารหัส .archron-vault (AES-256-GCM) สำเร็จ" });
+      setStatus({ kind: "ok", text: "ส่งออกไฟล์สำรองข้อมูลเข้ารหัส .archron-vault สำเร็จ" });
     } catch (err) {
       setStatus({
         kind: "err",
@@ -119,7 +119,7 @@ export function SovereignVault() {
   const handleExportMarkdownSummary = async () => {
     const payload = await exportPersonalData();
     const lines = [
-      `# ARCHRON Sovereign Knowledge Vault — ${profile.displayName}`,
+      `# บันทึกความรู้ ARCHRON: ${profile.displayName}`,
       `> Exported: ${payload.exportedAt}`,
       `> Inquiry Focus: ${profile.inquiryFocus}`,
       "",
@@ -162,7 +162,7 @@ export function SovereignVault() {
         window.localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(restored.profile));
       }
       await refreshStats();
-      setStatus({ kind: "ok", text: "นำเข้าข้อมูลเข้าสู่ IndexedDB ของเครื่องนี้สำเร็จ" });
+      setStatus({ kind: "ok", text: "นำเข้าข้อมูลลงในอุปกรณ์นี้สำเร็จ" });
     } catch (err) {
       setStatus({
         kind: "err",
@@ -190,12 +190,12 @@ export function SovereignVault() {
           <div className="space-y-2">
             <div className="inline-flex items-center gap-2 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
               <ZeroApiShieldIcon className="ds-icon ds-icon-sm" />
-              <span>100% Local-First Sovereign Vault · Zero Server PII</span>
+              <span>พื้นที่เก็บข้อมูลส่วนตัวบนอุปกรณ์ของคุณ</span>
             </div>
             <p className="max-w-2xl text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
-              ข้อมูลโปรไฟล์ บันทึกการอ่าน บุ๊กมาร์ก และความก้าวหน้าทั้งหมดถูกเก็บไว้ใน IndexedDB ของเบราว์เซอร์คุณเท่านั้น
-              ไม่มีการสมัครบัญชี Cloud ไม่มีฐานข้อมูลภายนอก และสามารถย้ายเครื่องได้ด้วยไฟล์เข้ารหัส{" "}
-              <code className="font-mono text-[length:var(--type-caption)]">.archron-vault</code> (PBKDF2 310,000 รอบ + AES-256-GCM)
+              ข้อมูลโปรไฟล์ บันทึกการอ่าน บุ๊กมาร์ก และความก้าวหน้าทั้งหมดถูกเก็บไว้บนอุปกรณ์ของคุณเท่านั้น
+              ไม่ต้องสมัครบัญชีออนไลน์ และสามารถสำรองหรือย้ายข้ามเครื่องได้ด้วยไฟล์เข้ารหัส{" "}
+              <code className="font-mono text-[length:var(--type-caption)]">.archron-vault</code>
             </p>
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--color-line)] bg-[var(--color-paper)] px-3 py-1 text-[length:var(--type-micro)] font-medium text-[color:var(--color-graphite)]">

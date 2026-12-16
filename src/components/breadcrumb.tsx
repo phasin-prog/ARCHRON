@@ -11,7 +11,7 @@ type BreadcrumbProps = {
   className?: string;
 };
 
-// Unified Breadcrumb — ใช้กับทุกหน้า รองรับ schema.org BreadcrumbList (JSON-LD)
+// Unified Breadcrumb - ใช้กับทุกหน้า รองรับ schema.org BreadcrumbList (JSON-LD)
 export function Breadcrumb({ items, className = "" }: BreadcrumbProps) {
   if (items.length === 0) return null;
 

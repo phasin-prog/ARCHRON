@@ -3,9 +3,9 @@
 ## [S1] Problem
 
 The editor page currently has three gaps:
-1. **No image support** — ImagePicker component and R2 upload API exist but are not wired to the editor
-2. **Cache layer unused** — Upstash Redis cache is built but not connected to content-fetching code
-3. **Clerk JWT exposed to client** — Clerk JWT is sent from client-side to Supabase for RLS, visible in browser DevTools (F12)
+1. **No image support** - ImagePicker component and R2 upload API exist but are not wired to the editor
+2. **Cache layer unused** - Upstash Redis cache is built but not connected to content-fetching code
+3. **Clerk JWT exposed to client** - Clerk JWT is sent from client-side to Supabase for RLS, visible in browser DevTools (F12)
 
 ## [S2] Solution overview
 
@@ -33,17 +33,17 @@ Three changes, delivered incrementally:
 **Before:** Client-side Clerk JWT → Supabase RLS (`auth.jwt()->>'sub'`)
 **After:** All Supabase operations move to server-side (Server Actions / API Routes)
 
-- Clerk JWT stays on server only — never exposed to client
+- Clerk JWT stays on server only - never exposed to client
 - Editor page calls Server Actions instead of Supabase client directly
 - RLS still uses `auth.jwt()->>'sub'` but the JWT comes from server-side Clerk session
 
 ### Server Actions needed:
-- `saveDraftAction(draft)` — save/update draft
-- `loadDraftAction(slug)` — load draft by slug
-- `publishAction(draft)` — publish entry
-- `loadRevisionsAction(entryId)` — load revision history
-- `restoreRevisionAction(revisionId)` — restore from revision
-- `listMyEntriesAction()` — list current user's entries
+- `saveDraftAction(draft)` - save/update draft
+- `loadDraftAction(slug)` - load draft by slug
+- `publishAction(draft)` - publish entry
+- `loadRevisionsAction(entryId)` - load revision history
+- `restoreRevisionAction(revisionId)` - restore from revision
+- `listMyEntriesAction()` - list current user's entries
 
 ### Image upload:
 - Use existing `/api/upload` route (already server-side, already Clerk-authed)
@@ -69,7 +69,7 @@ Three changes, delivered incrementally:
 | `components/studio/image-picker.tsx` | Ensure it works with server-side upload |
 
 ### Dependencies to install:
-- `svix` — Clerk webhook signature verification
+- `svix` - Clerk webhook signature verification
 
 ## [S5] Data flow
 
@@ -109,7 +109,7 @@ publishEntry() → invalidateEntry(slug) → delete from Upstash
 - Clerk webhook: return 400 on invalid signature, 200 on success
 - Server Actions: throw on auth failure, return structured errors for validation
 - R2 upload: existing validation (MIME type, 10MB limit) stays unchanged
-- Cache: graceful fallback — if Upstash is down, read directly from Supabase (no cache)
+- Cache: graceful fallback - if Upstash is down, read directly from Supabase (no cache)
 
 ## [S7] Testing
 

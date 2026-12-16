@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-16T07:13:41.188Z",
+ "generatedAt": "2026-12-16T08:53:02.649Z",
  "cards": [
   {
    "id": "fc-psyche",
    "front": "Psyche ในจิตวิทยาวิเคราะห์หมายถึงอะไร?",
    "back": "ระบบชีวิตทางจิตทั้งหมดของมนุษย์ รวมทั้งจิตสำนึก (Conscious) และจิตไร้สำนึก (Unconscious)",
    "explanation": "Psyche มีขอบเขตกว้างกว่า Ego ซึ่งเป็นเพียงศูนย์กลางของภาคจิตสำนึก",
-   "source": "C. G. Jung — Collected Works",
+   "source": "C. G. Jung - Collected Works",
    "tags": [
     "psychology",
     "jung",
@@ -19,7 +19,7 @@
    "front": "Persona แตกต่างจากตัวตนที่แท้จริงอย่างไร?",
    "back": "Persona คือหน้ากากหรือบทบาททางสังคมที่สร้างขึ้นเพื่อปรับตัวต่อความคาดหวังของผู้อื่น ไม่ใช่ตัวตนทั้งหมด",
    "explanation": "การยึดติดกับ Persona เกินไปทำให้ขาดการเชื่อมโยงกับความรู้สึกภายใน",
-   "source": "C. G. Jung — Two Essays on Analytical Psychology",
+   "source": "C. G. Jung - Two Essays on Analytical Psychology",
    "tags": [
     "psychology",
     "persona"
@@ -31,7 +31,7 @@
    "front": "Shadow (เงา) คืออะไร?",
    "back": "ส่วนของจิตใจที่ Ego ไม่ยอมรับหรือผลักออกจากภาพลักษณ์ตัวตน ซึ่งรวมถึงแรงขับและศักยภาพที่ถูกเก็บกด",
    "explanation": "เมื่อไม่รู้ตัว Shadow มักแสดงออกผ่านการฉายภาพ (Projection) ใส่ผู้อื่น",
-   "source": "C. G. Jung — Aion",
+   "source": "C. G. Jung - Aion",
    "tags": [
     "psychology",
     "shadow"
@@ -43,7 +43,7 @@
    "front": "ความแตกต่างระหว่าง Valid กับ Sound ในตรรกศาสตร์คืออะไร?",
    "back": "Valid คือโครงสร้างการอนุมานถูกต้อง ส่วน Sound คือโครงสร้าง Valid และข้อตั้งทุกข้อเป็นจริงด้วย",
    "explanation": "ข้อโต้แย้งที่ Valid อาจไม่ Sound หากข้อตั้งเริ่มต้นไม่เป็นความจริง",
-   "source": "Irving M. Copi — Introduction to Logic",
+   "source": "Irving M. Copi - Introduction to Logic",
    "tags": [
     "logic",
     "reasoning"

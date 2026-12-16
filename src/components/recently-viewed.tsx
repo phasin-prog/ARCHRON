@@ -17,7 +17,7 @@ type RecentItem = {
 const STORAGE_KEY = "archron-recently-viewed";
 const MAX_ITEMS = 3;
 
-// meta ต่อหมวด — ไอคอนเส้น + สี cosmology + ป้าย
+// meta ต่อหมวด - ไอคอนเส้น + สี cosmology + ป้าย
 const SECTION_META: Record<Section, { label: string; accent: string; Icon: ComponentType<{ className?: string }> }> = {
   articles: { label: "บทความ", accent: "var(--color-premium)", Icon: BookIcon },
   concepts: { label: "คลังแนวคิด", accent: "var(--color-concept)", Icon: ConceptIcon },
@@ -48,7 +48,7 @@ export function recordView(slug: string, title: string, section: Section) {
   }
 }
 
-// RecentlyViewed — แสดงรายการล่าสุดที่ผู้ใช้เคยอ่าน (สูงสุด 3) · ซ่อนถ้าไม่มีประวัติ
+// RecentlyViewed - แสดงรายการล่าสุดที่ผู้ใช้เคยอ่าน (สูงสุด 3) · ซ่อนถ้าไม่มีประวัติ
 export function RecentlyViewed() {
   const [items, setItems] = useState<RecentItem[]>([]);
 
@@ -71,7 +71,7 @@ export function RecentlyViewed() {
           <ClockIcon className="ds-icon ds-icon-sm" />
         </span>
         <h2 className="font-serif text-xl text-text-heading">อ่านต่อ</h2>
-        <span className="text-xs text-text-secondary/50">— ล่าสุดที่คุณเปิดอ่าน</span>
+        <span className="text-xs text-text-secondary/50">- ล่าสุดที่คุณเปิดอ่าน</span>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -84,7 +84,7 @@ export function RecentlyViewed() {
               href={`/${item.section}/${item.slug}`}
               className="group relative flex flex-col gap-3 overflow-hidden rounded-2xl border border-border/25 bg-text-heading/[0.02] p-[18px] transition-all duration-300 hover:-translate-y-1 hover:border-accent/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
             >
-              {/* แถบ accent บน — ขึ้นตอน hover */}
+              {/* แถบ accent บน - ขึ้นตอน hover */}
               <span
                 className="absolute inset-x-0 top-0 h-[2px] origin-left scale-x-0 transition-transform duration-500 group-hover:scale-x-100"
                 style={{ backgroundColor: meta.accent }}

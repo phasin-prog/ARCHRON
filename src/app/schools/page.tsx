@@ -5,13 +5,13 @@ import { disciplineMeta } from "@/components/discipline-meta";
 import { SchoolIcon, ArrowRightIcon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: "สำนักคิด — ARCHRON",
+  title: "สำนักคิด | ARCHRON",
   description: "ไดเรกทอรีสำนักคิดและนักปราชญ์ของแต่ละสายธารปัญญาในคลังความรู้ ARCHRON",
 };
 
 export const revalidate = 300;
 
-// PRD §07 School System — ไดเรกทอรีสำนักคิด (ข้อมูลจาก seed ผ่าน public-source cache)
+// PRD §07 School System - ไดเรกทอรีสำนักคิด (ข้อมูลจาก seed ผ่าน public-source cache)
 export default async function SchoolsPage() {
   const schools = await getPublicSchools();
 
@@ -25,7 +25,7 @@ export default async function SchoolsPage() {
           สำนักคิด
         </h1>
         <p className="mt-4 max-w-[var(--container-longform)] font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-graphite)]">
-          สายธารปัญญาและนักปราชญ์ผู้ก่อตั้ง — แต่ละสำนักคือเลนส์ในการมองธรรมชาติมนุษย์ที่ต่างกัน
+          สายธารปัญญาและนักปราชญ์ผู้ก่อตั้ง - แต่ละสำนักคือเลนส์ในการมองธรรมชาติมนุษย์ที่ต่างกัน
           เปิดดูรายละเอียดและผลงานชิ้นสำคัญของแต่ละสำนักได้จากที่นี่
         </p>
       </header>

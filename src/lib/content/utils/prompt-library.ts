@@ -1,4 +1,4 @@
-// lib/content/prompt-library.ts — Prompt Library (Phase 58)
+// lib/content/prompt-library.ts - Prompt Library (Phase 58)
 // คลังคำสั่ง AI สำหรับการเขียนบทความ
 
 export type PromptCategory =

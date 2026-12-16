@@ -23,7 +23,7 @@ import {
 
 const ROOT = process.cwd();
 
-describe("Bible Vol.06 — OKLCH themes + 36-pair contrast gate", () => {
+describe("Bible Vol.06 - OKLCH themes + 36-pair contrast gate", () => {
   it("parses oklch() and lands near the original hex paper", () => {
     const rgb = parseColorToRgb("oklch(0.971 0.008 90)");
     expect(rgb.r).toBeGreaterThanOrEqual(240);
@@ -51,7 +51,7 @@ describe("Bible Vol.06 — OKLCH themes + 36-pair contrast gate", () => {
   });
 });
 
-describe("Bible Vol.03/Vol.09 — Thai segmenter + BM25 gate", () => {
+describe("Bible Vol.03/Vol.09 - Thai segmenter + BM25 gate", () => {
   it("segments continuous Thai academic text with Intl.Segmenter('th')", () => {
     const tokens = segmentThai("การโยนออกทางจิตเป็นกลไกป้องกันตัว");
     expect(tokens).toContain("โยน");
@@ -69,7 +69,7 @@ describe("Bible Vol.03/Vol.09 — Thai segmenter + BM25 gate", () => {
   });
 });
 
-describe("Bible Vol.04 — FSRS math gate", () => {
+describe("Bible Vol.04 - FSRS math gate", () => {
   it("retrievability: R(0)=1, R(S)=0.9 at target", () => {
     expect(retrievability(0, 5)).toBe(1);
     expect(retrievability(5, 5)).toBeCloseTo(0.9, 6);
@@ -91,7 +91,7 @@ describe("Bible Vol.04 — FSRS math gate", () => {
   });
 });
 
-describe("Bible Vol.05 — IRT/EAP math gate", () => {
+describe("Bible Vol.05 - IRT/EAP math gate", () => {
   it("all-correct on easy items estimates theta > 0 with SE in (0,1)", () => {
     const est = estimateThetaEAP([
       { a: 1, b: -1, correct: true },
@@ -127,12 +127,12 @@ describe("Bible Vol.05 — IRT/EAP math gate", () => {
     expect(pick?.id).toBe("near");
   });
 
-  it("empty responses fall back to prior (theta=0, SE=1) — honest uncertainty", () => {
+  it("empty responses fall back to prior (theta=0, SE=1) - honest uncertainty", () => {
     expect(estimateThetaEAP([])).toEqual({ theta: 0, se: 1 });
   });
 });
 
-describe("Bible Vol.08/Vol.09 — build-knowledge artifacts + offline SW", () => {
+describe("Bible Vol.08/Vol.09 - build-knowledge artifacts + offline SW", () => {
   it("compiler artifacts exist with the required structure", () => {
     const readJson = (rel: string) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), "utf8")) as Record<string, unknown>;
     const graph = readJson("public/data/graph.json") as { nodes: Array<{ slug: string }>; edges: Array<{ from: string; to: string }> };

@@ -1,4 +1,4 @@
-# Skeleton Loading System — Design Spec
+# Skeleton Loading System - Design Spec
 
 ## Scope
 
@@ -10,16 +10,16 @@ Add `loading.tsx` to all 14 non-studio pages that currently lack one. Use shared
 Simulates `PageScaffold` header: breadcrumb (3 thin bars), kicker (short), title (medium), lead/description (long).
 
 Props:
-- `kickerWidth?: string` — default `"w-20"`
-- `titleWidth?: string` — default `"w-48"`
-- `leadWidth?: string` — default `"w-96"`
+- `kickerWidth?: string` - default `"w-20"`
+- `titleWidth?: string` - default `"w-48"`
+- `leadWidth?: string` - default `"w-96"`
 
 ### `SkeletonGrid`
 Responsive card grid wrapping `SkeletonCard` items.
 
 Props:
-- `cols?: { sm?: number; md?: number; lg?: number }` — grid column config
-- `count?: number` — default 6
+- `cols?: { sm?: number; md?: number; lg?: number }` - grid column config
+- `count?: number` - default 6
 
 ### `SkeletonArticleContent`
 Article/reading page layout: breadcrumb, meta pills, title, byline/subtitle, paragraph lines.
@@ -54,7 +54,7 @@ Accordion list items (for FAQ): clickable header bars + hidden content area.
 
 ## Conventions
 
-- All loading.tsx use `SkeletonPageHeader` (not inline header bars) — single source of truth
+- All loading.tsx use `SkeletonPageHeader` (not inline header bars) - single source of truth
 - Grid columns match the actual page's responsive grid
 - `role="status"` + `aria-label="กำลังโหลดเนื้อหา"` on grid containers
 - `aria-hidden="true"` on individual skeleton bars

@@ -21,9 +21,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const discipline = getPrdDisciplineBySlug(slug);
-  if (!discipline) return { title: "ไม่พบศาสตร์วิชา — ARCHRON" };
+  if (!discipline) return { title: "ไม่พบศาสตร์วิชา | ARCHRON" };
   return {
-    title: `${discipline.thaiTitle} (${discipline.enTitle}) — ARCHRON`,
+    title: `${discipline.thaiTitle} (${discipline.enTitle}) | ARCHRON`,
     description: discipline.summary,
   };
 }

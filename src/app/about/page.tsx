@@ -4,7 +4,7 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { ArrowRightIcon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: "เกี่ยวกับ ARCHRON (About) — School of Human Inquiry",
+  title: "เกี่ยวกับ ARCHRON (About) - School of Human Inquiry",
   description: "จุดยืน พันธกิจ แหล่งอ้างอิง นโยบายความเป็นส่วนตัว และบริการของ ARCHRON",
 };
 

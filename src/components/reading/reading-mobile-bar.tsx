@@ -12,7 +12,7 @@ import { haptic } from "@/lib/mobile/feedback";
 
 // ReadingMobileBar - แถบเครื่องมือล่างมือถือสำหรับหน้าอ่าน (≤ lg)
 // แสดง 3 actions: คัดลอกลิงก์ · ดูในแผนที่ · แชร์ (Web Share API)
-// หน้านี้ Tabbar ถูกซ่อนโดยเจตนา (เหลือแถบล่างเดียว) — เคารพ prefers-reduced-motion
+// หน้านี้ Tabbar ถูกซ่อนโดยเจตนา (เหลือแถบล่างเดียว) - เคารพ prefers-reduced-motion
 export function ReadingMobileBar({ slug }: { slug: string }) {
   const router = useRouter();
   const [copied, setCopied] = useState(false);

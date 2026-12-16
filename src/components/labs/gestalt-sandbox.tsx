@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-// Gestalt & Albers Sandbox (Vol.04 Lab 2) — ลากปรับแล้วเห็นการรับรู้เปลี่ยนตรงหน้า
+// Gestalt & Albers Sandbox (Vol.04 Lab 2) - ลากปรับแล้วเห็นการรับรู้เปลี่ยนตรงหน้า
 // ก. Albers: สี่เหลี่ยมเท่ากัน (#808080) บนพื้นต่างความเข้ม ดูเหมือนคนละสี
 // ข. Proximity vs Similarity: จุดแถวเดียว ปรับระยะห่าง กับสลับสีแบบแผน
 
@@ -40,7 +40,7 @@ export function GestaltSandbox() {
         </div>
       </div>
       <p className="mt-2 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
-        สี่เหลี่ยมสีเทา <span className="ds-num">#808080</span> ทั้งสองก้อนคือสีเดียวกันเป๊ะ — สมองตัดสินจากพื้นรอบข้าง ไม่ใช่ค่าสีจริง
+        สี่เหลี่ยมสีเทา <span className="ds-num">#808080</span> ทั้งสองก้อนคือสีเดียวกันเป๊ะ - สมองตัดสินจากพื้นรอบข้าง ไม่ใช่ค่าสีจริง
       </p>
       <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="เลือกสีพื้นทดลอง">
         {ALBERS_BGS.map((b) => (
@@ -113,7 +113,7 @@ export function GestaltSandbox() {
       </div>
       <p className="mt-3 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
         {colored
-          ? "พอสลับสี สมองเริ่มจับคู่สีเดียวกันข้ามระยะ — Similarity แข่งชนะ Proximity ในบางช่วง ลองเลื่อนระยะกลับดูว่ากลุ่มเปลี่ยนตอนไหน"
+          ? "พอสลับสี สมองเริ่มจับคู่สีเดียวกันข้ามระยะ - Similarity แข่งชนะ Proximity ในบางช่วง ลองเลื่อนระยะกลับดูว่ากลุ่มเปลี่ยนตอนไหน"
           : "ระยะใกล้กัน จุดถูกจับเป็นกลุ่มเดียวกันทันที แม้ไม่มีเส้นล้อมกรอบเลยสักเส้น"}
       </p>
     </section>

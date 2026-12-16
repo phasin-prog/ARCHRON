@@ -518,29 +518,29 @@ Vamik Volkan
 Arnold Modell
 10. Recommended Reading Order
 Level 1: Gateway
-D. W. Winnicott — Playing and Reality
-D. W. Winnicott — The Maturational Processes and the Facilitating Environment
-Hanna Segal — Introduction to the Work of Melanie Klein
-Thomas H. Ogden — The Matrix of the Mind
-Nancy McWilliams — Psychoanalytic Diagnosis
+D. W. Winnicott - Playing and Reality
+D. W. Winnicott - The Maturational Processes and the Facilitating Environment
+Hanna Segal - Introduction to the Work of Melanie Klein
+Thomas H. Ogden - The Matrix of the Mind
+Nancy McWilliams - Psychoanalytic Diagnosis
 Level 2: Core Foundations
-Melanie Klein — Love, Guilt and Reparation
-Melanie Klein — Envy and Gratitude
-W. R. D. Fairbairn — Psychoanalytic Studies of the Personality
-Wilfred Bion — Learning from Experience
-Michael Balint — The Basic Fault
+Melanie Klein - Love, Guilt and Reparation
+Melanie Klein - Envy and Gratitude
+W. R. D. Fairbairn - Psychoanalytic Studies of the Personality
+Wilfred Bion - Learning from Experience
+Michael Balint - The Basic Fault
 Level 3: Clinical Depth
-Herbert Rosenfeld — Psychotic States
-Donald Meltzer — The Psychoanalytic Process
-Ronald Britton — Belief and Imagination
-John Steiner — Psychic Retreats
-Christopher Bollas — The Shadow of the Object
+Herbert Rosenfeld - Psychotic States
+Donald Meltzer - The Psychoanalytic Process
+Ronald Britton - Belief and Imagination
+John Steiner - Psychic Retreats
+Christopher Bollas - The Shadow of the Object
 Level 4: Contemporary Integration
-Thomas H. Ogden — Reverie and Interpretation
-Otto Kernberg — Object Relations Theory and Clinical Psychoanalysis
-Stephen Mitchell & Jay Greenberg — Object Relations in Psychoanalytic Theory
-Antonino Ferro — In the Analyst’s Consulting Room
-Giuseppe Civitarese — The Intimate Room
+Thomas H. Ogden - Reverie and Interpretation
+Otto Kernberg - Object Relations Theory and Clinical Psychoanalysis
+Stephen Mitchell & Jay Greenberg - Object Relations in Psychoanalytic Theory
+Antonino Ferro - In the Analyst’s Consulting Room
+Giuseppe Civitarese - The Intimate Room
 11. Short Tier List for Website Reference
 Essential
 Melanie Klein

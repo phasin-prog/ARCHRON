@@ -1,4 +1,4 @@
-// Upstash Redis — REST API client (no package needed)
+// Upstash Redis - REST API client (no package needed)
 // Env: UPSTASH_REDIS_REST_URL, UPSTASH_REDIS_REST_TOKEN
 
 function getConfig(): { url: string; token: string } | null {
@@ -30,7 +30,7 @@ async function redisCommand<T>(
         "Content-Type": "application/json",
       },
       body: JSON.stringify([command, ...args]),
-      // Next.js fetch cache — disable for Redis commands
+      // Next.js fetch cache - disable for Redis commands
       cache: "no-store",
     });
 
@@ -74,7 +74,7 @@ export async function redisDel(key: string): Promise<boolean> {
   return result === 1;
 }
 
-// DELETE by pattern (scan + del) — ลบ cache หลาย key ที่ match pattern
+// DELETE by pattern (scan + del) - ลบ cache หลาย key ที่ match pattern
 export async function redisDelPattern(pattern: string): Promise<number> {
   const cfg = getConfig();
   if (!cfg) return 0;
@@ -90,7 +90,7 @@ export async function redisDelPattern(pattern: string): Promise<number> {
       if (ok) deleted++;
     }
   } catch {
-    // Redis ไม่พร้อม — ไม่เป็นไร
+    // Redis ไม่พร้อม - ไม่เป็นไร
   }
 
   return deleted;

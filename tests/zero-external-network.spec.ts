@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-// Bible Vol.09 §1.2 — Zero-External-Network E2E Gate
+// Bible Vol.09 §1.2 - Zero-External-Network E2E Gate
 // Fails immediately if ANY HTTP/HTTPS request leaves localhost / 127.0.0.1.
 
 const ROUTES = [
@@ -29,7 +29,7 @@ function isLocalUrl(urlStr: string): boolean {
   }
 }
 
-test.describe("Bible Vol.09 — Zero-External-Network Sovereign Gate", () => {
+test.describe("Bible Vol.09 - Zero-External-Network Sovereign Gate", () => {
   for (const route of ROUTES) {
     test(`route ${route} makes 0 external network requests`, async ({ page }) => {
       const externalRequests: string[] = [];

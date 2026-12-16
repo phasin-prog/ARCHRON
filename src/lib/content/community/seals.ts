@@ -20,7 +20,7 @@ export const SEALS: AcademicSeal[] = [
     slug: "the-seeker",
     name: "The Seeker",
     nameThai: "ผู้แสวงหา",
-    description: "จุดเริ่มต้น — การเข้าสู่ห้องสมุด",
+    description: "จุดเริ่มต้น - การเข้าสู่ห้องสมุด",
     shape: "circle",
     color: colors.slateDark,
     level: 1,
@@ -172,7 +172,7 @@ export const SEALS: AcademicSeal[] = [
     color: colors.premium,
     level: 7,
     category: "progression",
-    requirement: "ถึง Level 7 — Architect",
+    requirement: "ถึง Level 7 - Architect",
   },
   {
     id: "the-companion",

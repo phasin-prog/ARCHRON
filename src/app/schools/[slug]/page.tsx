@@ -20,14 +20,14 @@ export async function generateMetadata({
   const { slug } = await params;
   const schools = await getPublicSchools();
   const school = schools.find((s) => s.id === slug);
-  if (!school) return { title: "ไม่พบสำนักคิด — ARCHRON" };
+  if (!school) return { title: "ไม่พบสำนักคิด | ARCHRON" };
   return {
-    title: `${school.nameTh} (${school.nameEn}) — ARCHRON`,
+    title: `${school.nameTh} (${school.nameEn}) | ARCHRON`,
     description: school.description ?? `สำนักคิด ${school.nameTh} และนักปราชญ์ในสายนี้`,
   };
 }
 
-// PRD §07 School System — รายละเอียดสำนักคิด: ประวัติ, แก่นความคิด, นักปราชญ์
+// PRD §07 School System - รายละเอียดสำนักคิด: ประวัติ, แก่นความคิด, นักปราชญ์
 export default async function SchoolDetailPage({
   params,
 }: {

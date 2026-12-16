@@ -1,4 +1,4 @@
-// app/sitemap.ts — ARCHRON Phase 20: SEO Sitemap Architecture
+// app/sitemap.ts | ARCHRON Phase 20: SEO Sitemap Architecture
 import type { MetadataRoute } from "next";
 import { getPublicEntrySummaries, getPublicReadingSets } from "@/lib/content/publishing/public-source";
 import { THEMES } from "@/lib/content/core/seeds/themes";

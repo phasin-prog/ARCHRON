@@ -1,5 +1,5 @@
 // src/lib/content/studio/knowledge-health.ts
-// ARCHRON Studio v2 — Knowledge Health Validator
+// ARCHRON Studio v2 - Knowledge Health Validator
 // ระบบประเมินและวินิจฉัยความสมบูรณ์เชิงวิชาการของเนื้อหา (Live Knowledge Health Score)
 // ออกแบบตามหลัก "Knowledge Health" ไม่ใช่ form checklist ที่กีดกันการเขียน
 
@@ -113,7 +113,7 @@ export function evaluateKnowledgeHealth(
       : wikilinkMatches.length;
 
   // ==========================================
-  // 1. Evaluate Structure (โครงสร้างมาตรฐาน) — Max 20 pts
+  // 1. Evaluate Structure (โครงสร้างมาตรฐาน) - Max 20 pts
   // ==========================================
   let structureScore = 0;
 
@@ -194,7 +194,7 @@ export function evaluateKnowledgeHealth(
   structureScore = Math.max(0, Math.min(20, structureScore));
 
   // ==========================================
-  // 2. Evaluate Academic Rigor (ความเข้มข้นเชิงวิชาการ) — Max 20 pts
+  // 2. Evaluate Academic Rigor (ความเข้มข้นเชิงวิชาการ) - Max 20 pts
   // ==========================================
   let academicScore = 0;
 
@@ -260,7 +260,7 @@ export function evaluateKnowledgeHealth(
   academicScore = Math.max(0, Math.min(20, academicScore));
 
   // ==========================================
-  // 3. Evaluate References (เอกสารและแหล่งอ้างอิง) — Max 20 pts
+  // 3. Evaluate References (เอกสารและแหล่งอ้างอิง) - Max 20 pts
   // ==========================================
   let referencesScore = 0;
 
@@ -306,7 +306,7 @@ export function evaluateKnowledgeHealth(
   }
 
   // ==========================================
-  // 4. Evaluate Relations (การเชื่อมโยงโครงข่ายความรู้) — Max 20 pts
+  // 4. Evaluate Relations (การเชื่อมโยงโครงข่ายความรู้) - Max 20 pts
   // ==========================================
   let relationsScore = 0;
 
@@ -337,7 +337,7 @@ export function evaluateKnowledgeHealth(
   }
 
   // ==========================================
-  // 5. Evaluate Terminology (ความแม่นยำของคำศัพท์) — Max 20 pts
+  // 5. Evaluate Terminology (ความแม่นยำของคำศัพท์) - Max 20 pts
   // ==========================================
   let terminologyScore = 20;
 

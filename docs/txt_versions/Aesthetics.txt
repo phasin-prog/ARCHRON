@@ -15,14 +15,14 @@ Plato
 ผลงานหลัก:
 Republic, Symposium, Phaedrus, Ion, Hippias Major, Laws
 แนวคิดสำคัญ:
-Beauty / To Kalon — ความงามในฐานะสิ่งที่ดึง soul ขึ้นสู่สิ่งสูงกว่า
-Form of Beauty — ความงามเฉพาะสิ่งชี้ไปยังความงามที่สูงกว่า
-Mimesis — ศิลปะในฐานะ imitation / representation
-Art as Dangerous Image — ศิลปะอาจปลุก passion และทำให้ soul หลงจากเหตุผล
-Poetic Inspiration — กวีอาจพูดจากแรงดลใจ ไม่ใช่ความรู้เชิงเหตุผล
-Ascent of Love — จากความงามของร่างกาย สู่ความงามของวิญญาณ ความรู้ และ Beauty itself
-Censorship in Republic — ศิลปะมีผลต่อการสร้าง character และเมือง จึงไม่ใช่เรื่องส่วนตัวล้วน ๆ
-Art and Moral Formation — ภาพ เสียง เรื่องเล่า ฝึกหรือบิด soul ได้
+Beauty / To Kalon - ความงามในฐานะสิ่งที่ดึง soul ขึ้นสู่สิ่งสูงกว่า
+Form of Beauty - ความงามเฉพาะสิ่งชี้ไปยังความงามที่สูงกว่า
+Mimesis - ศิลปะในฐานะ imitation / representation
+Art as Dangerous Image - ศิลปะอาจปลุก passion และทำให้ soul หลงจากเหตุผล
+Poetic Inspiration - กวีอาจพูดจากแรงดลใจ ไม่ใช่ความรู้เชิงเหตุผล
+Ascent of Love - จากความงามของร่างกาย สู่ความงามของวิญญาณ ความรู้ และ Beauty itself
+Censorship in Republic - ศิลปะมีผลต่อการสร้าง character และเมือง จึงไม่ใช่เรื่องส่วนตัวล้วน ๆ
+Art and Moral Formation - ภาพ เสียง เรื่องเล่า ฝึกหรือบิด soul ได้
 Plato พูดเรื่อง beauty และ art แบบตึงมาก: beauty มักถูกยกสูงใกล้ความดี แต่ poetry / mimetic art กลับถูกมองว่าอันตรายต่อ soul และเมืองได้ เพราะมันกระตุ้นภาพ อารมณ์ และ imitation มากกว่าความรู้ที่มั่นคง. SEP จึงเตือนว่าการพูดถึง “Plato’s aesthetics” ต้องระวัง เพราะ Plato ไม่มีทฤษฎี aesthetics เป็นระบบเดียว แต่กระจายคำถามเรื่อง beauty, imitation และ inspiration อยู่ในหลายบทสนทนา. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Plato ใช้กับบทความเรื่อง beauty as ascent, image danger, tarot image, symbolic beauty, aesthetic ethics, visual temptation
@@ -32,15 +32,15 @@ Aristotle
 ผลงานหลัก:
 Poetics, Rhetoric, Politics, Nicomachean Ethics
 แนวคิดสำคัญ:
-Mimesis — ศิลปะเป็นการสร้าง representation / enactment ไม่ใช่แค่ copy ตื้น ๆ
-Poetics — วิเคราะห์ tragedy, plot, character, recognition, reversal
-Catharsis — tragedy ทำงานกับ pity และ fear จนนำไปสู่การชำระ/จัดรูปอารมณ์
-Mythos / Plot — โครงเรื่องสำคัญมากต่อพลังของ tragedy
-Anagnorisis — recognition / การรู้ขึ้นมาอย่างเปลี่ยนสถานะ
-Peripeteia — reversal / จุดพลิกผัน
-Unity of Action — งานศิลปะต้องมีความเป็นองค์รวมของการกระทำ
-Art as Learning — มนุษย์เรียนรู้และพึงพอใจผ่าน mimesis
-Form and Order — ความงามสัมพันธ์กับ order, proportion, intelligibility
+Mimesis - ศิลปะเป็นการสร้าง representation / enactment ไม่ใช่แค่ copy ตื้น ๆ
+Poetics - วิเคราะห์ tragedy, plot, character, recognition, reversal
+Catharsis - tragedy ทำงานกับ pity และ fear จนนำไปสู่การชำระ/จัดรูปอารมณ์
+Mythos / Plot - โครงเรื่องสำคัญมากต่อพลังของ tragedy
+Anagnorisis - recognition / การรู้ขึ้นมาอย่างเปลี่ยนสถานะ
+Peripeteia - reversal / จุดพลิกผัน
+Unity of Action - งานศิลปะต้องมีความเป็นองค์รวมของการกระทำ
+Art as Learning - มนุษย์เรียนรู้และพึงพอใจผ่าน mimesis
+Form and Order - ความงามสัมพันธ์กับ order, proportion, intelligibility
 Aristotle ใช้คำว่า mimesis เป็นแกนใหญ่สำหรับสิ่งที่เราจะเรียกว่า art หลายชนิด เช่น painting, sculpture, music, poetry และ drama แต่ Poetics ที่เหลือมาถึงเรามุ่งหนักไปที่ tragedy และการจัดโครงเรื่อง. SEP ชี้ว่า mimesis ใน Aristotle ไม่ควรถูกแปลแคบว่า “ลอกเลียน” อย่างเดียว เพราะมีทั้งมิติการแทนภาพและการ enact / ทำให้บางการกระทำปรากฏในงานศิลปะ. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Aristotle เหมาะกับบทความเรื่อง narrative design, article structure, catharsis, tragic psychology, storytelling, tarot as symbolic plot
@@ -50,14 +50,14 @@ Kant
 ผลงานหลัก:
 Critique of Judgment, Observations on the Feeling of the Beautiful and Sublime
 แนวคิดสำคัญ:
-Judgment of Taste — การตัดสินความงามที่ตั้งอยู่บน feeling แต่เรียกร้องความเห็นร่วมบางแบบ
-Disinterested Pleasure — ความพึงพอใจที่ไม่ผูกกับการครอบครองหรือประโยชน์ตรง
-Free Play of Imagination and Understanding — ความงามเกิดจากการเล่นอย่างเสรีของ faculties
-Purposiveness without Purpose — เหมือนมีจุดมุ่งหมาย แต่ไม่ได้มี purpose ใช้งานตรง ๆ
-Universal Communicability — ความงามมีแรงเรียกร้องให้ผู้อื่นเห็นร่วม แม้ไม่ใช่กฎวิทยาศาสตร์
-The Sublime — ประสบการณ์ของสิ่งใหญ่/ทรงพลังจน imagination รับไม่หมด แล้ว reason ถูกปลุกขึ้น
-Genius — พลังสร้างงานศิลป์ที่ให้กฎแก่ศิลปะโดยไม่รู้ตัวแบบสูตร
-Aesthetic Judgment and Morality — aesthetic มีสะพานไปสู่ moral feeling บางแบบ
+Judgment of Taste - การตัดสินความงามที่ตั้งอยู่บน feeling แต่เรียกร้องความเห็นร่วมบางแบบ
+Disinterested Pleasure - ความพึงพอใจที่ไม่ผูกกับการครอบครองหรือประโยชน์ตรง
+Free Play of Imagination and Understanding - ความงามเกิดจากการเล่นอย่างเสรีของ faculties
+Purposiveness without Purpose - เหมือนมีจุดมุ่งหมาย แต่ไม่ได้มี purpose ใช้งานตรง ๆ
+Universal Communicability - ความงามมีแรงเรียกร้องให้ผู้อื่นเห็นร่วม แม้ไม่ใช่กฎวิทยาศาสตร์
+The Sublime - ประสบการณ์ของสิ่งใหญ่/ทรงพลังจน imagination รับไม่หมด แล้ว reason ถูกปลุกขึ้น
+Genius - พลังสร้างงานศิลป์ที่ให้กฎแก่ศิลปะโดยไม่รู้ตัวแบบสูตร
+Aesthetic Judgment and Morality - aesthetic มีสะพานไปสู่ moral feeling บางแบบ
 Kant วาง aesthetics อย่างเป็นระบบใน Critique of Judgment โดยแยกการตัดสิน beautiful กับ sublime และอธิบาย judgment of beauty ว่าเป็นการตัดสินที่ตั้งบน feeling of pleasure ไม่ใช่ cognitive judgment แบบตรรกะ ส่วน sublime เป็นประสบการณ์ที่ imagination ถูกทำให้ไม่พอ แต่ reason กลับรู้สึกถึงพลังที่เกินธรรมชาติในตัวเรา. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Kant สำคัญมากกับ UI/UX, typography, beauty, sublime, motion, visual atmosphere เพราะเขาช่วยแยก “สวยเพราะชอบส่วนตัว” ออกจาก “สวยแบบมีแรงสื่อสารร่วม”
@@ -67,14 +67,14 @@ Hegel
 ผลงานหลัก:
 Lectures on Aesthetics, Phenomenology of Spirit, Encyclopedia of the Philosophical Sciences
 แนวคิดสำคัญ:
-Art as Sensuous Appearance of Idea — ศิลปะทำให้ Idea / Spirit ปรากฏผ่านรูปสัมผัส
-Beauty as Sensuous Manifestation of Freedom — ความงามสัมพันธ์กับการปรากฏของ spirit และ freedom
-Symbolic Art — รูปยังไม่พอดีกับความหมาย เช่น ศิลปะอียิปต์/สถาปัตยกรรมใหญ่
-Classical Art — form และ spirit กลมกลืนสูง เช่น Greek sculpture
-Romantic Art — interiority / inward freedom สูงกว่ารูปสัมผัสภายนอก
-End of Art Thesis — ศิลปะไม่ใช่รูปสูงสุดของการเปิดเผย truth อีกต่อไปเมื่อเทียบกับ religion/philosophy
-Art History as Development of Spirit — ประวัติศาสตร์ศิลปะมีตรรกะของการคลี่ตัว
-Inner Life and Expression — ศิลปะสมัย romantic เปิดความลึกภายในมากขึ้น
+Art as Sensuous Appearance of Idea - ศิลปะทำให้ Idea / Spirit ปรากฏผ่านรูปสัมผัส
+Beauty as Sensuous Manifestation of Freedom - ความงามสัมพันธ์กับการปรากฏของ spirit และ freedom
+Symbolic Art - รูปยังไม่พอดีกับความหมาย เช่น ศิลปะอียิปต์/สถาปัตยกรรมใหญ่
+Classical Art - form และ spirit กลมกลืนสูง เช่น Greek sculpture
+Romantic Art - interiority / inward freedom สูงกว่ารูปสัมผัสภายนอก
+End of Art Thesis - ศิลปะไม่ใช่รูปสูงสุดของการเปิดเผย truth อีกต่อไปเมื่อเทียบกับ religion/philosophy
+Art History as Development of Spirit - ประวัติศาสตร์ศิลปะมีตรรกะของการคลี่ตัว
+Inner Life and Expression - ศิลปะสมัย romantic เปิดความลึกภายในมากขึ้น
 Hegel มอง art เป็น sensuous expression ของ freedom / spirit และแบ่งรูปแบบใหญ่ของ art เป็น symbolic, classical และ romantic โดย romantic art แสดง freedom ภายในมากขึ้น แต่ก็ทำให้ art เริ่มชี้เกินตัวมันไปสู่ religion และ philosophy. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Hegel เหมาะกับบทความเรื่อง art history, symbolic image, spiritual form, website as sensuous idea, beauty and freedom
@@ -84,14 +84,14 @@ Schopenhauer
 ผลงานหลัก:
 The World as Will and Representation โดยเฉพาะ Book III, และบทเสริมในเล่มสอง
 แนวคิดสำคัญ:
-Will and Representation — โลกในฐานะ will และโลกในฐานะ representation
-Aesthetic Contemplation — การพิจารณางานศิลปะทำให้เราหลุดชั่วคราวจากแรงอยากของ will
-Will-less Perception — การรับรู้แบบไม่ถูกความปรารถนาส่วนตัวลากไป
-Platonic Ideas — ศิลปะทำให้เราเห็น Idea มากกว่าสิ่งเฉพาะ
-Genius — ความสามารถเห็นสิ่งต่าง ๆ ในฐานะ Idea
-Hierarchy of Arts — ศิลปะแต่ละชนิดเปิดระดับต่าง ๆ ของ will
-Music as Direct Objectification of Will — music มีสถานะพิเศษ เพราะไม่ใช่แค่ representation ของ appearance
-Aesthetic Release from Suffering — ศิลปะบรรเทาทุกข์จากการถูก will ขับเคลื่อน
+Will and Representation - โลกในฐานะ will และโลกในฐานะ representation
+Aesthetic Contemplation - การพิจารณางานศิลปะทำให้เราหลุดชั่วคราวจากแรงอยากของ will
+Will-less Perception - การรับรู้แบบไม่ถูกความปรารถนาส่วนตัวลากไป
+Platonic Ideas - ศิลปะทำให้เราเห็น Idea มากกว่าสิ่งเฉพาะ
+Genius - ความสามารถเห็นสิ่งต่าง ๆ ในฐานะ Idea
+Hierarchy of Arts - ศิลปะแต่ละชนิดเปิดระดับต่าง ๆ ของ will
+Music as Direct Objectification of Will - music มีสถานะพิเศษ เพราะไม่ใช่แค่ representation ของ appearance
+Aesthetic Release from Suffering - ศิลปะบรรเทาทุกข์จากการถูก will ขับเคลื่อน
 Schopenhauer’s aesthetics เป็นส่วนหนึ่งของระบบ metaphysics เรื่อง will/representation และ SEP ระบุว่างานของเขาว่าด้วยทั้ง beautiful, sublime, hierarchy of arts, genius, music และความสัมพันธ์ระหว่าง aesthetics กับ ethics. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Schopenhauer เหมาะกับบทความเรื่อง music, suffering, aesthetic contemplation, will, art as temporary liberation, mood design
@@ -101,14 +101,14 @@ Nietzsche
 ผลงานหลัก:
 The Birth of Tragedy, The Gay Science, Thus Spoke Zarathustra, Beyond Good and Evil, Twilight of the Idols, The Case of Wagner
 แนวคิดสำคัญ:
-Apollonian — form, image, individuation, measure, dream
-Dionysian — ecstasy, music, intoxication, deindividuation, tragic truth
-Greek Tragedy — การรวมแรง Apollonian กับ Dionysian
-Aesthetic Justification of Existence — ชีวิตอาจทนได้ผ่านการให้รูปทางศิลปะ
-Art against Nihilism — ศิลปะเป็นพลังรับมือความจริงที่โหดเกินเหตุผลเปล่า ๆ
-Critique of Socratism — เหตุผลที่เชื่อว่าทุกอย่างแก้ได้ด้วยความรู้ อาจฆ่า tragedy
-Art and Health — ศิลปะบอกสุขภาพหรือความป่วยของ culture ได้
-Style as Life — style ไม่ใช่ผิว แต่เป็นวิธีจัดรูปชีวิต
+Apollonian - form, image, individuation, measure, dream
+Dionysian - ecstasy, music, intoxication, deindividuation, tragic truth
+Greek Tragedy - การรวมแรง Apollonian กับ Dionysian
+Aesthetic Justification of Existence - ชีวิตอาจทนได้ผ่านการให้รูปทางศิลปะ
+Art against Nihilism - ศิลปะเป็นพลังรับมือความจริงที่โหดเกินเหตุผลเปล่า ๆ
+Critique of Socratism - เหตุผลที่เชื่อว่าทุกอย่างแก้ได้ด้วยความรู้ อาจฆ่า tragedy
+Art and Health - ศิลปะบอกสุขภาพหรือความป่วยของ culture ได้
+Style as Life - style ไม่ใช่ผิว แต่เป็นวิธีจัดรูปชีวิต
 Nietzsche เริ่มงานปรัชญาด้วย The Birth of Tragedy และ aesthetics อยู่กลางความคิดของเขาอย่างต่อเนื่อง โดย SEP ระบุว่าแกนสำคัญช่วงต้นคือ Apollonian/Dionysian, tragedy, pessimism และ aesthetic justification of existence. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Nietzsche เหมาะมากกับ writing style, soul aesthetics, tragic article, symbolic visual, Dionysian/Apollonian UI, anti-flat rationality
@@ -118,31 +118,31 @@ John Dewey
 ผลงานหลัก:
 Art as Experience, Experience and Nature, Democracy and Education
 แนวคิดสำคัญ:
-Art as Experience — ศิลปะไม่ใช่แค่วัตถุในพิพิธภัณฑ์ แต่เป็นประสบการณ์ที่มีชีวิต
-Aesthetic Experience — ประสบการณ์ที่มีจังหวะ การพัฒนา tension และ fulfillment
-Organism–Environment Interaction — aesthetic เกิดจากการปฏิสัมพันธ์ของสิ่งมีชีวิตกับโลก
-Against Museum Conception of Art — ต่อต้านการแยก art ออกจากชีวิตประจำวัน
-Rhythm — จังหวะมีบทบาทต่อ psychic life และ expression
-Doing and Undergoing — ประสบการณ์งามเกิดจากการกระทำและการรับผลที่สอดจังหวะกัน
-Art and Everyday Life — ความงามไม่ได้จำกัดอยู่ใน fine art
-Education and Aesthetic Form — ประสบการณ์ที่ดีฝึก perception และ meaning
+Art as Experience - ศิลปะไม่ใช่แค่วัตถุในพิพิธภัณฑ์ แต่เป็นประสบการณ์ที่มีชีวิต
+Aesthetic Experience - ประสบการณ์ที่มีจังหวะ การพัฒนา tension และ fulfillment
+Organism-Environment Interaction - aesthetic เกิดจากการปฏิสัมพันธ์ของสิ่งมีชีวิตกับโลก
+Against Museum Conception of Art - ต่อต้านการแยก art ออกจากชีวิตประจำวัน
+Rhythm - จังหวะมีบทบาทต่อ psychic life และ expression
+Doing and Undergoing - ประสบการณ์งามเกิดจากการกระทำและการรับผลที่สอดจังหวะกัน
+Art and Everyday Life - ความงามไม่ได้จำกัดอยู่ใน fine art
+Education and Aesthetic Form - ประสบการณ์ที่ดีฝึก perception และ meaning
 Dewey’s Art as Experience เป็นงาน aesthetics สำคัญของศตวรรษที่ 20 และ SEP ระบุว่าเขาขยาย aesthetic experience ออกจาก fine art ไปสู่ popular culture, environment และ everyday life โดยมอง experience เป็น interaction ระหว่าง organism กับ environment ไม่ใช่แค่ sensation แยก ๆ. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Dewey เหมาะกับ UI/UX, article flow, reading experience, web design, learning system, motion design มากที่สุดคนหนึ่ง
 ประโยคใช้งานเว็บ:
-Dewey ทำให้เว็บหนึ่งหน้าไม่ใช่แค่ layout แต่เป็น experience ที่มีจังหวะ แรงตึง การไหล การพัก และการคลี่คลาย — ถ้าประสบการณ์อ่านขาด ๆ ตาย ๆ งานออกแบบก็ยังไม่เป็นศิลปะของการรับรู้
+Dewey ทำให้เว็บหนึ่งหน้าไม่ใช่แค่ layout แต่เป็น experience ที่มีจังหวะ แรงตึง การไหล การพัก และการคลี่คลาย - ถ้าประสบการณ์อ่านขาด ๆ ตาย ๆ งานออกแบบก็ยังไม่เป็นศิลปะของการรับรู้
 Susanne Langer
 ผลงานหลัก:
 Philosophy in a New Key, Feeling and Form, Problems of Art, Mind: An Essay on Human Feeling
 แนวคิดสำคัญ:
-Symbolic Form — มนุษย์อยู่ด้วย symbol ไม่ใช่แค่ sense data
-Presentational Symbol — ศิลปะสื่อความหมายแบบไม่เป็นประโยค ไม่เหมือนภาษา discursive
-Art as Symbol of Feeling — งานศิลปะให้ form แก่ feeling
-Virtual Forms — ศิลปะสร้างรูปเสมือนของ feeling, motion, time, life-pattern
-Music as Form of Feeling — ดนตรีไม่แปลความรู้สึกเป็นคำ แต่จัดรูปความรู้สึกให้รับรู้ได้
-Discursive vs Presentational Symbolism — ภาษาแนวคิดกับสัญลักษณ์ภาพ/เสียงทำงานต่างกัน
-Form and Emotion — ความรู้สึกมีโครงสร้าง ไม่ใช่ก้อนอารมณ์ดิบ
-Art and Mind — ศิลปะเกี่ยวข้องกับ evolution ของ symbolic mentality
+Symbolic Form - มนุษย์อยู่ด้วย symbol ไม่ใช่แค่ sense data
+Presentational Symbol - ศิลปะสื่อความหมายแบบไม่เป็นประโยค ไม่เหมือนภาษา discursive
+Art as Symbol of Feeling - งานศิลปะให้ form แก่ feeling
+Virtual Forms - ศิลปะสร้างรูปเสมือนของ feeling, motion, time, life-pattern
+Music as Form of Feeling - ดนตรีไม่แปลความรู้สึกเป็นคำ แต่จัดรูปความรู้สึกให้รับรู้ได้
+Discursive vs Presentational Symbolism - ภาษาแนวคิดกับสัญลักษณ์ภาพ/เสียงทำงานต่างกัน
+Form and Emotion - ความรู้สึกมีโครงสร้าง ไม่ใช่ก้อนอารมณ์ดิบ
+Art and Mind - ศิลปะเกี่ยวข้องกับ evolution ของ symbolic mentality
 Langer เป็นนักปรัชญาอเมริกันที่วิเคราะห์ language, mind, art และ ritual ผ่าน symbolic form; SEP ระบุว่าเธอเห็น art เป็น presentational symbols ที่สื่อรูปแบบของ feeling, motion, time และ sentient life โดยไม่แปลเป็น propositional content แบบภาษา discursive. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Langer สำคัญมากกับ tarot image, symbolic art, UI atmosphere, music, writing rhythm, soul aesthetics เพราะเธอให้ภาษาว่า image/เสียง/รูปแบบ “คิด” ได้โดยไม่ต้องกลายเป็นประโยค
@@ -152,15 +152,15 @@ Nelson Goodman
 ผลงานหลัก:
 Languages of Art, Ways of Worldmaking, Fact, Fiction, and Forecast
 แนวคิดสำคัญ:
-Art as Symbol System — งานศิลปะทำงานผ่านระบบสัญลักษณ์
-Aesthetics as Epistemology — aesthetics เป็นส่วนหนึ่งของการรู้และสร้างโลก
-Worldmaking — เราสร้างโลกผ่านระบบสัญลักษณ์หลายแบบ
-Denotation — symbol อ้างถึงสิ่งหนึ่ง
-Exemplification — งานแสดงคุณสมบัติที่มันมีและชี้ให้ดู
-Expression — การแสดงออกเป็นรูปหนึ่งของ exemplification เชิง metaphor
-Notation — ระบบสัญลักษณ์ที่มีความแม่นและเงื่อนไขเฉพาะ เช่น music notation
-Autographic / Allographic Arts — ศิลปะที่สำเนา/ต้นฉบับมีสถานะต่างกัน
-Art and Cognition — ศิลปะไม่ใช่แค่ emotion แต่เป็นวิธีเข้าใจโลก
+Art as Symbol System - งานศิลปะทำงานผ่านระบบสัญลักษณ์
+Aesthetics as Epistemology - aesthetics เป็นส่วนหนึ่งของการรู้และสร้างโลก
+Worldmaking - เราสร้างโลกผ่านระบบสัญลักษณ์หลายแบบ
+Denotation - symbol อ้างถึงสิ่งหนึ่ง
+Exemplification - งานแสดงคุณสมบัติที่มันมีและชี้ให้ดู
+Expression - การแสดงออกเป็นรูปหนึ่งของ exemplification เชิง metaphor
+Notation - ระบบสัญลักษณ์ที่มีความแม่นและเงื่อนไขเฉพาะ เช่น music notation
+Autographic / Allographic Arts - ศิลปะที่สำเนา/ต้นฉบับมีสถานะต่างกัน
+Art and Cognition - ศิลปะไม่ใช่แค่ emotion แต่เป็นวิธีเข้าใจโลก
 Goodman’s Languages of Art เป็นจุดเปลี่ยนสำคัญของ analytic aesthetics และ SEP ระบุว่าเขาเห็นศิลปะเป็นระบบสัญลักษณ์ที่ช่วยให้เราค้นพบหรือสร้างโลกที่เราอยู่ จน aesthetics กลายเป็นสาขาหนึ่งของ epistemology มากกว่าเรื่องรสนิยมเปล่า ๆ. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Goodman เหมาะมากกับ icon system, UI semiotics, tarot symbol, diagrams, visual wiki, ontology ของภาพในเว็บ
@@ -170,14 +170,14 @@ Arthur Danto
 ผลงานหลัก:
 The Transfiguration of the Commonplace, After the End of Art, The Abuse of Beauty, The Philosophical Disenfranchisement of Art
 แนวคิดสำคัญ:
-Artworld — สิ่งหนึ่งเป็น art ได้ในบริบทของโลกศิลปะและทฤษฎีที่ทำให้มันถูกเห็นเช่นนั้น
-Indiscernibles — วัตถุสองชิ้นดูเหมือนกัน แต่ชิ้นหนึ่งเป็น art อีกชิ้นไม่เป็น เพราะบริบท/ความหมายต่างกัน
-Embodied Meaning — งานศิลปะเป็นความหมายที่ embodied ในวัตถุ/รูปแบบ
-End of Art — ไม่ใช่ศิลปะหยุดเกิด แต่ master narrative ของ art history สิ้นอำนาจ
-Post-historical Art — หลังจากไม่มีรูปแบบเดียวที่จำเป็นต้องเป็น “ขั้นต่อไป” ของศิลปะ
-Warhol / Brillo Box — จุดสำคัญที่ทำให้คำถาม “อะไรคือ art” กลายเป็นปรัชญา
-Beauty Not Essential to Art — art ไม่จำเป็นต้องสวย
-Interpretation and Ontology of Art — การตีความมีส่วนต่อการเป็นงานศิลปะ
+Artworld - สิ่งหนึ่งเป็น art ได้ในบริบทของโลกศิลปะและทฤษฎีที่ทำให้มันถูกเห็นเช่นนั้น
+Indiscernibles - วัตถุสองชิ้นดูเหมือนกัน แต่ชิ้นหนึ่งเป็น art อีกชิ้นไม่เป็น เพราะบริบท/ความหมายต่างกัน
+Embodied Meaning - งานศิลปะเป็นความหมายที่ embodied ในวัตถุ/รูปแบบ
+End of Art - ไม่ใช่ศิลปะหยุดเกิด แต่ master narrative ของ art history สิ้นอำนาจ
+Post-historical Art - หลังจากไม่มีรูปแบบเดียวที่จำเป็นต้องเป็น “ขั้นต่อไป” ของศิลปะ
+Warhol / Brillo Box - จุดสำคัญที่ทำให้คำถาม “อะไรคือ art” กลายเป็นปรัชญา
+Beauty Not Essential to Art - art ไม่จำเป็นต้องสวย
+Interpretation and Ontology of Art - การตีความมีส่วนต่อการเป็นงานศิลปะ
 Danto โด่งดังจากการอ่าน Warhol และ Brillo Box ว่าเปิดปัญหาว่าอะไรทำให้วัตถุหนึ่งเป็น art เมื่อมันแทบไม่ต่างจากวัตถุธรรมดาในเชิงรูปลักษณ์; งานของเขาโยงกับ thesis เรื่อง “end of art” ในความหมายว่าประวัติศาสตร์ศิลปะแบบมีทิศทางบังคับหรือ master narrative หมดอำนาจ ไม่ใช่ว่าศิลปะจะหยุดถูกสร้าง. (The New Yorker)
 เหมาะกับเว็บเรา:
 Danto เหมาะกับ AI image, design object, tarot card, website aesthetic, art vs content, image with meaning vs decorative asset

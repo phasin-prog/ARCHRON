@@ -1,4 +1,4 @@
-# Supabase + Clerk Setup — Editor v1 (E0)
+# Supabase + Clerk Setup - Editor v1 (E0)
 
 คู่มือตั้งค่าให้ผู้เขียนแก้ได้เฉพาะเนื้อหาของตน (ownership ผ่าน RLS) โดยใช้ Clerk เป็น auth
 
@@ -53,5 +53,5 @@ export function useSupabase() {
 - published เห็นได้ทุกคน
 
 ## หมายเหตุ
-- author_id เก็บเป็น Clerk user id (เช่น `user_xxx`) — เซ็ตตอน insert จาก `auth()` ฝั่ง server หรือ session ฝั่ง client
-- ขั้นตอนนี้คือ **E0 (High Risk Scope)** — เมื่อรัน schema + เชื่อม auth เสร็จ แจ้ง Orchestrator เพื่อเดิน E1 (data layer) ต่อ
+- author_id เก็บเป็น Clerk user id (เช่น `user_xxx`) - เซ็ตตอน insert จาก `auth()` ฝั่ง server หรือ session ฝั่ง client
+- ขั้นตอนนี้คือ **E0 (High Risk Scope)** - เมื่อรัน schema + เชื่อม auth เสร็จ แจ้ง Orchestrator เพื่อเดิน E1 (data layer) ต่อ

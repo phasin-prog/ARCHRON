@@ -1,4 +1,4 @@
-# Guide Pricing Editor — Design Spec
+# Guide Pricing Editor - Design Spec
 
 ## Goal
 ให้ข้อมูลส่วนราคา (Standard Rate) และกิจกรรมพิเศษ (Special Event) ในหน้า Guide สามารถแก้ไขผ่าน Studio Editor ได้ โดยไม่ต้องแก้ SQL schema

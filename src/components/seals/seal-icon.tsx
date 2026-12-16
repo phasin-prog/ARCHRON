@@ -73,7 +73,7 @@ export function SealIcon({ seal, size = 64, isLocked = false, className = "" }: 
   return (
     <span
       role="img"
-      aria-label={`${seal.nameThai} — ${seal.description}`}
+      aria-label={`${seal.nameThai} - ${seal.description}`}
       className={`inline-flex items-center justify-center shrink-0 select-none ${className}`}
       style={{
         width: size,

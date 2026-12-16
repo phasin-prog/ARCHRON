@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const entry = await getPublicEntryBySlug(slug);
   if (!entry || entry.contentType !== "book" || !isLibraryEntry(entry)) {
-    return { title: "ไม่พบหนังสือ — ARCHRON" };
+    return { title: "ไม่พบหนังสือ | ARCHRON" };
   }
   return generatePageMetadata(entry);
 }

@@ -1,4 +1,4 @@
-# Remove `school` Content Type + Dashboard Delete Redesign — Implementation Plan
+# Remove `school` Content Type + Dashboard Delete Redesign - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -15,12 +15,12 @@
 - **No `any`:** ESLint flat config rejects stray `any`. Use proper types or `unknown` casts.
 - **Preserved (DO NOT TOUCH):** `src/lib/content/core/seeds/schools.ts`, `src/lib/content/core/registry.ts` (node-type:"school" entries), `src/lib/content/reading/graph.ts` NODE_TYPE_ORDER, `src/lib/content/utils/colors.ts` `school` color, `src/components/content-card.tsx`/`concept-card.tsx`/`concepts-browser.tsx`/`discover-grid.tsx` node-type "school" labels, `src/components/timeline/timeline-browser.tsx` `school` field, `src/lib/content/core/seeds/theories.ts` icon name "school", `src/lib/content/utils/external-links.ts` icon name "school", `editor-form.tsx` `show.school`/`schoolMeta`/`SCHOOL_OPTIONS`.
 - **Build/Lint green before commit:** `npm run lint` and `npm run build` must both pass.
-- **No commits unless explicitly instructed.** Each task ends with a `git add` + `git commit` step as a checkpoint — the implementer runs it only when the user has authorized commits.
+- **No commits unless explicitly instructed.** Each task ends with a `git add` + `git commit` step as a checkpoint - the implementer runs it only when the user has authorized commits.
 - **Run commands from the repo root** `C:\Users\User\Desktop\Archron\Archon`.
 
 ---
 
-## Slice A — Remove `school` content type
+## Slice A - Remove `school` content type
 
 ### Task A1: Remove `schoolSchema` from `content-schemas.ts`
 
@@ -63,7 +63,7 @@ export const entrySchema = z.discriminatedUnion("contentType", [
 - [ ] **Step 3: Verify typecheck**
 
 Run: `npx tsc --noEmit`
-Expected: PASS (no new errors — `schoolSchema` was only consumed by `content.ts` which still imports it, so errors will surface there; this task's own file is clean. If `tsc` complains about `content.ts`, continue to Task A2 which fixes that file.)
+Expected: PASS (no new errors - `schoolSchema` was only consumed by `content.ts` which still imports it, so errors will surface there; this task's own file is clean. If `tsc` complains about `content.ts`, continue to Task A2 which fixes that file.)
 
 - [ ] **Step 4: Commit**
 
@@ -130,7 +130,7 @@ Delete the line `export function isSchool(e: DiscriminatedEntry): e is SchoolEnt
 - [ ] **Step 6: Verify typecheck**
 
 Run: `npx tsc --noEmit`
-Expected: Errors in `src/lib/content/seo/structured-data.ts` (imports `isSchool`) — these will be fixed in Task A7. Other errors should reference `isSchool`/`SchoolEntry`/`schoolSchema` which will all be resolved by the end of Slice A. Continue.
+Expected: Errors in `src/lib/content/seo/structured-data.ts` (imports `isSchool`) - these will be fixed in Task A7. Other errors should reference `isSchool`/`SchoolEntry`/`schoolSchema` which will all be resolved by the end of Slice A. Continue.
 
 - [ ] **Step 7: Commit**
 
@@ -147,7 +147,7 @@ git commit -m "refactor(types): drop school content type from ContentType union"
 - Modify: `src/lib/content/core/cosmology.ts:46` (CONTENT_TYPE_META), `:162-170` (KnowledgeObjectClass), `:180-201` (classifyKnowledgeObject)
 
 **Interfaces:**
-- Produces: `contentTypeMeta("school")` returns the fallback `{ icon: "article", accent: COSMOLOGY_ACCENT.psyche, label: "school" }` (acceptable — no new school entries are created). `classifyKnowledgeObject("school")` returns `"article"` (the default). `nodeTypeAccent("school")` and `nodeTypeCosmology("school")` still return school-node colors (preserved for concept-registry nodes).
+- Produces: `contentTypeMeta("school")` returns the fallback `{ icon: "article", accent: COSMOLOGY_ACCENT.psyche, label: "school" }` (acceptable - no new school entries are created). `classifyKnowledgeObject("school")` returns `"article"` (the default). `nodeTypeAccent("school")` and `nodeTypeCosmology("school")` still return school-node colors (preserved for concept-registry nodes).
 
 - [ ] **Step 1: Remove the `school` entry from `CONTENT_TYPE_META`**
 
@@ -183,7 +183,7 @@ Delete these lines from the switch:
 
 - [ ] **Step 4: Verify `nodeTypeAccent` and `nodeTypeCosmology` still have their `case "school"` branches**
 
-Read `src/lib/content/core/cosmology.ts:110-148` and confirm both functions still contain `case "school": return colors.forestGreen;` and `case "school": return "mercurius";` respectively. DO NOT remove these — they serve concept-registry `nodeType:"school"` nodes.
+Read `src/lib/content/core/cosmology.ts:110-148` and confirm both functions still contain `case "school": return colors.forestGreen;` and `case "school": return "mercurius";` respectively. DO NOT remove these - they serve concept-registry `nodeType:"school"` nodes.
 
 - [ ] **Step 5: Verify typecheck**
 
@@ -206,7 +206,7 @@ git commit -m "refactor(cosmology): remove school content-type meta and ontology
 - Modify: `src/lib/content/publishing/draft-mapper.ts:132-145` (remove `if (entry.contentType === "school")` block)
 
 **Interfaces:**
-- Produces: `rowToEntry` no longer returns a `school` entry; a DB row with `content_type='school'` would fall through to the default case (acceptable — no new school rows are created). `entryToDraft` no longer has a school branch; a school entry would fall through to the final fallback return (acceptable for the same reason).
+- Produces: `rowToEntry` no longer returns a `school` entry; a DB row with `content_type='school'` would fall through to the default case (acceptable - no new school rows are created). `entryToDraft` no longer has a school branch; a school entry would fall through to the final fallback return (acceptable for the same reason).
 
 - [ ] **Step 1: Remove the `case "school":` block from `entry-mapper.ts`**
 
@@ -229,7 +229,7 @@ Open `src/lib/content/publishing/entry-mapper.ts`. Find the `case "school":` blo
       };
 ```
 
-Leave `case "article":` (which follows it) and the `school: r.school ?? undefined,` field inside `case "article"` — that is the affiliation field, not the content type.
+Leave `case "article":` (which follows it) and the `school: r.school ?? undefined,` field inside `case "article"` - that is the affiliation field, not the content type.
 
 - [ ] **Step 2: Remove the `if (entry.contentType === "school")` block from `draft-mapper.ts`**
 
@@ -257,7 +257,7 @@ Leave `if (entry.contentType === "article")` (which follows) intact.
 - [ ] **Step 3: Verify typecheck**
 
 Run: `npx tsc --noEmit`
-Expected: No new errors from these two files. The mapper `switch` is exhaustive on the remaining content types; TypeScript may warn about non-exhaustive if it can prove the union — if so, the `default`/fallback return at the end of each function covers it.
+Expected: No new errors from these two files. The mapper `switch` is exhaustive on the remaining content types; TypeScript may warn about non-exhaustive if it can prove the union - if so, the `default`/fallback return at the end of each function covers it.
 
 - [ ] **Step 4: Commit**
 
@@ -282,7 +282,7 @@ Open `src/lib/content/publishing/public-source.ts`. Find the `getPublicSchools` 
 
 ```ts
 // ดึงข้อมูลสำนักคิดและนักปราชญ์จาก static SCHOOLS seed
-// (school content type ถูกปลดออกแล้ว — /thinkers ใช้ seed เท่านั้น)
+// (school content type ถูกปลดออกแล้ว - /thinkers ใช้ seed เท่านั้น)
 export const getPublicSchools = cache(
   unstable_cache(
     async (): Promise<School[]> => {
@@ -298,7 +298,7 @@ Keep the `cache` and `unstable_cache` wrappers (same tags/revalidate). Remove th
 
 - [ ] **Step 2: Verify imports still used**
 
-Check that `School` (from `@/lib/content/core/seeds/schools`) and `staticSchools` (same import) are still imported — they are still used by the new body. `DiscriminatedEntry` is still imported and used by `getPublicEntries`/`getPublicEntryBySlug` in the same file — do not remove it.
+Check that `School` (from `@/lib/content/core/seeds/schools`) and `staticSchools` (same import) are still imported - they are still used by the new body. `DiscriminatedEntry` is still imported and used by `getPublicEntries`/`getPublicEntryBySlug` in the same file - do not remove it.
 
 - [ ] **Step 3: Verify typecheck**
 
@@ -320,7 +320,7 @@ git commit -m "refactor(public-source): simplify getPublicSchools to seed-only"
 - Modify: `src/lib/content/seo/structured-data.ts:1-4` (import), `:77-87` (schoolLd function)
 
 **Interfaces:**
-- Produces: `structured-data.ts` no longer exports `schoolLd` (already dead code — zero call sites). `isSchool` no longer imported.
+- Produces: `structured-data.ts` no longer exports `schoolLd` (already dead code - zero call sites). `isSchool` no longer imported.
 
 - [ ] **Step 1: Remove `isSchool` from the import**
 
@@ -361,7 +361,7 @@ export function schoolLd(entry: DiscriminatedEntry) {
 - [ ] **Step 3: Verify typecheck**
 
 Run: `npx tsc --noEmit`
-Expected: No new errors from this file. (If `DiscriminatedEntry` becomes unused, leave the import — it is used by `articleLd`/`personLd`/`bookLd` signatures.)
+Expected: No new errors from this file. (If `DiscriminatedEntry` becomes unused, leave the import - it is used by `articleLd`/`personLd`/`bookLd` signatures.)
 
 - [ ] **Step 4: Commit**
 
@@ -386,7 +386,7 @@ Open `src/lib/content/seo/metadata.ts`. Find lines 17-19 and delete:
 
 ```ts
   if (entry.contentType === "school") {
-    return (entry as any).shortDescription ?? `สำนักคิด ${entry.title} — ARCHRON`;
+    return (entry as any).shortDescription ?? `สำนักคิด ${entry.title} | ARCHRON`;
   }
 ```
 
@@ -428,7 +428,7 @@ Open `src/lib/content/reading/reading-db.ts`. In `getReadingStats`:
 
 ```ts
   // distinctSchools (การประมาณ): นับ distinct slug ของเนื้อหาที่ content_type='school'
-  // ที่อ่านจบ — schools ถูกแทนด้วย entry content_type='school' (ดู entries/public-source)
+  // ที่อ่านจบ - schools ถูกแทนด้วย entry content_type='school' (ดู entries/public-source)
   // ถ้าภายหลังต้องการนับ "สำนักคิดที่เกี่ยวข้องกับบทความ" ให้ปรับ mapping ตรงนี้
   const schoolSlugs = new Set(
     rows.filter((r) => r.content_type === "school").map((r) => r.slug),
@@ -484,7 +484,7 @@ Open `src/app/profile/page.tsx`. Find line 180 and remove `distinctSchools: numb
   stats: { completed: number; streakDays: number; readManifesto: boolean };
 ```
 
-`stats.distinctSchools` is never read in JSX (verify with `rg "stats\.distinctSchools" src/app/profile/page.tsx` — should return zero hits), so no JSX change is needed.
+`stats.distinctSchools` is never read in JSX (verify with `rg "stats\.distinctSchools" src/app/profile/page.tsx` - should return zero hits), so no JSX change is needed.
 
 - [ ] **Step 4: Verify typecheck**
 
@@ -567,7 +567,7 @@ const CONTENT_TYPES = [
 ];
 ```
 
-**Do NOT** remove `schoolMeta`, `SCHOOL_OPTIONS`, `THINKER_OPTIONS`, or the `{show.school && (...)}` section — those are the affiliated-school field for other content types and depend on `SCHOOLS` seed.
+**Do NOT** remove `schoolMeta`, `SCHOOL_OPTIONS`, `THINKER_OPTIONS`, or the `{show.school && (...)}` section - those are the affiliated-school field for other content types and depend on `SCHOOLS` seed.
 
 - [ ] **Step 2: Remove `listEntriesByTypeAction` from `dashboard-actions.ts`**
 
@@ -607,12 +607,12 @@ In the same file, find the `typeLabel` map and remove `school: "สำนัก�
 - [ ] **Step 6: Verify typecheck**
 
 Run: `npx tsc --noEmit`
-Expected: No new errors. `colors` import may still be used by other `typeAccent` entries — leave it.
+Expected: No new errors. `colors` import may still be used by other `typeAccent` entries - leave it.
 
 - [ ] **Step 7: Verify lint**
 
 Run: `npm run lint`
-Expected: PASS (no unused imports — confirm `listEntriesByTypeAction` is not imported anywhere else with `rg "listEntriesByTypeAction" src/`).
+Expected: PASS (no unused imports - confirm `listEntriesByTypeAction` is not imported anywhere else with `rg "listEntriesByTypeAction" src/`).
 
 - [ ] **Step 8: Commit**
 
@@ -625,7 +625,7 @@ git commit -m "refactor(studio): remove school content type from editor and dash
 
 ### Task A11: Slice A verification gate
 
-**Files:** None modified — verification only.
+**Files:** None modified - verification only.
 
 - [ ] **Step 1: Grep audit for removed identifiers**
 
@@ -635,7 +635,7 @@ Expected: zero hits.
 - [ ] **Step 2: Grep audit for content-type `school` logic**
 
 Run: `rg "contentType.*===.*\"school\"|content_type.*\"school\"|case \"school\"|z\.literal\(\"school\"\)" src/`
-Expected: zero hits in content-type logic. (Node-type uses like `nodeType: "school"` in `registry.ts` and `NODE_TYPE_ORDER` in `graph.ts` are expected and retained — confirm they are the only remaining `school` references.)
+Expected: zero hits in content-type logic. (Node-type uses like `nodeType: "school"` in `registry.ts` and `NODE_TYPE_ORDER` in `graph.ts` are expected and retained - confirm they are the only remaining `school` references.)
 
 - [ ] **Step 3: Full typecheck**
 
@@ -655,11 +655,11 @@ Expected: PASS.
 - [ ] **Step 6: Manual smoke check (optional, if dev server available)**
 
 Start `npm run dev`. Visit:
-- `/thinkers` — should still render the thinkers index (seed-fed).
-- `/thinkers/[any-slug]` — should still render a thinker page.
-- `/concepts` — should still list school-type concept nodes (node-type, not content-type).
-- `/studio/editor` — the content-type dropdown should no longer include "สำนักคิด" but the "สำนักคิดที่สังกัด" field should still appear on person/article.
-- `/studio/dashboard` — the "เนื้อหา School" section should be gone.
+- `/thinkers` - should still render the thinkers index (seed-fed).
+- `/thinkers/[any-slug]` - should still render a thinker page.
+- `/concepts` - should still list school-type concept nodes (node-type, not content-type).
+- `/studio/editor` - the content-type dropdown should no longer include "สำนักคิด" but the "สำนักคิดที่สังกัด" field should still appear on person/article.
+- `/studio/dashboard` - the "เนื้อหา School" section should be gone.
 
 - [ ] **Step 7: Commit (only if any cleanup was needed; otherwise skip)**
 
@@ -667,12 +667,12 @@ If Steps 1-5 all pass cleanly, no commit is needed for this task. If you had to 
 
 ---
 
-## Slice B — Bulk-delete in all three dashboard sections
+## Slice B - Bulk-delete in all three dashboard sections
 
 ### Task B1: Add `selectScope` state and refactor the existing "my" tab select mode
 
 **Files:**
-- Modify: `src/app/studio/dashboard/page.tsx` — add `selectScope` state; refactor the existing `tab === "my"` select-mode UI to read from `selectScope === "my"`; update `switchTab` to reset `selectScope`.
+- Modify: `src/app/studio/dashboard/page.tsx` - add `selectScope` state; refactor the existing `tab === "my"` select-mode UI to read from `selectScope === "my"`; update `switchTab` to reset `selectScope`.
 
 **Interfaces:**
 - Produces: `selectScope: "drafts" | "my" | "all" | null` state. The existing "my" tab select-mode continues to work but is now gated on `selectScope === "my"` instead of `tab === "my" && selectMode`. `switchTab` resets `selectScope` to `null`.
@@ -736,19 +736,19 @@ git commit -m "feat(dashboard): add selectScope state to disambiguate select mod
 ### Task B2: Add select-mode to the "ฉบับร่าง" (drafts) section
 
 **Files:**
-- Modify: `src/app/studio/dashboard/page.tsx` — add "เลือกเพื่อลบ" toggle in the drafts section header; render checkbox rows + a drafts bulk bar when `selectScope === "drafts"`.
+- Modify: `src/app/studio/dashboard/page.tsx` - add "เลือกเพื่อลบ" toggle in the drafts section header; render checkbox rows + a drafts bulk bar when `selectScope === "drafts"`.
 
 **Interfaces:**
-- Produces: Drafts can be bulk-deleted via select mode. The drafts bulk bar only offers "ลบถาวร (N)" (no archive — drafts aren't published). On delete success, drafts are removed from both `drafts` and `entries` state.
+- Produces: Drafts can be bulk-deleted via select mode. The drafts bulk bar only offers "ลบถาวร (N)" (no archive - drafts aren't published). On delete success, drafts are removed from both `drafts` and `entries` state.
 
 - [ ] **Step 1: Add the "เลือกเพื่อลบ" toggle to the drafts section header**
 
-Find the drafts section header (the `{drafts.length > 0 && (...)}` block, around line 384). The header currently has the "ฉบับร่าง — N รายการ" label and the "ดูทั้งหมด" link. Add a toggle button next to them:
+Find the drafts section header (the `{drafts.length > 0 && (...)}` block, around line 384). The header currently has the "ฉบับร่าง - N รายการ" label and the "ดูทั้งหมด" link. Add a toggle button next to them:
 
 ```tsx
             <div className="mb-3 flex items-center justify-between gap-2">
               <h2 className="text-sm font-medium text-text-secondary/80">
-                ฉบับร่าง — {filteredDrafts.length} รายการ
+                ฉบับร่าง - {filteredDrafts.length} รายการ
               </h2>
               <div className="flex items-center gap-2">
                 <button
@@ -870,7 +870,7 @@ After the header block, add:
                             {d.title || d.slug}
                           </p>
                           <p className="mt-0.5 text-[11px] text-text-secondary/50">
-                            {d.updated_at ? new Date(d.updated_at).toLocaleDateString("th-TH") : "—"}
+                            {d.updated_at ? new Date(d.updated_at).toLocaleDateString("th-TH") : "-"}
                           </p>
                         </div>
                         <span
@@ -900,7 +900,7 @@ After the header block, add:
                         {d.title || d.slug}
                       </p>
                       <p className="mt-0.5 text-[11px] text-text-secondary/50">
-                        {d.updated_at ? new Date(d.updated_at).toLocaleDateString("th-TH") : "—"}
+                        {d.updated_at ? new Date(d.updated_at).toLocaleDateString("th-TH") : "-"}
                       </p>
                     </div>
                     <span
@@ -920,7 +920,7 @@ After the header block, add:
 
 - [ ] **Step 3: Update `executeAction` to mirror draft deletes into `entries`**
 
-Find the `executeAction` function. In the `kind === "delete"` success branch, it already does `setEntries((prev) => prev.filter((e) => !ids.includes(e.id)))` and `setDrafts((prev) => prev.filter((d) => !ids.includes(d.id)))`. This is correct — a deleted draft leaves both lists. No change needed; verify the lines are present.
+Find the `executeAction` function. In the `kind === "delete"` success branch, it already does `setEntries((prev) => prev.filter((e) => !ids.includes(e.id)))` and `setDrafts((prev) => prev.filter((d) => !ids.includes(d.id)))`. This is correct - a deleted draft leaves both lists. No change needed; verify the lines are present.
 
 - [ ] **Step 4: Verify typecheck**
 
@@ -939,14 +939,14 @@ git commit -m "feat(dashboard): add bulk-delete select mode to drafts section"
 ### Task B3: Add select-mode to the admin "บทความทั้งหมด" tab
 
 **Files:**
-- Modify: `src/app/studio/dashboard/page.tsx` — add "เลือกเพื่อลบ" toggle in the `tab === "all"` filter bar; render checkbox rows + bulk bar (with both archive and delete) when `selectScope === "all"`; mirror admin deletes/archives into `entries`/`drafts` state.
+- Modify: `src/app/studio/dashboard/page.tsx` - add "เลือกเพื่อลบ" toggle in the `tab === "all"` filter bar; render checkbox rows + bulk bar (with both archive and delete) when `selectScope === "all"`; mirror admin deletes/archives into `entries`/`drafts` state.
 
 **Interfaces:**
-- Produces: Admin can bulk-delete and bulk-archive any entry from the "ทั้งหมด" tab. `deleteEntriesAction`/`archiveEntriesAction` already handle admin (no author filter) — no server-action change. The "my" tab stays consistent because admin mutations mirror into `entries`/`drafts`.
+- Produces: Admin can bulk-delete and bulk-archive any entry from the "ทั้งหมด" tab. `deleteEntriesAction`/`archiveEntriesAction` already handle admin (no author filter) - no server-action change. The "my" tab stays consistent because admin mutations mirror into `entries`/`drafts`.
 
 - [ ] **Step 1: Add the "เลือกเพื่อลบ" toggle to the `tab === "all"` filter bar**
 
-Find the filter bar. The existing "เลือกเพื่อลบ" toggle is gated on `tab === "my"`. Add a parallel toggle for `tab === "all"` (admin only — the tab is already admin-gated). Update the toggle block:
+Find the filter bar. The existing "เลือกเพื่อลบ" toggle is gated on `tab === "my"`. Add a parallel toggle for `tab === "all"` (admin only - the tab is already admin-gated). Update the toggle block:
 
 ```tsx
             {(tab === "my" || (tab === "all" && admin)) && (
@@ -1097,7 +1097,7 @@ Find the `tab === "my" ? (` ... `: (` branch that renders the "all" entries as l
                           {e.title}
                         </p>
                         <p className="mt-0.5 text-[11px] text-text-secondary/50">
-                          {e.published_at ? new Date(e.published_at).toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "numeric" }) : "—"}
+                          {e.published_at ? new Date(e.published_at).toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "numeric" }) : "-"}
                           {e.author_name ? ` · ${e.author_name}` : ""}
                         </p>
                       </div>
@@ -1137,7 +1137,7 @@ Find the `tab === "my" ? (` ... `: (` branch that renders the "all" entries as l
                       {e.title}
                     </p>
                     <p className="mt-0.5 text-[11px] text-text-secondary/50">
-                      {e.published_at ? new Date(e.published_at).toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "numeric" }) : "—"}
+                      {e.published_at ? new Date(e.published_at).toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "numeric" }) : "-"}
                       {e.author_name ? ` · ${e.author_name}` : ""}
                     </p>
                   </div>
@@ -1202,12 +1202,12 @@ git commit -m "feat(dashboard): add bulk-delete select mode to admin all-entries
 
 ---
 
-## Slice C — Strong negative-feedback delete confirmation
+## Slice C - Strong negative-feedback delete confirmation
 
 ### Task C1: Swap delete confirm `severity` to `"error"`
 
 **Files:**
-- Modify: `src/app/studio/dashboard/page.tsx` — the confirm `FeedbackModal` instance's `severity` prop.
+- Modify: `src/app/studio/dashboard/page.tsx` - the confirm `FeedbackModal` instance's `severity` prop.
 
 **Interfaces:**
 - Produces: Delete confirmation renders red (ErrorIcon, red ring, red primary button). Archive confirmation stays yellow (`severity="warning"`).
@@ -1227,7 +1227,7 @@ Find the confirm `FeedbackModal` (near the bottom of the component, the one with
             <>
               {confirm.kind === "delete" ? (
                 <p>
-                  กำลังลบถาวร <strong>{confirm.ids.length}</strong> รายการ — การลบไม่สามารถย้อนกลับได้
+                  กำลังลบถาวร <strong>{confirm.ids.length}</strong> รายการ - การลบไม่สามารถย้อนกลับได้
                 </p>
               ) : (
                 <p>
@@ -1254,7 +1254,7 @@ The only change from the existing code is `severity="warning"` → `severity={co
 
 - [ ] **Step 2: Verify the result modal is unchanged**
 
-The result `FeedbackModal` (the one with `open={result !== null}`) keeps `severity={result?.severity ?? "info"}` — do not change it. Success results stay green; error results stay red.
+The result `FeedbackModal` (the one with `open={result !== null}`) keeps `severity={result?.severity ?? "info"}` - do not change it. Success results stay green; error results stay red.
 
 - [ ] **Step 3: Verify typecheck**
 
@@ -1305,18 +1305,18 @@ Run: `rg "schoolSchema|isSchool|SchoolEntry|listEntriesByTypeAction|schoolLd|dis
 Expected: zero hits.
 
 Run: `rg "severity=\"warning\"" src/app/studio/dashboard/page.tsx`
-Expected: zero hits on the confirm modal (the archive confirm now uses the dynamic expression; the only `severity="warning"` literal should be gone — confirm there are no remaining `severity="warning"` literals on the confirm modal).
+Expected: zero hits on the confirm modal (the archive confirm now uses the dynamic expression; the only `severity="warning"` literal should be gone - confirm there are no remaining `severity="warning"` literals on the confirm modal).
 
 - [ ] **Step 6: Manual smoke check (optional)**
 
 Start `npm run dev` and verify in the browser:
-- `/studio/dashboard` — drafts section has a "เลือกเพื่อลบ" toggle; entering it shows checkboxes + a red "ลบถาวร (N)" bulk bar.
-- "บทความของฉัน" tab — select mode still works; delete confirm modal is **red** (ErrorIcon, red ring, red "ลบถาวร" button dominant, "ยกเลิก" muted); archive confirm is still **yellow**.
-- "บทความทั้งหมด" tab (admin) — has a "เลือกเพื่อลบ" toggle; bulk bar offers "เก็บถาวร (N)" (when published items selected) + "ลบถาวร (N)".
+- `/studio/dashboard` - drafts section has a "เลือกเพื่อลบ" toggle; entering it shows checkboxes + a red "ลบถาวร (N)" bulk bar.
+- "บทความของฉัน" tab - select mode still works; delete confirm modal is **red** (ErrorIcon, red ring, red "ลบถาวร" button dominant, "ยกเลิก" muted); archive confirm is still **yellow**.
+- "บทความทั้งหมด" tab (admin) - has a "เลือกเพื่อลบ" toggle; bulk bar offers "เก็บถาวร (N)" (when published items selected) + "ลบถาวร (N)".
 - `/thinkers` and `/thinkers/[slug]` still render (seed-fed).
 - `/concepts` still shows school concept nodes (node-type).
-- `/studio/editor` — content-type dropdown has no "สำนักคิด" option; "สำนักคิดที่สังกัด" field still appears on person/article.
-- `/profile` — reading stats no longer show a schools-read count (if it ever did — `stats.distinctSchools` was never rendered).
+- `/studio/editor` - content-type dropdown has no "สำนักคิด" option; "สำนักคิดที่สังกัด" field still appears on person/article.
+- `/profile` - reading stats no longer show a schools-read count (if it ever did - `stats.distinctSchools` was never rendered).
 
 - [ ] **Step 7: Final commit (only if cleanup was needed)**
 

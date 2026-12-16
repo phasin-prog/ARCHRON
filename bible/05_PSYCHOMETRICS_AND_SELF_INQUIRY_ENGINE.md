@@ -1,4 +1,4 @@
-# VOLUME 05 — Psychometrics & Sovereign Self-Inquiry Engine
+# VOLUME 05 - Psychometrics & Sovereign Self-Inquiry Engine
 ## จิตมิติศาสตร์และการสร้างมาตรวัดสำรวจตนเองมาตรฐาน AERA/APA/NCME แบบ Zero-API
 
 > **บทนำ:** แบบทดสอบบุคลิกภาพบนอินเทอร์เน็ต 99% ล้มเหลวทางวิทยาศาสตร์เพราะใช้คำถามแบบ Likert ง่าย ๆ ที่บิดเบือนได้ (Faking/Acquiescence) แล้วจ่ายคำทำนายกำกวมแบบ Barnum Effect เล่มนี้วางมาตรฐาน **จิตมิติศาสตร์ระดับวิจัย** ที่รันในเบราว์เซอร์ได้ภายใน `< 5ms` โดยไม่ส่งข้อมูลออกนอกเครื่อง
@@ -8,9 +8,9 @@
 ## 1. มาตรฐานทางวิชาการและจริยธรรมที่บังคับใช้
 
 อ้างอิงจากคลัง `UADP_Corpus`:
-- **AERA, APA, NCME** — *Standards for Educational and Psychological Testing* (Validity, Reliability, Fairness)
-- **APA** — *Guidelines for Psychological Assessment and Evaluation*
-- **Junichi Sato (2005)** — *Construction of Jung Psychological Types Scale*
+- **AERA, APA, NCME** - *Standards for Educational and Psychological Testing* (Validity, Reliability, Fairness)
+- **APA** - *Guidelines for Psychological Assessment and Evaluation*
+- **Junichi Sato (2005)** - *Construction of Jung Psychological Types Scale*
 - **The Francis Psychological Type Scales**
 - **Thurstonian Item Response Theory (TIRT)** สำหรับ Forced-Choice Inventories
 - **ARCHRON_GOVERNANCE.md §3:** ขอบเขต **Non-Diagnostic / Non-Stigmatizing**
@@ -39,7 +39,7 @@
 - **Output:** $\hat{\theta} = E[\theta \mid \mathbf{X}]$ และ $SE(\hat{\theta}) = \sqrt{\text{Var}(\theta \mid \mathbf{X})}$
 - **Computerized Adaptive Testing (CAT) Option:** เลือกข้อถัดไปที่ให้ **Fisher Information** สูงสุด ณ ค่าประมาณปัจจุบัน:
   $$I_i(\hat{\theta}) = a_i^2 \cdot P_i(\hat{\theta}) \cdot (1 - P_i(\hat{\theta}))$$
-  ช่วยลดจำนวนข้อคำถามลงได้ 30–50% โดยยังคงความแม่นยำเท่าเดิม
+  ช่วยลดจำนวนข้อคำถามลงได้ 30-50% โดยยังคงความแม่นยำเท่าเดิม
 
 ---
 

@@ -1,7 +1,7 @@
 /**
  * ARCHRON Sovereign Portable Vault Cryptography (Bible Vol.08 Layer 3)
  * PBKDF2 (SHA-256, 310,000 iterations) + AES-256-GCM using native WebCrypto API.
- * Zero external dependencies — runs 100% locally in browser or Node 24.
+ * Zero external dependencies - runs 100% locally in browser or Node 24.
  */
 
 export const VAULT_FORMAT = "archron-vault";

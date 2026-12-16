@@ -1,10 +1,10 @@
-// ARCHRON — ระบบระดับนักอ่าน (Level System)
+// ARCHRON - ระบบระดับนักอ่าน (Level System)
 // เลื่อนระดับตามจำนวน "ชิ้นความรู้ที่อ่านจบ" (ทุกชนิดเนื้อหา ไม่จำกัดเฉพาะ article)
-// 6 ขั้น เกณฑ์ 0/3/10/25/50/100 (Decisions ข้อ 4) — ใช้ทั้งฝั่ง compute และ UI
+// 6 ขั้น เกณฑ์ 0/3/10/25/50/100 (Decisions ข้อ 4) - ใช้ทั้งฝั่ง compute และ UI
 // Pure module: ไม่มี import นอกจาก type ภายในไฟล์นี้เอง
 
 export type Level = {
-  level: number; // 1–6
+  level: number; // 1-6
   name: string; // ชื่อระดับภาษาไทย
   threshold: number; // จำนวนชิ้นความรู้อ่านจบขั้นต่ำที่เข้าระดับนี้
 };
@@ -42,10 +42,10 @@ export type LevelProgress = {
   name: string; // ชื่อระดับปัจจุบัน
   next: Level | null; // ระดับถัดไป (null = สูงสุดแล้ว)
   toNext: number; // เหลืออีกกี่ชิ้นความรู้จะเลื่อนระดับ (0 เมื่อสูงสุด)
-  pct: number; // ความคืบหน้าไปยังระดับถัดไป 0–100 (100 เมื่อสูงสุด)
+  pct: number; // ความคืบหน้าไปยังระดับถัดไป 0-100 (100 เมื่อสูงสุด)
 };
 
-// ความคืบหน้าไปยังระดับถัดไป — ใช้กับแถบ progress ใน /profile
+// ความคืบหน้าไปยังระดับถัดไป - ใช้กับแถบ progress ใน /profile
 export function levelProgress(count: number): LevelProgress {
   const n = Math.max(0, Math.floor(count || 0));
   const cur = currentLevel(n);

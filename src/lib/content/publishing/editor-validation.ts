@@ -168,7 +168,7 @@ export function validateEditorDraft(
     });
   }
 
-  // 6. Roots / Etymology / Caution — แนะนำสำหรับ concept/term/article
+  // 6. Roots / Etymology / Caution - แนะนำสำหรับ concept/term/article
   if ((isConcept || isTerm) && !hasRootsSSOT) {
     issues.push({
       fieldId: "field-body-markdown",
@@ -183,7 +183,7 @@ export function validateEditorDraft(
   if (isArticle && !hasRootsSSOT) {
     issues.push({
       fieldId: "field-body-markdown",
-      label: "รากศัพท์หรือที่มา (Roots / Etymology) — ไม่บังคับ",
+      label: "รากศัพท์หรือที่มา (Roots / Etymology) - ไม่บังคับ",
       severity: "warning",
       message: "หากบทความเกี่ยวข้องกับศัพท์เฉพาะ แนะนำให้ระบุรากศัพท์ หรือเขียนหัวข้อ '## รากศัพท์และการเปลี่ยนความหมาย (Etymology & Roots)' ใน Body Markdown (ไม่บังคับสำหรับบทความ)",
       whyItMatters: "รากศัพท์ช่วยให้ผู้อ่านเข้าใจที่มาของแนวคิด แต่บทความที่เป็นการตีความหรือวิเคราะห์อาจไม่จำเป็นต้องมี",

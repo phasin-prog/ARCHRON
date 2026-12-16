@@ -12,14 +12,14 @@ Ferdinand de Saussure
 Course in General Linguistics
 หมายเหตุ: เป็นงานที่รวบรวมจากบันทึกการบรรยายหลังเขาเสียชีวิต ไม่ใช่หนังสือที่ Saussure เรียบเรียงเองโดยตรง
 แนวคิดสำคัญ:
-Langue / Parole — ระบบภาษา / การใช้ภาษาจริง
-Signifier / Signified — รูปสัญญะ / แนวคิดที่ถูกสื่อ
-Sign — หน่วยของความหมายที่เกิดจากความสัมพันธ์ระหว่าง signifier และ signified
-Arbitrariness of the Sign — สัญญะไม่ได้เชื่อมกับสิ่งที่มันหมายถึงโดยธรรมชาติ
-Difference — ความหมายเกิดจากความต่าง ไม่ใช่แก่นในตัวคำ
-Synchronic / Diachronic — ศึกษาระบบภาษาในช่วงเวลาหนึ่ง / ศึกษาการเปลี่ยนแปลงตามเวลา
-Language as System — ภาษาเป็นระบบความสัมพันธ์ ไม่ใช่กองคำแยกกัน
-Semiology — การศึกษาชีวิตของสัญญะในสังคม
+Langue / Parole - ระบบภาษา / การใช้ภาษาจริง
+Signifier / Signified - รูปสัญญะ / แนวคิดที่ถูกสื่อ
+Sign - หน่วยของความหมายที่เกิดจากความสัมพันธ์ระหว่าง signifier และ signified
+Arbitrariness of the Sign - สัญญะไม่ได้เชื่อมกับสิ่งที่มันหมายถึงโดยธรรมชาติ
+Difference - ความหมายเกิดจากความต่าง ไม่ใช่แก่นในตัวคำ
+Synchronic / Diachronic - ศึกษาระบบภาษาในช่วงเวลาหนึ่ง / ศึกษาการเปลี่ยนแปลงตามเวลา
+Language as System - ภาษาเป็นระบบความสัมพันธ์ ไม่ใช่กองคำแยกกัน
+Semiology - การศึกษาชีวิตของสัญญะในสังคม
 Saussure เสนอว่าภาษาต้องถูกเข้าใจเป็นระบบทางสังคมที่มีโครงสร้าง และแยก parole หรือคำพูดเฉพาะของปัจเจกออกจาก langue ซึ่งเป็นระบบกฎ/ความสัมพันธ์ที่ทำให้คำพูดเข้าใจได้; Britannica ระบุว่าสองความต่างหลักของ Saussure คือ langue/parole และ form/substance ซึ่งกลายเป็นฐานของ structural linguistics. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Saussure คือประตูสู่ Lacan และ semiotics ทั้งหมด เพราะหลังจากเขา เราจะเริ่มถามว่า:
@@ -32,14 +32,14 @@ Claude Lévi-Strauss
 ผลงานหลัก:
 The Elementary Structures of Kinship, Structural Anthropology, Tristes Tropiques, The Savage Mind, Mythologiques
 แนวคิดสำคัญ:
-Structural Anthropology — วิเคราะห์วัฒนธรรมผ่านโครงสร้างสัมพันธ์ที่อยู่ใต้ผิว
-Binary Oppositions — คู่ตรงข้าม เช่น nature/culture, raw/cooked, life/death
-Myth as Structure — myth ไม่ใช่เรื่องเล่าเดี่ยว ๆ แต่เป็นระบบความสัมพันธ์
-Unconscious Structure — โครงสร้างบางอย่างทำงานโดยคนในวัฒนธรรมไม่รู้ตัว
-Kinship Systems — เครือญาติเป็นระบบแลกเปลี่ยนและความสัมพันธ์
-Culture as Language-like System — วัฒนธรรมทำงานคล้ายภาษา
-Transformation of Myths — myth หนึ่งแปรรูปเป็นอีก myth ผ่านกฎความสัมพันธ์
-The Savage Mind — ความคิดแบบ mythic มีตรรกะของตัวเอง ไม่ใช่ความคิดด้อยกว่าเหตุผลสมัยใหม่
+Structural Anthropology - วิเคราะห์วัฒนธรรมผ่านโครงสร้างสัมพันธ์ที่อยู่ใต้ผิว
+Binary Oppositions - คู่ตรงข้าม เช่น nature/culture, raw/cooked, life/death
+Myth as Structure - myth ไม่ใช่เรื่องเล่าเดี่ยว ๆ แต่เป็นระบบความสัมพันธ์
+Unconscious Structure - โครงสร้างบางอย่างทำงานโดยคนในวัฒนธรรมไม่รู้ตัว
+Kinship Systems - เครือญาติเป็นระบบแลกเปลี่ยนและความสัมพันธ์
+Culture as Language-like System - วัฒนธรรมทำงานคล้ายภาษา
+Transformation of Myths - myth หนึ่งแปรรูปเป็นอีก myth ผ่านกฎความสัมพันธ์
+The Savage Mind - ความคิดแบบ mythic มีตรรกะของตัวเอง ไม่ใช่ความคิดด้อยกว่าเหตุผลสมัยใหม่
 Lévi-Strauss พัฒนา structuralism ในมานุษยวิทยา โดยวิเคราะห์วัฒนธรรมเป็นระบบและมองหาโครงสร้างความสัมพันธ์ใต้พิธีกรรม myth เครือญาติ ศิลปะ ศาสนา และอาหาร; Britannica ระบุว่าเขาได้รับอิทธิพลจาก structural linguistics และเน้นความสัมพันธ์ระหว่างหน่วยมากกว่าหน่วยเดี่ยว ๆ. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Lévi-Strauss เหมาะมากกับงาน myth, archetype, tarot, cultural symbol, Jungian comparative symbolism
@@ -50,14 +50,14 @@ Roland Barthes
 ผลงานหลัก:
 Mythologies, Writing Degree Zero, S/Z, The Pleasure of the Text, Image-Music-Text, Camera Lucida
 แนวคิดสำคัญ:
-Mythologies — วิเคราะห์วัฒนธรรมร่วมสมัยในฐานะ myth
-Myth as Second-order Signification — myth เอาสัญญะหนึ่งไปทำให้กลายเป็นสัญญะอีกชั้น
-Death of the Author — ความหมายไม่ควรถูกผูกกับเจตนาผู้เขียนเพียงอย่างเดียว
-Readerly / Writerly Text — ข้อความที่ปิดความหมาย / ข้อความที่เปิดให้ผู้อ่านร่วมผลิตความหมาย
-Codes — ความหมายในข้อความเกิดจากรหัสหลายชั้น
-Semiotics of Everyday Life — แฟชั่น อาหาร ภาพโฆษณา กีฬา การเมือง ล้วนอ่านเป็น sign ได้
-Pleasure of the Text — การอ่านมีมิติของความสุข ร่างกาย และการแตกของความหมาย
-Punctum / Studium — ในภาพถ่าย มีทั้งความหมายเชิงวัฒนธรรมและจุดแทงเฉพาะตัวผู้ดู
+Mythologies - วิเคราะห์วัฒนธรรมร่วมสมัยในฐานะ myth
+Myth as Second-order Signification - myth เอาสัญญะหนึ่งไปทำให้กลายเป็นสัญญะอีกชั้น
+Death of the Author - ความหมายไม่ควรถูกผูกกับเจตนาผู้เขียนเพียงอย่างเดียว
+Readerly / Writerly Text - ข้อความที่ปิดความหมาย / ข้อความที่เปิดให้ผู้อ่านร่วมผลิตความหมาย
+Codes - ความหมายในข้อความเกิดจากรหัสหลายชั้น
+Semiotics of Everyday Life - แฟชั่น อาหาร ภาพโฆษณา กีฬา การเมือง ล้วนอ่านเป็น sign ได้
+Pleasure of the Text - การอ่านมีมิติของความสุข ร่างกาย และการแตกของความหมาย
+Punctum / Studium - ในภาพถ่าย มีทั้งความหมายเชิงวัฒนธรรมและจุดแทงเฉพาะตัวผู้ดู
 Barthes มีบทบาทสูงในการทำให้ semiotics เข้าไปอ่านวัฒนธรรมร่วมสมัย เช่น Mythologies ที่อ่านสัญลักษณ์ในชีวิตประจำวันและกลายเป็นฐานสำคัญของ cultural studies; Britannica ยังระบุว่าเขาแยก “readerly” กับ “writerly” text เพื่อชี้ว่าข้อความบางแบบเปิดให้เกิดการอ่านที่หลากหลายและรบกวนความหมายเดิมมากกว่า. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Barthes เหมาะกับบทความเรื่อง media, AI language, website image, tarot, myth of self-development, branding, aesthetic ideology
@@ -67,15 +67,15 @@ Jacques Derrida
 ผลงานหลัก:
 Of Grammatology, Writing and Difference, Speech and Phenomena, Margins of Philosophy, Dissemination, Positions, The Post Card, Specters of Marx
 แนวคิดสำคัญ:
-Deconstruction — อ่านรอยร้าวภายในระบบความหมาย
-Différance — ความหมายเกิดจากทั้ง difference และ deferral คือความต่างและการเลื่อนออกไป
-Trace — ทุกความหมายมีร่องรอยของสิ่งที่มันไม่ใช่
-Supplement — สิ่งที่ดูเหมือนส่วนเพิ่ม กลับเผยว่าศูนย์กลางเดิมไม่สมบูรณ์
-Logocentrism — วิจารณ์ความเชื่อว่ามีความหมาย/ความจริงปรากฏตรงบริสุทธิ์
-Presence / Absence — ความหมายไม่ได้อยู่แบบ present เต็ม ๆ แต่พัวพันกับสิ่งที่ขาดหาย
-Textuality — ไม่มีความหมายที่หลุดพ้นจากระบบร่องรอย ภาษา และบริบทอย่างสมบูรณ์
-Undecidability — บางโครงสร้างความหมายไม่สามารถถูกปิดด้วยคำตัดสินสุดท้ายง่าย ๆ
-Deconstruction and Justice — การรื้อโครงสร้างไม่ใช่แค่เล่นคำ แต่สัมพันธ์กับความยุติธรรมและสิ่งที่ระบบกดทับ
+Deconstruction - อ่านรอยร้าวภายในระบบความหมาย
+Différance - ความหมายเกิดจากทั้ง difference และ deferral คือความต่างและการเลื่อนออกไป
+Trace - ทุกความหมายมีร่องรอยของสิ่งที่มันไม่ใช่
+Supplement - สิ่งที่ดูเหมือนส่วนเพิ่ม กลับเผยว่าศูนย์กลางเดิมไม่สมบูรณ์
+Logocentrism - วิจารณ์ความเชื่อว่ามีความหมาย/ความจริงปรากฏตรงบริสุทธิ์
+Presence / Absence - ความหมายไม่ได้อยู่แบบ present เต็ม ๆ แต่พัวพันกับสิ่งที่ขาดหาย
+Textuality - ไม่มีความหมายที่หลุดพ้นจากระบบร่องรอย ภาษา และบริบทอย่างสมบูรณ์
+Undecidability - บางโครงสร้างความหมายไม่สามารถถูกปิดด้วยคำตัดสินสุดท้ายง่าย ๆ
+Deconstruction and Justice - การรื้อโครงสร้างไม่ใช่แค่เล่นคำ แต่สัมพันธ์กับความยุติธรรมและสิ่งที่ระบบกดทับ
 Derrida เป็นผู้ก่อตั้ง deconstruction ซึ่งเป็นวิธีวิจารณ์ทั้งข้อความปรัชญา วรรณกรรม และสถาบันทางการเมือง โดย SEP ระบุว่า deconstruction ไม่ใช่แค่การทำลายความหมาย แต่เป็นความพยายามคิดความต่าง รอยร้าว และความยุติธรรมที่ระบบปิดทับไว้. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Derrida เหมาะกับบทความเรื่อง language instability, AI writing, hidden assumptions, binary opposition, Jungian terms, Lacanian signifier, textual slippage
@@ -85,15 +85,15 @@ Michel Foucault
 ผลงานหลัก:
 Madness and Civilization, The Birth of the Clinic, The Order of Things, Archaeology of Knowledge, Discipline and Punish, The History of Sexuality
 แนวคิดสำคัญ:
-Power/Knowledge — อำนาจกับความรู้ผลิตกันและกัน
-Discourse — ระบบคำพูด/ความรู้ที่กำหนดว่าอะไรพูดได้ คิดได้ เป็นจริงได้
-Archaeology — วิเคราะห์เงื่อนไขเชิงประวัติศาสตร์ของระบบความรู้
-Genealogy — สืบรากของสิ่งที่เราคิดว่าเป็นธรรมชาติ เช่น madness, sexuality, crime
-Discipline — อำนาจที่ฝึกร่างให้เชื่อง มีประสิทธิภาพ และควบคุมตัวเอง
-Panopticism — การเฝ้าระวังที่ทำให้คนกลายเป็นผู้คุมตัวเอง
-Biopower — อำนาจที่จัดการชีวิต สุขภาพ เพศ ประชากร
-Subjectivation — subject ถูกผลิตผ่าน practice, discourse, institution
-Normal / Abnormal — ความปกติถูกผลิตในประวัติศาสตร์ ไม่ใช่แค่ค้นพบในธรรมชาติ
+Power/Knowledge - อำนาจกับความรู้ผลิตกันและกัน
+Discourse - ระบบคำพูด/ความรู้ที่กำหนดว่าอะไรพูดได้ คิดได้ เป็นจริงได้
+Archaeology - วิเคราะห์เงื่อนไขเชิงประวัติศาสตร์ของระบบความรู้
+Genealogy - สืบรากของสิ่งที่เราคิดว่าเป็นธรรมชาติ เช่น madness, sexuality, crime
+Discipline - อำนาจที่ฝึกร่างให้เชื่อง มีประสิทธิภาพ และควบคุมตัวเอง
+Panopticism - การเฝ้าระวังที่ทำให้คนกลายเป็นผู้คุมตัวเอง
+Biopower - อำนาจที่จัดการชีวิต สุขภาพ เพศ ประชากร
+Subjectivation - subject ถูกผลิตผ่าน practice, discourse, institution
+Normal / Abnormal - ความปกติถูกผลิตในประวัติศาสตร์ ไม่ใช่แค่ค้นพบในธรรมชาติ
 Foucault มีอิทธิพลสูงทั้งในปรัชญา มนุษยศาสตร์ และสังคมศาสตร์ โดย SEP ระบุว่าเขาเกี่ยวข้องกับทั้ง structuralist และ post-structuralist movements และงานของเขาอ่านได้ในฐานะประวัติศาสตร์เชิงปรัชญาของความรู้ อำนาจ ร่างกาย และ subject. (Stanford Encyclopedia of Philosophy) งาน genealogy ของเขาเน้นว่าร่างกายถูกทำให้เป็นเป้าของเทคนิคอำนาจ เช่น ใน Discipline and Punish ที่แสดงการผลิต “docile bodies” ผ่านสถาบันอย่างคุก โรงเรียน กองทัพ และโรงงาน. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Foucault สำคัญมากกับบทความเรื่อง psychiatry, diagnosis, normality, sexuality, AI profiling, social media, self-discipline, power in knowledge
@@ -104,16 +104,16 @@ Gilles Deleuze
 Difference and Repetition, Logic of Sense, Nietzsche and Philosophy, Bergsonism, Spinoza: Practical Philosophy, Anti-Oedipus, A Thousand Plateaus
 หมายเหตุ: Anti-Oedipus และ A Thousand Plateaus เขียนร่วมกับ Félix Guattari
 แนวคิดสำคัญ:
-Difference-in-itself — difference มาก่อน identity
-Repetition — การซ้ำไม่ใช่การทำเหมือนเดิม แต่เป็นการผลิตความต่าง
-Multiplicity — ความเป็นหลายที่ไม่ต้องถูกลดเป็นเอกภาพเดียว
-Virtual / Actual — virtual เป็นความจริงเชิงศักยภาพ ไม่ใช่แค่ possible
-Becoming — การกลายเป็น ไม่ใช่การเดินไปหา identity ตายตัว
-Assemblage / Agencement — ตัวตน/สังคม/ความหมายเกิดจากการประกอบของแรงหลายชั้น
-Rhizome — โครงสร้างแตกกิ่ง ไม่มีศูนย์เดียว ไม่ใช่ต้นไม้ลำดับชั้น
-Deterritorialization / Reterritorialization — การหลุดจากกรอบเดิมและการถูกจัดรูปใหม่
-Desiring-production — desire ไม่ใช่แค่ขาด แต่เป็นพลังผลิต
-Anti-Oedipal Critique — วิจารณ์การลด desire ทั้งหมดกลับไปสู่ครอบครัวแบบ Oedipus
+Difference-in-itself - difference มาก่อน identity
+Repetition - การซ้ำไม่ใช่การทำเหมือนเดิม แต่เป็นการผลิตความต่าง
+Multiplicity - ความเป็นหลายที่ไม่ต้องถูกลดเป็นเอกภาพเดียว
+Virtual / Actual - virtual เป็นความจริงเชิงศักยภาพ ไม่ใช่แค่ possible
+Becoming - การกลายเป็น ไม่ใช่การเดินไปหา identity ตายตัว
+Assemblage / Agencement - ตัวตน/สังคม/ความหมายเกิดจากการประกอบของแรงหลายชั้น
+Rhizome - โครงสร้างแตกกิ่ง ไม่มีศูนย์เดียว ไม่ใช่ต้นไม้ลำดับชั้น
+Deterritorialization / Reterritorialization - การหลุดจากกรอบเดิมและการถูกจัดรูปใหม่
+Desiring-production - desire ไม่ใช่แค่ขาด แต่เป็นพลังผลิต
+Anti-Oedipal Critique - วิจารณ์การลด desire ทั้งหมดกลับไปสู่ครอบครัวแบบ Oedipus
 Deleuze เสนอปรัชญาของ difference โดยใน Difference and Repetition เขากลับลำดับเดิมที่ให้ identity มาก่อน difference; SEP อธิบายว่า Deleuze ทำให้ identity กลายเป็นผลผลิตรองของความต่างที่ลึกกว่า ไม่ใช่จุดตั้งต้นของความจริง. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Deleuze เหมาะกับ TPDT, anti-fixed typology, psyche as assemblage, desire, becoming, identity fluidity
@@ -124,15 +124,15 @@ Julia Kristeva
 ผลงานหลัก:
 Revolution in Poetic Language, Desire in Language, Powers of Horror, Black Sun, Strangers to Ourselves, Tales of Love
 แนวคิดสำคัญ:
-Intertextuality — ข้อความหนึ่งมีชีวิตจากความสัมพันธ์กับข้อความอื่น
-Semiotic / Symbolic — จังหวะ เสียง ร่างกาย drive / ไวยากรณ์ กฎ ความหมายเชิงสัญลักษณ์
-Speaking Subject — subject เกิดผ่านภาษา แต่ไม่ถูกปิดนิ่งในภาษา
-Semananalysis — ผสาน semiotics กับ psychoanalysis
-Abjection — สิ่งที่ถูกขับออกเพื่อให้ subject และขอบเขตตัวตนเกิดขึ้น
-Maternal Body — ร่างแม่ในฐานะพื้นที่ก่อน/ใต้ symbolic order
-Poetic Language — ภาษาเขย่าโครงสร้าง symbolic ด้วย rhythm, tone, drive
-Strangeness — ความเป็นคนแปลกหน้า ทั้งในสังคมและในตัวเราเอง
-Melancholia / Black Sun — ความเศร้าและภาษาในระดับลึกของ subject
+Intertextuality - ข้อความหนึ่งมีชีวิตจากความสัมพันธ์กับข้อความอื่น
+Semiotic / Symbolic - จังหวะ เสียง ร่างกาย drive / ไวยากรณ์ กฎ ความหมายเชิงสัญลักษณ์
+Speaking Subject - subject เกิดผ่านภาษา แต่ไม่ถูกปิดนิ่งในภาษา
+Semananalysis - ผสาน semiotics กับ psychoanalysis
+Abjection - สิ่งที่ถูกขับออกเพื่อให้ subject และขอบเขตตัวตนเกิดขึ้น
+Maternal Body - ร่างแม่ในฐานะพื้นที่ก่อน/ใต้ symbolic order
+Poetic Language - ภาษาเขย่าโครงสร้าง symbolic ด้วย rhythm, tone, drive
+Strangeness - ความเป็นคนแปลกหน้า ทั้งในสังคมและในตัวเราเอง
+Melancholia / Black Sun - ความเศร้าและภาษาในระดับลึกของ subject
 Kristeva เป็นนักคิดที่เชื่อม structural linguistics, semiotics, psychoanalysis และ feminist theory; Britannica ระบุว่างานของเธอมีช่วง structuralist-semiotic และ psychoanalytic-feminist โดยหนึ่งในข้อเสนอสำคัญคือความต่างระหว่าง semiotic ที่สัมพันธ์กับ rhythm/tone และ maternal body กับ symbolic ที่สัมพันธ์กับ grammar/syntax และ referential meaning. (Encyclopedia Britannica) แนวคิด intertextuality ของ Kristeva เสนอว่าความหมายของข้อความถูกก่อรูปผ่านความสัมพันธ์กับข้อความอื่น ไม่ใช่ผ่านผู้เขียนเดี่ยว ๆ อย่างปิดตัว. (Taylor & Francis Online)
 เหมาะกับเว็บเรา:
 Kristeva เหมาะมากกับบทความเรื่อง writing voice, poetic language, abjection, depression, feminine symbolic, body-language, AI writing without body

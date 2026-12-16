@@ -1,4 +1,4 @@
-# Unified Page Layout System — Implementation Plan
+# Unified Page Layout System - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -11,13 +11,13 @@
 ## Global Constraints
 
 - **Thai-first**: All UI text in Thai
-- **No new files**: Only modify existing files — no creating new components or CSS
+- **No new files**: Only modify existing files - no creating new components or CSS
 - **Build must pass**: `npm run build` and `npm run lint` must be green after every batch
 - **Follow existing patterns**: Use existing `tpl-*` CSS class convention, don't introduce new layout paradigms
 
 ---
 
-### Task 1: Core CSS — `layout.css`
+### Task 1: Core CSS - `layout.css`
 
 **Files:**
 - Modify: `src/app/layout.css`
@@ -69,7 +69,7 @@
 
 ---
 
-### Task 2: Core CSS — `spacing.css` + `grid.css`
+### Task 2: Core CSS - `spacing.css` + `grid.css`
 
 **Files:**
 - Modify: `src/app/spacing.css`
@@ -145,7 +145,7 @@ Remove the `--margin-*` variables from `grid.css` (replace with the inline value
 
 ---
 
-### Task 3: Core Components — PageScaffold, PageHeader, PageNav, PageSection
+### Task 3: Core Components - PageScaffold, PageHeader, PageNav, PageSection
 
 **Files:**
 - Modify: `src/components/page-header.tsx:12`
@@ -156,7 +156,7 @@ Remove the `--margin-*` variables from `grid.css` (replace with the inline value
 - Consumes: `tpl-reference` class from layout.css
 - Produces: All content pages inherit consistent width + padding
 
-- [ ] **Step 1: PageHeader — change `max-w-6xl px-6` → `tpl-reference`**
+- [ ] **Step 1: PageHeader - change `max-w-6xl px-6` → `tpl-reference`**
 
 Change line 12:
 ```tsx
@@ -176,7 +176,7 @@ Also change line 21:
 
 Actually, keep `max-w-2xl` on the `<p>` since that's an inner element constraint, not a page layout constraint.
 
-- [ ] **Step 2: PageNav — change `max-w-6xl px-6` → `tpl-reference`**
+- [ ] **Step 2: PageNav - change `max-w-6xl px-6` → `tpl-reference`**
 
 Line 27:
 ```tsx
@@ -186,7 +186,7 @@ Line 27:
 <nav className="tpl-reference mt-20" aria-label="นำทางระหว่างหน้า">
 ```
 
-- [ ] **Step 3: PageScaffold PageSection — change `max-w-6xl px-6` → `tpl-reference`**
+- [ ] **Step 3: PageScaffold PageSection - change `max-w-6xl px-6` → `tpl-reference`**
 
 Line 69:
 ```tsx
@@ -204,7 +204,7 @@ Line 69:
 - Modify: `src/components/site-header.tsx:140`
 - Modify: `src/components/site-footer.tsx:49,115`
 
-- [ ] **Step 1: SiteHeader — replace `max-w-[1280px]` with `max-w-[--width-dashboard]`**
+- [ ] **Step 1: SiteHeader - replace `max-w-[1280px]` with `max-w-[--width-dashboard]`**
 
 Line 140:
 ```tsx
@@ -226,7 +226,7 @@ Actually in Tailwind v4, `max-w-[var(--width-dashboard)]` should work. But I'm n
 <div className="mx-auto px-6" style={{ maxWidth: "var(--width-dashboard)" }}>
 ```
 
-- [ ] **Step 2: SiteFooter — replace `max-w-[1200px]` with layout variable**
+- [ ] **Step 2: SiteFooter - replace `max-w-[1200px]` with layout variable**
 
 Line 49 (main container):
 ```tsx
@@ -269,9 +269,9 @@ Line 37-38 (search):
 Change wrapper from `max-w-[720px]` to something reasonable. Actually the search bar being 720px is a design choice (it should be narrower). Keep `max-w-[720px]` for the search bar itself but put it inside a `tpl-content` container.
 
 Actually, looking at the homepage structure:
-- Hero section (line 14): has `px-4` — this is fine for full-width hero
-- Search bar (line 37): `max-w-[720px]` — intentionally narrow for search, keep
-- Sections (lines 44, 49, 80): `mx-auto max-w-[1200px] px-6` — change to `tpl-content`
+- Hero section (line 14): has `px-4` - this is fine for full-width hero
+- Search bar (line 37): `max-w-[720px]` - intentionally narrow for search, keep
+- Sections (lines 44, 49, 80): `mx-auto max-w-[1200px] px-6` - change to `tpl-content`
 
 ```tsx
 // Before (line 44):
@@ -323,13 +323,13 @@ For loading.tsx files, they typically have a skeleton structure. Change `mx-auto
 ### Task 7: Content Pages (max-w-7xl/5xl → tpl-*)
 
 **Files:**
-- `src/app/explore/page.tsx:30` — `max-w-7xl` → `tpl-reference`
-- `src/app/compare/page.tsx:30` — `max-w-7xl` → `tpl-reference`
-- `src/app/knowledge/page.tsx:176` — `max-w-5xl` → `tpl-reference`
-- `src/app/themes/page.tsx:25` — `max-w-5xl` → `tpl-reference`
-- `src/app/themes/[slug]/page.tsx:49` — `max-w-5xl` → `tpl-reference`
-- `src/app/faq/page.tsx:26` — `max-w-3xl` → `tpl-reference`
-- `src/app/search/page.tsx:34` — `max-w-3xl` → `tpl-reference`
+- `src/app/explore/page.tsx:30` - `max-w-7xl` → `tpl-reference`
+- `src/app/compare/page.tsx:30` - `max-w-7xl` → `tpl-reference`
+- `src/app/knowledge/page.tsx:176` - `max-w-5xl` → `tpl-reference`
+- `src/app/themes/page.tsx:25` - `max-w-5xl` → `tpl-reference`
+- `src/app/themes/[slug]/page.tsx:49` - `max-w-5xl` → `tpl-reference`
+- `src/app/faq/page.tsx:26` - `max-w-3xl` → `tpl-reference`
+- `src/app/search/page.tsx:34` - `max-w-3xl` → `tpl-reference`
 
 - [ ] **Step 1: Fix max-w-7xl/5xl/3xl pages**
 
@@ -338,11 +338,11 @@ For loading.tsx files, they typically have a skeleton structure. Change `mx-auto
 ### Task 8: Reading Pages (hardcoded px → tpl-reading)
 
 **Files:**
-- `src/app/reading-sets/[slug]/page.tsx:59,82,122,177,187` — `max-w-[760px]` → `tpl-reading`
-- `src/components/reading/reading-page.tsx:301` — `max-w-[760px]` → `tpl-reading`
-- `src/app/books/[slug]/page.tsx` — check if has hardcoded width
-- `src/app/concepts/[slug]/page.tsx` — check if has hardcoded width
-- `src/app/articles/[slug]/page.tsx` — check if has hardcoded width
+- `src/app/reading-sets/[slug]/page.tsx:59,82,122,177,187` - `max-w-[760px]` → `tpl-reading`
+- `src/components/reading/reading-page.tsx:301` - `max-w-[760px]` → `tpl-reading`
+- `src/app/books/[slug]/page.tsx` - check if has hardcoded width
+- `src/app/concepts/[slug]/page.tsx` - check if has hardcoded width
+- `src/app/articles/[slug]/page.tsx` - check if has hardcoded width
 
 - [ ] **Step 1: Fix reading pages**
 
@@ -351,18 +351,18 @@ For loading.tsx files, they typically have a skeleton structure. Change `mx-auto
 ### Task 9: Remaining hardcoded widths
 
 **Files:** Remaining hardcoded px values in loading.tsx and misc pages:
-- `src/app/books/[slug]/loading.tsx:4` — `max-w-[700px]`
-- `src/app/concepts/[slug]/loading.tsx:4` — `max-w-[700px]`
-- `src/app/manifesto/loading.tsx:4` — `max-w-[700px]`
-- `src/app/themes/[slug]/loading.tsx:4` — `max-w-[800px]`
-- `src/app/thinkers/[slug]/page.tsx:110` — check
-- `src/app/thinkers/[slug]/loading.tsx:4` — `max-w-[800px]`
-- `src/app/schools/[slug]/page.tsx:67` — `max-w-[900px]`
-- `src/app/schools/[slug]/loading.tsx:4` — `max-w-[900px]`
-- `src/app/schools/loading.tsx:4` — `max-w-[1100px]`
-- `src/app/error.tsx:17` — `max-w-[720px]`
-- `src/app/constellation/page.tsx:53` — `max-w-[1200px]`
-- `src/app/studio/dashboard/page.tsx:183` — `max-w-[1200px]`
+- `src/app/books/[slug]/loading.tsx:4` - `max-w-[700px]`
+- `src/app/concepts/[slug]/loading.tsx:4` - `max-w-[700px]`
+- `src/app/manifesto/loading.tsx:4` - `max-w-[700px]`
+- `src/app/themes/[slug]/loading.tsx:4` - `max-w-[800px]`
+- `src/app/thinkers/[slug]/page.tsx:110` - check
+- `src/app/thinkers/[slug]/loading.tsx:4` - `max-w-[800px]`
+- `src/app/schools/[slug]/page.tsx:67` - `max-w-[900px]`
+- `src/app/schools/[slug]/loading.tsx:4` - `max-w-[900px]`
+- `src/app/schools/loading.tsx:4` - `max-w-[1100px]`
+- `src/app/error.tsx:17` - `max-w-[720px]`
+- `src/app/constellation/page.tsx:53` - `max-w-[1200px]`
+- `src/app/studio/dashboard/page.tsx:183` - `max-w-[1200px]`
 
 - [ ] **Step 1: Fix remaining loading.tsx and page files**
 

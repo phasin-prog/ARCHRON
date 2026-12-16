@@ -1,11 +1,11 @@
-# 🧭 AGENT-HANDOFF.md — รัฐธรรมนูญปฏิบัติการและแผนที่เส้นทางงานสำหรับ AI (ARCHRON Master Operational Constitution)
+# 🧭 AGENT-HANDOFF.md - รัฐธรรมนูญปฏิบัติการและแผนที่เส้นทางงานสำหรับ AI (ARCHRON Master Operational Constitution)
 
 > **สถานะ:** รัฐธรรมนูญปฏิบัติการสูงสุด (Master Operational Constitution & Task-Oriented Index Library)  
 > **เป้าหมาย:** ชี้แนะแนวทางสำหรับ AI และนักพัฒนาทุกระบบ (Claude, ChatGPT, Gemini, DeepSeek, Cursor, Windsurf, Codex) ให้เข้าใจโครงสร้างสถาปัตยกรรม ลำดับการทำงาน และข้อบังคับทางปรัชญาของโครงการ ARCHRON ได้อย่างแม่นยำ ไร้รอยต่อ และยั่งยืนเหนือกาลเวลา
 >
 > **ลำดับการอ่านก่อนเริ่มงานทุกครั้ง:**  
 > 1. `AGENTS.md` (กฎเหล็กและขอบเขตงานห้ามทำเกิน)  
-> 2. **`docs/AGENT-HANDOFF.md` (ไฟล์นี้ — เส้นทางงานและข้อบังคับสถาปัตยกรรมรวม)**  
+> 2. **`docs/AGENT-HANDOFF.md` (ไฟล์นี้ - เส้นทางงานและข้อบังคับสถาปัตยกรรมรวม)**  
 > 3. รัฐธรรมนูญเฉพาะด้านใน Root/Docs (`PRD.md`, `Sitemap.md`, `VOS.md`, `SYMBOLS.md`, `AES.md`, `EDS.md`)  
 > 4. `docs/code-index.md` (รายการไฟล์ฉบับละเอียดเชิงลึก)
 
@@ -55,11 +55,11 @@ AI ทุกตัวต้องใช้คำศัพท์เหล่า�
 ### ราก (Root Infrastructure)
 | ไฟล์ | โหมด | หน้าที่ |
 |---|---|---|
-| `proxy.ts` | 🟣 | **Clerk middleware** (ป้องกัน `/studio/editor·users·comments(.*)` ต้อง login · `/th/login·register` auth route · ปล่อยผ่านถ้าไม่มีคีย์ Clerk) — ⚠️ ชื่อไฟล์คือ `proxy.ts` **ไม่ใช่** `middleware.ts` |
+| `proxy.ts` | 🟣 | **Clerk middleware** (ป้องกัน `/studio/editor·users·comments(.*)` ต้อง login · `/th/login·register` auth route · ปล่อยผ่านถ้าไม่มีคีย์ Clerk) - ⚠️ ชื่อไฟล์คือ `proxy.ts` **ไม่ใช่** `middleware.ts` |
 | `next.config.mjs` | 🟣 | Next config (ตั้ง `turbopack.root` เลี่ยงสแกน parent lockfile) |
 | `eslint.config.mjs` · `postcss.config.mjs` | 🟣 | ESLint flat config · PostCSS (Tailwind v4) |
 
-### `app/` — หน้าสาธารณะ (Public Pages)
+### `app/` - หน้าสาธารณะ (Public Pages)
 | Route | ไฟล์ | โหมด | หน้าที่ |
 |---|---|---|---|
 | `/` | `app/page.tsx` | 🔵 | หน้าแรก (hero, pillars, ATLAS, manifesto, quick links) |
@@ -80,7 +80,7 @@ AI ทุกตัวต้องใช้คำศัพท์เหล่า�
 | `/sources` | `app/sources/page.tsx` | 🔵 | แหล่งอ้างอิงภายใน |
 | `/support` | `app/support/page.tsx` | 🔵 | สนับสนุนโครงการ |
 
-### `app/studio/` — เครื่องมือนักเขียนและผู้ดูแล (Authed Studio)
+### `app/studio/` - เครื่องมือนักเขียนและผู้ดูแล (Authed Studio)
 | Route | ไฟล์ | โหมด | หน้าที่ |
 |---|---|---|---|
 | `/studio` | `app/studio/page.tsx` · `layout.tsx` | 🟢/🔵 | Landing/Login นักเขียน + chrome เฉพาะ studio (ซ่อน header/footer สาธารณะ, force-dynamic) |
@@ -89,19 +89,19 @@ AI ทุกตัวต้องใช้คำศัพท์เหล่า�
 | `/studio/users` | `app/studio/users/page.tsx` · `actions.ts` | 🟢 page · 🔵 actions | จัดการผู้ใช้ (admin) ตั้งบทบาทผ่าน clerkClient |
 | `/studio/comments` | `app/studio/comments/page.tsx` · `actions.ts` | 🟢 page · 🔵 actions | โมเดอเรชันคอมเมนต์ (admin) ซ่อน/แสดง/ลบ |
 
-### `app/th/` — บัญชีนักอ่าน (Reader Accounts)
+### `app/th/` - บัญชีนักอ่าน (Reader Accounts)
 | Route | ไฟล์ | โหมด | หน้าที่ |
 |---|---|---|---|
 | `/th/login` | `app/th/login/[[...login]]/page.tsx` · `app/th/layout.tsx` | 🟢 | เข้าสู่ระบบบัญชีนักอ่าน |
 | `/th/register` | `app/th/register/[[...register]]/page.tsx` | 🟢 | สมัครบัญชีนักอ่าน |
 
-### `app/api/` — API Routes
+### `app/api/` - API Routes
 | Endpoint | ไฟล์ | โหมด | หน้าที่ |
 |---|---|---|---|
 | `POST /api/upload` | `app/api/upload/route.ts` | 🔵 | อัปโหลดรูปขึ้น R2 (ต้อง login + `canWrite`) |
 | `GET /api/media/[...key]` | `app/api/media/[...key]/route.ts` | 🔵 | proxy ดึงไฟล์จาก R2 (private bucket) |
 
-### `lib/content/` — Data Layer & Core Logic (🔷)
+### `lib/content/` - Data Layer & Core Logic (🔷)
 | ไฟล์ | exports หลัก |
 |---|---|
 | `entries.ts` | seed entries (static) + `getEntryBySlug`, `allEntrySlugs` |
@@ -123,14 +123,14 @@ AI ทุกตัวต้องใช้คำศัพท์เหล่า�
 | `comments-actions.ts` | 🔵 server actions: `listCommentsAction`, `addCommentAction`, `deleteCommentAction` |
 | `views-db.ts` | `incrementPageView`, `getPageView`, `getTotalPageViews` (RPC) |
 | `themes.ts` | `Theme`, `THEMES`, `THEME_TAG_SUGGESTIONS` (แก่นเรื่องข้ามศาสตร์ B1) |
-| `server-auth.ts` | 🔵 `getAuthedSupabase()` — **service-role client + ตรวจ ownership เอง** |
+| `server-auth.ts` | 🔵 `getAuthedSupabase()` - **service-role client + ตรวจ ownership เอง** |
 
 ### `lib/supabase/` · `lib/storage/` · `lib/cache/`
 | ไฟล์ | โหมด | หน้าที่ |
 |---|---|---|
-| `lib/supabase/client.ts` | 🔷 | `createClerkSupabaseClient(getToken)` — browser, แนบ Clerk token |
+| `lib/supabase/client.ts` | 🔷 | `createClerkSupabaseClient(getToken)` - browser, แนบ Clerk token |
 | `lib/supabase/server.ts` | 🔵 | `createServerSupabase` (anon, อ่าน published) + `createServiceSupabase` (service-role, ข้าม RLS) |
-| `lib/r2.ts` | 🔷 | `r2Client` (S3Client, lazy — null ถ้าไม่มี env) |
+| `lib/r2.ts` | 🔷 | `r2Client` (S3Client, lazy - null ถ้าไม่มี env) |
 | `lib/storage/r2-client.ts` | 🔷 | `getR2Client`, `getR2Bucket`, `getR2PublicUrl` |
 | `lib/storage/upload.ts` | 🔵 | `uploadToR2` (ตรวจ MIME/size, prefix `uploads/`) |
 | `lib/storage/delete.ts` | 🔵 | `deleteFromR2` (จำกัด `uploads/` เท่านั้น), `keyFromUrl` |
@@ -147,14 +147,14 @@ AI ทุกตัวต้องใช้คำศัพท์เหล่า�
 ## 2) เส้นทางงาน: แก้/เพิ่มหน้าสาธารณะ (Static & Dynamic Pages)
 
 **เปิด (Open)**
-* `app/<route>/page.tsx` 🔵 — หน้าที่จะเพิ่ม/แก้ (Server Component เริ่มต้น)
+* `app/<route>/page.tsx` 🔵 - หน้าที่จะเพิ่ม/แก้ (Server Component เริ่มต้น)
 * `components/page-header.tsx` · `components/section-heading.tsx` · `components/empty-state.tsx`
-* `app/globals.css` 🟣 — เรียก design tokens (`--color-*`, `--accent`)
+* `app/globals.css` 🟣 - เรียก design tokens (`--color-*`, `--accent`)
 
 **เชื่อม (Wires)**
 * `lib/content/cosmology.ts` → `routeCosmology(pathname)` เป็น single source ของ accent ตามเส้นทาง
-* `components/accent-controller.tsx` 🟢 — ตั้ง `--accent` + `data-cosmology` บน `<html>`
-* `app/template.tsx` — route-fade + เปิด `.scroll-reveal`→`.visible`
+* `components/accent-controller.tsx` 🟢 - ตั้ง `--accent` + `data-cosmology` บน `<html>`
+* `app/template.tsx` - route-fade + เปิด `.scroll-reveal`→`.visible`
 
 **ไหล (Flow)**
 ```text
@@ -174,9 +174,9 @@ request → app/<route>/page.tsx (server)
 ## 3) เส้นทางงาน: แสดงเนื้อหา Published บนหน้าสาธารณะ (DB → Cache → Seed)
 
 **เปิด (Open)**
-* `lib/content/public-source.ts` 🔷 — `getPublicEntries()`, `getPublicEntryBySlug(slug)`
-* `app/articles/page.tsx` 🔵 — รายการบทความ
-* `app/articles/[slug]/page.tsx` 🔵 — อ่านบทความเดี่ยว
+* `lib/content/public-source.ts` 🔷 - `getPublicEntries()`, `getPublicEntryBySlug(slug)`
+* `app/articles/page.tsx` 🔵 - รายการบทความ
+* `app/articles/[slug]/page.tsx` 🔵 - อ่านบทความเดี่ยว
 
 **เชื่อม (Wires)**
 * `lib/content/entries-db.ts` → ดึงจาก Supabase (anon client, เฉพาะ `status='published'`)
@@ -200,10 +200,10 @@ request → app/<route>/page.tsx (server)
 ## 4) เส้นทางงาน: แก้หน้าอ่าน / ระบบ Reading (TOC · Cited · Links)
 
 **เปิด (Open)**
-* `components/reading/reading-page.tsx` 🔵 — หน้าอ่านหลัก (ใช้ร่วมทั้ง article และ concept ตามหลัก `AES.md`)
-* `components/reading/internal-link-text.tsx` 🔵 — แปลง `[[wikilink]]` เป็นลิงก์
-* `components/reading/table-of-contents.tsx` 🟢 — สารบัญตาม H2/H3
-* `components/reading/citation-block.tsx` 🟢 — กล่องคัดลอกอ้างอิงบรรณานุกรม
+* `components/reading/reading-page.tsx` 🔵 - หน้าอ่านหลัก (ใช้ร่วมทั้ง article และ concept ตามหลัก `AES.md`)
+* `components/reading/internal-link-text.tsx` 🔵 - แปลง `[[wikilink]]` เป็นลิงก์
+* `components/reading/table-of-contents.tsx` 🟢 - สารบัญตาม H2/H3
+* `components/reading/citation-block.tsx` 🟢 - กล่องคัดลอกอ้างอิงบรรณานุกรม
 
 **เชื่อม (Wires)**
 * `lib/content/internal-links.ts` → `parseInternalLinks`
@@ -227,9 +227,9 @@ ReadingPage รับ ContentEntry
 ## 5) เส้นทางงาน: เขียน / บันทึก / เผยแพร่ใน Studio (Editor Flow)
 
 **เปิด (Open)**
-* `app/studio/editor/page.tsx` 🟢 — UI Editor
-* `app/studio/editor/actions.ts` 🔵 — Server actions (`saveDraftAction`, `publishAction`)
-* `lib/content/draft-db.ts` 🔵 — `saveDraft`, `publishEntry`
+* `app/studio/editor/page.tsx` 🟢 - UI Editor
+* `app/studio/editor/actions.ts` 🔵 - Server actions (`saveDraftAction`, `publishAction`)
+* `lib/content/draft-db.ts` 🔵 - `saveDraft`, `publishEntry`
 
 **เชื่อม (Wires)**
 * `lib/content/server-auth.ts` → `getAuthedSupabase()` ตรวจสอบความเป็นเจ้าของ (Ownership guard)
@@ -250,9 +250,9 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 6) เส้นทางงาน: Auth / Roles / การป้องกันเส้นทาง (Clerk + Supabase)
 
 **เปิด (Open)**
-* `proxy.ts` 🟣 — Clerk middleware ป้องกันเส้นทาง `/studio/*` และ `/th/*`
-* `lib/content/roles.ts` 🔷 — `Role` (`admin`/`writer`/`user`), `canWrite`, `isAdmin`
-* `lib/content/server-auth.ts` 🔵 — `getAuthedSupabase()` สำหรับ Server Actions
+* `proxy.ts` 🟣 - Clerk middleware ป้องกันเส้นทาง `/studio/*` และ `/th/*`
+* `lib/content/roles.ts` 🔷 - `Role` (`admin`/`writer`/`user`), `canWrite`, `isAdmin`
+* `lib/content/server-auth.ts` 🔵 - `getAuthedSupabase()` สำหรับ Server Actions
 
 **เชื่อม (Wires)**
 * `@clerk/nextjs/server` → `auth()`, `currentUser()`
@@ -267,9 +267,9 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 7) เส้นทางงาน: กราฟความรู้ Constellation & Wikilinks
 
 **เปิด (Open)**
-* `app/constellation/page.tsx` 🔵 — หน้าแผนผังเรดาร์
-* `components/constellation/constellation-mindmap.tsx` 🟢 — เรนเดอร์ SVG เส้นโยงและชิปโหนด
-* `lib/content/graph.ts` 🔷 — `buildGraph()` คำนวณความสัมพันธ์
+* `app/constellation/page.tsx` 🔵 - หน้าแผนผังเรดาร์
+* `components/constellation/constellation-mindmap.tsx` 🟢 - เรนเดอร์ SVG เส้นโยงและชิปโหนด
+* `lib/content/graph.ts` 🔷 - `buildGraph()` คำนวณความสัมพันธ์
 
 **เชื่อม (Wires)**
 * `lib/content/concept-registry.ts` → ฐานข้อมูลแนวคิดหลัก
@@ -284,9 +284,9 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 8) เส้นทางงาน: ระบบคอมเมนต์ (Comments System)
 
 **เปิด (Open)**
-* `components/comments/comments-section.tsx` 🟢 — UI รายการและฟอร์มส่งคอมเมนต์
-* `lib/content/comments-actions.ts` 🔵 — `listCommentsAction`, `addCommentAction`, `deleteCommentAction`
-* `lib/content/comments-db.ts` 🔷 — ลอจิกติดต่อตาราง `comments`
+* `components/comments/comments-section.tsx` 🟢 - UI รายการและฟอร์มส่งคอมเมนต์
+* `lib/content/comments-actions.ts` 🔵 - `listCommentsAction`, `addCommentAction`, `deleteCommentAction`
+* `lib/content/comments-db.ts` 🔷 - ลอจิกติดต่อตาราง `comments`
 
 **ระวัง (Gotchas)**
 * คอมเมนต์ใหม่จะแสดงทันทีหรือผ่านการกรองตามสถานะ `visible`
@@ -297,8 +297,8 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 9) เส้นทางงาน: ตัวนับผู้เยี่ยมชม (Page Views Counter)
 
 **เปิด (Open)**
-* `lib/content/views-db.ts` 🔵 — `incrementPageView(slug)`, `getPageView(slug)`
-* `components/reading/page-view-counter.tsx` 🟢 — UI แสดงยอดอ่านบนหน้าบทความ
+* `lib/content/views-db.ts` 🔵 - `incrementPageView(slug)`, `getPageView(slug)`
+* `components/reading/page-view-counter.tsx` 🟢 - UI แสดงยอดอ่านบนหน้าบทความ
 
 **ระวัง (Gotchas)**
 * ทำงานแบบ Fire-and-forget ไม่บล็อกการ render หน้าเว็บ
@@ -309,9 +309,9 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 10) เส้นทางงาน: อัปโหลดและจัดการสื่อ (Cloudflare R2)
 
 **เปิด (Open)**
-* `app/api/upload/route.ts` 🔵 — รับไฟล์และตรวจสอบสิทธิ์ `canWrite`
-* `app/api/media/[...key]/route.ts` 🔵 — Proxy ดึงไฟล์จาก Private Bucket
-* `lib/storage/upload.ts` 🔵 — `uploadToR2()` บีบอัดและตั้ง prefix `uploads/`
+* `app/api/upload/route.ts` 🔵 - รับไฟล์และตรวจสอบสิทธิ์ `canWrite`
+* `app/api/media/[...key]/route.ts` 🔵 - Proxy ดึงไฟล์จาก Private Bucket
+* `lib/storage/upload.ts` 🔵 - `uploadToR2()` บีบอัดและตั้ง prefix `uploads/`
 
 **ระวัง (Gotchas)**
 * R2 ถูกตั้งเป็น **Private Bucket** เพื่อความปลอดภัย ห้ามเข้าถึงผ่าน Public URL โดยตรง ต้องผ่าน Proxy `/api/media/`
@@ -322,8 +322,8 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 11) เส้นทางงาน: ระบบแคช (Upstash Redis)
 
 **เปิด (Open)**
-* `lib/cache/cache.ts` 🔵 — ตัวจัดการแคชหลัก (`cached`, `invalidateEntry`)
-* `lib/cache/redis.ts` 🔵 — Wrapper สำหรับ Upstash Redis REST API
+* `lib/cache/cache.ts` 🔵 - ตัวจัดการแคชหลัก (`cached`, `invalidateEntry`)
+* `lib/cache/redis.ts` 🔵 - Wrapper สำหรับ Upstash Redis REST API
 
 **ระวัง (Gotchas)**
 * **Graceful Fallback:** หากไม่มีตัวแปรสภาพแวดล้อม Redis ระบบต้องทำงานต่อได้โดยดึงจาก Supabase โดยตรง ไม่ล่ม
@@ -334,9 +334,9 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 12) เส้นทางงาน: ระบบดีไซน์และสีแต้ม (Cosmology & Tokens)
 
 **เปิด (Open)**
-* `app/globals.css` 🟣 — ศูนย์รวม Design Tokens, `@property --accent`, Fluid Typography `clamp()`
-* `lib/content/cosmology.ts` 🔷 — ศาสตร์สีทั้ง 6 (Prima, Psyche, Lumen, Sapientia, Mercurius, Humanitas)
-* `components/accent-controller.tsx` 🟢 — ควบคุมสีแต้มตาม URL Pathname
+* `app/globals.css` 🟣 - ศูนย์รวม Design Tokens, `@property --accent`, Fluid Typography `clamp()`
+* `lib/content/cosmology.ts` 🔷 - ศาสตร์สีทั้ง 6 (Prima, Psyche, Lumen, Sapientia, Mercurius, Humanitas)
+* `components/accent-controller.tsx` 🟢 - ควบคุมสีแต้มตาม URL Pathname
 
 ### 🎨 สเปกสีผสมข้ามศาสตร์ (Bridge Colors Spec)
 ใช้สำหรับเส้นเชื่อมโยง (Edges) และเอฟเฟกต์การไล่สีเมื่อเชื่อม 2 ศาสตร์เข้าด้วยกัน:
@@ -356,7 +356,7 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 13) เส้นทางงาน: แก่นเรื่องข้ามศาสตร์ (Themes / B1)
 
 **เปิด (Open)**
-* `lib/content/themes.ts` 🔷 — นิยามแก่นเรื่องข้ามศาสตร์ (`THEMES`)
+* `lib/content/themes.ts` 🔷 - นิยามแก่นเรื่องข้ามศาสตร์ (`THEMES`)
 * `app/themes/page.tsx` · `app/themes/[slug]/page.tsx` 🔵
 
 **ระวัง (Gotchas)**
@@ -367,8 +367,8 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 14) เส้นทางงาน: Admin Studio (จัดการผู้ใช้และโมเดอเรชัน)
 
 **เปิด (Open)**
-* `app/studio/users/page.tsx` · `actions.ts` — ตั้งค่าบทบาทผู้ใช้ผ่าน Clerk Client
-* `app/studio/comments/page.tsx` · `actions.ts` — จัดการและคัดกรองความคิดเห็น
+* `app/studio/users/page.tsx` · `actions.ts` - ตั้งค่าบทบาทผู้ใช้ผ่าน Clerk Client
+* `app/studio/comments/page.tsx` · `actions.ts` - จัดการและคัดกรองความคิดเห็น
 
 **ระวัง (Gotchas)**
 * ตรวจสอบสิทธิ์ `isAdmin` ใน Server Action ก่อนดำเนินการทุกครั้ง
@@ -378,9 +378,9 @@ Publish         → publishAction()   → ตรวจ checklist → อัป�
 ## 15) เส้นทางงาน: ระบบค้นหากลาง (Global & Semantic Search)
 
 **เปิด (Open)**
-* `app/search/page.tsx` 🔵 — หน้าค้นหาหลัก
-* `components/search/search-client.tsx` 🟢 — UI ค้นหาและกรองตามประเภท (`SEARCH_TYPE_LABEL`)
-* `lib/content/search-index.ts` 🔷 — รวบรวมดัชนีการค้นหาจากข้อมูล Published
+* `app/search/page.tsx` 🔵 - หน้าค้นหาหลัก
+* `components/search/search-client.tsx` 🟢 - UI ค้นหาและกรองตามประเภท (`SEARCH_TYPE_LABEL`)
+* `lib/content/search-index.ts` 🔷 - รวบรวมดัชนีการค้นหาจากข้อมูล Published
 
 ---
 
@@ -469,24 +469,24 @@ Thinker (นักคิด) → School (สำนักคิด) → Concept (
 ---
 
 ### 18.4 กฎทองคำสูงสุด 18 ประการแห่ง ARCHRON (Invariant Golden Rules)
-1. **Knowledge before decoration** — ความรู้อยู่เหนือการตกแต่ง
-2. **Meaning before aesthetics** — ความหมายอยู่เหนือสุนทรียะ
-3. **Consistency before creativity** — ความสม่ำเสมออยู่เหนือความคิดสร้างสรรค์เฉพาะตัว
-4. **Structure before complexity** — โครงสร้างอยู่เหนือความซับซ้อน
-5. **Curiosity before certainty** — ความอยากรู้ใคร่ครวญอยู่เหนือความยึดมั่นตายตัว
-6. **Evidence before assumption** — ประจักษ์พยานอยู่เหนือสมมติฐาน
-7. **Clarity before cleverness** — ความกระจ่างแจ้งอยู่เหนือลูกเล่นแพรวพราว
-8. **Accessibility before preference** — การเข้าถึงได้ของคนทุกคนอยู่เหนือความชอบส่วนบุคคล
-9. **Reuse before reinvention** — การใช้ซ้ำสิ่งที่มีอยู่เหนือการประดิษฐ์ซ้ำซ้อน
-10. **Performance before visual excess** — ประสิทธิภาพความลื่นไหลอยู่เหนือความตระการตาที่ฟุ่มเฟือย
-11. **Design with intention** — ออกแบบด้วยความตั้งใจและมีเป้าประสงค์
-12. **Write with precision** — เขียนเรียบเรียงเนื้อหาและโค้ดด้วยความแม่นยำ
-13. **Connect knowledge** — เชื่อมโยงโครงข่ายความรู้เข้าด้วยกันเสมอ
-14. **Question assumptions** — ตั้งคำถามและตรวจสอบสมมติฐานเสมอ
-15. **Respect history** — เคารพรากเหง้าทางประวัติศาสตร์และปัญญาชน
-16. **Remain timeless** — ดำรงความยั่งยืนเหนือกาลเวลา ไม่ผันแปรตามกระแสฉาบฉวย
-17. **Every decision must have a reason.** — ทุกการตัดสินใจต้องมีเหตุผลรองรับเสมอ
-18. **Everything belongs to one coherent universe.** — ทุกสิ่งทุกอย่างหลอมรวมเป็นหนึ่งจักรวาลเดียวกัน
+1. **Knowledge before decoration** - ความรู้อยู่เหนือการตกแต่ง
+2. **Meaning before aesthetics** - ความหมายอยู่เหนือสุนทรียะ
+3. **Consistency before creativity** - ความสม่ำเสมออยู่เหนือความคิดสร้างสรรค์เฉพาะตัว
+4. **Structure before complexity** - โครงสร้างอยู่เหนือความซับซ้อน
+5. **Curiosity before certainty** - ความอยากรู้ใคร่ครวญอยู่เหนือความยึดมั่นตายตัว
+6. **Evidence before assumption** - ประจักษ์พยานอยู่เหนือสมมติฐาน
+7. **Clarity before cleverness** - ความกระจ่างแจ้งอยู่เหนือลูกเล่นแพรวพราว
+8. **Accessibility before preference** - การเข้าถึงได้ของคนทุกคนอยู่เหนือความชอบส่วนบุคคล
+9. **Reuse before reinvention** - การใช้ซ้ำสิ่งที่มีอยู่เหนือการประดิษฐ์ซ้ำซ้อน
+10. **Performance before visual excess** - ประสิทธิภาพความลื่นไหลอยู่เหนือความตระการตาที่ฟุ่มเฟือย
+11. **Design with intention** - ออกแบบด้วยความตั้งใจและมีเป้าประสงค์
+12. **Write with precision** - เขียนเรียบเรียงเนื้อหาและโค้ดด้วยความแม่นยำ
+13. **Connect knowledge** - เชื่อมโยงโครงข่ายความรู้เข้าด้วยกันเสมอ
+14. **Question assumptions** - ตั้งคำถามและตรวจสอบสมมติฐานเสมอ
+15. **Respect history** - เคารพรากเหง้าทางประวัติศาสตร์และปัญญาชน
+16. **Remain timeless** - ดำรงความยั่งยืนเหนือกาลเวลา ไม่ผันแปรตามกระแสฉาบฉวย
+17. **Every decision must have a reason.** - ทุกการตัดสินใจต้องมีเหตุผลรองรับเสมอ
+18. **Everything belongs to one coherent universe.** - ทุกสิ่งทุกอย่างหลอมรวมเป็นหนึ่งจักรวาลเดียวกัน
 
 ---
 

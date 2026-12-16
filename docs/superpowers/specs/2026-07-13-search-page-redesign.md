@@ -1,21 +1,21 @@
-# Search Page Redesign — ARCHRON (Alexandria Library)
+# Search Page Redesign | ARCHRON (Alexandria Library)
 
 Version: 1.0
 Date: 2026-07-13
-Status: Draft — pending user review
+Status: Draft - pending user review
 Approach: Alexandria Library (Scholarly Reading Desk)
 
 ---
 
 ## Context
 
-Redesign the `/search` page — `SearchBar`, `TypeFilters`, and `SearchResults` components in `src/components/search/search-client.tsx` — to feel like an elegant scholarly "reading desk" in the Library of Alexandria. The current design is functional but flat and lacks visual warmth and hierarchy.
+Redesign the `/search` page - `SearchBar`, `TypeFilters`, and `SearchResults` components in `src/components/search/search-client.tsx` - to feel like an elegant scholarly "reading desk" in the Library of Alexandria. The current design is functional but flat and lacks visual warmth and hierarchy.
 
 **Source materials:**
-- `src/components/search/search-client.tsx` — current search components
-- `src/features/search/` — search logic layer (unchanged)
-- `src/app/search/page.tsx` — search page shell (uses `PageScaffold` + `atmo-observatory` class)
-- `src/app/globals.css` — design tokens (SEP-inspired · warm off-white · Cardinal Red accent)
+- `src/components/search/search-client.tsx` - current search components
+- `src/features/search/` - search logic layer (unchanged)
+- `src/app/search/page.tsx` - search page shell (uses `PageScaffold` + `atmo-observatory` class)
+- `src/app/globals.css` - design tokens (SEP-inspired · warm off-white · Cardinal Red accent)
 
 ---
 
@@ -23,7 +23,7 @@ Redesign the `/search` page — `SearchBar`, `TypeFilters`, and `SearchResults` 
 
 | Topic | Decision |
 |-------|----------|
-| Approach | Alexandria Library — warm, scholarly, elevated card-based design |
+| Approach | Alexandria Library - warm, scholarly, elevated card-based design |
 | Search bar | White card (`--color-bg-card`) with subtle border + focus glow |
 | Type filters | Pills with dimension, active = accent bg + subtle shadow |
 | Results | Index cards with hover elevation + left accent bar |
@@ -133,9 +133,9 @@ All motion respects `prefers-reduced-motion`.
 | File | Changes |
 |------|---------|
 | `src/components/search/search-client.tsx` | Rewrite component styling per design spec above |
-| (No other files — search logic, types, page scaffold unchanged) |
+| (No other files - search logic, types, page scaffold unchanged) |
 
-Note: `src/app/inputs.css` has `.archron-search` class utilities — those remain for other search inputs; this redesign is scoped to `SearchClient` only.
+Note: `src/app/inputs.css` has `.archron-search` class utilities - those remain for other search inputs; this redesign is scoped to `SearchClient` only.
 
 ---
 

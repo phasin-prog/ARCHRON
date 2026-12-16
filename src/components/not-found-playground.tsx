@@ -3,9 +3,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { haptic } from "@/lib/mobile/feedback";
 
-// สนามเล่น Gestalt สำหรับหน้า 404 — "หน้านี้ไม่มีอะไร แต่มีอะไรให้กดเล่นอยู่นะ"
+// สนามเล่น Gestalt สำหรับหน้า 404 - "หน้านี้ไม่มีอะไร แต่มีอะไรให้กดเล่นอยู่นะ"
 // 3 มินิเกมสัมผัสหลัก Gestalt: Similarity (หาตัวแปลก) · Figure-Ground (สลับภาพ/พื้น)
-// · Continuity (จุดไล่ตามเมาส์) + ปุ่ม Proximity (รวม/แยกกลุ่ม) — ทุกอย่างเป็นปุ่มจริง
+// · Continuity (จุดไล่ตามเมาส์) + ปุ่ม Proximity (รวม/แยกกลุ่ม) - ทุกอย่างเป็นปุ่มจริง
 // เข้าถึงด้วยคีย์บอร์ดได้, reduced-motion เคารพผ่าน globals guard
 
 type Shape = "circle" | "square" | "diamond";
@@ -20,7 +20,7 @@ function ShapeGlyph({ shape, filled }: { shape: Shape; filled: boolean }) {
 }
 
 export function NotFoundPlayground() {
-  // --- Game 1: Similarity — หาตัวแปลก ---
+  // --- Game 1: Similarity - หาตัวแปลก ---
   // ค่าเริ่มต้นคงที่ให้ตรง SSR แล้วสุ่มหลัง mount (เลี่ยง hydration mismatch)
   const [odd, setOdd] = useState(8);
   const [baseShape, setBaseShape] = useState<Shape>("circle");
@@ -44,11 +44,11 @@ export function NotFoundPlayground() {
     if (i === odd) {
       nextRound(found);
     } else {
-      setMessage("ยังไม่ใช่ตัวนั้น — ตัวแปลกมีแค่ตัวเดียวในกลุ่ม");
+      setMessage("ยังไม่ใช่ตัวนั้น - ตัวแปลกมีแค่ตัวเดียวในกลุ่ม");
     }
   };
 
-  // --- Game 2: Figure–Ground inversion ---
+  // --- Game 2: Figure-Ground inversion ---
   const [inverted, setInverted] = useState(false);
 
   // --- Game 3: Continuity trail ---
@@ -102,7 +102,7 @@ export function NotFoundPlayground() {
         className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5"
       >
         <h2 className="text-[length:var(--type-body-sm)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
-          ภาพกับพื้น <span className="font-normal text-[color:var(--color-stone)]">(Figure–Ground)</span>
+          ภาพกับพื้น <span className="font-normal text-[color:var(--color-stone)]">(Figure-Ground)</span>
         </h2>
         <button
           type="button"
@@ -124,7 +124,7 @@ export function NotFoundPlayground() {
           </span>
         </button>
         <p className="mt-3 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
-          {inverted ? "ตอนนี้พื้นสีดำเด่นกว่า — สลับกลับได้อีก" : "ครึ่งดำคือภาพ เดี๋ยวสลับให้ดูว่าใครคือพื้น"}
+          {inverted ? "ตอนนี้พื้นสีดำเด่นกว่า - สลับกลับได้อีก" : "ครึ่งดำคือภาพ เดี๋ยวสลับให้ดูว่าใครคือพื้น"}
         </p>
       </section>
 

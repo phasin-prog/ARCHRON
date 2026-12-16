@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { estimateThetaEAP, type ItemResponse } from "@/lib/psychometrics/irt-eap";
 import { haptic } from "@/lib/mobile/feedback";
 
-// Forced-Choice Dilemma Compass (Vol.05 TIRT-lite) — 12 รอบ เลือกมากที่สุด/น้อยที่สุด
+// Forced-Choice Dilemma Compass (Vol.05 TIRT-lite) - 12 รอบ เลือกมากที่สุด/น้อยที่สุด
 // คะแนนต่อมิติคำนวณด้วย EAP (a=1,b=0 ทุกข้อ = ฉบับทดลอง ไม่ใช่ item bank ที่ calibrate แล้ว)
 // จึงแสดงตำแหน่ง θ พร้อมแถบ ±1.96·SE(θ) และป้ายกำกับว่าไม่ใช่เครื่องมือวินิจฉัยเสมอ
 
@@ -116,16 +116,16 @@ export function ForcedChoiceCompass() {
         เข็มทิศแรงขับ <span className="text-[length:var(--type-micro)] font-normal text-[color:var(--color-stone)]">(Forced-Choice Compass)</span>
       </h3>
       <p className="mt-1 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
-        12 รอบ — ไม่ต้องตอบตามที่สังคมอยากเห็น เลือก “ตรงกับคุณมากที่สุด” แล้ว “น้อยที่สุด” ในแต่ละสถานการณ์บีบคั้น
+        12 รอบ - ไม่ต้องตอบตามที่สังคมอยากเห็น เลือก “ตรงกับคุณมากที่สุด” แล้ว “น้อยที่สุด” ในแต่ละสถานการณ์บีบคั้น
         <span className="mt-1 block font-semibold text-[color:var(--color-bronze-dark)]">
-          ฉบับทดลองเพื่อสำรวจตนเอง — ไม่ใช่เครื่องมือวินิจฉัย ไม่ติดป้ายบุคลิกภาพให้ใคร ข้อมูลไม่ออกจากเครื่อง
+          ฉบับทดลองเพื่อสำรวจตนเอง - ไม่ใช่เครื่องมือวินิจฉัย ไม่ติดป้ายบุคลิกภาพให้ใคร ข้อมูลไม่ออกจากเครื่อง
         </span>
       </p>
 
       {!done && roundStatements ? (
         <>
           <p className="ds-num mt-4 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-stone)]" aria-live="polite">
-            รอบ {round + 1} / 12 — {pendingMost ? "ขั้นตอนที่ 2: เลือก “น้อยที่สุด”" : "ขั้นตอนที่ 1: เลือก “มากที่สุด”"}
+            รอบ {round + 1} / 12 - {pendingMost ? "ขั้นตอนที่ 2: เลือก “น้อยที่สุด”" : "ขั้นตอนที่ 1: เลือก “มากที่สุด”"}
           </p>
           <div className="mt-3 space-y-2" role="radiogroup" aria-label={pendingMost ? "เลือกสิ่งตรงกับคุณน้อยที่สุด" : "เลือกสิ่งตรงกับคุณมากที่สุด"}>
             {roundStatements.map((s) => {
@@ -183,7 +183,7 @@ export function ForcedChoiceCompass() {
             })}
           </div>
           <p className="mt-4 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
-            แถบจางคือช่วง ±1.96·SE(θ) — ยิ่งข้อมูลน้อยช่วงยิ่งกว้าง แปลว่าควรอ่านเป็น ‘แนวโน้มคร่าว ๆ’ ไม่ใช่คำตัดสิน
+            แถบจางคือช่วง ±1.96·SE(θ) - ยิ่งข้อมูลน้อยช่วงยิ่งกว้าง แปลว่าควรอ่านเป็น ‘แนวโน้มคร่าว ๆ’ ไม่ใช่คำตัดสิน
             เป็นทิศทางแบบ ipsative (เทียบภายในตัวเอง) จึงเปรียบเทียบกับคนอื่นตรง ๆ ไม่ได้
           </p>
           <button

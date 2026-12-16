@@ -1,6 +1,6 @@
-// ARCHRON Content Colour Mapping — สีประจำประเภทเนื้อหา (Knowledge Categories palette)
+// ARCHRON Content Colour Mapping - สีประจำประเภทเนื้อหา (Knowledge Categories palette)
 // แม็ปสีตามประเภทเนื้อหา (single source of truth)
-// ใช้สำหรับ badges / icons / graph nodes / per-content accent — ไม่ใช่สีหลักของ UI
+// ใช้สำหรับ badges / icons / graph nodes / per-content accent - ไม่ใช่สีหลักของ UI
 // Also contains: Knowledge Ontology (Phase 11) + Taxonomy System (Phase 15)
 
 import { colors } from "@/lib/content/utils/colors";
@@ -15,11 +15,11 @@ export type Cosmology =
 
 export const COSMOLOGY_ACCENT: Record<Cosmology, string> = {
   prima: colors.warmGray,      // neutral
-  psyche: colors.softBlue,     // concept — Warm Blue
-  lumen: colors.warmGold,      // symbol — Gold
-  sapientia: colors.amberBrown, // book — Amber
-  mercurius: colors.forestGreen, // thinker — Deep Green
-  humanitas: colors.sageGreen,  // quote — Sage
+  psyche: colors.softBlue,     // concept - Warm Blue
+  lumen: colors.warmGold,      // symbol - Gold
+  sapientia: colors.amberBrown, // book - Amber
+  mercurius: colors.forestGreen, // thinker - Deep Green
+  humanitas: colors.sageGreen,  // quote - Sage
 };
 
 export type CosmologyKey = Cosmology;
@@ -60,7 +60,7 @@ export function contentTypeMeta(type: string | undefined | null): ContentTypeMet
 type Meta = { icon: string; accent: string };
 const fallback = (): Meta => ({ icon: "circle", accent: colors.warmGray });
 
-// Status — สถานะการเผยแพร่
+// Status - สถานะการเผยแพร่
 const STATUS_META: Record<string, Meta> = {
   draft: { icon: "edit", accent: colors.warmGray },
   "needs-source-check": { icon: "clock", accent: colors.redMuted },
@@ -70,7 +70,7 @@ const STATUS_META: Record<string, Meta> = {
 };
 export const statusMeta = (v: string): Meta => STATUS_META[v] ?? fallback();
 
-// Difficulty — ระดับความลึก
+// Difficulty - ระดับความลึก
 const DIFFICULTY_META: Record<string, Meta> = {
   beginner: { icon: "concept", accent: colors.greenForest },
   intermediate: { icon: "trending", accent: colors.blueSlate },
@@ -79,7 +79,7 @@ const DIFFICULTY_META: Record<string, Meta> = {
 };
 export const difficultyMeta = (v: string): Meta => DIFFICULTY_META[v] ?? fallback();
 
-// Source type — ชนิดแหล่งอ้างอิง
+// Source type - ชนิดแหล่งอ้างอิง
 const SOURCE_TYPE_META: Record<string, Meta> = {
   "primary-source": { icon: "check", accent: colors.amberBrown },
   "secondary-source": { icon: "book", accent: colors.softBlue },
@@ -91,7 +91,7 @@ const SOURCE_TYPE_META: Record<string, Meta> = {
 };
 export const sourceTypeMeta = (v: string): Meta => SOURCE_TYPE_META[v] ?? fallback();
 
-// Framework — กรอบทฤษฎี → สีตามแขนง
+// Framework - กรอบทฤษฎี → สีตามแขนง
 const FRAMEWORK_META: Record<string, Meta> = {
   "Analytical Psychology": { icon: "concept", accent: colors.softBlue },
   "Depth Psychology": { icon: "concept", accent: colors.softBlue },
@@ -146,14 +146,14 @@ export function nodeTypeCosmology(nodeType: string | undefined | null): Cosmolog
   }
 }
 
-// Domain mapping (compat — สำหรับ components ที่ยังอ้างอิง domain)
+// Domain mapping (compat - สำหรับ components ที่ยังอ้างอิง domain)
 export const DOMAIN_LABEL: Record<string, string> = {};
 export function deriveDomain(_entry: unknown): string | null {
   return null;
 }
 
 // ============================================================================
-// Knowledge Ontology (Phase 11) — formerly ontology.ts
+// Knowledge Ontology (Phase 11) - formerly ontology.ts
 // ============================================================================
 
 import type { ContentEntry, ContentType } from "@/types/content";
@@ -246,7 +246,7 @@ export function getOntologySummary(entry: ContentEntry) {
 }
 
 // ============================================================================
-// Taxonomy System (Phase 15) — formerly taxonomy.ts
+// Taxonomy System (Phase 15) - formerly taxonomy.ts
 // ============================================================================
 
 import { DISCIPLINES } from "@/lib/content/core/seeds/disciplines";

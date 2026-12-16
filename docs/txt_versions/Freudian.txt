@@ -116,7 +116,7 @@ Psychoanalytic Explorations in Art
 Rudolph Loewenstein
 บทบาท: นักวิเคราะห์และนักทฤษฎี ego psychology
 แกนความคิด: ego, technique, psychoanalytic training
-หมายเหตุ: เป็นหนึ่งในสามกลุ่ม Hartmann–Kris–Loewenstein
+หมายเหตุ: เป็นหนึ่งในสามกลุ่ม Hartmann-Kris-Loewenstein
 David Rapaport
 บทบาท: นักทฤษฎีสำคัญของ ego psychology และ metapsychology
 แกนความคิด: psychoanalytic theory, ego, cognition, metapsychology
@@ -305,7 +305,7 @@ Pearl King
 บทบาท: นักวิเคราะห์และนักประวัติศาสตร์ British psychoanalysis
 แกนความคิด: psychoanalytic history, British Independent, institutional memory
 งานสำคัญ:
-The Freud-Klein Controversies 1941–45
+The Freud-Klein Controversies 1941-45
 7. Lacanian / French Freudian / Structural Psychoanalysis
 Jacques Lacan
 บทบาท: ผู้รื้อฟื้น Freud ผ่านภาษา โครงสร้าง และ subject
@@ -978,35 +978,35 @@ Antonio Damasio
 Oliver Turnbull
 19. Suggested Reading Order
 Level 1: Freud Foundation
-Sigmund Freud — The Interpretation of Dreams
-Sigmund Freud — Three Essays on the Theory of Sexuality
-Sigmund Freud — Beyond the Pleasure Principle
-Sigmund Freud — The Ego and the Id
-Sigmund Freud — Civilization and Its Discontents
+Sigmund Freud - The Interpretation of Dreams
+Sigmund Freud - Three Essays on the Theory of Sexuality
+Sigmund Freud - Beyond the Pleasure Principle
+Sigmund Freud - The Ego and the Id
+Sigmund Freud - Civilization and Its Discontents
 Level 2: Classical Freudian / Ego Psychology
-Anna Freud — The Ego and the Mechanisms of Defence
-Heinz Hartmann — Ego Psychology and the Problem of Adaptation
-Erik Erikson — Childhood and Society
-Margaret Mahler — The Psychological Birth of the Human Infant
-Charles Brenner — An Elementary Textbook of Psychoanalysis
+Anna Freud - The Ego and the Mechanisms of Defence
+Heinz Hartmann - Ego Psychology and the Problem of Adaptation
+Erik Erikson - Childhood and Society
+Margaret Mahler - The Psychological Birth of the Human Infant
+Charles Brenner - An Elementary Textbook of Psychoanalysis
 Level 3: Kleinian / Object Relations
-Melanie Klein — Love, Guilt and Reparation
-Hanna Segal — Introduction to the Work of Melanie Klein
-Wilfred Bion — Learning from Experience
-D. W. Winnicott — Playing and Reality
-W. R. D. Fairbairn — Psychoanalytic Studies of the Personality
+Melanie Klein - Love, Guilt and Reparation
+Hanna Segal - Introduction to the Work of Melanie Klein
+Wilfred Bion - Learning from Experience
+D. W. Winnicott - Playing and Reality
+W. R. D. Fairbairn - Psychoanalytic Studies of the Personality
 Level 4: Lacanian / French
-Jacques Lacan — Écrits
-Jacques Lacan — The Four Fundamental Concepts of Psychoanalysis
-Jean Laplanche — Life and Death in Psychoanalysis
-André Green — The Dead Mother
-Didier Anzieu — The Skin Ego
+Jacques Lacan - Écrits
+Jacques Lacan - The Four Fundamental Concepts of Psychoanalysis
+Jean Laplanche - Life and Death in Psychoanalysis
+André Green - The Dead Mother
+Didier Anzieu - The Skin Ego
 Level 5: Contemporary Clinical
-Heinz Kohut — The Analysis of the Self
-Otto Kernberg — Borderline Conditions and Pathological Narcissism
-Stephen Mitchell — Relational Concepts in Psychoanalysis
-Peter Fonagy — Affect Regulation, Mentalization, and the Development of the Self
-Nancy McWilliams — Psychoanalytic Diagnosis
+Heinz Kohut - The Analysis of the Self
+Otto Kernberg - Borderline Conditions and Pathological Narcissism
+Stephen Mitchell - Relational Concepts in Psychoanalysis
+Peter Fonagy - Affect Regulation, Mentalization, and the Development of the Self
+Nancy McWilliams - Psychoanalytic Diagnosis
 20. Short Tier List for Website Reference
 Essential
 Sigmund Freud

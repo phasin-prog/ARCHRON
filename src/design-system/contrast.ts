@@ -1,5 +1,5 @@
 /* ============================================================================
-   ARCHRON Design Bible & Design System v1.0 — WCAG 2.2 AA Contrast Engine
+   ARCHRON Design Bible & Design System v1.0 - WCAG 2.2 AA Contrast Engine
    ----------------------------------------------------------------------------
    Pure TypeScript sRGB relative luminance & contrast ratio calculator and
    reading-theme validator. Zero runtime dependencies.

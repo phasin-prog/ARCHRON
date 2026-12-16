@@ -30,7 +30,7 @@ function hasBalancedBraces(css: string): boolean {
   return depth === 0;
 }
 
-describe("ARCHRON Design System CSS Foundation — Structural Integrity", () => {
+describe("ARCHRON Design System CSS Foundation - Structural Integrity", () => {
   const cssFiles = [
     "tokens.css",
     "themes.css",
@@ -70,7 +70,7 @@ describe("ARCHRON Design System CSS Foundation — Structural Integrity", () => 
   });
 });
 
-describe("ARCHRON Design System CSS Foundation — Token & Rule Parity", () => {
+describe("ARCHRON Design System CSS Foundation - Token & Rule Parity", () => {
   it("tokens.css defines all Design Bible v1.0 CSS custom properties and desktop step-up", () => {
     const tokensCss = readDsCss("tokens.css");
 

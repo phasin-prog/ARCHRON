@@ -5,8 +5,8 @@ import { Accordion } from "@/components/accordion";
 import { PageScaffold } from "@/components/page-scaffold";
 
 export const metadata: Metadata = {
-  title: "คำถามที่พบบ่อย — ARCHRON",
-  description: "คำถามที่พบบ่อยเกี่ยวกับ ARCHRON — จุดยืน วิธีอ่าน ระดับเนื้อหา การอ้างอิง และบริการ",
+  title: "คำถามที่พบบ่อย | ARCHRON",
+  description: "คำถามที่พบบ่อยเกี่ยวกับ ARCHRON - จุดยืน วิธีอ่าน ระดับเนื้อหา การอ้างอิง และบริการ",
 };
 
 export default function FaqPage() {

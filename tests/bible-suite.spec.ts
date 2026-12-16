@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-// Bible Vol.09 §1.2 — Playwright Zero-External-Network E2E Gate
+// Bible Vol.09 §1.2 - Playwright Zero-External-Network E2E Gate
 // ตรวจว่าไม่มี request ออกนอก localhost + เล่นฟีเจอร์หลักได้จริงทุกหน้า
 
 const ROUTES = ["/", "/labs", "/lexicon", "/schools", "/concepts/ego"];

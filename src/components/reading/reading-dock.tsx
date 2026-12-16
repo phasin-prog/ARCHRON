@@ -17,7 +17,7 @@ type DockAction = {
   run: () => void;
 };
 
-// Reading Dock — แถบเครื่องมือหน้าอ่าน (เฉพาะ desktop >= lg)
+// Reading Dock - แถบเครื่องมือหน้าอ่าน (เฉพาะ desktop >= lg)
 // downscoped: ไม่ใช่ macOS magnify dock · actions เฉพาะหน้าอ่าน ไม่ซ้ำ chrome เดิม
 // hover: ไอคอน scale + ป้ายเลื่อนเข้า (transform/opacity เท่านั้น)
 export function ReadingDock({ slug }: { slug: string }) {

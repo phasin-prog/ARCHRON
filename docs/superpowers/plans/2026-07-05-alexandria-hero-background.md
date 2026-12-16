@@ -37,7 +37,7 @@ Append the following styles to `app/globals.css` just before the responsive sect
 
 ```css
 /* ============================================================================
-   ARCHRON — Alexandria Library Hero Background Utilities (Phase 40)
+   ARCHRON - Alexandria Library Hero Background Utilities (Phase 40)
    ============================================================================ */
 .symbol-parallax {
   position: absolute;
@@ -174,7 +174,7 @@ Replace the background container section (around lines 85-111) inside `<section 
             <div className="astrolabe-ring h-[220px] w-[220px] opacity-20 border-dashed" />
             <div className="astrolabe-ring h-[160px] w-[160px] opacity-30 border-[var(--color-soft-gold)]" />
             
-            {/* หนังสือโบราณ — สัญลักษณ์ living library */}
+            {/* หนังสือโบราณ - สัญลักษณ์ living library */}
             <svg
               className="absolute left-1/2 top-1/2 h-[118px] w-[118px] -translate-x-1/2 -translate-y-1/2 opacity-35"
               viewBox="0 0 120 120"

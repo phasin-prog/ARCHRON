@@ -132,7 +132,7 @@ function KnowledgeMetadataSection({ entry }: { entry: ContentEntry }) {
     if (etymology) rows.push({ label: "รากศัพท์", value: etymology });
     if (relatedSummary) rows.push({ label: "แนวคิดที่เกี่ยวข้อง", value: relatedSummary });
   } else if (ct === "person") {
-    const era = [entry.bornYear, entry.diedYear].filter(Boolean).join(" – ");
+    const era = [entry.bornYear, entry.diedYear].filter(Boolean).join(" - ");
     if (era) rows.push({ label: "ช่วงชีวิต", value: era });
     if (entry.nationality) rows.push({ label: "สัญชาติ", value: entry.nationality });
     if (entry.school) rows.push({ label: "สำนักคิด", value: entry.school });
@@ -180,7 +180,7 @@ function AcademicSection({ entry }: { entry: ContentEntry }) {
         <div key={i} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm">
           {o.language ? (<span className="rounded border px-1.5 py-0.5 text-[length:var(--type-micro)] font-medium" style={{ borderColor:"color-mix(in srgb, var(--accent) 35%, transparent)", color:"var(--accent)" }}>{o.language}</span>) : null}
           {o.original ? <span className="font-serif text-text-heading">{o.original}</span> : null}
-          {o.meaning ? <span className="text-text-secondary">— {o.meaning}</span> : null}
+          {o.meaning ? <span className="text-text-secondary">- {o.meaning}</span> : null}
         </div>
       ))}
     </div>

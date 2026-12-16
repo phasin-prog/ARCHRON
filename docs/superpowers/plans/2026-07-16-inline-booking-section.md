@@ -14,7 +14,7 @@
 - Design tokens from `app/globals.css`: `--color-bg`, `--color-bg-card`, `--color-border`, `--color-accent`, `--color-text-heading`, `--color-text-body`, `--color-error`, `--color-success`, `--color-warning`
 - No new dependencies
 - Slip upload: optional, file input accepts `image/*`, max 10MB client-side check
-- Keep `InvoiceModal` unchanged — user can still upload slip there if skipped at booking
+- Keep `InvoiceModal` unchanged - user can still upload slip there if skipped at booking
 
 ---
 
@@ -334,7 +334,7 @@ export function BookingSection({ onSubmitSuccess }: BookingSectionProps) {
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t border-border/40">
             <p className="text-[11px] text-text-secondary">
-              * ฟิลด์ที่ต้องกรอก — ค่าบริการ 399 บาท (ชำระผ่าน PromptPay)
+              * ฟิลด์ที่ต้องกรอก - ค่าบริการ 399 บาท (ชำระผ่าน PromptPay)
             </p>
             <button
               type="submit"
@@ -441,7 +441,7 @@ Add slip upload logic after the `setBookingOpen(false);` line (which gets remove
         fd.append("invoiceNumber", newInvoiceId);
         await fetch("/api/upload/slip", { method: "POST", body: fd });
       } catch {
-        // silent — user can upload later in InvoiceModal
+        // silent - user can upload later in InvoiceModal
       }
     }
 
@@ -499,7 +499,7 @@ Note: `PricingSection`'s `onBookClick` prop should scroll to the booking section
 
 Actually, simpler: we can just scroll to the pricing tab where the booking form is. We can keep `handleScrollToPricing` as-is (it already scrolls to the pricing tab), and the booking form will be visible right below.
 
-Let me also update the HeroSection `onBookClick` — instead of opening a modal, it should switch to pricing tab and scroll.
+Let me also update the HeroSection `onBookClick` - instead of opening a modal, it should switch to pricing tab and scroll.
 
 So in `<HeroSection>`:
 ```

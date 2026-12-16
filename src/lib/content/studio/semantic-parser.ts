@@ -1,5 +1,5 @@
 // src/lib/content/studio/semantic-parser.ts
-// ARCHRON Studio v2 — Semantic MDX Parser
+// ARCHRON Studio v2 - Semantic MDX Parser
 // Real-time semantic parser that extracts structural AST metadata from raw MDX (with optional YAML frontmatter).
 // MDX is Single Source of Truth in ARCHRON Studio v2.
 

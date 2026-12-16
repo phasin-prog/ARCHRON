@@ -4,12 +4,12 @@ import { ArrowRightIcon, SearchIcon } from "@/components/icons";
 import { NotFoundPlayground } from "@/components/not-found-playground";
 
 export const metadata: Metadata = {
-  title: "หน้านี้ไม่มีอะไร — ARCHRON",
-  description: "มีอะไรให้กดเล่นอยู่นะ — สนามเด็กเล่น Gestalt สั้น ๆ จาก ARCHRON",
+  title: "หน้านี้ไม่มีอะไร | ARCHRON",
+  description: "มีอะไรให้กดเล่นอยู่นะ - สนามเด็กเล่น Gestalt สั้น ๆ จาก ARCHRON",
 };
 
-// 404 ฉบับเล่นได้ — "หน้านี้ไม่มีอะไร แต่มีอะไรให้กดเล่นอยู่นะ" (แทนหน้าเดิม)
-// Gestalt playground: Similarity / Figure–Ground / Continuity / Proximity
+// 404 ฉบับเล่นได้ - "หน้านี้ไม่มีอะไร แต่มีอะไรให้กดเล่นอยู่นะ" (แทนหน้าเดิม)
+// Gestalt playground: Similarity / Figure-Ground / Continuity / Proximity
 export default function NotFound() {
   return (
     <main className="tpl-reference flex min-h-[70vh] flex-col items-center justify-center py-16 text-center">

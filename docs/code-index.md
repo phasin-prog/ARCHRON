@@ -1,22 +1,22 @@
 # 📖 สารบัญโค้ด ARCHRON (Code Index / Library)
 
-> จุดเริ่มต้นอ่านโค้ดทั้งโปรเจกต์ — รวมทุกไฟล์สำคัญพร้อมหน้าที่ จัดกลุ่มตามระบบ
-> อัปเดตให้ตรงกับสถานะล่าสุด (ARCHRON · Cosmology v2 DARK · Dynamic Typography · ICON LANGUAGE · Roles · Reading systems A1–A3)
+> จุดเริ่มต้นอ่านโค้ดทั้งโปรเจกต์ - รวมทุกไฟล์สำคัญพร้อมหน้าที่ จัดกลุ่มตามระบบ
+> อัปเดตให้ตรงกับสถานะล่าสุด (ARCHRON · Cosmology v2 DARK · Dynamic Typography · ICON LANGUAGE · Roles · Reading systems A1-A3)
 > ภาพรวมระบบ/ดีไซน์ดูที่ [`../README.md`](../README.md)
 
 สแตก: Next.js 16 (App Router/RSC/ISR) · React 19 · Tailwind v4 · Supabase (RLS) · Clerk
 
 ---
 
-## 1) App Router — หน้าสาธารณะ (`app/`)
+## 1) App Router - หน้าสาธารณะ (`app/`)
 
 | ไฟล์ | หน้าที่ |
 |---|---|
-| `app/layout.tsx` | Root layout — โหลดฟอนต์ (Inter, IBM Plex Serif, Noto Serif/Sans Thai, IBM Plex Sans Thai, Cinzel, Playfair) + Material Symbols, mount SiteHeader/Footer, AccentController, accent-aura, Tabbar, Fab, ScrollToTop |
+| `app/layout.tsx` | Root layout - โหลดฟอนต์ (Inter, IBM Plex Serif, Noto Serif/Sans Thai, IBM Plex Sans Thai, Cinzel, Playfair) + Material Symbols, mount SiteHeader/Footer, AccentController, accent-aura, Tabbar, Fab, ScrollToTop |
 | `app/template.tsx` | เอฟเฟกต์เปลี่ยนหน้า (route transition / fade) |
-| `app/globals.css` | ระบบดีไซน์ทั้งหมด — Cosmology v2 tokens, `@property --accent` (Dynamic Accent), Dynamic Typography (fluid clamp), `.md-body`, Citation/Glossary/footnote styles |
-| `app/page.tsx` | หน้าแรก — hero, เสาหลัก, ATLAS 6 หมวด (ICON LANGUAGE + สี cosmology), คำประกาศ, ทางลัด |
-| `app/knowledge/page.tsx` | สารบัญคลังความรู้ — การ์ดนำทาง (ไอคอนลายเส้น ARCHRON) |
+| `app/globals.css` | ระบบดีไซน์ทั้งหมด - Cosmology v2 tokens, `@property --accent` (Dynamic Accent), Dynamic Typography (fluid clamp), `.md-body`, Citation/Glossary/footnote styles |
+| `app/page.tsx` | หน้าแรก - hero, เสาหลัก, ATLAS 6 หมวด (ICON LANGUAGE + สี cosmology), คำประกาศ, ทางลัด |
+| `app/knowledge/page.tsx` | สารบัญคลังความรู้ - การ์ดนำทาง (ไอคอนลายเส้น ARCHRON) |
 | `app/articles/page.tsx` · `app/articles/[slug]/page.tsx` | รายการบทความ + หน้าอ่านบทความ (ดึง DB → fallback static, ISR) |
 | `app/concepts/page.tsx` · `app/concepts/[slug]/page.tsx` | รายการแนวคิด/Wiki + หน้า node รายตัว |
 | `app/constellation/page.tsx` | แผนที่ความสัมพันธ์ (กราฟ node) |
@@ -30,19 +30,19 @@
 | `app/search/page.tsx` | หน้าค้นหา (เรียก search-client) |
 | `app/guide/page.tsx` | บริการ Jungian Type Analysis |
 
-## 2) App Router — Studio (เขียน/ดูแล) (`app/studio/`)
+## 2) App Router - Studio (เขียน/ดูแล) (`app/studio/`)
 
 | ไฟล์ | หน้าที่ |
 |---|---|
 | `app/studio/layout.tsx` | chrome เฉพาะ Studio (ซ่อน header/footer สาธารณะ) |
 | `app/studio/page.tsx` | Landing/Login นักเขียน (Clerk SignIn ธีมมืด) |
-| `app/studio/editor/page.tsx` | ตัวแก้ไขเนื้อหา — autosave, version, markdown, dropdown icon+สี, mobile action bar, feedback toast |
+| `app/studio/editor/page.tsx` | ตัวแก้ไขเนื้อหา - autosave, version, markdown, dropdown icon+สี, mobile action bar, feedback toast |
 | `app/studio/editor/actions.ts` | Server actions ของ editor (บันทึก/เผยแพร่ + revalidatePath) |
 | `app/studio/profile/page.tsx` | โปรไฟล์ตนเอง (username/display/title) + ขอเป็นนักเขียน |
 | `app/studio/users/page.tsx` · `users/actions.ts` | จัดการผู้ใช้ (admin) + server actions ตั้งบทบาทผ่าน clerkClient |
-| `app/studio/comments/page.tsx` · `comments/actions.ts` | โมเดอเรชันคอมเมนต์ (admin) — ซ่อน/แสดง/ลบ; server actions ตรวจ role + service-role client |
+| `app/studio/comments/page.tsx` · `comments/actions.ts` | โมเดอเรชันคอมเมนต์ (admin) - ซ่อน/แสดง/ลบ; server actions ตรวจ role + service-role client |
 
-## 3) App Router — บัญชีนักอ่าน (`app/th/`)
+## 3) App Router - บัญชีนักอ่าน (`app/th/`)
 
 | ไฟล์ | หน้าที่ |
 |---|---|
@@ -52,7 +52,7 @@
 
 ---
 
-## 4) Components — โครงร่าง/Chrome ทั้งเว็บ
+## 4) Components - โครงร่าง/Chrome ทั้งเว็บ
 
 | ไฟล์ | หน้าที่ |
 |---|---|
@@ -63,18 +63,18 @@
 | `components/scroll-reveal.tsx` | เผยเนื้อหาเมื่อเลื่อนถึง (IntersectionObserver, progressive enhancement) |
 | `components/page-header.tsx` · `components/page-nav.tsx` | ส่วนหัวหน้า / นำทาง-breadcrumb ที่ใช้ซ้ำ |
 
-## 5) Components — ภาษาไอคอน & แบรนด์
+## 5) Components - ภาษาไอคอน & แบรนด์
 
 | ไฟล์ | หน้าที่ |
 |---|---|
 | `components/icons.tsx` | ชุดไอคอน: ARCHRON logomark/mark, UI icons, และ **ICON LANGUAGE 12 ศาสตร์** (ในวงแหวน) |
 | `components/discipline-meta.tsx` | แม็ปศาสตร์ → ไอคอน ICON LANGUAGE + สี cosmology + ป้ายไทย (แหล่งกลาง) |
 
-## 6) Components — ประสบการณ์การอ่าน (`components/reading/`)
+## 6) Components - ประสบการณ์การอ่าน (`components/reading/`)
 
 | ไฟล์ | หน้าที่ |
 |---|---|
-| `reading-page.tsx` | หน้าอ่าน Unified (article/concept) — header, meta-grid, markdown, related, references; ฝัง **Citation (A1)** + **Glossary (A2)** |
+| `reading-page.tsx` | หน้าอ่าน Unified (article/concept) - header, meta-grid, markdown, related, references; ฝัง **Citation (A1)** + **Glossary (A2)** |
 | `reading-toc.tsx` | สารบัญลอย + scroll-spy (A3) |
 | `reading-progress.tsx` | แถบความคืบหน้าการอ่าน (A3) |
 | `reading-dock.tsx` | แถบเครื่องมือหน้าอ่าน (คัดลอก/แผนที่/พิมพ์) |
@@ -83,7 +83,7 @@
 | `view-counter.tsx` | ตัวนับผู้เยี่ยมชมต่อบทความ (นับ +1 ครั้ง/session ผ่าน RPC) |
 | `comment-section.tsx` | ระบบความคิดเห็นท้ายบทความ (account-gated; ครอบ ClerkProvider เป็น island) |
 
-## 7) Components — Studio editor (`components/studio/`)
+## 7) Components - Studio editor (`components/studio/`)
 
 | ไฟล์ | หน้าที่ |
 |---|---|
@@ -94,11 +94,11 @@
 | `revision-panel.tsx` | แผงประวัติเวอร์ชัน (กู้คืน snapshot) |
 | `feedback-toast.tsx` | Pop-up feedback (สำเร็จ/ผิดพลาด) |
 
-## 8) Components — โดเมนเฉพาะ & UI primitives
+## 8) Components - โดเมนเฉพาะ & UI primitives
 
 | ไฟล์ | หน้าที่ |
 |---|---|
-| `components/schools/schools-hub.tsx` | ไดเรกทอรีสำนักคิด — ค้นหา/ดัชนี A–Z, ไอคอน+สีประจำศาสตร์, modal นักคิด |
+| `components/schools/schools-hub.tsx` | ไดเรกทอรีสำนักคิด - ค้นหา/ดัชนี A-Z, ไอคอน+สีประจำศาสตร์, modal นักคิด |
 | `components/concepts/concept-card.tsx` | การ์ดแนวคิด |
 | `components/constellation/constellation-mindmap.tsx` | กราฟ mindmap ความสัมพันธ์ |
 | `components/external-links/external-links-browser.tsx` | เบราว์เซอร์ทรัพยากรภายนอก |
@@ -135,7 +135,7 @@
 | ไฟล์ | หน้าที่ |
 |---|---|
 | `lib/supabase/client.ts` | Supabase client ฝั่ง browser (แนบ Clerk token) |
-| `lib/supabase/server.ts` | Supabase client ฝั่ง server — `createServerSupabase` (anon) + `createServiceSupabase` (service-role, ข้าม RLS, ใช้ใน admin actions) |
+| `lib/supabase/server.ts` | Supabase client ฝั่ง server - `createServerSupabase` (anon) + `createServiceSupabase` (service-role, ข้าม RLS, ใช้ใน admin actions) |
 | `types/content.ts` | โมเดลเนื้อหา (ContentEntry, SourceItem, RelationType, Difficulty ฯลฯ) |
 | `supabase/schema.sql` | ตาราง `entries` · `entry_revisions` · `profiles` · `comments` · `page_views` + RLS + RPC (`increment_page_view`, `total_page_views`) |
 | `middleware.ts` | ป้องกันเส้นทาง (Clerk) เฉพาะ /studio/editor, /studio/users, /studio/comments |
@@ -167,7 +167,7 @@
 |---|---|
 | `NEXT_PUBLIC_SUPABASE_URL` · `NEXT_PUBLIC_SUPABASE_ANON_KEY` | เชื่อม Supabase (อ่าน published, คอมเมนต์, นับวิว) |
 | `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` · `CLERK_SECRET_KEY` | Auth (Studio, บัญชีนักอ่าน, คอมเมนต์) |
-| `SUPABASE_SERVICE_ROLE_KEY` | **server-only** — ใช้เฉพาะโมเดอเรชันคอมเมนต์ของแอดมิน (ข้าม RLS) · ห้ามใส่ prefix `NEXT_PUBLIC_` |
+| `SUPABASE_SERVICE_ROLE_KEY` | **server-only** - ใช้เฉพาะโมเดอเรชันคอมเมนต์ของแอดมิน (ข้าม RLS) · ห้ามใส่ prefix `NEXT_PUBLIC_` |
 
 > หลังเพิ่มตารางใหม่ ต้องรัน `supabase/schema.sql` ใน Supabase SQL Editor ก่อน ระบบคอมเมนต์/ตัวนับวิวจึงทำงาน
 

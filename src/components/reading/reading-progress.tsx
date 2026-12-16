@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-// แถบความคืบหน้าการอ่าน — เติมตามระยะเลื่อนภายในเนื้อหาบทความ (#reading-article)
+// แถบความคืบหน้าการอ่าน - เติมตามระยะเลื่อนภายในเนื้อหาบทความ (#reading-article)
 // สีใช้ dynamic accent (ผูกกับ cosmology ของหน้า) · เคารพ prefers-reduced-motion
 export function ReadingProgress({ targetId = "reading-article" }: { targetId?: string }) {
   const barRef = useRef<HTMLDivElement>(null);

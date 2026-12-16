@@ -6,7 +6,7 @@ import { ThinkersHub } from "@/components/thinkers/thinkers-hub";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "ดัชนีนักคิด — ARCHRON",
+  title: "ดัชนีนักคิด | ARCHRON",
   description:
     "รายชื่อนักคิด นักจิตวิทยา และนักจิตวิเคราะห์ พร้อมข้อมูลประวัติ ผลงาน และสำนักคิดที่เกี่ยวข้อง",
 };

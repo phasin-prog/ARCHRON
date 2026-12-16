@@ -1,7 +1,7 @@
-# ARCHRON — Design System v0.1
+# ARCHRON - Design System v0.1
 
-> Phase 2 — Design System · จัดทำโดย Orchestrator (draft) · อิง Brand Foundation v0.1
-> ⚠️ draft จาก Orchestrator — Design System Agent เป็นเจ้าของจริง ให้ review + รับรองเป็น v1
+> Phase 2 - Design System · จัดทำโดย Orchestrator (draft) · อิง Brand Foundation v0.1
+> ⚠️ draft จาก Orchestrator - Design System Agent เป็นเจ้าของจริง ให้ review + รับรองเป็น v1
 > token ใน tailwind.config.ts และ base style ใน app/globals.css ถูกอัปเดตตามเอกสารนี้แล้ว (ยังไม่ verify build)
 
 ---
@@ -19,7 +19,7 @@
 - deep-navy `#101827`
 - charcoal `#171717`
 
-### Surface (ลำดับชั้นพื้นที่ — card/panel/nav/callout)
+### Surface (ลำดับชั้นพื้นที่ - card/panel/nav/callout)
 - surface-1 `#121A2A`
 - surface-2 `#182234`
 - surface-3 `#202B3D`
@@ -30,7 +30,7 @@
 - muted `#A8A29E`
 - subtle `#78716C`
 
-### Accent (ใช้จำกัด — แสงของความรู้)
+### Accent (ใช้จำกัด - แสงของความรู้)
 - antique-gold `#C8A85A`
 - bronze `#9B6B3D`
 - soft-gold `#D8C58A`
@@ -49,7 +49,7 @@
 - **Body:** IBM Plex Sans Thai (อ่านได้นาน เน้น line-height)
 - **Metadata/mono:** ใช้เท่าที่จำเป็น ไม่ให้ดูเป็น dev dashboard
 
-> 🔧 **งาน Frontend:** โหลดฟอนต์จริงผ่าน `next/font/google` (Noto_Serif_Thai, IBM_Plex_Sans_Thai) แล้วผูกกับ `--font-serif` / `--font-sans` — ปัจจุบัน globals.css/tailwind ใช้ font-family fallback ไว้ก่อน
+> 🔧 **งาน Frontend:** โหลดฟอนต์จริงผ่าน `next/font/google` (Noto_Serif_Thai, IBM_Plex_Sans_Thai) แล้วผูกกับ `--font-serif` / `--font-sans` - ปัจจุบัน globals.css/tailwind ใช้ font-family fallback ไว้ก่อน
 
 ### Type Scale
 xs .75 · sm .875 · base 1 · md 1.0625 · lg 1.25 · xl 1.5 · 2xl 2 · 3xl 2.5 · 4xl 3.25 (rem)
@@ -69,7 +69,7 @@ tight 1.2 · heading 1.35 · body 1.75 · reading 1.85
 ## Radius / Border / Shadow
 - **Radius:** sm .375 · md .75 · lg 1 · xl 1.5 · full 999px (อย่าโค้งจนดู playful/SaaS)
 - **Border:** subtle `rgba(245,240,230,0.08)` · soft `rgba(200,168,90,0.18)` · accent `rgba(200,168,90,0.35)`
-- **Shadow:** soft `0 18px 50px rgba(0,0,0,.24)` · card `0 12px 34px rgba(0,0,0,.20)` — ใช้น้อย เว็บนี้ดูนิ่ง
+- **Shadow:** soft `0 18px 50px rgba(0,0,0,.24)` · card `0 12px 34px rgba(0,0,0,.20)` - ใช้น้อย เว็บนี้ดูนิ่ง
 
 ---
 
@@ -87,23 +87,23 @@ tight 1.2 · heading 1.35 · body 1.75 · reading 1.85
 - **Series**: ให้ความรู้สึกเป็นเส้นทางการอ่าน ไม่ใช่กล่องโปรโมตคอร์ส
 
 ### Badge / Tag
-บอก concept/school/thinker/type — เล็ก, contrast พอดี, ไม่ใช้สีเยอะ, ไม่ทำให้หน้าเหมือน dashboard
+บอก concept/school/thinker/type - เล็ก, contrast พอดี, ไม่ใช้สีเยอะ, ไม่ทำให้หน้าเหมือน dashboard
 
 ### Divider
-เส้นบาง สี subtle อาจมี accent เล็กน้อย — ห้าม ornament เยอะ
+เส้นบาง สี subtle อาจมี accent เล็กน้อย - ห้าม ornament เยอะ
 
 ### Callout
-ประเภท: Note / Source / Caution / Interpretation / Related Concept — ห้ามสีจัดเหมือน docs tool
+ประเภท: Note / Source / Caution / Interpretation / Related Concept - ห้ามสีจัดเหมือน docs tool
 
 ### Form field / Dropdown (สำหรับ Studio Editor)
-Field อ่านง่าย, label ชัด, dropdown รายการเยอะต้องมี search, empty state สุภาพ — ไม่ทำให้ editor เหมือน SaaS
+Field อ่านง่าย, label ชัด, dropdown รายการเยอะต้องมี search, empty state สุภาพ - ไม่ทำให้ editor เหมือน SaaS
 
 ---
 
 ## Visual Hierarchy
 - Heading บอกโครงสร้างความคิด ไม่ใช่แค่แต่งหน้า
 - Accent ใช้เฉพาะจุดนำสายตา (active link, underline, section label, key node) ไม่กระจายทุกที่
-- Empty space เป็นส่วนหนึ่งของระบบ — ให้ที่ผู้อ่านหยุดคิด
+- Empty space เป็นส่วนหนึ่งของระบบ - ให้ที่ผู้อ่านหยุดคิด
 
 ---
 

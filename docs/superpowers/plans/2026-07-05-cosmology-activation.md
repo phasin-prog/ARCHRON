@@ -1,4 +1,4 @@
-# Cosmology Activation — Implementation Plan
+# Cosmology Activation - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans.
 
@@ -196,12 +196,12 @@ In `app/support/page.tsx` (line 19), change `<PageScaffold` to `<PageScaffold cl
 
 Both `<main>` elements in `app/manifesto/page.tsx` need `atmo-observatory`:
 
-Line 137 — DB entry path:
+Line 137 - DB entry path:
 ```tsx
       <main className="atmo-observatory pb-24">
 ```
 
-Line 155 — fallback path:
+Line 155 - fallback path:
 ```tsx
     <main className="atmo-observatory pb-24">
 ```

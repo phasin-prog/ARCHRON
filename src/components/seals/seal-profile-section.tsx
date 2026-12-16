@@ -12,7 +12,7 @@ export function SealProfileSection() {
   const [mounted, setMounted] = useState(false);
   const [showGallery, setShowGallery] = useState(false);
   const [selectedSeal, setSelectedSeal] = useState<AcademicSeal | null>(null);
-  const earnedSealIds: string[] = []; // UI-only — no DB backing yet
+  const earnedSealIds: string[] = []; // UI-only - no DB backing yet
 
   useEffect(() => {
     setMounted(true);

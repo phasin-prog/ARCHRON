@@ -3,7 +3,7 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { FlashcardsStudio } from "@/components/learning/flashcards-studio";
 
 export const metadata: Metadata = {
-  title: "แฟลชการ์ดทบทวน (Spaced Repetition) — ARCHRON",
+  title: "แฟลชการ์ดทบทวน (Spaced Repetition) | ARCHRON",
   description: "ทบทวนความรู้และคำศัพท์สำคัญด้วยระบบ Retrieval Practice และ Spaced Repetition",
 };
 
@@ -25,7 +25,7 @@ export default function FlashcardsPage() {
           แฟลชการ์ดทบทวนความรู้
         </h1>
         <p className="mt-2 text-sm text-text-secondary">
-          ข้อมูลการ์ดและประวัติการทบทวนจะถูกบันทึกไว้ใน IndexedDB ของเบราว์เซอร์นี้โดยไม่ต้องล็อกอิน
+          ข้อมูลการ์ดและประวัติการทบทวนจะถูกบันทึกไว้บนอุปกรณ์ของคุณโดยอัตโนมัติ
         </p>
       </header>
       <FlashcardsStudio />

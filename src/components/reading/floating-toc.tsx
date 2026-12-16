@@ -17,7 +17,7 @@ function slug(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
-// FloatingToc — ปุ่มลอยสารบัญบนมือถือ/แท็บเล็ต (≤ xl)
+// FloatingToc - ปุ่มลอยสารบัญบนมือถือ/แท็บเล็ต (≤ xl)
 // กดเปิด Bottom Sheet แสดงหัวข้อ → แตะแล้ว scroll ไป
 // ซ่อนเมื่อมีหัวข้อ < 3 หรือบน xl+ (ที่มี sidebar TOC อยู่แล้ว)
 export function FloatingToc({ containerId = "reading-article" }: { containerId?: string }) {

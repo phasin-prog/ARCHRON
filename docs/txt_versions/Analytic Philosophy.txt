@@ -5,19 +5,19 @@ Analytic Philosophy / Language / Logic
 ภาษา ความหมาย ตรรกะ ความจริง ข้อโต้แย้ง การอ้างถึง นิยาม การวิเคราะห์ concept ความชัดของประโยค และการแยกว่า ปัญหาจริง กับ ปัญหาที่เกิดจากภาษา/นิยาม/ตรรกะพาเราหลง
 เหมาะกับเว็บ:
 ใช้คุมความแม่นของคำ เช่น mind, self, symbol, unconscious, soul, psyche, type, disorder, meaning, intention, agency, identity, truth, reference, AI language
-Analytic philosophy เติบโตจากการปฏิวัติด้าน logic และ philosophy of language ช่วงปลายศตวรรษที่ 19–ต้นศตวรรษที่ 20 โดย Frege, Russell และ Wittgenstein เป็นตัวตั้งต้นสำคัญมาก: Frege สร้าง predicate calculus สมัยใหม่, Russell ผลัก method of analysis และ logical atomism, ส่วน Wittgenstein ทั้งช่วงต้นและช่วงหลังทำให้ภาษาเป็นสนามหลักของปัญหาปรัชญา. (Stanford Encyclopedia of Philosophy)
+Analytic philosophy เติบโตจากการปฏิวัติด้าน logic และ philosophy of language ช่วงปลายศตวรรษที่ 19-ต้นศตวรรษที่ 20 โดย Frege, Russell และ Wittgenstein เป็นตัวตั้งต้นสำคัญมาก: Frege สร้าง predicate calculus สมัยใหม่, Russell ผลัก method of analysis และ logical atomism, ส่วน Wittgenstein ทั้งช่วงต้นและช่วงหลังทำให้ภาษาเป็นสนามหลักของปัญหาปรัชญา. (Stanford Encyclopedia of Philosophy)
 Gottlob Frege
 ผลงานหลัก:
 Begriffsschrift, The Foundations of Arithmetic, Basic Laws of Arithmetic, Function and Concept, On Sense and Reference
 แนวคิดสำคัญ:
-Predicate Logic — ตรรกะสมัยใหม่ที่วิเคราะห์ quantifier และ relation ได้ละเอียดกว่า Aristotelian logic
-Function / Argument Analysis — วิเคราะห์ประโยคผ่าน function และ argument แทน subject/predicate แบบเก่า
-Sense / Reference — ความหมายในฐานะวิธีนำเสนอ กับสิ่งที่คำอ้างถึง
-Thought / Gedanke — เนื้อหาที่ประโยคบอกหรือเสนอ
-Logicism — ความพยายามลดคณิตศาสตร์ให้ตั้งอยู่บนตรรกะ
-Concept / Object Distinction — concept กับ object ต้องไม่ปนกัน
-Truth-value — ประโยคมี reference เป็นค่าความจริงในระบบของ Frege
-Anti-psychologism — ตรรกะไม่ใช่จิตวิทยาของการคิดในหัวคน
+Predicate Logic - ตรรกะสมัยใหม่ที่วิเคราะห์ quantifier และ relation ได้ละเอียดกว่า Aristotelian logic
+Function / Argument Analysis - วิเคราะห์ประโยคผ่าน function และ argument แทน subject/predicate แบบเก่า
+Sense / Reference - ความหมายในฐานะวิธีนำเสนอ กับสิ่งที่คำอ้างถึง
+Thought / Gedanke - เนื้อหาที่ประโยคบอกหรือเสนอ
+Logicism - ความพยายามลดคณิตศาสตร์ให้ตั้งอยู่บนตรรกะ
+Concept / Object Distinction - concept กับ object ต้องไม่ปนกัน
+Truth-value - ประโยคมี reference เป็นค่าความจริงในระบบของ Frege
+Anti-psychologism - ตรรกะไม่ใช่จิตวิทยาของการคิดในหัวคน
 Frege สำคัญมากเพราะเขาเปลี่ยนตรรกะจากระบบ subject-predicate แบบเดิมให้กลายเป็นเครื่องมือวิเคราะห์โครงสร้างประโยคที่ซับซ้อนกว่าเดิม และ Begriffsschrift ของเขามักถูกนับเป็นจุดกำเนิดของ predicate calculus สมัยใหม่. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Frege ใช้กับการกันคำอย่าง self, soul, psyche, symbol, unconscious ไม่ให้ปนกันมั่วระหว่าง “คำ”, “สิ่งที่คำอ้างถึง”, “ความคิดที่คำทำให้เกิด”, และ “ประสบการณ์จริง”
@@ -27,14 +27,14 @@ Bertrand Russell
 ผลงานหลัก:
 Principia Mathematica ร่วมกับ Whitehead, On Denoting, The Problems of Philosophy, Our Knowledge of the External World, Introduction to Mathematical Philosophy, Logical Atomism
 แนวคิดสำคัญ:
-Logical Analysis — แยกประโยคหรือ concept ซับซ้อนให้เห็นโครงสร้างตรรกะ
-Theory of Descriptions — วิเคราะห์คำบอกลักษณะ เช่น “the present king of France” โดยไม่ต้องสมมติว่ามีสิ่งนั้นอยู่จริง
-Logical Atomism — โลกประกอบด้วย atomic facts และภาษาควรแสดงโครงสร้างของ fact ได้
-Acquaintance / Description — รู้โดย acquaintance กับรู้ผ่าน description
-Type Theory — กัน paradox ใน logic/set theory
-Analysis as Method — ปรัชญาควรคลี่ความสับสนผ่านการวิเคราะห์ภาษาและ logic
-Propositions and Facts — ความจริงของประโยคสัมพันธ์กับ facts
-Anti-Hegelian Turn — หนีจาก idealism ไปสู่ logic, analysis, realism
+Logical Analysis - แยกประโยคหรือ concept ซับซ้อนให้เห็นโครงสร้างตรรกะ
+Theory of Descriptions - วิเคราะห์คำบอกลักษณะ เช่น “the present king of France” โดยไม่ต้องสมมติว่ามีสิ่งนั้นอยู่จริง
+Logical Atomism - โลกประกอบด้วย atomic facts และภาษาควรแสดงโครงสร้างของ fact ได้
+Acquaintance / Description - รู้โดย acquaintance กับรู้ผ่าน description
+Type Theory - กัน paradox ใน logic/set theory
+Analysis as Method - ปรัชญาควรคลี่ความสับสนผ่านการวิเคราะห์ภาษาและ logic
+Propositions and Facts - ความจริงของประโยคสัมพันธ์กับ facts
+Anti-Hegelian Turn - หนีจาก idealism ไปสู่ logic, analysis, realism
 Russell ใช้คำว่า logical atomism เพื่อสื่อทั้งทัศนะเชิงอภิปรัชญาว่าโลกประกอบด้วย facts ที่แยกได้ และวิธีเชิงปรัชญาที่ใช้ analysis เพื่อลดความคลุมเครือของภาษา/ทฤษฎีให้เหลือโครงสร้างพื้นฐานกว่า. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Russell เหมาะกับการตรวจว่าเวลาเว็บพูดว่า “The Self”, “the unconscious”, “the soul”, “type” เรากำลังอ้างถึงสิ่งที่มีอยู่จริง, model, concept, metaphor หรือคำบอกลักษณะเฉย ๆ
@@ -44,15 +44,15 @@ Ludwig Wittgenstein
 ผลงานหลัก:
 Tractatus Logico-Philosophicus, Philosophical Investigations, On Certainty, Blue and Brown Books
 แนวคิดสำคัญ:
-Picture Theory of Meaning — ภาษามีความหมายเมื่อมัน “วาดภาพ” โครงสร้างของโลก
-Logical Form — ภาษาและโลกมีรูปตรรกะที่ทำให้การแทนเป็นไปได้
-Limits of Language — ขอบเขตของภาษาคือขอบเขตของโลกที่พูดได้
-Language-games — ความหมายเกิดจากการใช้ภาษาในกิจกรรมชีวิตจริง
-Meaning as Use — อย่าถามแค่ว่าคำหมายถึงอะไร ให้ดูว่าคำนั้นถูกใช้ทำอะไร
-Form of Life — ภาษาอยู่ในรูปชีวิต ไม่ใช่ระบบสัญญะลอย ๆ
-Family Resemblance — คำบางคำไม่มี essence เดียว แต่เชื่อมกันด้วยความคล้ายซ้อน
-Private Language Argument — ภาษาที่เป็นส่วนตัวล้วน ๆ จนตรวจไม่ได้ อาจเป็นไปไม่ได้
-Philosophy as Therapy — ปรัชญาคลายปมที่ภาษาเองสร้างขึ้น
+Picture Theory of Meaning - ภาษามีความหมายเมื่อมัน “วาดภาพ” โครงสร้างของโลก
+Logical Form - ภาษาและโลกมีรูปตรรกะที่ทำให้การแทนเป็นไปได้
+Limits of Language - ขอบเขตของภาษาคือขอบเขตของโลกที่พูดได้
+Language-games - ความหมายเกิดจากการใช้ภาษาในกิจกรรมชีวิตจริง
+Meaning as Use - อย่าถามแค่ว่าคำหมายถึงอะไร ให้ดูว่าคำนั้นถูกใช้ทำอะไร
+Form of Life - ภาษาอยู่ในรูปชีวิต ไม่ใช่ระบบสัญญะลอย ๆ
+Family Resemblance - คำบางคำไม่มี essence เดียว แต่เชื่อมกันด้วยความคล้ายซ้อน
+Private Language Argument - ภาษาที่เป็นส่วนตัวล้วน ๆ จนตรวจไม่ได้ อาจเป็นไปไม่ได้
+Philosophy as Therapy - ปรัชญาคลายปมที่ภาษาเองสร้างขึ้น
 Wittgenstein ช่วงต้นใน Tractatus เสนอภาพภาษาแบบ logical atomism และ picture theory ส่วน Wittgenstein ช่วงหลังใน Philosophical Investigations หันมาดูการใช้ภาษาใน language-games และ forms of life โดยเน้นว่าความหมายไม่ได้แยกจากกิจกรรมมนุษย์จริง. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Wittgenstein สำคัญมากกับคำอย่าง shadow, Self, psyche, soul, complex, type เพราะต้องถามว่า คำเหล่านี้ถูกใช้ใน language-game ไหน: clinical, symbolic, philosophical, religious, poetic, typology, marketing หรือ AI content?
@@ -62,13 +62,13 @@ A. J. Ayer
 ผลงานหลัก:
 Language, Truth and Logic, The Foundations of Empirical Knowledge, The Problem of Knowledge
 แนวคิดสำคัญ:
-Logical Positivism — ปรัชญาควรทำงานผ่านตรรกะ ภาษา และวิทยาศาสตร์
-Verification Principle — ประโยคมีความหมายเชิงความรู้เมื่อเป็น tautology หรือเปิดให้ตรวจสอบเชิงประสบการณ์
-Anti-metaphysics — ประโยคอภิปรัชญาจำนวนมากอาจไม่มี cognitive meaning
-Emotivism in Ethics — ประโยคศีลธรรมไม่ใช่รายงานข้อเท็จจริง แต่แสดงท่าที/อารมณ์
-Analytic / Synthetic — แยกความจริงเชิงตรรกะ/ภาษา กับความจริงเชิงประสบการณ์
-Philosophy as Logical Clarification — ปรัชญาทำหน้าที่ชี้แจงภาษา ไม่ใช่ค้นโลกเหนือประสบการณ์
-Empiricism — ความรู้เกี่ยวกับโลกต้องผูกกับประสบการณ์
+Logical Positivism - ปรัชญาควรทำงานผ่านตรรกะ ภาษา และวิทยาศาสตร์
+Verification Principle - ประโยคมีความหมายเชิงความรู้เมื่อเป็น tautology หรือเปิดให้ตรวจสอบเชิงประสบการณ์
+Anti-metaphysics - ประโยคอภิปรัชญาจำนวนมากอาจไม่มี cognitive meaning
+Emotivism in Ethics - ประโยคศีลธรรมไม่ใช่รายงานข้อเท็จจริง แต่แสดงท่าที/อารมณ์
+Analytic / Synthetic - แยกความจริงเชิงตรรกะ/ภาษา กับความจริงเชิงประสบการณ์
+Philosophy as Logical Clarification - ปรัชญาทำหน้าที่ชี้แจงภาษา ไม่ใช่ค้นโลกเหนือประสบการณ์
+Empiricism - ความรู้เกี่ยวกับโลกต้องผูกกับประสบการณ์
 Language, Truth and Logic ของ Ayer เป็นงานปี 1936 ที่ทำให้ logical positivism แพร่ในโลกภาษาอังกฤษ โดยรับอิทธิพลจาก Vienna Circle และเสนอ verification theory of meaning อย่างชัดเจน. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Ayer เป็น “ไฟแดง” สำหรับบทความที่ใช้คำอย่าง soul, Self, spiritual ascent, archetype, energy, vibration แบบพูดเหมือนข้อเท็จจริง แต่ไม่มีเงื่อนไขตรวจสอบหรือแยกสถานะว่าเป็น metaphor, experience, theology หรือ empirical claim
@@ -78,14 +78,14 @@ W. V. O. Quine
 ผลงานหลัก:
 Two Dogmas of Empiricism, Word and Object, From a Logical Point of View, Ontological Relativity and Other Essays, Philosophy of Logic
 แนวคิดสำคัญ:
-Critique of Analytic/Synthetic Distinction — เส้นแบ่ง analytic/synthetic ไม่มั่นคงอย่างที่ positivists คิด
-Web of Belief — ความเชื่อของเราเป็นเครือข่ายทั้งระบบ
-Holism — ประโยคเดี่ยวไม่ได้เจอประสบการณ์เดี่ยว ๆ แต่ทั้งทฤษฎีเผชิญโลกพร้อมกัน
-Naturalized Epistemology — epistemology ควรสัมพันธ์กับวิทยาศาสตร์จริง
-Indeterminacy of Translation — หลักฐานพฤติกรรมอาจไม่กำหนดคำแปลเดียว
-Ontological Commitment — ทฤษฎีหนึ่งผูกเรากับสิ่งมีอยู่แบบใด
-Regimentation — ทำภาษาให้เป็นระบบตรรกะเพื่อเห็นพันธะทาง ontology
-No First Philosophy — ไม่มีปรัชญาชั้นสูงที่ยืนเหนือวิทยาศาสตร์ทั้งหมด
+Critique of Analytic/Synthetic Distinction - เส้นแบ่ง analytic/synthetic ไม่มั่นคงอย่างที่ positivists คิด
+Web of Belief - ความเชื่อของเราเป็นเครือข่ายทั้งระบบ
+Holism - ประโยคเดี่ยวไม่ได้เจอประสบการณ์เดี่ยว ๆ แต่ทั้งทฤษฎีเผชิญโลกพร้อมกัน
+Naturalized Epistemology - epistemology ควรสัมพันธ์กับวิทยาศาสตร์จริง
+Indeterminacy of Translation - หลักฐานพฤติกรรมอาจไม่กำหนดคำแปลเดียว
+Ontological Commitment - ทฤษฎีหนึ่งผูกเรากับสิ่งมีอยู่แบบใด
+Regimentation - ทำภาษาให้เป็นระบบตรรกะเพื่อเห็นพันธะทาง ontology
+No First Philosophy - ไม่มีปรัชญาชั้นสูงที่ยืนเหนือวิทยาศาสตร์ทั้งหมด
 Quine โดดเด่นจากการโจมตี analytic/synthetic distinction และเสนอภาพความรู้แบบ holistic ผ่าน “web of belief” รวมทั้งแนวคิด underdetermination และ indeterminacy of translation. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Quine เหมาะกับการตรวจ ระบบทฤษฎีของเว็บทั้งชุด ว่าแนวคิด Jung, Freud, Lacan, Buddhist, Daoist, neuroscience, AI, typology ไม่ได้อยู่แยกกัน แต่เป็น web of belief ที่ต้องเช็กความตึง ความขัด และ ontology ที่แต่ละคำลากเข้ามา
@@ -95,14 +95,14 @@ Saul Kripke
 ผลงานหลัก:
 Naming and Necessity, Wittgenstein on Rules and Private Language
 แนวคิดสำคัญ:
-Rigid Designator — ชื่อที่อ้างถึงสิ่งเดียวกันในทุก possible world ที่สิ่งนั้นมีอยู่
-Necessary A Posteriori — บางความจริงจำเป็น แต่รู้ได้ผ่านประสบการณ์ เช่น identity ของ natural kinds
-Contingent A Priori — บางสิ่งรู้ก่อนประสบการณ์ในกรอบหนึ่ง แต่ไม่จำเป็นเชิง metaphysical
-Causal Theory of Reference — การอ้างถึงชื่อสัมพันธ์กับห่วงโซ่การใช้ชื่อในชุมชน
-Anti-descriptivism — ชื่อไม่ได้อ้างถึงผ่านชุดคำบรรยายในหัวเราเสมอไป
-Natural Kind Terms — คำอย่าง water, gold, tiger มีมิติของ kind และ essence
-Rule-following Problem — ปัญหาว่าการทำตามกฎมีฐานอยู่ที่อะไร
-Modal Logic / Possible Worlds — เครื่องมือคิดเรื่องความจำเป็นและความเป็นไปได้
+Rigid Designator - ชื่อที่อ้างถึงสิ่งเดียวกันในทุก possible world ที่สิ่งนั้นมีอยู่
+Necessary A Posteriori - บางความจริงจำเป็น แต่รู้ได้ผ่านประสบการณ์ เช่น identity ของ natural kinds
+Contingent A Priori - บางสิ่งรู้ก่อนประสบการณ์ในกรอบหนึ่ง แต่ไม่จำเป็นเชิง metaphysical
+Causal Theory of Reference - การอ้างถึงชื่อสัมพันธ์กับห่วงโซ่การใช้ชื่อในชุมชน
+Anti-descriptivism - ชื่อไม่ได้อ้างถึงผ่านชุดคำบรรยายในหัวเราเสมอไป
+Natural Kind Terms - คำอย่าง water, gold, tiger มีมิติของ kind และ essence
+Rule-following Problem - ปัญหาว่าการทำตามกฎมีฐานอยู่ที่อะไร
+Modal Logic / Possible Worlds - เครื่องมือคิดเรื่องความจำเป็นและความเป็นไปได้
 Kripke ทำให้แนวคิด rigid designator สำคัญมากใน philosophy of language และ metaphysics เพราะถ้าชื่อสองชื่อเป็น rigid designators และอ้างถึงสิ่งเดียวกัน ประโยค identity อาจเป็น necessary แม้เรารู้ได้ a posteriori. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Kripke ใช้กับการถามว่าเวลาเราพูดว่า “Jungian Self”, “ego”, “psyche”, “unconscious”, “type” เรากำลังอ้างถึง object แบบไหน? เป็นคำบรรยาย? ชื่อของ kind? model? หรือคำที่ชุมชนหนึ่งใช้ผ่าน causal chain ของ tradition?
@@ -112,14 +112,14 @@ Hilary Putnam
 ผลงานหลัก:
 Reason, Truth and History, Representation and Reality, Mind, Language and Reality, The Many Faces of Realism, Meaning and the Moral Sciences
 แนวคิดสำคัญ:
-Semantic Externalism — ความหมายไม่ได้อยู่ในหัวล้วน ๆ
-Twin Earth Thought Experiment — คนสองคนอาจมีสภาพภายในเหมือนกัน แต่คำว่า “water” อ้างถึงคนละ substance
-Natural Kind Terms — ความหมายของคำชนิดธรรมชาติผูกกับโลกและชุมชนผู้เชี่ยวชาญ
-Internal Realism — ความจริงไม่ใช่ mirror แบบง่าย แต่ก็ไม่ใช่ relativism
-Model-theoretic Argument — วิจารณ์ metaphysical realism แบบแข็ง
-Fact / Value Entanglement — fact กับ value ไม่แยกสะอาดเสมอไป
-Meaning Holism / Conceptual Pluralism — แนวคิดทำงานในระบบและ practice หลายแบบ
-Anti-reductionism — ระวังการลด mind/language/reality เหลือรูปเดียว
+Semantic Externalism - ความหมายไม่ได้อยู่ในหัวล้วน ๆ
+Twin Earth Thought Experiment - คนสองคนอาจมีสภาพภายในเหมือนกัน แต่คำว่า “water” อ้างถึงคนละ substance
+Natural Kind Terms - ความหมายของคำชนิดธรรมชาติผูกกับโลกและชุมชนผู้เชี่ยวชาญ
+Internal Realism - ความจริงไม่ใช่ mirror แบบง่าย แต่ก็ไม่ใช่ relativism
+Model-theoretic Argument - วิจารณ์ metaphysical realism แบบแข็ง
+Fact / Value Entanglement - fact กับ value ไม่แยกสะอาดเสมอไป
+Meaning Holism / Conceptual Pluralism - แนวคิดทำงานในระบบและ practice หลายแบบ
+Anti-reductionism - ระวังการลด mind/language/reality เหลือรูปเดียว
 Putnam โด่งดังกับคำว่า “meanings just ain’t in the head” ผ่าน Twin Earth และ semantic externalism: ความหมายหรือ reference ของคำบางคำไม่ได้ถูกกำหนดจากสิ่งที่อยู่ในหัวผู้พูดอย่างเดียว แต่เกี่ยวข้องกับโลกภายนอกและการใช้ภาษาในชุมชน. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Putnam เหมาะกับคำถามยุค AI มาก: AI อาจใช้คำว่า soul, grief, trauma, love, insight ได้ถูก pattern แต่ถ้าความหมายไม่ได้อยู่ในหัว/ข้อความอย่างเดียว มันมี relation กับโลก ชุมชน ประสบการณ์ และ practice ที่ AI ไม่มีแบบมนุษย์หรือไม่
@@ -129,14 +129,14 @@ Donald Davidson
 ผลงานหลัก:
 Truth and Meaning, Inquiries into Truth and Interpretation, Essays on Actions and Events, Subjective, Intersubjective, Objective
 แนวคิดสำคัญ:
-Truth-conditional Semantics — ความหมายของประโยคสัมพันธ์กับเงื่อนไขความจริง
-Radical Interpretation — เข้าใจผู้พูดจากศูนย์ โดยไม่รู้ทั้งความเชื่อและความหมายล่วงหน้า
-Principle of Charity — การตีความต้องถือว่าผู้พูดส่วนใหญ่มีเหตุผลและเชื่อสิ่งจริงจำนวนมาก
-Triangulation — ความหมายเกิดในความสัมพันธ์สามเส้า: ผู้พูด ผู้ตีความ และโลกที่ทั้งคู่ตอบสนอง
-Anomalous Monism — เหตุการณ์จิตเป็นเหตุการณ์กาย แต่ไม่อยู่ใต้กฎจิตวิทยาแบบเข้ม
-Reasons as Causes — เหตุผลสามารถเป็นสาเหตุของการกระทำ
-Holism of Meaning and Belief — ความหมายกับความเชื่อพึ่งกันเป็นระบบ
-No Scheme/Content Dualism — วิจารณ์การแยก conceptual scheme กับ content แบบแข็ง
+Truth-conditional Semantics - ความหมายของประโยคสัมพันธ์กับเงื่อนไขความจริง
+Radical Interpretation - เข้าใจผู้พูดจากศูนย์ โดยไม่รู้ทั้งความเชื่อและความหมายล่วงหน้า
+Principle of Charity - การตีความต้องถือว่าผู้พูดส่วนใหญ่มีเหตุผลและเชื่อสิ่งจริงจำนวนมาก
+Triangulation - ความหมายเกิดในความสัมพันธ์สามเส้า: ผู้พูด ผู้ตีความ และโลกที่ทั้งคู่ตอบสนอง
+Anomalous Monism - เหตุการณ์จิตเป็นเหตุการณ์กาย แต่ไม่อยู่ใต้กฎจิตวิทยาแบบเข้ม
+Reasons as Causes - เหตุผลสามารถเป็นสาเหตุของการกระทำ
+Holism of Meaning and Belief - ความหมายกับความเชื่อพึ่งกันเป็นระบบ
+No Scheme/Content Dualism - วิจารณ์การแยก conceptual scheme กับ content แบบแข็ง
 Davidson พัฒนาแนวคิด radical interpretation โดยชี้ว่าการตีความภาษาและความเชื่อของคนอื่นต้องแก้ปัญหาร่วมกัน เพราะเราไม่อาจให้ความหมายแก่ประโยคโดยไม่รู้ความเชื่อ และไม่อาจรู้ความเชื่อโดยไม่เข้าใจคำพูด. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Davidson สำคัญกับงาน อ่านคน, อ่านข้อความ, อ่านบทความ, อ่านอีเมล, อ่านพยาน, อ่านผู้รับบริการ เพราะต้องตีความเขาโดยไม่รีบคิดว่าเขาไร้เหตุผลหรือผิดตั้งแต่ต้น
@@ -146,14 +146,14 @@ Elizabeth Anscombe
 ผลงานหลัก:
 Intention, Modern Moral Philosophy, An Introduction to Wittgenstein’s Tractatus, Collected Philosophical Papers
 แนวคิดสำคัญ:
-Intention — วิเคราะห์ intention ในฐานะ intention for future, intention-with-which, และ intentional action
-Intentional Action — การกระทำที่ผู้กระทำรู้ได้ในฐานะกำลังทำเพื่อเหตุผลหนึ่ง
-Practical Knowledge — ความรู้ของผู้กระทำต่อสิ่งที่ตนกำลังทำ ไม่ใช่แค่การสังเกตตนเองจากภายนอก
-The Question “Why?” — การกระทำโดยเจตนาเปิดให้ถามว่า “ทำไปทำไม” ในรูปของเหตุผล
-Critique of Modern Moral Philosophy — วิจารณ์ moral theory สมัยใหม่ที่ใช้คำ obligation/duty โดยขาดฐานกฎหมายศีลธรรมเดิม
-Doctrine of Double Effect — intention สำคัญต่อการประเมินศีลธรรมของการกระทำ
-Action Description — การกระทำเดียวกันอาจถูกบรรยายหลายแบบ แต่ไม่ใช่ทุก description จะจับ intention เดียวกัน
-Wittgensteinian Method — ใช้การวิเคราะห์ภาษาเพื่อคลี่ concept ที่ทำให้เราหลง
+Intention - วิเคราะห์ intention ในฐานะ intention for future, intention-with-which, และ intentional action
+Intentional Action - การกระทำที่ผู้กระทำรู้ได้ในฐานะกำลังทำเพื่อเหตุผลหนึ่ง
+Practical Knowledge - ความรู้ของผู้กระทำต่อสิ่งที่ตนกำลังทำ ไม่ใช่แค่การสังเกตตนเองจากภายนอก
+The Question “Why?” - การกระทำโดยเจตนาเปิดให้ถามว่า “ทำไปทำไม” ในรูปของเหตุผล
+Critique of Modern Moral Philosophy - วิจารณ์ moral theory สมัยใหม่ที่ใช้คำ obligation/duty โดยขาดฐานกฎหมายศีลธรรมเดิม
+Doctrine of Double Effect - intention สำคัญต่อการประเมินศีลธรรมของการกระทำ
+Action Description - การกระทำเดียวกันอาจถูกบรรยายหลายแบบ แต่ไม่ใช่ทุก description จะจับ intention เดียวกัน
+Wittgensteinian Method - ใช้การวิเคราะห์ภาษาเพื่อคลี่ concept ที่ทำให้เราหลง
 งาน Intention ของ Anscombe เป็นจุดตั้งต้นใหญ่ของ philosophy of action ร่วมสมัย เพราะเธอวิเคราะห์ intention ทั้งสามรูปแบบและเชื่อม intentional action กับคำถาม “Why?” ที่ผู้กระทำตอบได้ในฐานะเหตุผลของการกระทำ. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Anscombe เหมาะกับงานกฎหมาย จิตวิทยา และ AI มาก เพราะช่วยแยก เจตนา เหตุผล แรงจูงใจ ความรับผิด การกระทำ และผลลัพธ์ ไม่ให้ปนกัน
@@ -329,7 +329,7 @@ Anscombe → intention/action
 ใช้กับ ethics, law, agency, responsibility
 ต้องระวัง
 อย่าทำ analytic philosophy เป็นแค่ “ปรัชญาแห้ง ๆ”
-อย่าคิดว่าความชัดฆ่าความลึก — จริง ๆ ความชัดกันความลึกปลอม
+อย่าคิดว่าความชัดฆ่าความลึก - จริง ๆ ความชัดกันความลึกปลอม
 อย่าบอกว่า Ayer พิสูจน์ว่า metaphysics ไร้ค่าทั้งหมด
 อย่าบอกว่า Wittgenstein = ทุกอย่างคือ language-game เลยไม่มีความจริง
 อย่าบอกว่า Quine = ไม่มีความแตกต่างใด ๆ ระหว่างภาษาและโลก

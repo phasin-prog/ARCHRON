@@ -8,7 +8,7 @@ import {
 } from "@/lib/content/reading/graph";
 import { KnowledgeHubIcon, ArrowRightIcon } from "@/components/icons";
 
-// Local Graph (B2) — มินิกราฟรายโหนด: โหนดเป้าหมายตรงกลาง + เพื่อนบ้านโดยตรงเป็นวงรอบ
+// Local Graph (B2) - มินิกราฟรายโหนด: โหนดเป้าหมายตรงกลาง + เพื่อนบ้านโดยตรงเป็นวงรอบ
 // คงสีตามศาสตร์ (cosmology) · ไม่มี dependency กราฟหนัก · ซ่อนถ้าเพื่อนบ้าน < 2
 const R = 35; // รัศมีวง (% ของกล่อง)
 

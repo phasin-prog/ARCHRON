@@ -1,4 +1,4 @@
-// หน้าอ่าน Unified (articles/concepts) — ใช้ ReadingToc + ReadingDock (ดูไฟล์ในโฟลเดอร์เดียวกัน)
+// หน้าอ่าน Unified (articles/concepts) - ใช้ ReadingToc + ReadingDock (ดูไฟล์ในโฟลเดอร์เดียวกัน)
 import type { ComponentType, ReactNode } from "react";
 import Link from "next/link";
 import type { ContentEntry, RelationType, SourceItem, Difficulty } from "@/types/content";
@@ -76,7 +76,7 @@ const SOURCE_TYPE_LABEL: Record<string, string> = {
 
 const MAX_RELATED_INLINE = 6;
 
-// ประมาณเวลาอ่านจากความยาวเนื้อหา (ภาษาไทยไม่เว้นวรรค — ใช้จำนวนอักขระ ~400/นาที)
+// ประมาณเวลาอ่านจากความยาวเนื้อหา (ภาษาไทยไม่เว้นวรรค - ใช้จำนวนอักขระ ~400/นาที)
 function readTime(entry: ContentEntry): string {
   const chars =
     (entry.visualExplanation ?? "").length +
@@ -111,7 +111,7 @@ function SectionH3({
   );
 }
 
-// Meta Card — บริบทของแนวคิด: นักคิด · สำนักคิด · รากแนวคิด · เผยแพร่ · แก้ไข · ผู้เขียน
+// Meta Card - บริบทของแนวคิด: นักคิด · สำนักคิด · รากแนวคิด · เผยแพร่ · แก้ไข · ผู้เขียน
 function MetaCard({ entry, readingTime }: { entry: ContentEntry; readingTime: string }) {
   const rootText =
     entry.roots?.etymology ?? entry.languageRoot ?? entry.roots?.historicalUsage ?? null;
@@ -218,7 +218,7 @@ export async function ReadingPage({
     (a) => a.slug !== entry.slug,
   );
 
-  // ลำดับ ก่อนหน้า/ถัดไป ภายในหมวดเดียวกัน (เรียงใหม่→เก่า) — พาผู้อ่านเดินต่อในคลัง ไม่เป็นทางตัน
+  // ลำดับ ก่อนหน้า/ถัดไป ภายในหมวดเดียวกัน (เรียงใหม่→เก่า) - พาผู้อ่านเดินต่อในคลัง ไม่เป็นทางตัน
   const navType = section === "articles" ? "article" : "concept";
   const navPool = allEntries
     .filter((e) => e.contentType === navType)
@@ -260,7 +260,7 @@ export async function ReadingPage({
           <FontSizeControl />
         </div>
 
-        {/* Header Zone — Gestalt Proximity & Common Region */}
+        {/* Header Zone - Gestalt Proximity & Common Region */}
         <header className="mt-6 border-b border-[var(--color-line)] pb-6">
           <h1 className="ds-balance font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)] break-words sm:text-[length:var(--type-h1)]">
             {entry.mainTerm ?? entry.title}
@@ -277,7 +277,7 @@ export async function ReadingPage({
                 entry.partOfSpeech ? `ชนิดคำ: ${entry.partOfSpeech}` : null,
                 entry.framework ? `กรอบทฤษฎี: ${entry.framework}` : null,
                 entry.originalTerm ? `ชื่อเรียกอื่น: ${entry.originalTerm}` : null
-              ].filter(Boolean).join(" — ")}
+              ].filter(Boolean).join(" - ")}
               {entry.ipa ? <span className="text-[var(--color-stone)]"> ({entry.ipa})</span> : null}
             </p>
           ) : null}
@@ -306,12 +306,12 @@ export async function ReadingPage({
           </div>
         </header>
 
-        {/* Meta Card — บริบทของแนวคิด (นักคิด · สำนัก · ราก · เผยแพร่ · แก้ไข · ผู้เขียน) */}
+        {/* Meta Card - บริบทของแนวคิด (นักคิด · สำนัก · ราก · เผยแพร่ · แก้ไข · ผู้เขียน) */}
         <MetaCard entry={entry} readingTime={readTime(entry)} />
 
         <ReadingDocumentContent entry={entry} />
 
-        {/* Socratic Gate (Vol.04 ขั้น Think) — หยุดคิด/เขียนคำอธิบายเองก่อนอ่านต่อ */}
+        {/* Socratic Gate (Vol.04 ขั้น Think) - หยุดคิด/เขียนคำอธิบายเองก่อนอ่านต่อ */}
         <SocraticGate
           slug={entry.slug}
           title={entry.mainTerm ?? entry.title}
@@ -356,7 +356,7 @@ export async function ReadingPage({
           </section>
         ) : null}
 
-        {/* นำมาจากตำราไหน — เอกสารอ้างอิง */}
+        {/* นำมาจากตำราไหน - เอกสารอ้างอิง */}
         {entry.references.length > 0 ? (
           <section id="reading-references" className="mt-12 scroll-mt-24">
             <SectionH3 icon={SourceRefIcon}>นำมาจากตำราไหน</SectionH3>
@@ -382,7 +382,7 @@ export async function ReadingPage({
           </section>
         ) : null}
 
-        {/* Ecosystem & Relations Zone — แนวคิดที่เกี่ยวข้อง (เอา LocalGraph ออกแล้ว) */}
+        {/* Ecosystem & Relations Zone - แนวคิดที่เกี่ยวข้อง (เอา LocalGraph ออกแล้ว) */}
         {entry.relatedConcepts.length > 0 ? (
           <section className="mt-12">
             <SectionH3 icon={ConceptIcon}>แนวคิดที่เกี่ยวข้อง</SectionH3>
@@ -398,14 +398,14 @@ export async function ReadingPage({
           </section>
         ) : null}
 
-        {/* ความคิดเห็น (PRD §07) — ซ่อนตัวเองเมื่อยังไม่ตั้งค่า Clerk */}
+        {/* ความคิดเห็น (PRD §07) - ซ่อนตัวเองเมื่อยังไม่ตั้งค่า Clerk */}
         <CommentSectionGate section={section} slug={entry.slug} />
 
-        {/* CTA — สนับสนุนโครงการ (การ์ดเล็ก เชิญเบา ๆ ไม่กดดัน) */}
+        {/* CTA - สนับสนุนโครงการ (การ์ดเล็ก เชิญเบา ๆ ไม่กดดัน) */}
         <aside className="scroll-reveal mt-10 flex flex-wrap items-center gap-x-4 gap-y-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] px-4 py-3">
           <p className="min-w-0 flex-1 text-[length:var(--type-caption)] leading-ds-body-sm text-[color:var(--color-graphite)]">
             <span className="font-semibold text-[color:var(--color-ink)]">สนับสนุน ARCHRON</span>
-            {" — "}คลังความรู้อิสระที่ยังเติบโตต่อเนื่อง หากสะดวก ร่วมสนับสนุนได้
+            {" - "}คลังความรู้อิสระที่ยังเติบโตต่อเนื่อง หากสะดวก ร่วมสนับสนุนได้
           </p>
           <Link
             href="/support"
@@ -421,7 +421,7 @@ export async function ReadingPage({
           <ViewCounter slug={entry.slug} title={entry.title} section={section} />
         </div>
 
-        {/* บทความที่ใช้แนวคิดนี้ (Backlinks) — แสดงเฉพาะแนวคิด (concepts) */}
+        {/* บทความที่ใช้แนวคิดนี้ (Backlinks) - แสดงเฉพาะแนวคิด (concepts) */}
         {section === "concepts" && (
           <section className="mt-12 border-t border-[var(--color-line)] pt-8">
             <h3 className="text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">บทความที่ใช้แนวคิดนี้</h3>

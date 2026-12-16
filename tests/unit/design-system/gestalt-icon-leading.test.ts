@@ -10,7 +10,7 @@ function readDsCss(filename: string): string {
   return fs.readFileSync(path.join(DS_DIR, filename), "utf8");
 }
 
-describe("ARCHRON Design Bible §05/§06 — Leading, Gestalt & Icon contract", () => {
+describe("ARCHRON Design Bible §05/§06 - Leading, Gestalt & Icon contract", () => {
   it("tokens.css defines --icon-* sizes matching ICON_SIZES", () => {
     const tokensCss = readDsCss("tokens.css");
     expect(tokensCss).toContain(`--icon-xs: ${ICON_SIZES.xs};`);

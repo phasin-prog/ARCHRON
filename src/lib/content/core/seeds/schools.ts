@@ -1,9 +1,9 @@
-// lib/content/schools.ts — ไดเรกทอรีสำนักคิดและนักปราชญ์ (Schools of Thought & Thinkers)
+// lib/content/schools.ts - ไดเรกทอรีสำนักคิดและนักปราชญ์ (Schools of Thought & Thinkers)
 
 export type Thinker = {
   nameTh: string;
   nameEn: string;
-  era: string; // เช่น "1875 – 1961"
+  era: string; // เช่น "1875 - 1961"
   quote: string;
   masterpieces: string[];
   bio?: string; // ประวัติชีวิต
@@ -17,7 +17,7 @@ export type Thinker = {
   }>;
 };
 
-// ศาสตร์ประจำสำนักคิด — คีย์ตรงกับ DisciplineKey ใน components/discipline-meta
+// ศาสตร์ประจำสำนักคิด - คีย์ตรงกับ DisciplineKey ใน components/discipline-meta
 export type SchoolField =
   | "psychology"
   | "philosophy"
@@ -65,7 +65,7 @@ export const SCHOOLS: School[] = [
       {
         nameTh: "เพลโต",
         nameEn: "Plato",
-        era: "428 – 348 BC",
+        era: "428 - 348 BC",
         quote: "The measure of a man is what he does with power.",
         masterpieces: ["อุตมรัฐ (The Republic)", "ฟีโด (Phaedo)", "เมโน (Meno)"],
         bio: "เพลโต (Plato) เป็นนักปรัชญาชาวกรีกโบราณ ศิษย์ของโสกราตีสและเป็นอาจารย์ของอริสโตเติล ผู้ก่อตั้งสถาบันการศึกษา Academy ในกรุงเอเธนส์ ซึ่งถือเป็นมหาวิทยาลัยแห่งแรกของโลกตะวันตก ผลงานสนทนาของเขาเน้นศึกษาเรื่องความดี ความถูกต้อง ทฤษฎีรูปแบบ (Theory of Forms) และภาพอุปมาอุปไมยเรื่องถ้ำ (Allegory of the Cave) ซึ่งอธิบายว่าโลกกายภาพเป็นเพียงเงาสะท้อนของความจริงสูงสุดในโลกแห่งแบบฉบับ",
@@ -74,7 +74,7 @@ export const SCHOOLS: School[] = [
       {
         nameTh: "อริสโตเติล",
         nameEn: "Aristotle",
-        era: "384 – 322 BC",
+        era: "384 - 322 BC",
         quote: "Knowing yourself is the beginning of all wisdom.",
         masterpieces: ["นิกโคมาเชียน เอธิกส์ (Nicomachean Ethics)", "การเมือง (Politics)", "กวีนิพนธ์ (Poetics)"],
         bio: "อริสโตเติล (Aristotle) เป็นนักปรัชญาและนักพหุสูตชาวกรีกโบราณ ผู้ก่อตั้งสำนักคิดแบบเพอริพาทีติก (Lyceum) งานเขียนของเขาครอบคลุมวิชาฟิสิกส์ ชีววิทยา จิตวิทยา จริยศาสตร์ การเมือง ตรรกศาสตร์ และวรรณคดีวิจารณ์ เขาเน้นศึกษาผ่านการสังเกตเชิงประจักษ์และการจำแนกประเภทความรู้ ซึ่งมีอิทธิพลต่อความคืบหน้าของวิทยาศาสตร์และปรัชญายุคกลางอย่างมหาศาล",
@@ -93,7 +93,7 @@ export const SCHOOLS: School[] = [
       {
         nameTh: "ออกุสต์ กองต์",
         nameEn: "Auguste Comte",
-        era: "1798 – 1857",
+        era: "1798 - 1857",
         quote: "Love as a principle and order as the basis; progress as the goal.",
         masterpieces: ["หลักปรัชญาปฏิฐานนิยม (Course of Positive Philosophy)", "ระบบการเมืองปฏิฐานนิยม (System of Positive Polity)"],
         bio: "ออกุสต์ กองต์ (Auguste Comte) เป็นนักปรัชญาชาวฝรั่งเศส ผู้วางรากฐานลัทธิปฏิฐานนิยม (Positivism) และเป็นผู้บัญญัติคำว่า 'สังคมวิทยา' (Sociology) ขึ้นเป็นคนแรก แนวคิดของเขามุ่งหวังที่จะนำวิธีการทางวิทยาศาสตร์กายภาพมาใช้ศึกษากลไกการทำงานของสังคมมนุษย์ เพื่อสถาปนาความสงบเรียบร้อยและความคืบหน้าให้เกิดขึ้นในสังคม",
@@ -112,7 +112,7 @@ export const SCHOOLS: School[] = [
       {
         nameTh: "บี. เอฟ. สกินเนอร์",
         nameEn: "B.F. Skinner",
-        era: "1904 – 1990",
+        era: "1904 - 1990",
         quote: "Education is what survives when what has been learned has been forgotten.",
         masterpieces: ["วอลเดน ทู (Walden Two)", "พฤติกรรมของสิ่งมีชีวิต (The Behavior of Organisms)", "เทคโนโลยีการสอน (The Technology of Teaching)"],
         bio: "บี. เอฟ. สกินเนอร์ (Burrhus Frederic Skinner) เป็นนักจิตวิทยาและนักประพฤติศาสตร์ชาวอเมริกัน ผู้คิดค้นทฤษฎีการวางเงื่อนไขแบบการกระทำ (Operant Conditioning) และกล่องการทดลอง Skinner Box ทฤษฎีของเขาอธิบายว่า พฤติกรรมของมนุษย์ถูกกำหนด ควบคุม และปรับปรุงได้โดยใช้ระบบการเสริมแรง (Reinforcement) ทั้งเชิงบวกและเชิงลบ",
@@ -131,7 +131,7 @@ export const SCHOOLS: School[] = [
       {
         nameTh: "ซิกมุนด์ ฟรอยด์",
         nameEn: "Sigmund Freud",
-        era: "1856 – 1939",
+        era: "1856 - 1939",
         quote: "Where Id was, there Ego shall be.",
         masterpieces: ["การตีความความฝัน (The Interpretation of Dreams)", "สามความเรียงเรื่องทฤษฎีทางเพศ (Three Essays on the Theory of Sexuality)"],
         bio: "ซิกมุนด์ ฟรอยด์ (Sigmund Freud) จิตแพทย์และประสาทแพทย์ชาวออสเตรีย ผู้ก่อตั้งแนวคิดจิตวิเคราะห์ (Psychoanalysis) ทฤษฎีของเขาเกี่ยวกับโครงสร้างสามส่วนของจิต (Id, Ego, Superego) กลไกการป้องกันตัวเอง (Defense Mechanisms) และการตีความสัญลักษณ์ความฝัน ได้เปิดพรมแดนใหม่ในการทำความเข้าใจสภาวะจิตของมนุษย์",
@@ -150,7 +150,7 @@ export const SCHOOLS: School[] = [
       {
         nameTh: "คาร์ล ยุง",
         nameEn: "Carl Jung",
-        era: "1875 – 1961",
+        era: "1875 - 1961",
         quote: "Who looks outside, dreams; who looks inside, awakes.",
         masterpieces: ["จิตวิทยาและเคมีสัมพันธ์โบราณ (Psychology and Alchemy)", "ประเภททางจิตวิทยา (Psychological Types)", "หนังสือแดง (The Red Book)"],
         bio: "คาร์ล กุสทัฟ ยุง (Carl Gustav Jung) จิตแพทย์และนักคิดชาวสวิส ผู้ก่อตั้งสำนักคิดจิตวิทยาวิเคราะห์ (Analytical Psychology) งานบุกเบิกของเขารวมถึงทฤษฎีแบบแผนดั้งเดิม (Archetypes), จิตไร้สำนึกร่วม (Collective Unconscious), สัญลักษณ์ตนเอง (Self), บุคลิกภาพแบบ Introvert/Extrovert และกระบวนการปัจเจกภาพเพื่อบรรลุศักยภาพจิตภายใน",
@@ -160,7 +160,7 @@ export const SCHOOLS: School[] = [
   },
 ];
 
-// ดัชนีตัวอักษร: พยัญชนะไทย ก–ฮ (0x0E01–0x0E2E) + อังกฤษ A–Z
+// ดัชนีตัวอักษร: พยัญชนะไทย ก-ฮ (0x0E01-0x0E2E) + อังกฤษ A-Z
 export const THAI_LETTERS: string[] = Array.from({ length: 0x0e2e - 0x0e01 + 1 }, (_, i) =>
   String.fromCharCode(0x0e01 + i),
 );

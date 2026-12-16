@@ -2,7 +2,7 @@
 
 > Add rules below with `/constraints <rule>` in your agent.
 > The `loop-constraints` skill reads this file at the start of every run.
-> Constraints here are **binding** — the agent MUST follow them.
+> Constraints here are **binding** - the agent MUST follow them.
 
 ## Push & Merge
 - Don't push before telling me
@@ -16,7 +16,7 @@
 ## Code
 - Always run tests before proposing a fix
 - Never disable tests to make CI green
-- Never refactor unrelated code — one fix per run
+- Never refactor unrelated code - one fix per run
 - Max 3 fix attempts per item; escalate after
 - Enforce the attempt limit mechanically: log each try to `loop-ledger.json` and run `loop-context --check` before retrying (see the `loop-guard` skill)
 

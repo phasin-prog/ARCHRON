@@ -1,5 +1,5 @@
 /* ============================================================================
-   ARCHRON Design Bible & Design System v1.0 — Typography & Composition
+   ARCHRON Design Bible & Design System v1.0 - Typography & Composition
    ----------------------------------------------------------------------------
    Role utility classes (.ds-display .. .ds-label) and editorial prose (.ds-prose)
    with Thai-script safe tracking and left-aligned vertical rhythm.
@@ -114,7 +114,7 @@
 
 /* Latin-only exception: opt in explicitly for pure-Latin display type.
    Selector specificity matches the Thai guard above and, coming later in
-   the cascade, wins — but only where a component opted in deliberately. */
+   the cascade, wins - but only where a component opted in deliberately. */
 :is(h1, h2, h3, h4).ds-latin-display,
 [data-ds-tracking="latin"] {
   letter-spacing: var(--tracking-display);

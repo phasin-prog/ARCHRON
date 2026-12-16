@@ -1,4 +1,4 @@
-# ARCHRON — Technical Architecture Specification
+# ARCHRON - Technical Architecture Specification
 > **เอกสารสถาปัตยกรรมทางเทคนิคและโครงสร้างระบบคลังความรู้เชิงกราฟ (Knowledge Graph & Wiki Engine)**  
 > **ระบบ:** Archron (คลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์เชิงปรัชญาและจิตวิทยา)  
 > **สแตกเทคโนโลยีหลัก:** Next.js 16 (App Router) · React 19 · Tailwind CSS v4 · Supabase (PostgreSQL) · Clerk Auth · TypeScript

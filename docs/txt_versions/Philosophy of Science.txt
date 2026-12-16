@@ -12,14 +12,14 @@ Karl Popper
 ผลงานหลัก:
 The Logic of Scientific Discovery, Conjectures and Refutations, Objective Knowledge, The Open Society and Its Enemies
 แนวคิดสำคัญ:
-Falsifiability — ทฤษฎีเป็นวิทยาศาสตร์เมื่อมีความเป็นไปได้เชิงหลักการที่จะถูกหักล้าง
-Demarcation Problem — ปัญหาเส้นแบ่งระหว่าง science กับ non-science
-Conjectures and Refutations — ความรู้วิทยาศาสตร์เติบโตผ่านข้อเสนอที่เสี่ยงและการพยายามหักล้าง
-Risky Prediction — หลักฐานมีน้ำหนักเมื่อทฤษฎีเสี่ยงจะผิดจริง
-Corroboration — ทฤษฎีที่ผ่านการทดสอบหนัก ๆ ยังไม่ “พิสูจน์จริง” แต่ถูก corroborated
-Anti-Verificationsim — หลักฐานสนับสนุนอย่างเดียวไม่พอ เพราะทฤษฎีที่คลุมทุกอย่างอาจหา confirmation ได้ง่าย
-Fallibilism — ความรู้มนุษย์ผิดได้เสมอ
-Critique of Psychoanalysis / Marxism — Popper เห็นว่าทฤษฎีบางแบบปรับตัวรับทุกกรณีจนแทบไม่เปิดทางให้ถูกหักล้าง
+Falsifiability - ทฤษฎีเป็นวิทยาศาสตร์เมื่อมีความเป็นไปได้เชิงหลักการที่จะถูกหักล้าง
+Demarcation Problem - ปัญหาเส้นแบ่งระหว่าง science กับ non-science
+Conjectures and Refutations - ความรู้วิทยาศาสตร์เติบโตผ่านข้อเสนอที่เสี่ยงและการพยายามหักล้าง
+Risky Prediction - หลักฐานมีน้ำหนักเมื่อทฤษฎีเสี่ยงจะผิดจริง
+Corroboration - ทฤษฎีที่ผ่านการทดสอบหนัก ๆ ยังไม่ “พิสูจน์จริง” แต่ถูก corroborated
+Anti-Verificationsim - หลักฐานสนับสนุนอย่างเดียวไม่พอ เพราะทฤษฎีที่คลุมทุกอย่างอาจหา confirmation ได้ง่าย
+Fallibilism - ความรู้มนุษย์ผิดได้เสมอ
+Critique of Psychoanalysis / Marxism - Popper เห็นว่าทฤษฎีบางแบบปรับตัวรับทุกกรณีจนแทบไม่เปิดทางให้ถูกหักล้าง
 Popper เสนอ falsifiability เป็นเกณฑ์ demarcation ระหว่าง science กับ non-science โดยเขาเน้นว่าทฤษฎีวิทยาศาสตร์ต้องห้ามบางสิ่ง ต้องมีกรณีที่ถ้าเกิดขึ้นจริงจะทำให้ทฤษฎีเสียหาย แต่เขาก็แยกชัดว่าในทางปฏิบัติ การหักล้างทฤษฎีไม่ง่ายเหมือนตรรกะบนกระดาษ เพราะข้อมูลสังเกตการณ์ เครื่องมือ และสมมติฐานประกอบอาจมีปัญหาได้เช่นกัน (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Popper สำคัญมากกับการวิจารณ์ MBTI, typology, psychoanalysis, Jungian claims, AI claims
@@ -32,14 +32,14 @@ Thomas Kuhn
 ผลงานหลัก:
 The Structure of Scientific Revolutions, The Essential Tension, The Road Since Structure
 แนวคิดสำคัญ:
-Paradigm — แบบแผนร่วมของการทำวิทยาศาสตร์ในชุมชนหนึ่ง
-Normal Science — วิทยาศาสตร์ช่วงปกติที่แก้ puzzle ภายในกรอบเดิม
-Anomaly — ปัญหาที่กรอบเดิมแก้ไม่ลง
-Crisis — ภาวะที่ anomaly สะสมจน paradigm สั่น
-Scientific Revolution — การเปลี่ยนกรอบใหญ่ของวิทยาศาสตร์
-Incommensurability — paradigm ต่างกันอาจใช้ภาษา มาตรฐาน และปัญหาคนละแบบ
-Disciplinary Matrix — ชุดของทฤษฎี เครื่องมือ ค่านิยม วิธีวัด และตัวอย่างมาตรฐาน
-Exemplars — ตัวอย่างงานวิทยาศาสตร์ที่ชุมชนถือว่าเป็นแบบอย่าง
+Paradigm - แบบแผนร่วมของการทำวิทยาศาสตร์ในชุมชนหนึ่ง
+Normal Science - วิทยาศาสตร์ช่วงปกติที่แก้ puzzle ภายในกรอบเดิม
+Anomaly - ปัญหาที่กรอบเดิมแก้ไม่ลง
+Crisis - ภาวะที่ anomaly สะสมจน paradigm สั่น
+Scientific Revolution - การเปลี่ยนกรอบใหญ่ของวิทยาศาสตร์
+Incommensurability - paradigm ต่างกันอาจใช้ภาษา มาตรฐาน และปัญหาคนละแบบ
+Disciplinary Matrix - ชุดของทฤษฎี เครื่องมือ ค่านิยม วิธีวัด และตัวอย่างมาตรฐาน
+Exemplars - ตัวอย่างงานวิทยาศาสตร์ที่ชุมชนถือว่าเป็นแบบอย่าง
 Kuhn มองว่าวิทยาศาสตร์ที่โตแล้วมักสลับระหว่างช่วง normal science กับ scientific revolutions โดยช่วงปกติ นักวิทยาศาสตร์ทำงานแก้ปริศนาภายใน disciplinary matrix เดิม แต่เมื่อ anomaly สะสมจนแก้ไม่ลง อาจเกิดการเปลี่ยน paradigm ซึ่งไม่ใช่แค่เปลี่ยนคำตอบ แต่เปลี่ยนวิธีเห็นปัญหา วิธีวัด และมาตรฐานของสิ่งที่นับว่าเป็นคำตอบด้วย (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Kuhn เหมาะกับบทความเรื่อง paradigm ของ psychology, psychiatry, neuroscience, MBTI, psychoanalysis, typology community
@@ -53,14 +53,14 @@ Imre Lakatos
 ผลงานหลัก:
 Proofs and Refutations, The Methodology of Scientific Research Programmes
 แนวคิดสำคัญ:
-Research Programme — วิทยาศาสตร์ไม่ได้มีแค่ทฤษฎีเดี่ยว แต่เป็นโครงการวิจัยทั้งชุด
-Hard Core — แกนกลางที่นักวิจัยใน programme นั้นปกป้อง
-Protective Belt — สมมติฐานเสริมที่ปรับเปลี่ยนได้เพื่อรับมือปัญหา
-Positive Heuristic — แนวทางว่าควรพัฒนา programme ไปทางไหน
-Negative Heuristic — ข้อห้ามไม่ให้โจมตี hard core โดยตรง
-Progressive Research Programme — ปรับแล้วทำนาย/ค้นพบสิ่งใหม่ได้
-Degenerating Research Programme — ปรับเพียงเพื่อแก้ตัวภายหลัง ไม่ได้ให้ผลใหม่
-Popper + Kuhn Bridge — พยายามรักษาความมีเหตุผลของวิทยาศาสตร์ โดยไม่ทำให้วิทยาศาสตร์เป็นการหักล้างครั้งเดียวจบ
+Research Programme - วิทยาศาสตร์ไม่ได้มีแค่ทฤษฎีเดี่ยว แต่เป็นโครงการวิจัยทั้งชุด
+Hard Core - แกนกลางที่นักวิจัยใน programme นั้นปกป้อง
+Protective Belt - สมมติฐานเสริมที่ปรับเปลี่ยนได้เพื่อรับมือปัญหา
+Positive Heuristic - แนวทางว่าควรพัฒนา programme ไปทางไหน
+Negative Heuristic - ข้อห้ามไม่ให้โจมตี hard core โดยตรง
+Progressive Research Programme - ปรับแล้วทำนาย/ค้นพบสิ่งใหม่ได้
+Degenerating Research Programme - ปรับเพียงเพื่อแก้ตัวภายหลัง ไม่ได้ให้ผลใหม่
+Popper + Kuhn Bridge - พยายามรักษาความมีเหตุผลของวิทยาศาสตร์ โดยไม่ทำให้วิทยาศาสตร์เป็นการหักล้างครั้งเดียวจบ
 Lakatos เป็นนักปรัชญาคณิตศาสตร์และวิทยาศาสตร์ที่ทำงานที่ LSE และเสนอแนวคิด Methodology of Scientific Research Programmes ซึ่งมีอิทธิพลมากใน philosophy of science โดยเฉพาะการประเมินทฤษฎีเป็นชุด programme ไม่ใช่ดู hypothesis เดี่ยว ๆ แยกขาดจากประวัติการพัฒนา (LSE)
 เหมาะกับเว็บเรา:
 Lakatos โคตรเหมาะกับการประเมิน Jungian theory, typology, MBTI, psychoanalysis, TPDT
@@ -73,14 +73,14 @@ Paul Feyerabend
 ผลงานหลัก:
 Against Method, Science in a Free Society, Farewell to Reason, Conquest of Abundance
 แนวคิดสำคัญ:
-Epistemological Anarchism — ไม่มี method สากลข้อเดียวที่ใช้กำกับวิทยาศาสตร์ทุกยุคทุกกรณี
-Against Method — ต่อต้านภาพวิทยาศาสตร์แบบสูตรตายตัว
-Anything Goes — ไม่ใช่คำเชิญให้มั่ว แต่เป็นการประชด/โจมตี method ที่อ้างว่าเป็นกฎสากล
-Methodological Pluralism — วิทยาศาสตร์เติบโตจากหลายวิธี หลายกรอบ หลายการเบี่ยง
-Counterinduction — บางครั้งการคิดสวนข้อมูลหรือสวนทฤษฎีเดิมอาจเปิดทางใหม่
-Science and Power — วิทยาศาสตร์ไม่ควรกลายเป็นสถาบันอำนาจที่ปิดเสียงความรู้รูปแบบอื่น
-Critique of Rationalist Historiography — ประวัติศาสตร์วิทยาศาสตร์จริง messy กว่าคู่มือ “scientific method” มาก
-Plurality of Traditions — ต้องระวังการทำให้ science กลืนระบบความรู้อื่นด้วยอำนาจทางสังคม
+Epistemological Anarchism - ไม่มี method สากลข้อเดียวที่ใช้กำกับวิทยาศาสตร์ทุกยุคทุกกรณี
+Against Method - ต่อต้านภาพวิทยาศาสตร์แบบสูตรตายตัว
+Anything Goes - ไม่ใช่คำเชิญให้มั่ว แต่เป็นการประชด/โจมตี method ที่อ้างว่าเป็นกฎสากล
+Methodological Pluralism - วิทยาศาสตร์เติบโตจากหลายวิธี หลายกรอบ หลายการเบี่ยง
+Counterinduction - บางครั้งการคิดสวนข้อมูลหรือสวนทฤษฎีเดิมอาจเปิดทางใหม่
+Science and Power - วิทยาศาสตร์ไม่ควรกลายเป็นสถาบันอำนาจที่ปิดเสียงความรู้รูปแบบอื่น
+Critique of Rationalist Historiography - ประวัติศาสตร์วิทยาศาสตร์จริง messy กว่าคู่มือ “scientific method” มาก
+Plurality of Traditions - ต้องระวังการทำให้ science กลืนระบบความรู้อื่นด้วยอำนาจทางสังคม
 Feyerabend ใน Against Method เสนอว่าไม่มี methodological rules แบบ useful และ exceptionless ที่อธิบายความก้าวหน้าของวิทยาศาสตร์ได้ทั้งหมด และเขาโจมตีทั้ง logical empiricism กับ Popperian critical rationalism ว่าอาจบีบความคิดใหม่ ๆ จนขัดขวาง scientific progress ได้ (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Feyerabend มีประโยชน์มากกับการกันไม่ให้เว็บกลายเป็น scientism
@@ -94,14 +94,14 @@ Carl Hempel
 Aspects of Scientific Explanation, Philosophy of Natural Science
 บทความสำคัญ: “Studies in the Logic of Explanation” ร่วมกับ Paul Oppenheim
 แนวคิดสำคัญ:
-Deductive-Nomological Model / DN Model — การอธิบายทางวิทยาศาสตร์คือการ deduce เหตุการณ์จากกฎและเงื่อนไขเริ่มต้น
-Explanandum — สิ่งที่ต้องอธิบาย
-Explanans — ชุดประโยค/กฎ/เงื่อนไขที่ใช้อธิบาย
-Covering-Law Model — อธิบายโดยนำปรากฏการณ์ไปอยู่ใต้กฎทั่วไป
-Symmetry of Explanation and Prediction — ถ้า explain ได้ อาจ predict ได้ในโครงสร้างเดียวกัน
-Inductive-Statistical Explanation — การอธิบายแบบสถิติ
-Logical Empiricism — วิทยาศาสตร์ควรมีโครงสร้างทางตรรกะและหลักฐานเชิงประจักษ์
-Scientific Explanation as Argument — explanation มีรูปเหมือน argument ที่มีเงื่อนไขแน่น
+Deductive-Nomological Model / DN Model - การอธิบายทางวิทยาศาสตร์คือการ deduce เหตุการณ์จากกฎและเงื่อนไขเริ่มต้น
+Explanandum - สิ่งที่ต้องอธิบาย
+Explanans - ชุดประโยค/กฎ/เงื่อนไขที่ใช้อธิบาย
+Covering-Law Model - อธิบายโดยนำปรากฏการณ์ไปอยู่ใต้กฎทั่วไป
+Symmetry of Explanation and Prediction - ถ้า explain ได้ อาจ predict ได้ในโครงสร้างเดียวกัน
+Inductive-Statistical Explanation - การอธิบายแบบสถิติ
+Logical Empiricism - วิทยาศาสตร์ควรมีโครงสร้างทางตรรกะและหลักฐานเชิงประจักษ์
+Scientific Explanation as Argument - explanation มีรูปเหมือน argument ที่มีเงื่อนไขแน่น
 Hempel เป็นผู้ให้รูปแบบละเอียดและทรงอิทธิพลที่สุดของ Deductive-Nomological model โดย scientific explanation ประกอบด้วย explanandum และ explanans และ explanandum ต้องเป็นผลตามตรรกะจาก explanans ซึ่งมีอย่างน้อยหนึ่งกฎธรรมชาติเป็น premise สำคัญ (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Hempel เหมาะกับการตรวจว่า “คำอธิบาย” ในเว็บเราเป็นคำอธิบายจริงไหม หรือแค่เล่าเรื่องสวย
@@ -114,13 +114,13 @@ Bas van Fraassen
 ผลงานหลัก:
 The Scientific Image, Laws and Symmetry, Scientific Representation, The Empirical Stance
 แนวคิดสำคัญ:
-Constructive Empiricism — วิทยาศาสตร์มุ่งสร้างทฤษฎีที่ empirically adequate ไม่จำเป็นต้องเชื่อว่าทฤษฎีจริงทุกระดับ
-Empirical Adequacy — ทฤษฎีถูกต้องเกี่ยวกับสิ่งที่ observable
-Scientific Anti-Realism — ระวังการเชื่อว่าสิ่งที่ทฤษฎีพูดถึงโดยเฉพาะ unobservable entities ต้องมีอยู่จริงตามทฤษฎี
-Acceptance vs Belief — ยอมรับทฤษฎีเพื่อใช้ ไม่เท่ากับเชื่อว่ามันจริงทั้งหมด
-Saving the Phenomena — ทฤษฎีที่ดีอย่างน้อยต้องรักษา/อธิบายปรากฏการณ์ที่สังเกตได้
-Semantic View of Theories — มองทฤษฎีเป็น model structure ไม่ใช่แค่ชุดประโยค
-Pragmatics of Explanation — คำอธิบายสัมพันธ์กับคำถาม บริบท และความสนใจของผู้ถาม
+Constructive Empiricism - วิทยาศาสตร์มุ่งสร้างทฤษฎีที่ empirically adequate ไม่จำเป็นต้องเชื่อว่าทฤษฎีจริงทุกระดับ
+Empirical Adequacy - ทฤษฎีถูกต้องเกี่ยวกับสิ่งที่ observable
+Scientific Anti-Realism - ระวังการเชื่อว่าสิ่งที่ทฤษฎีพูดถึงโดยเฉพาะ unobservable entities ต้องมีอยู่จริงตามทฤษฎี
+Acceptance vs Belief - ยอมรับทฤษฎีเพื่อใช้ ไม่เท่ากับเชื่อว่ามันจริงทั้งหมด
+Saving the Phenomena - ทฤษฎีที่ดีอย่างน้อยต้องรักษา/อธิบายปรากฏการณ์ที่สังเกตได้
+Semantic View of Theories - มองทฤษฎีเป็น model structure ไม่ใช่แค่ชุดประโยค
+Pragmatics of Explanation - คำอธิบายสัมพันธ์กับคำถาม บริบท และความสนใจของผู้ถาม
 van Fraassen เสนอ constructive empiricism ใน The Scientific Image โดยนิยามว่า science มุ่งให้ทฤษฎีที่ empirically adequate และการยอมรับทฤษฎีเกี่ยวข้องกับการเชื่อเพียงว่าทฤษฎีนั้นเพียงพอในเชิงประจักษ์ ไม่จำเป็นต้องเชื่อว่าทฤษฎีเล่าความจริงทั้งหมดของโลก โดยเฉพาะส่วนที่สังเกตไม่ได้โดยตรง (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 van Fraassen เหมาะกับการคุมงาน typology และ psychology มาก เพราะช่วยแยก:
@@ -135,14 +135,14 @@ Nancy Cartwright
 ผลงานหลัก:
 How the Laws of Physics Lie, Nature’s Capacities and Their Measurement, The Dappled World, Hunting Causes and Using Them
 แนวคิดสำคัญ:
-How the Laws of Physics Lie — กฎฟิสิกส์พื้นฐานมักจริงในโลกของ model ที่ idealized มากกว่าตรงกับโลกจริงแบบเต็ม
-Dappled World — โลกจริงเป็น patchwork ของ regularities หลายแบบ ไม่ใช่ระบบกฎเดียวเรียบ
-Nomological Machines — กฎทำงานได้เมื่อมีเครื่อง/ระบบ/เงื่อนไขที่ทำให้ regularity เกิดซ้ำ
-Capacities — สิ่งต่าง ๆ มีพลังหรือความสามารถเชิงเหตุที่ทำงานในบริบทเฉพาะ
-Causal Powers — อธิบายเหตุผลผ่าน powers/capacities ไม่ใช่แค่ universal laws
-Model-Based Science — วิทยาศาสตร์ทำงานผ่าน model ที่ตัดโลกบางส่วนออก
-Against Overgeneralization — ระวังการขยายกฎจาก lab/model ไปยังโลกจริงโดยไม่ดูเงื่อนไข
-Evidence for Use — หลักฐานต้องเหมาะกับบริบทการใช้ ไม่ใช่แค่ “มีงานวิจัยบอกว่า”
+How the Laws of Physics Lie - กฎฟิสิกส์พื้นฐานมักจริงในโลกของ model ที่ idealized มากกว่าตรงกับโลกจริงแบบเต็ม
+Dappled World - โลกจริงเป็น patchwork ของ regularities หลายแบบ ไม่ใช่ระบบกฎเดียวเรียบ
+Nomological Machines - กฎทำงานได้เมื่อมีเครื่อง/ระบบ/เงื่อนไขที่ทำให้ regularity เกิดซ้ำ
+Capacities - สิ่งต่าง ๆ มีพลังหรือความสามารถเชิงเหตุที่ทำงานในบริบทเฉพาะ
+Causal Powers - อธิบายเหตุผลผ่าน powers/capacities ไม่ใช่แค่ universal laws
+Model-Based Science - วิทยาศาสตร์ทำงานผ่าน model ที่ตัดโลกบางส่วนออก
+Against Overgeneralization - ระวังการขยายกฎจาก lab/model ไปยังโลกจริงโดยไม่ดูเงื่อนไข
+Evidence for Use - หลักฐานต้องเหมาะกับบริบทการใช้ ไม่ใช่แค่ “มีงานวิจัยบอกว่า”
 หนังสือ How the Laws of Physics Lie ของ Cartwright เสนอภาพใหม่เกี่ยวกับบทบาทของกฎพื้นฐานในวิทยาศาสตร์ โดยท้าทายภาพที่คิดว่ากฎฟิสิกส์พื้นฐานอธิบายโลกจริงได้ตรง ๆ ทุกบริบท และผลักให้เราดูบทบาทของ model, idealization และเงื่อนไขเฉพาะของการเกิด regularity มากขึ้น (OUP Academic)
 เหมาะกับเว็บเรา:
 Cartwright สำคัญมากกับเว็บ เพราะช่วยกันการใช้ research แบบโง่ ๆ:
@@ -350,8 +350,8 @@ constructive empiricism ไม่ได้ปฏิเสธวิทยาศ�
 ใช้มันเป็นเครื่องมือแยกชนิด claim ให้ชัดกว่าเดิม
 สรุปใช้งานสำหรับเว็บ
 สายนี้คือระบบป้องกันเว็บจากทั้งสองโรค:
-AI / spiritual / Jungian slop — พูดลึกแต่ไม่มีฐาน
-scientism slop — เห็นมนุษย์เป็นแค่ตัวเลข สมอง แบบสอบถาม และกราฟ
+AI / spiritual / Jungian slop - พูดลึกแต่ไม่มีฐาน
+scientism slop - เห็นมนุษย์เป็นแค่ตัวเลข สมอง แบบสอบถาม และกราฟ
 Philosophy of Science ทำให้เว็บเราพูดได้แม่นขึ้นว่า:
 ข้อความนี้เป็น scientific claim
 ข้อความนี้เป็น clinical hypothesis

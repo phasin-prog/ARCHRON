@@ -1,4 +1,4 @@
-// lib/content/translations.ts — ARCHRON Phase 19: Translation System
+// lib/content/translations.ts | ARCHRON Phase 19: Translation System
 // พจนานุกรมคำศัพท์เฉพาะทางและมาตรฐานการแปลไทย (Thai-first Canonical Terms)
 
 export type TermTranslation = {

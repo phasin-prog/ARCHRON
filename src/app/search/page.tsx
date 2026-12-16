@@ -7,7 +7,7 @@ import { PageScaffold } from "@/components/page-scaffold";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "ค้นหา — ARCHRON",
+  title: "ค้นหา | ARCHRON",
   description:
     "ค้นหาแนวคิด บทความ แหล่งข้อมูลภายนอก และหน้าต่าง ๆ ใน ARCHRON",
 };

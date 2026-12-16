@@ -16,7 +16,7 @@ export function InternalLinkText({ text }: { text: string }) {
             <span
               key={i}
               className="text-error underline decoration-dotted"
-              title="dead link — ไม่พบ node ปลายทางใน registry"
+              title="dead link - ไม่พบ node ปลายทางใน registry"
             >
               {t.label}
             </span>

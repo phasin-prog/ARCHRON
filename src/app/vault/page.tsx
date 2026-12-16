@@ -3,7 +3,7 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { SovereignVault } from "@/components/vault/sovereign-vault";
 
 export const metadata: Metadata = {
-  title: "ตู้นิรภัยความรู้ (Vault) — ARCHRON",
+  title: "ตู้นิรภัยความรู้ (Vault) | ARCHRON",
   description:
     "จัดการโปรไฟล์อิสระ บุ๊กมาร์ก บันทึกส่วนตัว ตราเกียรติยศทางวิชาการ และสำรองไฟล์เข้ารหัส .archron-vault ในเครื่องของคุณเอง",
 };
@@ -14,7 +14,7 @@ export default function VaultPage() {
       <Breadcrumb items={[{ label: "หน้าแรก", href: "/" }, { label: "ตู้นิรภัยส่วนตัว" }]} />
       <header className="mt-4 mb-8 border-b border-[var(--color-line)] pb-6">
         <p className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
-          Sovereign Local Vault · IndexedDB + AES-256-GCM
+          Personal Knowledge Vault
         </p>
         <h1 className="mt-2 text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)]">
           ตู้นิรภัยความรู้ส่วนตัว

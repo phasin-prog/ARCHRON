@@ -1,4 +1,4 @@
-/* ARCHRON Service Worker v2 (Bible Vol.08 Layer 4) — app-shell + static data cache.
+/* ARCHRON Service Worker v2 (Bible Vol.08 Layer 4) - app-shell + static data cache.
    - Auto-disables and unregisters itself on localhost / 127.0.0.1 / [::1] so local dev
      never serves stale JS/CSS/SVG assets.
    - Stale-While-Revalidate for same-origin static assets & public/data/*.json.

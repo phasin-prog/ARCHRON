@@ -16,9 +16,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const course = getCourseBySlug(slug);
-  if (!course) return { title: "ไม่พบหลักสูตร — ARCHRON" };
+  if (!course) return { title: "ไม่พบหลักสูตร | ARCHRON" };
   return {
-    title: `${course.title} — ARCHRON Learning`,
+    title: `${course.title} | ARCHRON Learning`,
     description: course.description,
   };
 }

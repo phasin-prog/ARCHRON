@@ -146,20 +146,20 @@ Identity ↓ Whitespace ↓ Context ↓ Whitespace ↓ Content ↓ Whitespace �
 
 เพื่อให้อยู่ร่วมกับรัฐธรรมนูญฉบับก่อนหน้าอย่างกลมกลืนสมบูรณ์ (`/PRD.md`, `/Sitemap.md`, `/VOS.md`, `/SYMBOLS.md`, และ `/AES.md`) โครงสร้างจีโนม 6 ชั้นของ EDS ได้ถูกนำมาประยุกต์ใช้ในหน้าพอร์ทัลเฉพาะทางทั้ง 4 ของระบบโครงสร้างใหม่ดังนี้:
 
-### 15.1 Explore Hub Cards (`/explore` — อ้างอิง Sitemap v3.0 & SYMBOLS.md)
+### 15.1 Explore Hub Cards (`/explore` - อ้างอิง Sitemap v3.0 & SYMBOLS.md)
 * **Identity:** แสดงสาขาวิชาพร้อมสีแต้มประจำศาสตร์ (Cosmology Accent) และป้ายประเภทเนื้อหา (แนวคิด/บทความ)
 * **Content:** ชื่อเรื่องที่ใช้ฟอนต์ `--font-serif` และบทนำย่อไม่เกิน 2 บรรทัด
 * **Navigation:** ปุ่ม "อ่านต่อ" พร้อมไอคอนลูกศร `ArrowRightIcon` ที่ขยับเมื่อโฮเวอร์
 
-### 15.2 Comparative Matrix Panels (`/compare` — อ้างอิง PRD.md สำหรับ Serious Scholar)
+### 15.2 Comparative Matrix Panels (`/compare` - อ้างอิง PRD.md สำหรับ Serious Scholar)
 * **Identity & Context:** แสดงคู่เปรียบเทียบแบบ Side-by-side ระบุนักคิดหลัก (`PersonIcon`) และสำนักคิด (`SchoolIcon`)
 * **Relationship & Evidence:** แสดงระดับความลึกซึ้งในการอ่านและรากฐานปรัชญาคู่ขนาน เพื่อวิเคราะห์ข้อแตกต่างและจุดร่วม
 
-### 15.3 Chronological Timeline Cards (`/timeline` — อ้างอิง Sitemap v3.0 & VOS.md)
+### 15.3 Chronological Timeline Cards (`/timeline` - อ้างอิง Sitemap v3.0 & VOS.md)
 * **Context (Time):** ระบุปีศักราชและยุคสมัยประวัติศาสตร์ด้วยฟอนต์ Monospace และจุดมาร์กเกอร์บนเส้นเวลาสีทอง `burnished-gold`
 * **Navigation:** เชื่อมโยงกลับไปยังมโนทัศน์แม่ในคลังความรู้ (`/concepts/[slug]`) ทันที
 
-### 15.4 Faceted Discovery Cards (`/discover` — อ้างอิง AES.md & EDS Genome)
+### 15.4 Faceted Discovery Cards (`/discover` - อ้างอิง AES.md & EDS Genome)
 * **Multi-Faceted Filtering:** ผสานการกรองตามสาขาวิชา ระดับความลึก และประเภทแหล่งปฐมภูมิ โดยรักษาจังหวะการอ่านแบบ `Visual Rhythm` อย่างเคร่งครัด
 
 ---

@@ -1,4 +1,4 @@
-// Concept Registry (Phase 7) — ฐานกลางของแนวคิด/นักคิด/หนังสือ/สำนัก/สัญลักษณ์/คำศัพท์
+// Concept Registry (Phase 7) - ฐานกลางของแนวคิด/นักคิด/หนังสือ/สำนัก/สัญลักษณ์/คำศัพท์
 // ใช้เป็นฐานของ related concepts, backlinks, internal link suggestions และ Constellation Map
 
 export type NodeType =
@@ -20,7 +20,7 @@ export type ConceptRegistryItem = {
   description?: string;
 };
 
-// สำนักคิดทั้งหมด (school nodes) — auto-generated ให้ตรงกับ entries (content_type=school) ใน Supabase
+// สำนักคิดทั้งหมด (school nodes) - auto-generated ให้ตรงกับ entries (content_type=school) ใน Supabase
 const schoolRegistry: ConceptRegistryItem[] = [
   {
     id: "school-adlerian",

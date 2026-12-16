@@ -1,4 +1,4 @@
-# Audit Fixes Applied — 2026-07-01
+# Audit Fixes Applied - 2026-07-01
 
 ## Summary
 
@@ -8,7 +8,7 @@ Applied fixes for all P0 (blocking) and P1 (major) issues, plus key P2 (minor) i
 
 ---
 
-## P0 — Blocking Issues (COMPLETED ✓)
+## P0 - Blocking Issues (COMPLETED ✓)
 
 ### 1. Form inputs missing accessible labels ✓
 **Location**: `app/studio/editor/page.tsx`
@@ -16,17 +16,17 @@ Applied fixes for all P0 (blocking) and P1 (major) issues, plus key P2 (minor) i
 **Changes**:
 - Updated `Label` component to accept `htmlFor` prop
 - Added unique `id` attributes to all form inputs:
-  - `entry-title` — Title input
-  - `entry-slug` — Slug input
-  - `entry-short-description` — Short description input
-  - `entry-visual-explanation` — Visual explanation textarea
-  - `entry-technical-meaning` — Technical meaning textarea
-  - `entry-body-markdown` — Markdown body textarea
-  - `entry-roots-etymology` — Etymology textarea
-  - `entry-roots-meaning-shift` — Meaning shift textarea
-  - `entry-roots-caution` — Caution textarea
-  - `ref-title` — Reference title input (with `aria-label`)
-  - `ref-related-claim` — Reference claim input (with `aria-label`)
+  - `entry-title` - Title input
+  - `entry-slug` - Slug input
+  - `entry-short-description` - Short description input
+  - `entry-visual-explanation` - Visual explanation textarea
+  - `entry-technical-meaning` - Technical meaning textarea
+  - `entry-body-markdown` - Markdown body textarea
+  - `entry-roots-etymology` - Etymology textarea
+  - `entry-roots-meaning-shift` - Meaning shift textarea
+  - `entry-roots-caution` - Caution textarea
+  - `ref-title` - Reference title input (with `aria-label`)
+  - `ref-related-claim` - Reference claim input (with `aria-label`)
 - Connected all labels to their respective inputs via `htmlFor`
 
 **Impact**: Screen readers now properly announce form field purposes. Meets WCAG 2.1 Level A (1.3.1, 3.3.2).
@@ -49,7 +49,7 @@ Applied fixes for all P0 (blocking) and P1 (major) issues, plus key P2 (minor) i
 
 ---
 
-## P1 — Major Issues (COMPLETED ✓)
+## P1 - Major Issues (COMPLETED ✓)
 
 ### 1. Tooltip keyboard accessibility ✓
 **Location**: `components/tooltip.tsx`
@@ -104,7 +104,7 @@ Applied fixes for all P0 (blocking) and P1 (major) issues, plus key P2 (minor) i
 
 ---
 
-### 5. Thai text line-height (VERIFIED — NO CHANGE NEEDED) ✓
+### 5. Thai text line-height (VERIFIED - NO CHANGE NEEDED) ✓
 **Location**: `app/globals.css:237-247`
 
 **Finding**: Current line-height of `1.3` for headings is at the floor but acceptable for Thai script. Body text at `1.6` is good.
@@ -113,7 +113,7 @@ Applied fixes for all P0 (blocking) and P1 (major) issues, plus key P2 (minor) i
 
 ---
 
-## P2 — Minor Issues (COMPLETED ✓)
+## P2 - Minor Issues (COMPLETED ✓)
 
 ### 1. Touch target sizes increased to 44px ✓
 **Location**: `components/site-header.tsx`
@@ -147,13 +147,13 @@ Applied fixes for all P0 (blocking) and P1 (major) issues, plus key P2 (minor) i
 
 ---
 
-## P3 — Polish Issues (DEFERRED)
+## P3 - Polish Issues (DEFERRED)
 
 The following P3 issues are documented for future polish passes but not blocking:
 
-1. **Material Symbols font self-hosting** — Currently loaded from Google Fonts CDN. Self-hosting would reduce latency.
-2. **Autosave debounce tuning** — Current 2.5s is reasonable but could be increased to 3.5s for less frequent saves.
-3. **Stagger delay caps** — Consider capping at 300ms max to prevent slow reveals on long pages.
+1. **Material Symbols font self-hosting** - Currently loaded from Google Fonts CDN. Self-hosting would reduce latency.
+2. **Autosave debounce tuning** - Current 2.5s is reasonable but could be increased to 3.5s for less frequent saves.
+3. **Stagger delay caps** - Consider capping at 300ms max to prevent slow reveals on long pages.
 
 ---
 
@@ -204,10 +204,10 @@ The following P3 issues are documented for future polish passes but not blocking
 
 ## Files Modified
 
-1. `app/studio/editor/page.tsx` — Form labels, loading states, dynamic alt text
-2. `components/studio/searchable-select.tsx` — Dropdown positioning, keyboard support
-3. `components/tooltip.tsx` — Keyboard accessibility
-4. `components/site-header.tsx` — ARIA controls, touch targets
-5. `app/globals.css` — Focus indicator, duplicate CSS removal
+1. `app/studio/editor/page.tsx` - Form labels, loading states, dynamic alt text
+2. `components/studio/searchable-select.tsx` - Dropdown positioning, keyboard support
+3. `components/tooltip.tsx` - Keyboard accessibility
+4. `components/site-header.tsx` - ARIA controls, touch targets
+5. `app/globals.css` - Focus indicator, duplicate CSS removal
 
 **Total**: 5 files modified, 14 issues resolved.

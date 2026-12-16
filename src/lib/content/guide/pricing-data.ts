@@ -91,7 +91,7 @@ export const DEFAULT_PRICING: PricingPageData = {
         detail: "แบบส่วนตัว 1-on-1 ผ่าน Video Conference",
       },
       {
-        bold: "รายงานสรุปรายบุคคล 2–3 หน้า",
+        bold: "รายงานสรุปรายบุคคล 2-3 หน้า",
         detail: "จัดส่งผ่าน PDF และบันทึกใน Client Portal",
       },
       {

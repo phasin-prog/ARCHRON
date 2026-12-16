@@ -1,4 +1,4 @@
-// ARCHRON — แคตตาล็อกเหรียญตรา/ความสำเร็จ (Achievements)
+// ARCHRON - แคตตาล็อกเหรียญตรา/ความสำเร็จ (Achievements)
 // 5 อันตาม Decisions ข้อ 5 · icon = emoji fallback
 // evaluateAchievements(stats) คืน key ที่ควรปลดล็อก → ฝั่ง server upsert เฉพาะที่ยังไม่มี (idempotent)
 // Pure module: ไม่มี import นอกจาก type ภายในไฟล์นี้เอง
@@ -57,10 +57,10 @@ export type ReadingStats = {
   readManifesto: boolean; // อ่านปฏิญญาก่อตั้ง (slug=manifesto) จบแล้วหรือไม่
 };
 
-// slug ของปฏิญญาก่อตั้ง — ใช้ตรวจ achievement "manifesto"
+// slug ของปฏิญญาก่อตั้ง - ใช้ตรวจ achievement "manifesto"
 export const MANIFESTO_SLUG = "manifesto";
 
-// ประเมินว่า key ใดควรปลดล็อก (declarative) — คืน array ของ key
+// ประเมินว่า key ใดควรปลดล็อก (declarative) - คืน array ของ key
 export function evaluateAchievements(stats: ReadingStats): AchievementKey[] {
   const unlocked: AchievementKey[] = [];
   if (stats.completed >= 1) unlocked.push("first-read");

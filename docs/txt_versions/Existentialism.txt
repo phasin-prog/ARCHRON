@@ -16,15 +16,15 @@ Søren Kierkegaard
 ผลงานหลัก:
 Either/Or, Fear and Trembling, The Concept of Anxiety, Philosophical Fragments, Concluding Unscientific Postscript, The Sickness Unto Death, Works of Love
 แนวคิดสำคัญ:
-Subjective Truth — ความจริงที่ต้องถูกใช้ชีวิต ไม่ใช่แค่ถูกพิสูจน์
-Anxiety / Angst — เวียนหัวของเสรีภาพ เมื่อมนุษย์รู้ว่าตนเลือกได้
-Despair — ความผิดรูปของ self ที่ไม่ยอมเป็นตัวเองต่อหน้าพระเจ้า
-Leap of Faith — การกระโดดเข้าสู่ศรัทธาเมื่อเหตุผลสากลพาไปไม่ถึง
-Stages of Life — aesthetic / ethical / religious
-Single Individual — ปัจเจกเดี่ยวที่ต้องรับผิดชอบชีวิตตนเอง
-Crowd as Untruth — ฝูงชนทำให้มนุษย์หนีความรับผิดชอบส่วนตน
-Repetition — การกลับมารับชีวิตใหม่ในรูปที่ลึกขึ้น
-Knight of Faith — ผู้กล้าอยู่กับ paradox ของศรัทธา
+Subjective Truth - ความจริงที่ต้องถูกใช้ชีวิต ไม่ใช่แค่ถูกพิสูจน์
+Anxiety / Angst - เวียนหัวของเสรีภาพ เมื่อมนุษย์รู้ว่าตนเลือกได้
+Despair - ความผิดรูปของ self ที่ไม่ยอมเป็นตัวเองต่อหน้าพระเจ้า
+Leap of Faith - การกระโดดเข้าสู่ศรัทธาเมื่อเหตุผลสากลพาไปไม่ถึง
+Stages of Life - aesthetic / ethical / religious
+Single Individual - ปัจเจกเดี่ยวที่ต้องรับผิดชอบชีวิตตนเอง
+Crowd as Untruth - ฝูงชนทำให้มนุษย์หนีความรับผิดชอบส่วนตน
+Repetition - การกลับมารับชีวิตใหม่ในรูปที่ลึกขึ้น
+Knight of Faith - ผู้กล้าอยู่กับ paradox ของศรัทธา
 Kierkegaard วาง self เป็น “ความสัมพันธ์ที่สัมพันธ์กับตัวเอง” และโยง anxiety กับภาระของเสรีภาพและการเลือกตัวเอง โดย SEP อธิบายว่า anxiety เป็นอารมณ์สองด้าน ทั้งความน่ากลัวของการเลือกและความตื่นของเสรีภาพที่ทำให้มนุษย์สร้างตนเองผ่านการเลือกในเวลา (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Kierkegaard เหมาะกับบทความเรื่อง despair, anxiety, faith, selfhood, crowd, authenticity, spiritual crisis
@@ -34,16 +34,16 @@ Friedrich Nietzsche
 ผลงานหลัก:
 The Birth of Tragedy, Human, All Too Human, The Gay Science, Thus Spoke Zarathustra, Beyond Good and Evil, On the Genealogy of Morality, Twilight of the Idols, The Antichrist, Ecce Homo
 แนวคิดสำคัญ:
-God is Dead — วิกฤตคุณค่าหลังฐานศาสนา-อภิปรัชญาเดิมพัง
-Nihilism — ภาวะที่คุณค่าสูงสุดเสื่อมอำนาจ
-Will to Power — แรงจัดรูป ขยาย ตีความ และเอาชนะตน
-Übermensch — ภาพของมนุษย์ที่สร้างคุณค่าใหม่
-Self-Overcoming — การข้ามตัวตนเดิม
-Eternal Recurrence — การทดสอบว่ารับชีวิตทั้งหมดได้หรือไม่
-Amor Fati — รักชะตากรรมของตน
-Perspectivism — ความรู้และคุณค่าเกิดจากมุมมอง ไม่ใช่สายตาพระเจ้า
-Genealogy — สืบรากคุณค่าที่เราคิดว่าสูงส่ง
-Ressentiment — ความคับแค้นที่ผลิตศีลธรรมแบบตอบโต้
+God is Dead - วิกฤตคุณค่าหลังฐานศาสนา-อภิปรัชญาเดิมพัง
+Nihilism - ภาวะที่คุณค่าสูงสุดเสื่อมอำนาจ
+Will to Power - แรงจัดรูป ขยาย ตีความ และเอาชนะตน
+Übermensch - ภาพของมนุษย์ที่สร้างคุณค่าใหม่
+Self-Overcoming - การข้ามตัวตนเดิม
+Eternal Recurrence - การทดสอบว่ารับชีวิตทั้งหมดได้หรือไม่
+Amor Fati - รักชะตากรรมของตน
+Perspectivism - ความรู้และคุณค่าเกิดจากมุมมอง ไม่ใช่สายตาพระเจ้า
+Genealogy - สืบรากคุณค่าที่เราคิดว่าสูงส่ง
+Ressentiment - ความคับแค้นที่ผลิตศีลธรรมแบบตอบโต้
 SEP จัด Nietzsche ผ่านแกนใหญ่เรื่อง critique of religion and morality, value creation, self-fashioning, will to power, perspectivism และ eternal recurrence โดยเฉพาะข้อเสนอว่าเขาไม่ได้แค่ “ปฏิเสธศีลธรรม” แต่สืบรากและตั้งคำถามว่าคุณค่าที่เรายึดถือเป็นอาการของชีวิตแบบไหน (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Nietzsche เหมาะกับบทความเรื่อง nihilism, value crisis, shadow morality, ressentiment, self-overcoming, moral mask, life affirmation
@@ -53,16 +53,16 @@ Martin Heidegger
 ผลงานหลัก:
 Being and Time, Introduction to Metaphysics, What Is Metaphysics?, The Question Concerning Technology, Contributions to Philosophy
 แนวคิดสำคัญ:
-Dasein — ผู้ดำรงอยู่ที่ความเป็นอยู่ของตนเป็นคำถาม
-Being-in-the-world — มนุษย์ไม่ได้เป็น subject แยกจากโลก
-Thrownness / Geworfenheit — ถูกโยนมาในโลก เงื่อนไข ภาษา เวลา ประวัติศาสตร์
-Care / Sorge — โครงสร้างพื้นฐานของการดำรงอยู่
-Das Man / The They — ชีวิตแบบ “ใคร ๆ เขาก็เป็นกัน”
-Anxiety — อารมณ์ที่ทำให้โลกคุ้นเคยพังและเปิด Dasein ต่อความเป็นไปได้ของตน
-Being-toward-death — การเผชิญความตายของตนเองในฐานะความเป็นไปได้สุดท้าย
-Authenticity — การรับชีวิตของตนเอง ไม่ปล่อยให้ “เขา” ใช้ชีวิตแทน
-Conscience / Schuld — เสียงเรียกให้รับผิดชอบความเป็นไปได้ของตน
-Temporality — ตัวตนถูกก่อรูปผ่านอดีต ปัจจุบัน อนาคต
+Dasein - ผู้ดำรงอยู่ที่ความเป็นอยู่ของตนเป็นคำถาม
+Being-in-the-world - มนุษย์ไม่ได้เป็น subject แยกจากโลก
+Thrownness / Geworfenheit - ถูกโยนมาในโลก เงื่อนไข ภาษา เวลา ประวัติศาสตร์
+Care / Sorge - โครงสร้างพื้นฐานของการดำรงอยู่
+Das Man / The They - ชีวิตแบบ “ใคร ๆ เขาก็เป็นกัน”
+Anxiety - อารมณ์ที่ทำให้โลกคุ้นเคยพังและเปิด Dasein ต่อความเป็นไปได้ของตน
+Being-toward-death - การเผชิญความตายของตนเองในฐานะความเป็นไปได้สุดท้าย
+Authenticity - การรับชีวิตของตนเอง ไม่ปล่อยให้ “เขา” ใช้ชีวิตแทน
+Conscience / Schuld - เสียงเรียกให้รับผิดชอบความเป็นไปได้ของตน
+Temporality - ตัวตนถูกก่อรูปผ่านอดีต ปัจจุบัน อนาคต
 Heidegger ไม่ได้เสนอ existentialism แบบ self-help แต่ทำ fundamental ontology ผ่าน Dasein; ใน Being and Time ความตาย anxiety และ call of conscience เป็นเหตุการณ์สำคัญที่ทำให้ Dasein ถูกดึงออกจากความกลมกลืนเฉื่อย ๆ ของ “the They” และเริ่มรับชีวิตของตนอย่างจริงจัง (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Heidegger เหมาะกับบทความเรื่อง authenticity, death, anxiety, thrownness, world, meaning, technology, existential self
@@ -72,16 +72,16 @@ Jean-Paul Sartre
 ผลงานหลัก:
 Being and Nothingness, Existentialism Is a Humanism, Nausea, No Exit, Critique of Dialectical Reason, The Transcendence of the Ego
 แนวคิดสำคัญ:
-Existence Precedes Essence — มนุษย์ไม่มี essence สำเร็จรูปก่อนการเลือก
-Radical Freedom — มนุษย์ถูกบังคับให้เสรี
-Bad Faith / Mauvaise Foi — การโกหกตัวเองเพื่อหนีเสรีภาพ
-Being-for-itself / Pour-soi — consciousness ที่เป็นการปฏิเสธและก้าวพ้นสิ่งที่มันเป็น
-Being-in-itself / En-soi — ความเป็นของสิ่งของที่เต็มแน่น
-Nothingness — consciousness เปิดช่องว่างให้ปฏิเสธและเลือก
-Facticity and Transcendence — เรามีเงื่อนไข แต่ก็ต้องเลือกความหมายของมัน
-Look / The Gaze — การถูกอีกฝ่ายมองทำให้เราเห็นตนเป็น object
-Responsibility — การเลือกตนเองคือการเลือกภาพของมนุษย์ด้วย
-Existential Humanism — มนุษย์ต้องสร้างตนผ่านการกระทำ
+Existence Precedes Essence - มนุษย์ไม่มี essence สำเร็จรูปก่อนการเลือก
+Radical Freedom - มนุษย์ถูกบังคับให้เสรี
+Bad Faith / Mauvaise Foi - การโกหกตัวเองเพื่อหนีเสรีภาพ
+Being-for-itself / Pour-soi - consciousness ที่เป็นการปฏิเสธและก้าวพ้นสิ่งที่มันเป็น
+Being-in-itself / En-soi - ความเป็นของสิ่งของที่เต็มแน่น
+Nothingness - consciousness เปิดช่องว่างให้ปฏิเสธและเลือก
+Facticity and Transcendence - เรามีเงื่อนไข แต่ก็ต้องเลือกความหมายของมัน
+Look / The Gaze - การถูกอีกฝ่ายมองทำให้เราเห็นตนเป็น object
+Responsibility - การเลือกตนเองคือการเลือกภาพของมนุษย์ด้วย
+Existential Humanism - มนุษย์ต้องสร้างตนผ่านการกระทำ
 Sartre เป็นผู้ที่รับคำว่า existentialism ชัดที่สุด และ Being and Nothingness เป็นตำราหลักของ movement โดย SEP อธิบายแกนของเขาผ่านความต่างระหว่าง being-for-itself กับ being-in-itself และการวิเคราะห์เสรีภาพจากประสบการณ์ของ negation และ anguish (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Sartre เหมาะกับบทความเรื่อง freedom, bad faith, self-deception, responsibility, gaze, identity, existential choice
@@ -91,15 +91,15 @@ Simone de Beauvoir
 ผลงานหลัก:
 The Second Sex, The Ethics of Ambiguity, Pyrrhus and Cineas, She Came to Stay, The Mandarins, The Coming of Age
 แนวคิดสำคัญ:
-Ambiguity — มนุษย์เป็นทั้ง subject และ object, freedom และ facticity
-Ethics of Ambiguity — จริยธรรมที่รับความกำกวมของมนุษย์ ไม่หนีมัน
-Woman as Other — ผู้หญิงถูกสร้างให้เป็น “ผู้อื่น” ภายใต้โลกชายเป็นศูนย์กลาง
-Situated Freedom — เสรีภาพไม่ลอยกลางอากาศ แต่มีเงื่อนไขทางสังคม ร่างกาย เพศ และประวัติศาสตร์
-Oppression — การจำกัดเสรีภาพของอีกฝ่ายผ่านสถาบันและภาพแทน
-Myth of Femininity — ความเป็นหญิงจำนวนมากถูกสร้างเป็น myth เพื่อควบคุม
-Liberation as Mutual Recognition — เสรีภาพแท้ต้องไม่ทำลายเสรีภาพของผู้อื่น
-Embodiment — ร่างกายไม่ใช่สิ่งรอง แต่เป็นสถานการณ์ของการอยู่ในโลก
-Personal / Political / Philosophical — ประสบการณ์ชีวิตเป็นฐานของปรัชญาได้
+Ambiguity - มนุษย์เป็นทั้ง subject และ object, freedom และ facticity
+Ethics of Ambiguity - จริยธรรมที่รับความกำกวมของมนุษย์ ไม่หนีมัน
+Woman as Other - ผู้หญิงถูกสร้างให้เป็น “ผู้อื่น” ภายใต้โลกชายเป็นศูนย์กลาง
+Situated Freedom - เสรีภาพไม่ลอยกลางอากาศ แต่มีเงื่อนไขทางสังคม ร่างกาย เพศ และประวัติศาสตร์
+Oppression - การจำกัดเสรีภาพของอีกฝ่ายผ่านสถาบันและภาพแทน
+Myth of Femininity - ความเป็นหญิงจำนวนมากถูกสร้างเป็น myth เพื่อควบคุม
+Liberation as Mutual Recognition - เสรีภาพแท้ต้องไม่ทำลายเสรีภาพของผู้อื่น
+Embodiment - ร่างกายไม่ใช่สิ่งรอง แต่เป็นสถานการณ์ของการอยู่ในโลก
+Personal / Political / Philosophical - ประสบการณ์ชีวิตเป็นฐานของปรัชญาได้
 Beauvoir ทำให้ existentialism หนักขึ้น เพราะเธอแก้ความเป็นนามธรรมของเสรีภาพด้วยการวิเคราะห์สถานการณ์จริงของผู้หญิงใน The Second Sex; SEP ระบุว่าจาก The Ethics of Ambiguity มาสู่ The Second Sex เธอขยับจากจริยศาสตร์ทั่วไปไปสู่คำอธิบายเชิง phenomenology ของสถานการณ์ผู้หญิงจริง ๆ และทำให้ personal, political, philosophical แยกจากกันไม่ได้ง่าย ๆ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Beauvoir เหมาะกับบทความเรื่อง gender, oppression, embodied freedom, shame, otherness, identity, feminism, social condition of selfhood
@@ -109,15 +109,15 @@ Albert Camus
 ผลงานหลัก:
 The Myth of Sisyphus, The Rebel, The Stranger, The Plague, The Fall, Resistance, Rebellion, and Death
 แนวคิดสำคัญ:
-The Absurd — ช่องว่างระหว่างความต้องการความหมายของมนุษย์กับโลกที่ไม่ตอบ
-Philosophical Suicide — การหนี absurd ด้วยคำตอบสุดท้ายที่ปลอบใจเกินจริง
-Revolt — การปฏิเสธยอมแพ้ต่อ absurd โดยไม่โกหกมัน
-Freedom without Ultimate Meaning — เสรีภาพที่ไม่ต้องมีจักรวาลรับรอง
-Passion — ใช้ชีวิตเต็มโดยไม่ต้องอ้างความหมายสูงสุด
-Sisyphus — ภาพมนุษย์ที่รู้ชะตาแต่ยังผลักหินต่อ
-Rebellion and Limits — การต่อต้านต้องไม่กลายเป็นการฆ่าคนในนามอุดมคติ
-Solidarity — ในโลกไร้ความหมายสำเร็จรูป มนุษย์ยังยืนเคียงกันได้
-Refusal of Consolation — ไม่ปลอบตัวเองด้วยคำโกหกที่สวยงาม
+The Absurd - ช่องว่างระหว่างความต้องการความหมายของมนุษย์กับโลกที่ไม่ตอบ
+Philosophical Suicide - การหนี absurd ด้วยคำตอบสุดท้ายที่ปลอบใจเกินจริง
+Revolt - การปฏิเสธยอมแพ้ต่อ absurd โดยไม่โกหกมัน
+Freedom without Ultimate Meaning - เสรีภาพที่ไม่ต้องมีจักรวาลรับรอง
+Passion - ใช้ชีวิตเต็มโดยไม่ต้องอ้างความหมายสูงสุด
+Sisyphus - ภาพมนุษย์ที่รู้ชะตาแต่ยังผลักหินต่อ
+Rebellion and Limits - การต่อต้านต้องไม่กลายเป็นการฆ่าคนในนามอุดมคติ
+Solidarity - ในโลกไร้ความหมายสำเร็จรูป มนุษย์ยังยืนเคียงกันได้
+Refusal of Consolation - ไม่ปลอบตัวเองด้วยคำโกหกที่สวยงาม
 Camus มักถูกจัดใกล้ existentialism แต่เขาปฏิเสธฉลาก existentialist หลายครั้ง; SEP ระบุว่าเขาต่อต้านระบบปรัชญาแบบ rationalist และสนใจคำถามชีวิตเฉพาะหน้า โดยเฉพาะความหมายของชีวิตต่อหน้าความตาย และ The Myth of Sisyphus เปิดด้วยคำถามเรื่อง suicide ในฐานะปัญหาปรัชญาใหญ่ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Camus เหมาะกับบทความเรื่อง absurdity, meaninglessness, suicide question, revolt, dignity without hope, depression, living anyway
@@ -127,15 +127,15 @@ Karl Jaspers
 ผลงานหลัก:
 General Psychopathology, Philosophy, Reason and Existenz, Way to Wisdom, The Origin and Goal of History, The Question of German Guilt
 แนวคิดสำคัญ:
-Existenz — การดำรงอยู่ที่ไม่ใช่วัตถุให้รู้จากภายนอก
-Boundary Situations / Grenzsituationen — death, suffering, struggle, guilt, chance
-Transcendence — สิ่งที่เกินการครอบครองของความรู้เชิงวัตถุ
-Philosophical Faith — ศรัทธาเชิงปรัชญาที่ไม่ยุบเป็น dogma
-Encompassing / Das Umgreifende — สิ่งครอบคลุมที่ไม่อาจถูกครอบงำเป็น object
-Communication — การเปิด self กับผู้อื่นในความจริง
-Cipher — สัญลักษณ์/รหัสที่ชี้ไปยัง transcendence
-Limit of Objectifying Knowledge — มนุษย์ไม่อาจถูกเข้าใจหมดแบบวัตถุ
-Existential Illumination — การสว่างขึ้นของชีวิตผ่านการเผชิญขอบเขต
+Existenz - การดำรงอยู่ที่ไม่ใช่วัตถุให้รู้จากภายนอก
+Boundary Situations / Grenzsituationen - death, suffering, struggle, guilt, chance
+Transcendence - สิ่งที่เกินการครอบครองของความรู้เชิงวัตถุ
+Philosophical Faith - ศรัทธาเชิงปรัชญาที่ไม่ยุบเป็น dogma
+Encompassing / Das Umgreifende - สิ่งครอบคลุมที่ไม่อาจถูกครอบงำเป็น object
+Communication - การเปิด self กับผู้อื่นในความจริง
+Cipher - สัญลักษณ์/รหัสที่ชี้ไปยัง transcendence
+Limit of Objectifying Knowledge - มนุษย์ไม่อาจถูกเข้าใจหมดแบบวัตถุ
+Existential Illumination - การสว่างขึ้นของชีวิตผ่านการเผชิญขอบเขต
 Jaspers สำคัญทั้งต่อ philosophy และ psychiatry; SEP อธิบายว่าเขาเสนอแนวคิด limit situations เป็นช่วงที่มนุษย์เผชิญ death, guilt, dread, anxiety หรือข้อจำกัดที่ทำให้รูปเดิมของ self พัง แล้วเปิดสู่ self-consciousness ระดับใหม่ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Jaspers เหมาะมากกับบทความเรื่อง existential crisis, guilt, illness, death, boundary situation, psychiatric humanity, limit of diagnosis
@@ -145,15 +145,15 @@ Gabriel Marcel
 ผลงานหลัก:
 Being and Having, The Mystery of Being, Homo Viator, Creative Fidelity, Man Against Mass Society
 แนวคิดสำคัญ:
-Being vs Having — การดำรงอยู่กับการครอบครองไม่ใช่สิ่งเดียวกัน
-Mystery vs Problem — บางสิ่งไม่ใช่โจทย์ให้แก้ แต่เป็น mystery ที่เราอยู่ข้างใน
-Availability / Disponibilité — ความพร้อมเปิดตนต่อผู้อื่น
-Presence — การอยู่ต่อหน้าอย่างมีชีวิต ไม่ใช่เพียงอยู่ทางกาย
-Fidelity — ความซื่อสัตย์ต่อความสัมพันธ์และคำมั่น
-Hope — ความหวังไม่ใช่ optimism ง่าย ๆ แต่เป็นท่าทีต่อ mystery
-Concrete Philosophy — ปรัชญาที่เริ่มจาก lived experience
-Critique of Objectification — การทำให้มนุษย์เป็นสิ่งของ/ฟังก์ชันทำลายความเป็นบุคคล
-Christian Existentialism — existentialism แบบศรัทธา ความสัมพันธ์ และ mystery
+Being vs Having - การดำรงอยู่กับการครอบครองไม่ใช่สิ่งเดียวกัน
+Mystery vs Problem - บางสิ่งไม่ใช่โจทย์ให้แก้ แต่เป็น mystery ที่เราอยู่ข้างใน
+Availability / Disponibilité - ความพร้อมเปิดตนต่อผู้อื่น
+Presence - การอยู่ต่อหน้าอย่างมีชีวิต ไม่ใช่เพียงอยู่ทางกาย
+Fidelity - ความซื่อสัตย์ต่อความสัมพันธ์และคำมั่น
+Hope - ความหวังไม่ใช่ optimism ง่าย ๆ แต่เป็นท่าทีต่อ mystery
+Concrete Philosophy - ปรัชญาที่เริ่มจาก lived experience
+Critique of Objectification - การทำให้มนุษย์เป็นสิ่งของ/ฟังก์ชันทำลายความเป็นบุคคล
+Christian Existentialism - existentialism แบบศรัทธา ความสัมพันธ์ และ mystery
 Marcel เป็นเสียงสำคัญของ Christian existentialism และเป็นฝ่ายตรงข้ามกับ atheistic existentialism ของ Sartre; IEP อธิบายว่าเขาเน้น lived experience, concrete existence, mystery, presence และความสัมพันธ์กับผู้อื่น มากกว่าการทำมนุษย์เป็น object ของระบบคิด (iep.utm.edu)
 เหมาะกับเว็บเรา:
 Marcel เหมาะกับบทความเรื่อง presence, hope, relation, spiritual loneliness, objectification, AI-human relation, mystery of being

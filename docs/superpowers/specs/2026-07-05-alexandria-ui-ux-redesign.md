@@ -1,4 +1,4 @@
-# Alexandria UI/UX Redesign — ARCHRON
+# Alexandria UI/UX Redesign | ARCHRON
 
 **Date:** 2026-07-05
 **Status:** Spec · Pending review
@@ -51,9 +51,9 @@
 
 ## 3. Layout Templates (ลดจาก 10+ → 3)
 
-- **`.tpl-reading`** — 760px สำหรับหน้าอ่าน (article/concept)
-- **`.tpl-reference`** — 980px สำหรับหน้าสารบัญ (article list, concept list, search)
-- **`.tpl-dashboard`** — 1280px สำหรับ studio, timeline
+- **`.tpl-reading`** - 760px สำหรับหน้าอ่าน (article/concept)
+- **`.tpl-reference`** - 980px สำหรับหน้าสารบัญ (article list, concept list, search)
+- **`.tpl-dashboard`** - 1280px สำหรับ studio, timeline
 
 ### สิ่งที่ลบ
 - `.layout-*`, `.template-*`, `.zone-*`, `.grid-container`, `.container` (Tailwind ครอบคลุม)
@@ -64,8 +64,8 @@
 
 ## 4. Card System (ลดจาก 7 → 2)
 
-- **`.card-content`** — สำหรับการ์ดเนื้อหา (hover lift → border + translateY)
-- **`.card-panel`** — สำหรับ container เปล่า (ไม่มี hover lift)
+- **`.card-content`** - สำหรับการ์ดเนื้อหา (hover lift → border + translateY)
+- **`.card-panel`** - สำหรับ container เปล่า (ไม่มี hover lift)
 
 ### สิ่งที่ลบ
 - `::before` gradient mask, `::after` corner brackets

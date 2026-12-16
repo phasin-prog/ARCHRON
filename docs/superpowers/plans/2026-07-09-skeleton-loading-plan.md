@@ -13,7 +13,7 @@
 - All skeleton bars use `animate-pulse rounded bg-surface-3` (Tailwind utility classes)
 - Grid containers use `role="status"` + `aria-label="กำลังโหลดเนื้อหา"`
 - Individual skeleton bars use `aria-hidden="true"`
-- No new CSS files — only component and loading.tsx files
+- No new CSS files - only component and loading.tsx files
 - Keep existing `SkeletonCard`, `SkeletonLine`, `SkeletonText`, `SkeletonGrid` components intact
 
 ---
@@ -170,7 +170,7 @@ Expected: No TypeScript errors
 
 **Files:** Create 14 loading.tsx files
 
-**Pattern reference — existing files use:**
+**Pattern reference - existing files use:**
 ```tsx
 export default function PageNameLoading() {
   return (
@@ -184,7 +184,7 @@ export default function PageNameLoading() {
 }
 ```
 
-- [ ] **Create `/books` loading** — `src/app/books/loading.tsx`
+- [ ] **Create `/books` loading** - `src/app/books/loading.tsx`
 
 ```tsx
 import { SkeletonPageHeader, SkeletonGrid } from "@/components/skeleton";
@@ -201,19 +201,19 @@ export default function BooksLoading() {
 }
 ```
 
-- [ ] **Create `/concepts` loading** — `src/app/concepts/loading.tsx`
+- [ ] **Create `/concepts` loading** - `src/app/concepts/loading.tsx`
 
 Same as books, same grid.
 
-- [ ] **Create `/disciplines` loading** — `src/app/disciplines/loading.tsx`
+- [ ] **Create `/disciplines` loading** - `src/app/disciplines/loading.tsx`
 
 Same as books but `SkeletonGrid cols={{ sm: 2, lg: 3 }} count={12}`
 
-- [ ] **Create `/external-links` loading** — `src/app/external-links/loading.tsx`
+- [ ] **Create `/external-links` loading** - `src/app/external-links/loading.tsx`
 
 Same as books.
 
-- [ ] **Create `/sources` loading** — `src/app/sources/loading.tsx`
+- [ ] **Create `/sources` loading** - `src/app/sources/loading.tsx`
 
 Same as books but 3 sections of grid:
 ```tsx
@@ -225,23 +225,23 @@ Same as books but 3 sections of grid:
 </div>
 ```
 
-- [ ] **Create `/support` loading** — `src/app/support/loading.tsx`
+- [ ] **Create `/support` loading** - `src/app/support/loading.tsx`
 
 Same as books but `SkeletonGrid cols={{ md: 3 }} count={3}`
 
-- [ ] **Create `/themes` loading** — `src/app/themes/loading.tsx`
+- [ ] **Create `/themes` loading** - `src/app/themes/loading.tsx`
 
 Same as books but `SkeletonGrid cols={{ sm: 2 }} count={6}`
 
-- [ ] **Create `/thinkers` loading** — `src/app/thinkers/loading.tsx`
+- [ ] **Create `/thinkers` loading** - `src/app/thinkers/loading.tsx`
 
 Same as books.
 
-- [ ] **Create `/timeline` loading** — `src/app/timeline/loading.tsx`
+- [ ] **Create `/timeline` loading** - `src/app/timeline/loading.tsx`
 
 Same as books.
 
-- [ ] **Create `/` (home) loading** — `src/app/loading.tsx`
+- [ ] **Create `/` (home) loading** - `src/app/loading.tsx`
 
 ```tsx
 import { SkeletonHomeHero, SkeletonGrid } from "@/components/skeleton";
@@ -262,7 +262,7 @@ export default function HomeLoading() {
 }
 ```
 
-- [ ] **Create `/articles/[slug]` loading** — `src/app/articles/[slug]/loading.tsx`
+- [ ] **Create `/articles/[slug]` loading** - `src/app/articles/[slug]/loading.tsx`
 
 ```tsx
 import { SkeletonArticleContent } from "@/components/skeleton";
@@ -276,7 +276,7 @@ export default function ArticleSlugLoading() {
 }
 ```
 
-- [ ] **Create `/faq` loading** — `src/app/faq/loading.tsx`
+- [ ] **Create `/faq` loading** - `src/app/faq/loading.tsx`
 
 ```tsx
 import { SkeletonPageHeader, SkeletonAccordion } from "@/components/skeleton";
@@ -293,7 +293,7 @@ export default function FaqLoading() {
 }
 ```
 
-- [ ] **Create `/icons` loading** — `src/app/icons/loading.tsx`
+- [ ] **Create `/icons` loading** - `src/app/icons/loading.tsx`
 
 ```tsx
 import { SkeletonIconGrid } from "@/components/skeleton";
@@ -311,7 +311,7 @@ export default function IconsLoading() {
 }
 ```
 
-- [ ] **Create `/guide` loading** — `src/app/guide/loading.tsx`
+- [ ] **Create `/guide` loading** - `src/app/guide/loading.tsx`
 
 ```tsx
 import { SkeletonPageHeader, SkeletonGrid } from "@/components/skeleton";

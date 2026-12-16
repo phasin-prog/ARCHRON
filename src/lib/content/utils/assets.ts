@@ -1,4 +1,4 @@
-// lib/content/assets.ts — Asset Management System (Phase 59)
+// lib/content/assets.ts - Asset Management System (Phase 59)
 // ระบบจัดการทรัพยากร (images, documents, media)
 
 export type AssetType = "image" | "video" | "audio" | "document" | "other";

@@ -1,4 +1,4 @@
-// lib/content/theories.ts — Theory System (Phase 45)
+// lib/content/theories.ts - Theory System (Phase 45)
 // ทฤษฎีและกรอบแนวคิดการอธิบายจิตใจมนุษย์
 // อ้างอิง: Sitemap.md §/theories · ROADMAP Phase 45
 

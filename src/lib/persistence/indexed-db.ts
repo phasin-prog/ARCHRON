@@ -1,4 +1,4 @@
-// Local Persistence Layer — IndexedDB (PRD Sec 21.4)
+// Local Persistence Layer - IndexedDB (PRD Sec 21.4)
 // Stores: bookmarks, notes, highlights, flashcards, progress, readingPositions
 // 100% browser-local (No-API), crash-safe with graceful fallback.
 

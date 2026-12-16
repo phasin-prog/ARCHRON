@@ -1,6 +1,6 @@
-// ARCHRON — Discipline Meta
+// ARCHRON - Discipline Meta
 // แม็ปศาสตร์ → ไอคอนประจำศาสตร์ (ICON LANGUAGE) + สีประจำหมวดตาม cosmology + ป้ายไทย
-// ใช้ร่วมได้ทั้ง client/server (ไม่มี hook) — เป็นแหล่งกลางของ "ภาษาไอคอน" ทั้งเว็บ
+// ใช้ร่วมได้ทั้ง client/server (ไม่มี hook) - เป็นแหล่งกลางของ "ภาษาไอคอน" ทั้งเว็บ
 
 import type { ComponentType } from "react";
 import {
@@ -53,7 +53,7 @@ export const DISCIPLINE_META: Record<DisciplineKey, DisciplineMeta> = {
   civilization: { Icon: CivilizationIcon, accent: "var(--color-timeline)", label: "อารยธรรม" },
 };
 
-// ดีฟอลต์เมื่อไม่ระบุศาสตร์ — โทน Mercurius (สำนักคิด)
+// ดีฟอลต์เมื่อไม่ระบุศาสตร์ - โทน Mercurius (สำนักคิด)
 export const DEFAULT_DISCIPLINE: DisciplineMeta = {
   Icon: PhilosophyIcon,
   accent: "var(--color-quote)",

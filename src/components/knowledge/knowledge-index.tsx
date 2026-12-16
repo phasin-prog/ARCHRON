@@ -154,7 +154,7 @@ export function KnowledgeIndex({ articles, concepts, thinkers }: Props) {
             <h2 className="mb-4 flex items-center gap-2.5 text-xs uppercase tracking-[0.12em] text-text-secondary/50">
               <Icon className="h-4 w-4" />
               {GROUP_TITLE[groupType]}
-              <span className="text-text-secondary/30">— {items.length} รายการ</span>
+              <span className="text-text-secondary/30">- {items.length} รายการ</span>
             </h2>
 
             <div className="space-y-1.5">

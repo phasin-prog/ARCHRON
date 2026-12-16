@@ -20,14 +20,14 @@ Aristotle
 ผลงานหลัก:
 Nicomachean Ethics, Eudemian Ethics, Politics, Magna Moralia
 แนวคิดสำคัญ:
-Eudaimonia — ชีวิตที่งอกงาม / flourishing
-Arete — คุณธรรม / excellence
-Phronesis — practical wisdom / ปัญญาปฏิบัติ
-Golden Mean — ความพอดีที่เหมาะกับสถานการณ์
-Habit — character เกิดจากการฝึกซ้ำ
-Virtue as Rational-Emotional Skill — คุณธรรมไม่ใช่แค่รู้ว่าดี แต่ต้องฝึกอารมณ์ เหตุผล และการกระทำให้เข้ารูป
-Friendship — มิตรภาพเป็นส่วนสำคัญของชีวิตที่ดี
-Ethics as Practical Science — ethics ศึกษาเพื่อทำให้ชีวิตดีขึ้น ไม่ใช่เพื่อรู้เฉย ๆ
+Eudaimonia - ชีวิตที่งอกงาม / flourishing
+Arete - คุณธรรม / excellence
+Phronesis - practical wisdom / ปัญญาปฏิบัติ
+Golden Mean - ความพอดีที่เหมาะกับสถานการณ์
+Habit - character เกิดจากการฝึกซ้ำ
+Virtue as Rational-Emotional Skill - คุณธรรมไม่ใช่แค่รู้ว่าดี แต่ต้องฝึกอารมณ์ เหตุผล และการกระทำให้เข้ารูป
+Friendship - มิตรภาพเป็นส่วนสำคัญของชีวิตที่ดี
+Ethics as Practical Science - ethics ศึกษาเพื่อทำให้ชีวิตดีขึ้น ไม่ใช่เพื่อรู้เฉย ๆ
 Aristotle มอง ethics เป็นศาสตร์ปฏิบัติที่ต้องสอดคล้องกับธรรมชาติของการกระทำมนุษย์ และย้ำว่าเราศึกษาจริยศาสตร์เพื่อ “ปรับปรุงชีวิต” โดยมีแกนคือ human well-being, virtue, habit, practical wisdom, friendship และการจัดชีวิตทั้งชีวิตให้เข้ารูปของความดีงาม. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Aristotle คือฐานของบทความเรื่อง character, habit, moral formation, flourishing, ethics of becoming
@@ -37,14 +37,14 @@ Kant
 ผลงานหลัก:
 Groundwork of the Metaphysics of Morals, Critique of Practical Reason, Metaphysics of Morals
 แนวคิดสำคัญ:
-Categorical Imperative — หลักศีลธรรมที่บังคับแบบไม่มีเงื่อนไข
-Universal Law — ทำเฉพาะสิ่งที่เราสามารถยอมให้เป็นกฎสากลได้
-Humanity as End in Itself — อย่าใช้มนุษย์เป็นเพียงเครื่องมือ
-Autonomy — เหตุผลให้กฎแก่ตัวเอง ไม่ใช่ถูกลากด้วยแรงปรารถนา
-Duty — หน้าที่ทางศีลธรรม
-Good Will — เจตจำนงดีเป็นสิ่งดีโดยไม่มีเงื่อนไข
-Respect — การเคารพมนุษย์ในฐานะ rational agent
-Moral Law — กฎศีลธรรมที่เหตุผลรับรู้ได้
+Categorical Imperative - หลักศีลธรรมที่บังคับแบบไม่มีเงื่อนไข
+Universal Law - ทำเฉพาะสิ่งที่เราสามารถยอมให้เป็นกฎสากลได้
+Humanity as End in Itself - อย่าใช้มนุษย์เป็นเพียงเครื่องมือ
+Autonomy - เหตุผลให้กฎแก่ตัวเอง ไม่ใช่ถูกลากด้วยแรงปรารถนา
+Duty - หน้าที่ทางศีลธรรม
+Good Will - เจตจำนงดีเป็นสิ่งดีโดยไม่มีเงื่อนไข
+Respect - การเคารพมนุษย์ในฐานะ rational agent
+Moral Law - กฎศีลธรรมที่เหตุผลรับรู้ได้
 Kant ถือว่า moral requirement ตั้งอยู่บนหลัก practical rationality ที่เขาเรียกว่า Categorical Imperative ซึ่งเป็นหลักสากล ไม่มีเงื่อนไข และใช้กับ rational agents ไม่ใช่คำแนะนำแบบ “ถ้าอยากได้ X จงทำ Y” เหมือน hypothetical imperative. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Kant เหมาะกับบทความเรื่อง responsibility, dignity, moral law, personhood, AI ethics, manipulation, objectification
@@ -54,13 +54,13 @@ Jeremy Bentham
 ผลงานหลัก:
 An Introduction to the Principles of Morals and Legislation, The Rationale of Punishment, Panopticon Writings
 แนวคิดสำคัญ:
-Principle of Utility — การกระทำควรถูกประเมินจากผลลัพธ์ด้านสุข/ทุกข์
-Greatest Happiness Principle — ความสุขมากที่สุดของคนจำนวนมากที่สุด
-Hedonic Calculus — พยายามคำนวณ pleasure/pain
-Consequentialism — ผลลัพธ์คือแกนตัดสินศีลธรรม
-Legal Reform — จริยธรรมเชื่อมกับกฎหมาย การลงโทษ และสถาบัน
-Anti-Natural Rights — วิจารณ์สิทธิธรรมชาติแบบนามธรรม
-Moral Quantification — ทำให้ moral reasoning กลายเป็นการคำนวณผลกระทบ
+Principle of Utility - การกระทำควรถูกประเมินจากผลลัพธ์ด้านสุข/ทุกข์
+Greatest Happiness Principle - ความสุขมากที่สุดของคนจำนวนมากที่สุด
+Hedonic Calculus - พยายามคำนวณ pleasure/pain
+Consequentialism - ผลลัพธ์คือแกนตัดสินศีลธรรม
+Legal Reform - จริยธรรมเชื่อมกับกฎหมาย การลงโทษ และสถาบัน
+Anti-Natural Rights - วิจารณ์สิทธิธรรมชาติแบบนามธรรม
+Moral Quantification - ทำให้ moral reasoning กลายเป็นการคำนวณผลกระทบ
 เหมาะกับเว็บเรา:
 Bentham เหมาะกับบทความเรื่อง กฎหมาย, punishment, policy ethics, social welfare, utilitarian calculation, AI decision-making
 ประโยคใช้งานเว็บ:
@@ -69,13 +69,13 @@ John Stuart Mill
 ผลงานหลัก:
 Utilitarianism, On Liberty, The Subjection of Women, Considerations on Representative Government
 แนวคิดสำคัญ:
-Utilitarianism — การกระทำถูกเมื่อเพิ่ม happiness และลด unhappiness
-Higher and Lower Pleasures — ความสุขมีคุณภาพต่างกัน ไม่ใช่แค่ปริมาณ
-Liberty Principle — เสรีภาพควรถูกจำกัดเฉพาะเมื่อทำร้ายผู้อื่น
-Individuality — การพัฒนาตัวตนต้องการพื้นที่เสรี
-Harm Principle — รัฐ/สังคมไม่ควรบังคับคนเพียงเพราะไม่ชอบวิถีชีวิตของเขา
-Moral Progress — สังคมควรขยายเสรีภาพและความเสมอภาค
-Women’s Equality — วิจารณ์การกดทับผู้หญิงในสังคมชายเป็นใหญ่
+Utilitarianism - การกระทำถูกเมื่อเพิ่ม happiness และลด unhappiness
+Higher and Lower Pleasures - ความสุขมีคุณภาพต่างกัน ไม่ใช่แค่ปริมาณ
+Liberty Principle - เสรีภาพควรถูกจำกัดเฉพาะเมื่อทำร้ายผู้อื่น
+Individuality - การพัฒนาตัวตนต้องการพื้นที่เสรี
+Harm Principle - รัฐ/สังคมไม่ควรบังคับคนเพียงเพราะไม่ชอบวิถีชีวิตของเขา
+Moral Progress - สังคมควรขยายเสรีภาพและความเสมอภาค
+Women’s Equality - วิจารณ์การกดทับผู้หญิงในสังคมชายเป็นใหญ่
 Mill เสนอ principle of utility ว่าการกระทำถูกเมื่อส่งเสริม happiness และผิดเมื่อก่อสิ่งตรงข้าม แต่เขาต่างจาก Bentham ตรงที่ให้ความสำคัญกับคุณภาพของ pleasure และยังเป็นแกนสำคัญของแนวคิดเสรีภาพสมัยใหม่ผ่าน On Liberty. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Mill เหมาะกับบทความเรื่อง freedom, individuality, social pressure, moral progress, harm, gender, oppression
@@ -85,15 +85,15 @@ Nietzsche
 ผลงานหลัก:
 On the Genealogy of Morality, Beyond Good and Evil, Thus Spoke Zarathustra, The Gay Science, Twilight of the Idols, The Antichrist
 แนวคิดสำคัญ:
-Genealogy of Morals — สืบรากว่าคุณค่าศีลธรรมเกิดจากอะไร
-Master / Slave Morality — ศีลธรรมของผู้สร้างคุณค่ากับศีลธรรมของผู้ตอบโต้
-Ressentiment — ความคับแค้นที่แปรเป็นระบบคุณค่า
-Bad Conscience — ความก้าวร้าวที่หันกลับเข้าหาตนเอง
-Beyond Good and Evil — ข้าม moral binary แบบสำเร็จรูป
-Will to Power — แรงขยาย/ตีความ/จัดรูปชีวิต
-Revaluation of Values — ประเมินคุณค่าใหม่
-Self-Overcoming — การเอาชนะตัวตนรูปเดิม
-Critique of Pity — วิจารณ์ความสงสารที่อาจทำให้ชีวิตอ่อนแรง
+Genealogy of Morals - สืบรากว่าคุณค่าศีลธรรมเกิดจากอะไร
+Master / Slave Morality - ศีลธรรมของผู้สร้างคุณค่ากับศีลธรรมของผู้ตอบโต้
+Ressentiment - ความคับแค้นที่แปรเป็นระบบคุณค่า
+Bad Conscience - ความก้าวร้าวที่หันกลับเข้าหาตนเอง
+Beyond Good and Evil - ข้าม moral binary แบบสำเร็จรูป
+Will to Power - แรงขยาย/ตีความ/จัดรูปชีวิต
+Revaluation of Values - ประเมินคุณค่าใหม่
+Self-Overcoming - การเอาชนะตัวตนรูปเดิม
+Critique of Pity - วิจารณ์ความสงสารที่อาจทำให้ชีวิตอ่อนแรง
 Nietzsche’s moral philosophy มีลักษณะวิจารณ์เป็นหลัก เขาโจมตี morality ที่ตั้งอยู่บนข้ออ้างเชิง metaphysics/psychology ที่เขาเห็นว่าไม่น่าเชื่อ และโจมตีคุณค่าที่ทำให้ชีวิตของ “higher types” อ่อนแรงหรือถูกลดทอน. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Nietzsche สำคัญมากกับบทความเรื่อง shadow, guilt, shame, ressentiment, moral mask, value creation, self-overcoming
@@ -103,14 +103,14 @@ Emmanuel Levinas
 ผลงานหลัก:
 Totality and Infinity, Otherwise than Being, Ethics and Infinity, Difficult Freedom
 แนวคิดสำคัญ:
-Ethics as First Philosophy — จริยธรรมมาก่อน ontology
-The Face of the Other — ใบหน้าของผู้อื่นเรียกความรับผิดชอบ
-Otherness / Alterity — ผู้อื่นไม่ควรถูกกลืนเข้าระบบความคิดของเรา
-Responsibility before Freedom — ความรับผิดชอบมาก่อนอิสรภาพของ ego
-Totality vs Infinity — ระบบที่ครอบงำ vs สิ่งที่เกินการครอบงำ
-Against Objectification — ต้านการทำให้อีกคนเป็น object
-Vulnerability — ความเปราะบางของผู้อื่นเรียกร้องเรา
-Ethical Relation — ความสัมพันธ์กับผู้อื่นไม่ใช่เรื่องรองหลังทฤษฎี
+Ethics as First Philosophy - จริยธรรมมาก่อน ontology
+The Face of the Other - ใบหน้าของผู้อื่นเรียกความรับผิดชอบ
+Otherness / Alterity - ผู้อื่นไม่ควรถูกกลืนเข้าระบบความคิดของเรา
+Responsibility before Freedom - ความรับผิดชอบมาก่อนอิสรภาพของ ego
+Totality vs Infinity - ระบบที่ครอบงำ vs สิ่งที่เกินการครอบงำ
+Against Objectification - ต้านการทำให้อีกคนเป็น object
+Vulnerability - ความเปราะบางของผู้อื่นเรียกร้องเรา
+Ethical Relation - ความสัมพันธ์กับผู้อื่นไม่ใช่เรื่องรองหลังทฤษฎี
 Levinas เสนอ ethics ในฐานะ “first philosophy” โดยเริ่มจาก face-to-face encounter กับ Other ไม่ใช่จาก ontology หรือระบบความรู้ก่อน เขามองว่าการพบผู้อื่นเรียกความรับผิดชอบก่อนที่เราจะลดเขาเป็น concept, object หรือ case. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Levinas เหมาะมากกับบทความเรื่อง empathy, therapy ethics, trauma, objectification, AI-human relation, shame, responsibility to the Other
@@ -120,14 +120,14 @@ Alasdair MacIntyre
 ผลงานหลัก:
 After Virtue, Whose Justice? Which Rationality?, Three Rival Versions of Moral Enquiry, Dependent Rational Animals, Ethics in the Conflicts of Modernity
 แนวคิดสำคัญ:
-After Virtue — วิจารณ์ศีลธรรมสมัยใหม่ที่แตกจาก tradition และ telos
-Emotivism — ภาษาศีลธรรมสมัยใหม่อาจกลายเป็นการแสดงความชอบ/อารมณ์
-Practice — กิจกรรมที่มีมาตรฐานภายใน
-Internal Goods — คุณค่าภายในของ practice
-Tradition — เหตุผลทางศีลธรรมอยู่ในประวัติศาสตร์และชุมชน
-Narrative Unity of Life — ชีวิตมนุษย์ต้องเข้าใจเป็นเรื่องเล่าที่มีทิศทาง
-Dependent Rational Animals — มนุษย์เป็นสัตว์มีเหตุผลที่เปราะบางและพึ่งพากัน
-Critique of Liberal Individualism — วิจารณ์ตัวตนสมัยใหม่ที่ตัดขาดจากชุมชนและ telos
+After Virtue - วิจารณ์ศีลธรรมสมัยใหม่ที่แตกจาก tradition และ telos
+Emotivism - ภาษาศีลธรรมสมัยใหม่อาจกลายเป็นการแสดงความชอบ/อารมณ์
+Practice - กิจกรรมที่มีมาตรฐานภายใน
+Internal Goods - คุณค่าภายในของ practice
+Tradition - เหตุผลทางศีลธรรมอยู่ในประวัติศาสตร์และชุมชน
+Narrative Unity of Life - ชีวิตมนุษย์ต้องเข้าใจเป็นเรื่องเล่าที่มีทิศทาง
+Dependent Rational Animals - มนุษย์เป็นสัตว์มีเหตุผลที่เปราะบางและพึ่งพากัน
+Critique of Liberal Individualism - วิจารณ์ตัวตนสมัยใหม่ที่ตัดขาดจากชุมชนและ telos
 MacIntyre เป็นหนึ่งในผู้ฟื้น virtue ethics ร่วมสมัย โดย After Virtue วิจารณ์ศีลธรรมสมัยใหม่ว่าแตกจากรากของ tradition และ telos จนภาษาศีลธรรมจำนวนมากสูญเสีย coherence; เขาเสียชีวิตในปี 2025 อายุ 96 ปี. (The Guardian)
 เหมาะกับเว็บเรา:
 MacIntyre เหมาะมากกับโปรเจกต์ ลด AI / กลับมาคิดเอง / งานเขียนในฐานะ practice / เว็บในฐานะ tradition ที่สร้างเอง
@@ -137,14 +137,14 @@ Bernard Williams
 ผลงานหลัก:
 Ethics and the Limits of Philosophy, Moral Luck, Problems of the Self, Truth and Truthfulness, Utilitarianism: For and Against
 แนวคิดสำคัญ:
-Critique of Moral Theory — วิจารณ์ระบบจริยศาสตร์ที่เป็นสูตรแข็งเกินชีวิตจริง
-Integrity — ศีลธรรมต้องไม่ทำลายโครงการชีวิตลึกของคน
-Moral Luck — ความรับผิดชอบและการประเมินทางศีลธรรมถูกโชคชะตาแทรก
-Ground Projects — โครงการชีวิตที่ทำให้คนมีเหตุผลจะมีชีวิตต่อ
-Against Impartial Morality — ศีลธรรมที่เป็นกลางเกินไปอาจตัดขาดจากตัวตนจริง
-Thick Ethical Concepts — คำศีลธรรมที่มีทั้ง description และ evaluation
-Shame and Necessity — ฟื้นความสำคัญของ shame และ tragedy จากกรีก
-Limits of Philosophy — ปรัชญาไม่ควรคิดว่าตนให้สูตรแก้ชีวิตทั้งหมดได้
+Critique of Moral Theory - วิจารณ์ระบบจริยศาสตร์ที่เป็นสูตรแข็งเกินชีวิตจริง
+Integrity - ศีลธรรมต้องไม่ทำลายโครงการชีวิตลึกของคน
+Moral Luck - ความรับผิดชอบและการประเมินทางศีลธรรมถูกโชคชะตาแทรก
+Ground Projects - โครงการชีวิตที่ทำให้คนมีเหตุผลจะมีชีวิตต่อ
+Against Impartial Morality - ศีลธรรมที่เป็นกลางเกินไปอาจตัดขาดจากตัวตนจริง
+Thick Ethical Concepts - คำศีลธรรมที่มีทั้ง description และ evaluation
+Shame and Necessity - ฟื้นความสำคัญของ shame และ tragedy จากกรีก
+Limits of Philosophy - ปรัชญาไม่ควรคิดว่าตนให้สูตรแก้ชีวิตทั้งหมดได้
 Williams สำคัญกับการวิจารณ์ moral theory สมัยใหม่ โดยเฉพาะ utilitarianism และ Kantianism ที่อาจไม่เคารพ integrity หรือ identity-conferring commitments ของผู้กระทำ; SEP อธิบายแนวคิด integrity ว่าเกี่ยวข้องกับ self-integration, identity, commitment, moral purpose และความสัมพันธ์ระหว่างตัวตนกับทฤษฎีศีลธรรม. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Williams เหมาะกับบทความเรื่อง integrity, moral conflict, shame, tragic choice, moral luck, identity, self-betrayal
@@ -154,14 +154,14 @@ Peter Singer
 ผลงานหลัก:
 Animal Liberation, Practical Ethics, The Life You Can Save, Ethics in the Real World
 แนวคิดสำคัญ:
-Preference Utilitarianism — นับผลต่อความต้องการ/ผลประโยชน์ของ beings ที่เกี่ยวข้อง
-Equal Consideration of Interests — ผลประโยชน์ที่เท่ากันควรถูกนับเท่ากัน
-Animal Ethics — สัตว์มี moral consideration เพราะมีความสามารถรับทุกข์
-Speciesism — การให้คุณค่าน้อยกว่าเพราะต่าง species
-Effective Altruism — ใช้เหตุผลและหลักฐานเพื่อลดทุกข์ให้ได้ผลจริง
-Demanding Beneficence — ถ้าช่วยลดทุกข์ร้ายแรงได้โดยไม่เสียสิ่งสำคัญเท่ากัน เรามีหน้าที่ช่วย
-Global Poverty — ความทุกข์ไกลตัวก็มีน้ำหนักทางศีลธรรม
-Applied Ethics — จริยศาสตร์ต้องแตะปัญหาจริง ไม่ใช่แค่ทฤษฎี
+Preference Utilitarianism - นับผลต่อความต้องการ/ผลประโยชน์ของ beings ที่เกี่ยวข้อง
+Equal Consideration of Interests - ผลประโยชน์ที่เท่ากันควรถูกนับเท่ากัน
+Animal Ethics - สัตว์มี moral consideration เพราะมีความสามารถรับทุกข์
+Speciesism - การให้คุณค่าน้อยกว่าเพราะต่าง species
+Effective Altruism - ใช้เหตุผลและหลักฐานเพื่อลดทุกข์ให้ได้ผลจริง
+Demanding Beneficence - ถ้าช่วยลดทุกข์ร้ายแรงได้โดยไม่เสียสิ่งสำคัญเท่ากัน เรามีหน้าที่ช่วย
+Global Poverty - ความทุกข์ไกลตัวก็มีน้ำหนักทางศีลธรรม
+Applied Ethics - จริยศาสตร์ต้องแตะปัญหาจริง ไม่ใช่แค่ทฤษฎี
 Singer ถูกพูดถึงอย่างมากใน applied ethics เพราะเขาผลักหลัก beneficence ให้หนักและกว้าง โดยเฉพาะข้อเสนอว่าคนที่มีทรัพยากรควรช่วยลดความทุกข์รุนแรงที่ป้องกันได้ หากทำได้โดยไม่เสียสิ่งที่มีความสำคัญเทียบเท่า; ข้อเสนอนี้ถูกวิจารณ์ว่า demanding เกินไป แต่ก็ทำให้คำถามเรื่องความรับผิดชอบต่อความทุกข์ไกลตัวหลีกเลี่ยงยากมาก. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Singer เหมาะกับบทความเรื่อง compassion, effective help, animal ethics, global suffering, moral discomfort, privilege, responsibility
@@ -171,14 +171,14 @@ Martha Nussbaum
 ผลงานหลัก:
 The Fragility of Goodness, Love’s Knowledge, The Therapy of Desire, Upheavals of Thought, Frontiers of Justice, Creating Capabilities
 แนวคิดสำคัญ:
-Capabilities Approach — ความยุติธรรมต้องดูว่าคนสามารถเป็นและทำอะไรได้จริง
-Human Flourishing — ชีวิตที่ดีต้องมีเงื่อนไขรองรับ
-Dignity — ศักดิ์ศรีมนุษย์
-Emotion as Intelligent Response — อารมณ์มีโครงสร้างเชิงคุณค่า
-Fragility of Goodness — ความดีเปราะบางต่อโชค ความสูญเสีย และเงื่อนไขภายนอก
-Moral Imagination — วรรณกรรมและเรื่องเล่าช่วยขยายการรับรู้ทางศีลธรรม
-Justice beyond Contract — ความยุติธรรมต้องรวมคนเปราะบาง สัตว์ และผู้ถูกละเลย
-Plural Goods — ชีวิตดีไม่ได้ยุบเหลือ metric เดียว
+Capabilities Approach - ความยุติธรรมต้องดูว่าคนสามารถเป็นและทำอะไรได้จริง
+Human Flourishing - ชีวิตที่ดีต้องมีเงื่อนไขรองรับ
+Dignity - ศักดิ์ศรีมนุษย์
+Emotion as Intelligent Response - อารมณ์มีโครงสร้างเชิงคุณค่า
+Fragility of Goodness - ความดีเปราะบางต่อโชค ความสูญเสีย และเงื่อนไขภายนอก
+Moral Imagination - วรรณกรรมและเรื่องเล่าช่วยขยายการรับรู้ทางศีลธรรม
+Justice beyond Contract - ความยุติธรรมต้องรวมคนเปราะบาง สัตว์ และผู้ถูกละเลย
+Plural Goods - ชีวิตดีไม่ได้ยุบเหลือ metric เดียว
 Capability Approach ซึ่ง Sen บุกเบิกและ Nussbaum พัฒนาสำคัญ มอง well-being ผ่าน capabilities และ functionings คือโอกาสจริงที่คนจะเป็น/ทำสิ่งต่าง ๆ ได้ ไม่ใช่ดูแค่รายได้ ความพึงพอใจ หรือสิทธิในนามธรรม. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Nussbaum เหมาะมากกับบทความเรื่อง disability, dignity, vulnerability, social condition, moral emotion, flourishing, justice

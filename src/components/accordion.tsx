@@ -4,7 +4,7 @@ import { useState, type ReactNode } from "react";
 
 export type AccordionItem = { id: string; title: string; content: ReactNode };
 
-// Accordion / Collapse — คลิกเพื่อพับ/กาง (รองรับมือถือ) กางแบบลื่นด้วย grid-rows
+// Accordion / Collapse - คลิกเพื่อพับ/กาง (รองรับมือถือ) กางแบบลื่นด้วย grid-rows
 export function Accordion({
   items,
   single = false,

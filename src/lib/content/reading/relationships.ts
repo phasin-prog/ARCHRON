@@ -1,4 +1,4 @@
-// lib/content/relationships.ts — ARCHRON Phase 13: Relationship System
+// lib/content/relationships.ts | ARCHRON Phase 13: Relationship System
 // ระบบจัดการความสัมพันธ์แบบสองทิศทาง (Bi-directional Relationships), เมทริกซ์ความเชื่อมโยง และห่วงโซ่ความรู้
 
 import type { ContentEntry, RelationType } from "@/types/content";

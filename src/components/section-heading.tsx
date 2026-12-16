@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-// SectionHeading — หัวข้อ section มาตรฐาน (kicker + title + optional action)
+// SectionHeading - หัวข้อ section มาตรฐาน (kicker + title + optional action)
 // ใช้แทนการเขียน h2 + ป้ายเล็กแยกกันในแต่ละหน้า เพื่อความสม่ำเสมอ
 export function SectionHeading({
   kicker,

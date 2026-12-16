@@ -84,7 +84,7 @@ export function QuickOpen() {
     return deferredQuery.trim().toLowerCase().split(/\s+/).filter(Boolean);
   }, [deferredQuery]);
 
-  // BM25 + Thai segmenter (Bible Vol.03) — จัดอันดับตามความเกี่ยว ไม่ใช่แค่คำตรงตัว
+  // BM25 + Thai segmenter (Bible Vol.03) - จัดอันดับตามความเกี่ยว ไม่ใช่แค่คำตรงตัว
   const bm25Index = useMemo(() => {
     if (!searchIndex) return null;
     return buildBM25Index(
@@ -259,7 +259,7 @@ export function QuickOpen() {
                 </span>
               </>
             ) : (
-              "พิมพ์เพื่อค้นหา — แนวคิด บทความ และหน้าต่าง ๆ"
+              "พิมพ์เพื่อค้นหา - แนวคิด บทความ และหน้าต่าง ๆ"
             )}
           </div>
         )}

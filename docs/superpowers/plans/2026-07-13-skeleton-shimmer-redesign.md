@@ -1,4 +1,4 @@
-# Skeleton Shimmer Redesign — Implementation Plan
+# Skeleton Shimmer Redesign - Implementation Plan
 
 > **For agentic workers:** Execute tasks inline.
 
@@ -19,7 +19,7 @@
 ### Task 1: Add surface colors to globals.css
 
 **Files:**
-- Modify: `src/app/globals.css` — insert into `@theme` block
+- Modify: `src/app/globals.css` - insert into `@theme` block
 
 Add three warm-gray surface tokens matching the page's sepia palette:
 
@@ -34,7 +34,7 @@ Insert alphabetically after the existing `--color-bg-*` group.
 ### Task 2: Add shimmer animation to feedback.css
 
 **Files:**
-- Modify: `src/app/feedback.css` — append before the closing file
+- Modify: `src/app/feedback.css` - append before the closing file
 
 Add `@keyframes shimmer` + `.skeleton-shimmer` class.
 

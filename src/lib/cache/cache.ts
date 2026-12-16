@@ -1,4 +1,4 @@
-// Cache layer — wraps Upstash Redis for public content caching
+// Cache layer - wraps Upstash Redis for public content caching
 // TTL ตรงกับ ISR revalidate (300s = 5 นาที)
 // Graceful fallback: ถ้า Redis ไม่พร้อม → ข้าม cache ไปอ่าน DB โดยตรง
 
@@ -8,7 +8,7 @@ const DEFAULT_TTL = 300; // 5 นาที (ตรงกับ ISR revalidate)
 
 const PREFIX = "archron:cache:";
 
-// In-memory pending promises map — dedupe concurrent cache-miss fetches
+// In-memory pending promises map - dedupe concurrent cache-miss fetches
 // ป้องกัน thundering herd: เมื่อ N requests วิ่งเข้ามาพร้อมกันตอน cache miss
 // ทุก request ที่ key เดียวกันจะแชร์ Promise <T> ตัวเดียวกัน
 const pendingFetches = new Map<string, Promise<unknown>>();
@@ -37,7 +37,7 @@ export async function cached<T>(
     return cachedValue;
   }
 
-  // Cache miss — check if another request is already fetching the same key
+  // Cache miss - check if another request is already fetching the same key
   const existing = pendingFetches.get(key) as Promise<T | null> | undefined;
   if (existing) {
     return existing;

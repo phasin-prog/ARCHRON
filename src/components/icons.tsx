@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 
 /* ============================================================================
-   ARCHRON Icon Set v2 — Bible Volume 10 (Icon & Semiotic Bible)
+   ARCHRON Icon Set v2 - Bible Volume 10 (Icon & Semiotic Bible)
    ----------------------------------------------------------------------------
    Archival Engraving Stroke-First: fill="none", stroke="currentColor",
    round cap/join, 24x24 canvas, live area 2..22 (keylines: circle Ø20,

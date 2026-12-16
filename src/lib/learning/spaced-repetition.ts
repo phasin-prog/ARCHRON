@@ -1,4 +1,4 @@
-// Learning Logic Layer — Spaced Repetition Scheduler (PRD Sec 16.4, Bible Vol.04)
+// Learning Logic Layer - Spaced Repetition Scheduler (PRD Sec 16.4, Bible Vol.04)
 // ใช้ FSRS core (src/lib/learning/fsrs.ts) คำนวณ interval; easeFactor เก็บไว้เพื่อ
 // แสดงผล/compat กับข้อมูลเดิม ไม่ใช่ตัวขับระยะทบทวนอีกต่อไป
 

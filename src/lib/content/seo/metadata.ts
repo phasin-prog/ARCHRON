@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import type { DiscriminatedEntry } from "@/types/content";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://archron.org";
-const SITE_NAME = "ARCHRON — คลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์";
+const SITE_NAME = "ARCHRON - คลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์";
 
 function descriptionFor(entry: DiscriminatedEntry): string {
   if (entry.contentType === "concept" || entry.contentType === "article") {
     return (entry as any).shortDescription || "";
   }
   if (entry.contentType === "person") {
-    return (entry as any).shortDescription ?? `${(entry as any).mainTerm} — นักคิดในคลัง ARCHRON`;
+    return (entry as any).shortDescription ?? `${(entry as any).mainTerm} - นักคิดในคลัง ARCHRON`;
   }
   if (entry.contentType === "book") {
-    return (entry as any).shortDescription ?? `${entry.title} — หนังสือในคลัง ARCHRON`;
+    return (entry as any).shortDescription ?? `${entry.title} - หนังสือในคลัง ARCHRON`;
   }
-  return `"${entry.title}" ในคลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์ — ARCHRON`;
+  return `"${entry.title}" ในคลังความรู้ภาษาไทยเรื่องจิตใจมนุษย์ | ARCHRON`;
 }
 
 function slugFor(entry: DiscriminatedEntry): string {
@@ -25,7 +25,7 @@ function slugFor(entry: DiscriminatedEntry): string {
 }
 
 export function generatePageMetadata(entry: DiscriminatedEntry): Metadata {
-  const title = `${entry.title} — ARCHRON`;
+  const title = `${entry.title} | ARCHRON`;
   const description = descriptionFor(entry);
   const slug = slugFor(entry);
 

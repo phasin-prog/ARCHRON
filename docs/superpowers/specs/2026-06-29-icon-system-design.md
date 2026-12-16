@@ -1,4 +1,4 @@
-# ARCHRON — Concept Icon System v1.0 (Design Spec)
+# ARCHRON - Concept Icon System v1.0 (Design Spec)
 
 > วันที่: 2026-06-29
 > ขอบเขต: ระบบไอคอนแนวคิด 2 ชั้น (line icon + Color Cosmology background) ครอบคลุมทั้ง
@@ -11,17 +11,17 @@
 
 ไอคอนใน ARCHRON ไม่ใช่ของประดับ แต่เป็น **ตัวชี้แนวคิด (conceptual marker)** ประกอบด้วย 2 ชั้น:
 
-1. **Line icon สีเดียว** — สื่อ "what" (สิ่งนี้คืออะไร)
-2. **Color Cosmology background** — สื่อ "where" (อยู่ตรงไหนในเส้นทางการสืบค้น)
+1. **Line icon สีเดียว** - สื่อ "what" (สิ่งนี้คืออะไร)
+2. **Color Cosmology background** - สื่อ "where" (อยู่ตรงไหนในเส้นทางการสืบค้น)
 
-ผู้ใช้ควรจำหมวดได้จากสีก่อนอ่าน label — **color precedes text, shape precedes color**
+ผู้ใช้ควรจำหมวดได้จากสีก่อนอ่าน label - **color precedes text, shape precedes color**
 
 ### กฎดีไซน์ (บังคับ)
 - Line weight 2px · มุมโค้ง · เรขาคณิต · minimal · optically balanced
 - สร้างจาก circle / arc / line / point / intersection เท่านั้น
 - ต้องจำได้ที่ 20×20px · ห้าม skeuomorphic / 3D / filled
 - กรอบ: rounded square, corner radius **24%**, padding **20%**, flat color (no gradient/shadow)
-- **ห้ามประดิษฐ์สี** — ทุกสีต้องตรง cosmological state ที่กำหนด
+- **ห้ามประดิษฐ์สี** - ทุกสีต้องตรง cosmological state ที่กำหนด
 
 ---
 
@@ -29,12 +29,12 @@
 
 ```
 app/
-├── icon.svg                 ← (มีอยู่) vesica logomark — แก้ corner radius ให้ตรง spec (24%)
+├── icon.svg                 ← (มีอยู่) vesica logomark - แก้ corner radius ให้ตรง spec (24%)
 ├── apple-icon.png           ← static raster 180×180
 ├── favicon.ico              ← static 32×32 (multi-res 16/32/48)
 ├── opengraph-image.png      ← static 1200×630
 ├── twitter-image.png        ← static 1200×630 (ใช้ตัวเดียวกับ og)
-├── manifest.ts              ← Web App Manifest (MetadataRoute.Manifest — type-safe)
+├── manifest.ts              ← Web App Manifest (MetadataRoute.Manifest - type-safe)
 └── layout.tsx               ← เพิ่ม metadata.icons/manifest/openGraph/twitter
 
 components/icons/
@@ -66,7 +66,7 @@ docs/brand/                  ← source SVG ที่ใช้ export raster (tr
 - **ไม่ใช้ `ImageResponse` / `next/og` เลย** → ตัดต้นตอ Type Error ออกจากระบบ
 - **type-safe ทุกจุด:** `Cosmology` / `CategoryId` เป็น union literal, category → cosmology map อยู่ไฟล์เดียว
 - **Single source of truth:** สี cosmology ใน `lib/content/cosmology.ts` เป็นทางการ, globals.css และ SVG อ้างค่าเดียวกัน
-- **ไม่แตะ global chrome** — แตะเฉพาะ `metadata` ใน layout ไม่ใช่ body/header/footer
+- **ไม่แตะ global chrome** - แตะเฉพาะ `metadata` ใน layout ไม่ใช่ body/header/footer
 
 ---
 
@@ -94,7 +94,7 @@ export type CategoryId =
   | "library" | "neuroscience";
 ```
 
-### 3.2 Color map (ค่าจาก spec ตรงตัว — ไม่ประดิษฐ์)
+### 3.2 Color map (ค่าจาก spec ตรงตัว - ไม่ประดิษฐ์)
 
 | Cosmology | bg | icon | ความหมาย |
 |---|---|---|---|
@@ -109,7 +109,7 @@ export type CategoryId =
 
 ```ts
 export function cosmologyFor(category: CategoryId): CosmologyPalette {
-  // วนหาใน COSMOLOGY[*].usedFor — throw เด็ดขาดถ้าไม่เจอ (กัน category หลุด)
+  // วนหาใน COSMOLOGY[*].usedFor - throw เด็ดขาดถ้าไม่เจอ (กัน category หลุด)
 }
 ```
 
@@ -125,13 +125,13 @@ export function cosmologyFor(category: CategoryId): CosmologyPalette {
 - `--color-sapientia: #B58D4A` → `#B08D57`
 - `--color-humanitas: #F3EEE5` → `#EFE8DD`
 
-semantic alias (`--color-gold`, `--color-ivory` ฯลฯ) คงไว้ — เป็นดีไซน์แยกต่างหาก
+semantic alias (`--color-gold`, `--color-ivory` ฯลฯ) คงไว้ - เป็นดีไซน์แยกต่างหาก
 
 ---
 
 ## 4. React SVG Component System (Category Icons)
 
-### 4.1 `<CosmologyBg>` — กรอบพื้นหลัง
+### 4.1 `<CosmologyBg>` - กรอบพื้นหลัง
 
 ```tsx
 type Props = {
@@ -150,9 +150,9 @@ type Props = {
 
 ### 4.2 Glyph components (วาดเอง, 1 ไฟล์ต่อ glyph)
 
-แต่ละ glyph ใน `viewBox="0 0 24 24"`, stroke 2px, มุมโค้ง, เรขาคณิต, ใช้ circle/arc/line/point/intersection — เหมือน vesica logomark ที่มีอยู่
+แต่ละ glyph ใน `viewBox="0 0 24 24"`, stroke 2px, มุมโค้ง, เรขาคณิต, ใช้ circle/arc/line/point/intersection - เหมือน vesica logomark ที่มีอยู่
 
-### 4.3 `<ConceptIcon>` — entry point เดียว (type-safe)
+### 4.3 `<ConceptIcon>` - entry point เดียว (type-safe)
 
 ```tsx
 const GLYPHS: Record<CategoryId, React.ComponentType> = {
@@ -187,18 +187,18 @@ export function ConceptIcon({ category, size, className, title }: {
 
 | ประเภท | Type risk |
 |---|---|
-| **Static file** (`icon.svg`, `apple-icon.png`, `favicon.ico`, `opengraph-image.png`) | **0** — binary asset, Next จัดการ metadata อัตโนมัติ ไม่มี type signature ให้ผิด |
-| **Generated** (`icon.tsx`, `apple-icon.tsx`, `opengraph-image.tsx`) | **สูง** — ต้อง export `ImageResponse`/`size`/`contentType`/`alt` ตาม signature เข้มงวด; เขียนผิดนิดเดียว = build/runtime พังทั้งหน้า |
+| **Static file** (`icon.svg`, `apple-icon.png`, `favicon.ico`, `opengraph-image.png`) | **0** - binary asset, Next จัดการ metadata อัตโนมัติ ไม่มี type signature ให้ผิด |
+| **Generated** (`icon.tsx`, `apple-icon.tsx`, `opengraph-image.tsx`) | **สูง** - ต้อง export `ImageResponse`/`size`/`contentType`/`alt` ตาม signature เข้มงวด; เขียนผิดนิดเดียว = build/runtime พังทั้งหน้า |
 
 → เลือก static ทั้งหมด
 
 ### 5.2 ไฟล์ static ที่จะมี
 
-- `app/icon.svg` — (มีอยู่) แก้ corner radius 24%
-- `app/apple-icon.png` — 180×180
-- `app/favicon.ico` — 32×32 (multi-res 16/32/48)
-- `app/opengraph-image.png` — 1200×630
-- `app/twitter-image.png` — 1200×630 (ใช้ตัวเดียวกับ og)
+- `app/icon.svg` - (มีอยู่) แก้ corner radius 24%
+- `app/apple-icon.png` - 180×180
+- `app/favicon.ico` - 32×32 (multi-res 16/32/48)
+- `app/opengraph-image.png` - 1200×630
+- `app/twitter-image.png` - 1200×630 (ใช้ตัวเดียวกับ og)
 
 source SVG เก็บใน `docs/brand/` เพื่อ trace การ export
 
@@ -209,7 +209,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "ARCHRON — คลังความรู้เพื่อเข้าใจจิตวิญญาณของมนุษย์",
+    name: "ARCHRON - คลังความรู้เพื่อเข้าใจจิตวิญญาณของมนุษย์",
     short_name: "ARCHRON",
     description: "คลังความรู้เพื่อเข้าใจจิตวิญญาณของมนุษย์ ข้ามผ่านห้วงเวลาและศาสตร์วิชา",
     start_url: "/",
@@ -251,15 +251,15 @@ export const metadata: Metadata = {
 
 ### 5.5 OG-image content
 
-ใช้ title/description ที่มีใน metadata เดิม (`ARCHRON — คลังความรู้เพื่อเข้าใจจิตวิญญาณของมนุษย์`) — **ไม่เพิ่มข้อความ/แบรนด์ใหม่** (guardrail ข้อ 3)
+ใช้ title/description ที่มีใน metadata เดิม (`ARCHRON - คลังความรู้เพื่อเข้าใจจิตวิญญาณของมนุษย์`) - **ไม่เพิ่มข้อความ/แบรนด์ใหม่** (guardrail ข้อ 3)
 
 ---
 
-## 6. Implementation Plan — 3 Phase
+## 6. Implementation Plan - 3 Phase
 
 > จำกัด 3 Phase ตามคำขอ แต่ละ Phase build/lint เขียวก่อนไป Phase ถัดไป
 
-### Phase 1 — Foundation: Cosmology system + React SVG components
+### Phase 1 - Foundation: Cosmology system + React SVG components
 **ไฟล์:**
 - อัปเดต 6 cosmology token ใน `app/globals.css`
 - สร้าง `lib/content/cosmology.ts` (`Cosmology`, `COSMOLOGY`, `CategoryId`, `cosmologyFor`)
@@ -267,11 +267,11 @@ export const metadata: Metadata = {
 - สร้าง `components/icons/glyphs/*.tsx` (10 glyphs)
 - สร้าง `components/icons/concept-icons.tsx` (`<ConceptIcon>`)
 
-**ผลลัพธ์:** ระบบ cosmology + category icon component พร้อมใช้ (type-safe, pure component — ยังไม่ใช้ที่ไหน)
+**ผลลัพธ์:** ระบบ cosmology + category icon component พร้อมใช้ (type-safe, pure component - ยังไม่ใช้ที่ไหน)
 
 **Verify:** `npm run lint` + `npm run build` เขียว
 
-### Phase 2 — Brand icons: favicon/app-icon/og-image (static convention)
+### Phase 2 - Brand icons: favicon/app-icon/og-image (static convention)
 **ไฟล์:**
 - แก้ `app/icon.svg` (corner radius 24%)
 - สร้าง `docs/brand/*.svg` (source) + export raster ลง `app/`
@@ -285,12 +285,12 @@ export const metadata: Metadata = {
 
 **Verify:** build/lint เขียว + เปิด dev ดู tab icon + `GET /manifest.webmanifest` + เปิด `/opengraph-image.png`
 
-### Phase 3 — Migration: Material Symbols → ConceptIcon (ขอบเขตจำกัด)
+### Phase 3 - Migration: Material Symbols → ConceptIcon (ขอบเขตจำกัด)
 **ไฟล์:**
 - `lib/content/external-links.ts`: `icon: string` → `icon: CategoryId`
 - `components/external-links/external-links-browser.tsx`: แทน Material Symbols span ด้วย `<ConceptIcon category={...}>`
 
-**ขอบเขต:** เฉพาะหน้า `/external-links` (6 หมวด) เป็นตัวอย่าง — **ไม่ขยายไป articles/concepts/constellation** โดยไม่ได้สั่ง (guardrail ข้อ 1, 6)
+**ขอบเขต:** เฉพาะหน้า `/external-links` (6 หมวด) เป็นตัวอย่าง - **ไม่ขยายไป articles/concepts/constellation** โดยไม่ได้สั่ง (guardrail ข้อ 1, 6)
 
 **ผลลัพธ์:** หน้า `/external-links` แสดง category icons 2 ชั้น (line + cosmology bg)
 
@@ -298,7 +298,7 @@ export const metadata: Metadata = {
 
 ---
 
-## 7. Type Error Guard — สรุปความปลอดภัย
+## 7. Type Error Guard - สรุปความปลอดภัย
 
 ที่ผ่านมาเคยพังจาก icon metadata convention → กันไว้ 3 ชั้น:
 
@@ -340,12 +340,12 @@ export const metadata: Metadata = {
 
 ---
 
-## 9. Guardrails — สิ่งที่จะไม่ทำ
+## 9. Guardrails - สิ่งที่จะไม่ทำ
 
 - ❌ ไม่แตะ global chrome (`site-header`, `site-footer`, `layout.tsx` body, `template.tsx`)
 - ❌ ไม่แต้มสีนอก 6 cosmology ที่กำหนด (guardrail ข้อ 5: ไม่ประดิษฐ์สี)
 - ❌ ไม่ขยาย migration ไปหน้าอื่นนอกจาก `/external-links` โดยไม่ได้สั่ง
-- ❌ ไม่เพิ่มข้อความ/แบรนด์ใหม่ใน og-image — ใช้ metadata ที่มีอยู่
+- ❌ ไม่เพิ่มข้อความ/แบรนด์ใหม่ใน og-image - ใช้ metadata ที่มีอยู่
 - ❌ ไม่แก้ schema/RLS/migration
 - ❌ ไม่ใช้ secret/API key ในโค้ด
 - ❌ ไม่ commit ถ้า build/lint ไม่เขียว

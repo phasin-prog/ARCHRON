@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { recordView } from "@/components/recently-viewed";
 
-// Local-only reading history recorder (Zero-API — Bible Vol.08)
+// Local-only reading history recorder (Zero-API - Bible Vol.08)
 export function ViewCounter({
   slug,
   title,

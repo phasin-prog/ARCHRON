@@ -1,11 +1,11 @@
-# ARCHRON Design Bible & Design System v1.0 — Architecture & Phased Implementation Plan
+# ARCHRON Design Bible & Design System v1.0 - Architecture & Phased Implementation Plan
 
 **เอกสารฉบับที่:** DS-ARCH-001  
 **เวอร์ชัน:** 1.0  
 **สถานะ:** Constitutional Architecture Plan (Milestone M1 / R1)  
-**ขอบเขต:** สถาปัตยกรรมระบบออกแบบ, ข้อกำหนด Design Bible v1.0 ครบ 16 หมวด, แผนการดำเนินงาน Phase 1–6 และกลยุทธ์การย้ายระบบแบบไม่กระทบโค้ดหลัก (Non-Intrusive Migration)  
+**ขอบเขต:** สถาปัตยกรรมระบบออกแบบ, ข้อกำหนด Design Bible v1.0 ครบ 16 หมวด, แผนการดำเนินงาน Phase 1-6 และกลยุทธ์การย้ายระบบแบบไม่กระทบโค้ดหลัก (Non-Intrusive Migration)  
 **สแตกเป้าหมาย:** Next.js `16.3.0-preview.5` (App Router · `reactCompiler: true` · Turbopack) · React `19.2.7` · Tailwind CSS v4 (`4.3.2`) · TypeScript `6.0.2` (`erasableSyntaxOnly: true` · `strict: true`) · ESLint `9` · Vitest `4.1.9`  
-**อัตลักษณ์:** **ARCHRON** — *School of Human Inquiry* · *"Nature gives us Being. Choice writes our Story."*
+**อัตลักษณ์:** **ARCHRON** - *School of Human Inquiry* · *"Nature gives us Being. Choice writes our Story."*
 
 ---
 
@@ -25,7 +25,7 @@
 - [§12. Responsive Design (การออกแบบรองรับทุกขนาดหน้าจอ)](#12-responsive-design-การออกแบบรองรับทุกขนาดหน้าจอ)
 - [§13. Design Tokens (สัญญาโทเค็นระดับ CSS และ TypeScript)](#13-design-tokens-สัญญาโทเค็นระดับ-css-และ-typescript)
 - [§14. Recommended Component Architecture (สถาปัตยกรรมคอมโพเนนต์สำหรับ Next.js 16 / React 19 / Tailwind v4)](#14-recommended-component-architecture-สถาปัตยกรรมคอมโพเนนต์สำหรับ-nextjs-16--react-19--tailwind-v4)
-- [§15. Implementation Roadmap Phase 1–6 (แผนการพัฒนา 6 ระยะ)](#15-implementation-roadmap-phase-16-แผนการพัฒนา-6-ระยะ)
+- [§15. Implementation Roadmap Phase 1-6 (แผนการพัฒนา 6 ระยะ)](#15-implementation-roadmap-phase-16-แผนการพัฒนา-6-ระยะ)
 - [§16. Migration Strategy from Current `src/app/globals.css` & `src/app/layout.tsx` (กลยุทธ์การย้ายระบบแบบไร้รอยต่อ)](#16-migration-strategy-from-current-srcappglobalscss--srcapplayouttsx-กลยุทธ์การย้ายระบบแบบไร้รอยต่อ)
 
 ---
@@ -56,11 +56,11 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 | 7 | **Longevity** | *"Design evolves. The DNA remains."* ใช้ระบบโทเค็นมาตรฐาน CSS Custom Properties และฟอนต์คลาสสิกที่ไม่ตกยุคตามกระแสแฟชั่นระยะสั้น |
 
 ### 1.3 บุคลิกภาพทางสายตา 5 มิติ (5 Visual Personality Pillars)
-1. **สงบ ไม่เร่งเร้า** — ไม่มีแอนิเมชันกระพริบ ตัวนับถอยหลัง หรือสีฉูดฉาดดึงความสนใจเกินจำเป็น
-2. **มีระเบียบ แต่ไม่แข็งกระด้าง** — ใช้กริด 4/8/12 คอลัมน์และจังหวะ 4px ควบคู่กับพื้นที่ว่างหายใจและสัดส่วนความสูงบรรทัดที่โปร่งสบาย
-3. **จริงจัง แต่ไม่เข้าถึงยาก** — ภาษาไทยเป็นหลัก ถ่ายทอดศัพท์วิชาการด้วยคำอธิบายและบริบทที่ชัดเจน
-4. **มีความเป็นวิชาการ แต่ไม่ดูเหมือนตำราเก่า** — ผสานโครงสร้างบรรณานุกรม/เชิงอรรถเข้ากับปฏิสัมพันธ์สมัยใหม่ เช่น แผนที่แนวคิดและโหมดการอ่าน
-5. **ทันสมัยโดยไม่ไล่ตามกระแส** — ปฏิเสธ Neo-brutalism, Heavy Glassmorphism, 3D Glow ที่ไร้หน้าที่ทางความหมาย
+1. **สงบ ไม่เร่งเร้า** - ไม่มีแอนิเมชันกระพริบ ตัวนับถอยหลัง หรือสีฉูดฉาดดึงความสนใจเกินจำเป็น
+2. **มีระเบียบ แต่ไม่แข็งกระด้าง** - ใช้กริด 4/8/12 คอลัมน์และจังหวะ 4px ควบคู่กับพื้นที่ว่างหายใจและสัดส่วนความสูงบรรทัดที่โปร่งสบาย
+3. **จริงจัง แต่ไม่เข้าถึงยาก** - ภาษาไทยเป็นหลัก ถ่ายทอดศัพท์วิชาการด้วยคำอธิบายและบริบทที่ชัดเจน
+4. **มีความเป็นวิชาการ แต่ไม่ดูเหมือนตำราเก่า** - ผสานโครงสร้างบรรณานุกรม/เชิงอรรถเข้ากับปฏิสัมพันธ์สมัยใหม่ เช่น แผนที่แนวคิดและโหมดการอ่าน
+5. **ทันสมัยโดยไม่ไล่ตามกระแส** - ปฏิเสธ Neo-brutalism, Heavy Glassmorphism, 3D Glow ที่ไร้หน้าที่ทางความหมาย
 
 ---
 
@@ -71,7 +71,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 - **ข้อห้ามเด็ดขาด (Strict Prohibitions):** ห้ามใส่เงาตกกระทบ (Drop Shadow), ห้ามไล่สี (Gradient), ห้ามใส่ Effect เรืองแสง, ห้ามบีบ ยืด หรือเอียงสัดส่วน
 - **พื้นที่ว่างปลอดภัย (Clear Space):** ต้องเว้นพื้นที่รอบโลโก้/Wordmark ทุกด้านอย่างน้อย **1 เท่าของความสูงตัวพิมพ์ใหญ่ (`1x` cap-height)** โดยไม่มีข้อความหรือเส้นขอบอื่นรุกล้ำ
 - **4 รูปแบบมาตรฐาน (Logo Variants):**
-  1. **Primary Wordmark:** สำหรับส่วนหัวหลัก (Header) และหน้าปกเอกสาร — ตัวพิมพ์โปร่งมีน้ำหนักสม่ำเสมอ
+  1. **Primary Wordmark:** สำหรับส่วนหัวหลัก (Header) และหน้าปกเอกสาร - ตัวพิมพ์โปร่งมีน้ำหนักสม่ำเสมอ
   2. **Compact Wordmark:** สำหรับแถบนำทางมือถือ, Reading Mode แบบย่อ และ Header ขนาดเล็ก
   3. **Monochrome Logo:** รุ่นสีเดียว (`#20201E` บนพื้นสว่าง หรือ `#E7E5DF` บนพื้นมืด) สำหรับงานพิมพ์ PDF, ลายน้ำ และพื้นผิวธีมการอ่าน
   4. **Favicon / App Icon:** สัญลักษณ์ `ArchronMark` แบบเส้นตรงชัดเจนที่ขนาด 16×16px, 32×32px และ 180×180px
@@ -79,7 +79,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 2.2 องค์ประกอบกราฟิกแบรนด์ (Brand Graphic Language)
 องค์ประกอบกราฟิกที่อนุญาตให้ใช้เพื่อจัดโครงสร้างและสื่อความหมายทางวิชาการ:
 - **เส้นบาง (Hairline Rules):** เส้น `1px solid var(--color-line)` (`#E4E1D9`) เพื่อแบ่งบริบทโดยไม่ขังกรอบแน่น
-- **กรอบสี่เหลี่ยม (Rectangular Frames):** กรอบมุมคมเล็ก (`2px–6px`) สำหรับสาระสังเคราะห์, หมายเหตุอ้างอิง และการ์ดข้อมูล
+- **กรอบสี่เหลี่ยม (Rectangular Frames):** กรอบมุมคมเล็ก (`2px-6px`) สำหรับสาระสังเคราะห์, หมายเหตุอ้างอิง และการ์ดข้อมูล
 - **เส้นกริดและหมายเลขหมวดหมู่ (Grid & Category Numbering):** การกำกับเลขหมวดหมู่ด้วยฟอนต์ Monospace (`IBM Plex Mono`) เช่น `01`, `02`, `[1]`
 - **เส้นแบ่งเนื้อหา (Section Dividers):** เส้นคั่นบางพร้อมระยะห่าง `3em` เพื่อแสดงจุดเปลี่ยนแนวคิด
 - **รูปทรงเรขาคณิตพื้นฐาน (Basic Geometry):** วงกลม เส้นตรง สี่เหลี่ยม สำหรับไดอะแกรมแนวคิดและแผนที่ความเชื่อมโยง (`constellation`)
@@ -87,7 +87,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 2.3 สิ่งที่ต้องหลีกเลี่ยง (Explicit Anti-Patterns & การปรับสอดคล้องกับโค้ดเดิม)
 - **ห้ามใช้:** ภาพตกแต่งที่ไม่มีหน้าที่ทางความหมาย, Gradient สีฉูดฉาด, Glassmorphism (`backdrop-filter: blur(...)` ซ้อนหลายชั้น), เงาหนัก (`box-shadow` ฟุ้งเข้ม), ไอคอนการ์ตูน และภาพ Stock ที่ไม่สัมพันธ์กับเนื้อหา
 - **หมายเหตุการปรับสอดคล้องกับโค้ดปัจจุบันใน `src/app/globals.css`:**  
-  โค้ดเดิมยังมี `.glass-nav.is-scrolled` ที่ใช้ `backdrop-filter: blur(16px) saturate(140%)`, `.archron-card:hover` ที่สร้าง `box-shadow: 0 4px 20px ...` และ `src/components/reading/reading-dock.tsx` ที่ใช้ `shadow-[0_8px_24px_-8px_rgba(0,0,0,0.6)] backdrop-blur` — ในสถาปัตยกรรม Design Bible v1.0 ระยะ Phase 2–4 จะทยอยแทนที่ด้วยพื้นผิวทึบที่โปร่งใสสะอาดตา (`#F7F6F2` / `#FFFFFF`) และเส้นขอบ `--color-line` / `--color-bronze` โดยไม่มีเงาหนักหรือ Glassmorphism (ดูแผนใน §16)
+  โค้ดเดิมยังมี `.glass-nav.is-scrolled` ที่ใช้ `backdrop-filter: blur(16px) saturate(140%)`, `.archron-card:hover` ที่สร้าง `box-shadow: 0 4px 20px ...` และ `src/components/reading/reading-dock.tsx` ที่ใช้ `shadow-[0_8px_24px_-8px_rgba(0,0,0,0.6)] backdrop-blur` - ในสถาปัตยกรรม Design Bible v1.0 ระยะ Phase 2-4 จะทยอยแทนที่ด้วยพื้นผิวทึบที่โปร่งใสสะอาดตา (`#F7F6F2` / `#FFFFFF`) และเส้นขอบ `--color-line` / `--color-bronze` โดยไม่มีเงาหนักหรือ Glassmorphism (ดูแผนใน §16)
 
 ---
 
@@ -106,7 +106,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 | **Bronze Dark** | `--color-bronze-dark` | `#76613F` | Brand Accent สำหรับลิงก์, ข้อความเน้น และพื้นหลังปุ่มหลักข้อความขาวบนธีมสว่าง (`>= 5.47:1` บน Paper) |
 | **Input Border** | `--color-input-border` | `#D8D5CD` | เส้นขอบมาตรฐานสำหรับ Form Inputs (`1px solid #D8D5CD` ตามสเปก §08) |
 
-### 3.2 สีสื่อความหมาย (Functional Colors — ใช้เฉพาะจุดสื่อความหมาย)
+### 3.2 สีสื่อความหมาย (Functional Colors - ใช้เฉพาะจุดสื่อความหมาย)
 | บทบาท | CSS Variable | ค่าสี Hex | ขอบเขตการใช้งานที่อนุญาต |
 |---|---|---|---|
 | **Success** | `--color-success` | `#47745B` | สถานะเผยแพร่แล้ว, ผ่านการตรวจสอบ, ข้อความยืนยัน (`4.96:1` บน Paper) |
@@ -115,7 +115,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 | **Information** | `--color-info` | `#526F8A` | กล่องข้อมูลอ้างอิง/หมายเหตุบรรณาธิการ (`4.86:1` บน Paper) |
 | **Disabled** | `--color-disabled` | `#B9B7B0` | องค์ประกอบที่ถูกปิดการใช้งาน (ได้รับการยกเว้น Contrast ตาม WCAG 2.2 SC 1.4.3 สำหรับ inactive UI) |
 
-### 3.3 ธีมการอ่าน 4 แบบ (Reading Themes — เปลี่ยนเฉพาะพื้นที่อ่าน)
+### 3.3 ธีมการอ่าน 4 แบบ (Reading Themes - เปลี่ยนเฉพาะพื้นที่อ่าน)
 กฎสถาปัตยกรรมสำคัญ: **Reading Theme ต้องเปลี่ยนเฉพาะพื้นที่อ่าน (`.ds-reading-surface` / `[data-reading-theme]`)** โดยไม่เปลี่ยนสี Chrome ภายนอกของเว็บไซต์โดยพลการ เพื่อคงความมั่นคงทางอัตลักษณ์
 
 | ธีม (`data-reading-theme`) | `--reader-bg` | `--reader-text` | `--reader-muted` | `--reader-border` | `--reader-accent` | `--reader-surface` | `color-scheme` |
@@ -159,10 +159,10 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 4.2 น้ำหนักตัวอักษร (Font Weights)
 - **Regular (`400`):** เนื้อหาหลัก (Body Copy) และคำอธิบายทั่วไป
 - **Medium (`500`):** แถบนำทาง (Navigation), ปุ่ม, และป้ายกำกับ (Labels)
-- **Semibold (`600`):** หัวข้อระดับ H1–H4 และคำเน้นสำคัญ (`<strong>`)
+- **Semibold (`600`):** หัวข้อระดับ H1-H4 และคำเน้นสำคัญ (`<strong>`)
 - **Bold (`700`):** การเน้นความหมายเข้มข้นเฉพาะจุด (Strong Emphasis) และ Display ที่ต้องการน้ำหนักเด่น
 
-### 4.3 มาตรวัดขนาดตัวอักษร (Type Scale — Desktop vs Mobile)
+### 4.3 มาตรวัดขนาดตัวอักษร (Type Scale - Desktop vs Mobile)
 กำหนดจุดเปลี่ยน Breakpoint จาก Mobile/Tablet สู่ Desktop อย่างชัดเจนที่ **`@media (min-width: 1024px)`** เพื่อให้ CSS (`--type-*`) และ TypeScript (`TYPE_SCALE`) ตรงกันแบบ 1:1
 
 | บทบาท (Role) | Semantic Var | Canonical Var | Desktop (`>= 1024px`) | Mobile (`< 1024px`) | Line Height | Letter Spacing |
@@ -178,16 +178,16 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 | **Caption** | `--type-caption` | `--text-caption` | `13px` (`0.8125rem`) | `12px` (`0.75rem`) | `1.5` | `0.01em` / `0` |
 | **Micro** | `--type-micro` | `--text-micro` | `11px` (`0.6875rem`) | `11px` (`0.6875rem`) | `1.5` | `0.08em` (Uppercase EN) |
 
-*\*หมายเหตุเชิงสัญญา Token:* ใน `:root` ตาม Design Bible v1.0 §14–16 กำหนด `--text-xs: 0.75rem` (`12px`), `--text-sm: 0.875rem` (`14px`), `--text-base: 1.0625rem` (`17px`), `--text-lg: 1.1875rem` (`19px`), `--text-xl: 1.3125rem` (`21px`), `--text-2xl: 1.5625rem` (`25px`), `--text-3xl: 2rem` (`32px`), `--text-4xl: 2.5rem` (`40px`), `--text-display: 3.5rem` (`56px`) ส่วน `--type-body-sm` บน Desktop ใช้ `0.9375rem` (`15px`) เพื่อตรงตามตาราง Type Scale §04 ทุกตัวเลข
+*\*หมายเหตุเชิงสัญญา Token:* ใน `:root` ตาม Design Bible v1.0 §14-16 กำหนด `--text-xs: 0.75rem` (`12px`), `--text-sm: 0.875rem` (`14px`), `--text-base: 1.0625rem` (`17px`), `--text-lg: 1.1875rem` (`19px`), `--text-xl: 1.3125rem` (`21px`), `--text-2xl: 1.5625rem` (`25px`), `--text-3xl: 2rem` (`32px`), `--text-4xl: 2.5rem` (`40px`), `--text-display: 3.5rem` (`56px`) ส่วน `--type-body-sm` บน Desktop ใช้ `0.9375rem` (`15px`) เพื่อตรงตามตาราง Type Scale §04 ทุกตัวเลข
 
 ### 4.4 ข้อควรระวังสำหรับอักษรไทย (Thai-Script Tracking Guard)
 - **ปัญหาภาษาไทยกับ Negative Letter-Spacing:** อักษรไทยมีสระบน-ล่างและวรรณยุกต์ซ้อนชั้น หากใช้ `letter-spacing` ติดลบมากเกินไป (เช่น `-0.035em` หรือ `-0.025em`) จะทำให้ตัวอักษรเบียดชนกันและเกิดการซ้อนทับของสระ/วรรณยุกต์
 - **กฎทางเทคนิค:**
   1. สำหรับข้อความเนื้อหาภาษาไทย (`:lang(th)`, `.ds-prose`, `.ds-body*`) กำหนด `letter-spacing: 0` เสมอ
-  2. สำหรับหัวข้อภาษาไทย (`h1`–`h3` ภายใน `:lang(th)`) จำกัดการชดเชย Tracking หรือรีเซ็ตเป็น `0` เมื่อเป็นข้อความไทยล้วน และสงวน `-0.035em` / `-0.025em` ไว้สำหรับ Display/H1 อักษรละติน (`.ds-latin-display`)
+  2. สำหรับหัวข้อภาษาไทย (`h1`-`h3` ภายใน `:lang(th)`) จำกัดการชดเชย Tracking หรือรีเซ็ตเป็น `0` เมื่อเป็นข้อความไทยล้วน และสงวน `-0.035em` / `-0.025em` ไว้สำหรับ Display/H1 อักษรละติน (`.ds-latin-display`)
   3. สำหรับ `Uppercase Label` (`0.08em`) ใช้กับป้ายภาษาอังกฤษ/รหัสหมวดหมู่เท่านั้น ไม่ใช้กับอักษรไทย (ภาษาไทยไม่มีตัวพิมพ์ใหญ่)
 
-### 4.5 แผนการย้าย `next/font/google` ใน `src/app/layout.tsx` (สำหรับ Phase 3–4)
+### 4.5 แผนการย้าย `next/font/google` ใน `src/app/layout.tsx` (สำหรับ Phase 3-4)
 ปัจจุบัน `src/app/layout.tsx` โหลดฟอนต์ชุดเดิม 5 ตัว ได้แก่ `EB_Garamond`, `Crimson_Pro`, `Prompt`, `Figtree`, `Noto_Serif_Thai` (และ `globals.css` ยังอ้าง `JetBrains Mono` สำหรับ `--font-mono`) เมื่อเข้าสู่การย้ายระบบใน Phase 3/4 จะเปลี่ยนการโหลดใน `src/app/layout.tsx` ดังนี้:
 - **ลบออก (Retire):** `EB_Garamond`, `Crimson_Pro`, `Prompt`, `Figtree`
 - **คงไว้และปรับ Weights:** `Noto_Serif_Thai` (`subsets: ["thai", "latin"]`, `weight: ["400", "500", "600", "700"]`, `variable: "--font-noto-serif-thai"`)
@@ -205,7 +205,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 5.1 สัดส่วนความสูงบรรทัด (Line Height Scale)
 | บทบาท | CSS Variable | ค่า Line Height | เหตุผลเชิงการอ่านภาษาไทย |
 |---|---|---|---|
-| **Display** | `--leading-tight` | `1.15` | พาดหัวใหญ่ 1–2 บรรทัด (เน้นอักษรละติน/พาดหัวสั้น; หากเป็นพาดหัวไทยหลายบรรทัดให้ขยับเป็น `1.25`–`1.3`) |
+| **Display** | `--leading-tight` | `1.15` | พาดหัวใหญ่ 1-2 บรรทัด (เน้นอักษรละติน/พาดหัวสั้น; หากเป็นพาดหัวไทยหลายบรรทัดให้ขยับเป็น `1.25`-`1.3`) |
 | **H1** | `--leading-h1` | `1.3` | รองรับสระบนและวรรณยุกต์ไทยไม่ให้ชนระหว่างบรรทัด |
 | **H2** | `--leading-heading` | `1.4` | สมดุลระหว่างหัวข้อย่อยไทยกับอังกฤษ |
 | **H3** | `--leading-h3` | `1.45` | ชัดเจนเมื่อหัวข้อขึ้นบรรทัดใหม่ |
@@ -225,7 +225,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 5.3 ความกว้างคอลัมน์อ่านและแนวการจัดวาง (Reading Widths & Alignment)
 | บริบทพื้นที่ | CSS Variable | ความกว้างสูงสุด (`max-width`) | หน้าที่ |
 |---|---|---|---|
-| **Article Body** | `--container-reading` | `720px` | ความยาวบรรทัดมาตรฐาน (~60–75 ตัวอักษรภาษาไทย/อังกฤษ) |
+| **Article Body** | `--container-reading` | `720px` | ความยาวบรรทัดมาตรฐาน (~60-75 ตัวอักษรภาษาไทย/อังกฤษ) |
 | **Long-form Reading** | `--container-longform` | `760px` | บทความขนาดยาวหรือโหมดอ่านเชิงลึกที่มีตาราง/สมการประกอบ |
 | **Article Header** | `--container-article-header` | `880px` | ส่วนหัวบทความ ชื่อเรื่อง คำโปรย และ Metadata Header |
 | **Main Content** | `--container-main` | `1200px` | คอนเทนเนอร์หลักของหน้าคลังความรู้และหน้าหมวดหมู่ |
@@ -233,7 +233,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 
 - **Alignment:** บทความทั้งภาษาไทยและภาษาอังกฤษต้องจัด **ชิดซ้าย (`text-align: left`) เป็นหลัก** ห้ามใช้ `text-align: justify` เพราะภาษาไทยไม่มีการเว้นวรรคระหว่างคำ การจัดชิดขอบสองด้านจะสร้างช่องว่างหลวมผิดธรรมชาติและทำให้สระ/คำขาดช่วง
 
-### 5.4 จังหวะแนวตั้งฐาน 4px (Vertical Rhythm — 4px Base Spacing Scale)
+### 5.4 จังหวะแนวตั้งฐาน 4px (Vertical Rhythm - 4px Base Spacing Scale)
 | โทเค็น | ค่าพิกเซล | การใช้งานมาตรฐาน |
 |---|---|---|
 | `--space-1` | `4px` | ระยะห่างระดับจุลภาคระหว่างไอคอนกับป้ายกำกับขนาดเล็ก |
@@ -273,9 +273,9 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 7.1 กริดตอบสนอง 4 ระดับ (4-Tier Responsive Grid & Breakpoints)
 | ระดับอุปกรณ์ | ช่วงความกว้างหน้าจอ | จำนวนคอลัมน์ | Gutter | Outer Margin | Breakpoint Token |
 |---|---|---|---|---|---|
-| **Mobile** | `0 – 639px` | `4 columns` | `16px` | `20px` | Default (Mobile-first) |
-| **Tablet** | `640 – 1023px` | `8 columns` | `24px` | `32px` | `--bp-tablet: 640px` |
-| **Desktop** | `1024 – 1439px` | `12 columns` | `24px` | `48px` | `--bp-desktop: 1024px` |
+| **Mobile** | `0 - 639px` | `4 columns` | `16px` | `20px` | Default (Mobile-first) |
+| **Tablet** | `640 - 1023px` | `8 columns` | `24px` | `32px` | `--bp-tablet: 640px` |
+| **Desktop** | `1024 - 1439px` | `12 columns` | `24px` | `48px` | `--bp-desktop: 1024px` |
 | **Wide** | `1440px+` | `12 columns` | `28px` | `64px` | `--bp-wide: 1440px` |
 
 ### 7.2 เทมเพลตหน้า 6 รูปแบบ (6 Page Templates & Route Mapping)
@@ -284,9 +284,9 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 | เทมเพลต | โครงสร้างกริดและจุดประสงค์ | Route ที่ใช้งานในระบบ (`AGENTS.md`) | ลำดับ Editorial DNA (`EDS.md`) |
 |---|---|---|---|
 | **1. Home** | Hero สงบ (`--container-main`), แถบค้นหาหลัก, Continue Reading, Featured Guide, Latest Knowledge Grid (3 คอลัมน์บน Desktop) | `/` | Identity → Context → Content Preview → Navigation |
-| **2. Library** | Header ดัชนี + แถบกรอง Multi-Faceted + รายการการ์ดแบบ 2–3 คอลัมน์ (12 cols split: 3 cols filter + 9 cols results หรือ full 12 cols grid) | `/articles`, `/concepts`, `/books`, `/schools`, `/thinkers`, `/themes`, `/reading-sets`, `/discover`, `/explore`, `/search`, `/sources`, `/external-links` | Identity → Context → Relationship (Tags) → Summary → Navigation |
+| **2. Library** | Header ดัชนี + แถบกรอง Multi-Faceted + รายการการ์ดแบบ 2-3 คอลัมน์ (12 cols split: 3 cols filter + 9 cols results หรือ full 12 cols grid) | `/articles`, `/concepts`, `/books`, `/schools`, `/thinkers`, `/themes`, `/reading-sets`, `/discover`, `/explore`, `/search`, `/sources`, `/external-links` | Identity → Context → Relationship (Tags) → Summary → Navigation |
 | **3. Discipline** | พาดหัวแขนงวิชา, บทนำเชิงปรัชญา, แผนที่แนวคิดย่อย, รายการบทความและนักคิดในศาสตร์นั้น | `/disciplines`, `/disciplines/[slug]`, `/knowledge`, `/timeline`, `/compare` | Identity (Domain) → Context → Relationship → Content → Evidence |
-| **4. Article** | คอลัมน์กลาง `720px`–`760px` (`880px` Header) พร้อมคอลัมน์ข้างซ้ายสำหรับ TOC และคอลัมน์ขวาสำหรับ Backlinks/Related บนจอ Desktop/Wide | `/articles/[slug]`, `/concepts/[slug]`, `/books/[slug]`, `/schools/[slug]`, `/thinkers/[slug]`, `/themes/[slug]`, `/manifesto`, `/faq`, `/guide`, `/support` | **ครบ 6 ชั้น:** Identity → Context → Relationship → Content → Evidence → Navigation |
+| **4. Article** | คอลัมน์กลาง `720px`-`760px` (`880px` Header) พร้อมคอลัมน์ข้างซ้ายสำหรับ TOC และคอลัมน์ขวาสำหรับ Backlinks/Related บนจอ Desktop/Wide | `/articles/[slug]`, `/concepts/[slug]`, `/books/[slug]`, `/schools/[slug]`, `/thinkers/[slug]`, `/themes/[slug]`, `/manifesto`, `/faq`, `/guide`, `/support` | **ครบ 6 ชั้น:** Identity → Context → Relationship → Content → Evidence → Navigation |
 | **5. Learning** | โครงสร้างเส้นทางการเรียนรู้แบบลำดับขั้น (`/reading-sets/[slug]`), กราฟเชื่อมโยง (`/constellation`), และความก้าวหน้า/ตราวิชาการ (`/profile`) | `/reading-sets/[slug]`, `/constellation`, `/profile`, `/studio/editor` | Identity → Prerequisite/Relationship → Guided Sequence → Study Evidence |
 | **6. Reader** | พื้นผิวการอ่านแยกส่วน (`[data-reading-theme]`), แถบควบคุมการอ่าน (Font Size, Line Height, Width, Theme, Mode), และ Progress Bar โดยซ่อนส่วนรบกวนเมื่อเข้าโหมด Focus/Distraction-Free | โหมดอ่านเฉพาะทางภายใน `/articles/[slug]`, `/concepts/[slug]`, `/books/[slug]` | Content First + Evidence (Footnotes/Refs) + Reading Navigation |
 
@@ -325,7 +325,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 - **Padding:** `12px` (`--space-3`)
 - **Border:** `1px solid #D8D5CD` (`--color-input-border`)
 - **Border Radius:** `4px` (`--radius-md`)
-- **Font Size:** `16px` (`1rem` — ป้องกันปัญหา Auto-zoom บน iOS Safari และอ่านชัดเจน)
+- **Font Size:** `16px` (`1rem` - ป้องกันปัญหา Auto-zoom บน iOS Safari และอ่านชัดเจน)
 - **Focus State:** ขอบเปลี่ยนเป็น `--color-bronze-dark` (`#76613F`) พร้อม Focus Ring `2px` (`offset: 2px`)
 
 #### Modal / Dialog
@@ -343,10 +343,10 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 9.1 ค่าเริ่มต้นของการควบคุมการอ่าน (Reading Controls Defaults)
 | ตัวควบคุม | Token / State | ค่าเริ่มต้น (Default) | ช่วงที่ปรับได้ (Phase 4) |
 |---|---|---|---|
-| **Font Size** | `--reader-font-size` | `17px` (`1.0625rem`) | `15px` – `22px` (ขั้นละ 1px หรือ S/M/L/XL) |
-| **Line Height** | `--reader-line-height` | `1.8` | `1.65` – `2.0` |
+| **Font Size** | `--reader-font-size` | `17px` (`1.0625rem`) | `15px` - `22px` (ขั้นละ 1px หรือ S/M/L/XL) |
+| **Line Height** | `--reader-line-height` | `1.8` | `1.65` - `2.0` |
 | **Content Width** | `--reader-width` | `720px` | `640px` / `720px` / `760px` |
-| **Paragraph Spacing** | `--reader-paragraph-gap` | `1.2em` | `1.0em` – `1.6em` |
+| **Paragraph Spacing** | `--reader-paragraph-gap` | `1.2em` | `1.0em` - `1.6em` |
 | **Reading Theme** | `data-reading-theme` | `"paper"` (`#F7F6F2` / `#20201E`) | `paper` / `white` / `sepia` / `dark` |
 | **Text Alignment** | `--reader-align` | `"left"` | คงชิดซ้ายเป็นมาตรฐานสำหรับภาษาไทย |
 
@@ -363,7 +363,7 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 ### 9.4 แผนบูรณาการกับ `src/components/reading/reading-page.tsx` และ `reading-dock.tsx`
 จากการสำรวจโค้ดปัจจุบันใน `src/components/reading/reading-page.tsx` และ `src/components/reading/reading-dock.tsx` พบจุดที่จะปรับเข้าสู่ Design Bible v1.0 ใน **Phase 4** ดังนี้:
 1. **`reading-page.tsx`:**
-   - ปัจจุบันใช้คลาส `reading-grid ... lg:grid-cols-[1fr_min(760px,100%)_1fr]`, `tpl-reading`, `font-serif text-fluid-h2`, และ `radial-gradient` ambient backdrop ด้านบนบทความ (บรรทัด 259–281)
+   - ปัจจุบันใช้คลาส `reading-grid ... lg:grid-cols-[1fr_min(760px,100%)_1fr]`, `tpl-reading`, `font-serif text-fluid-h2`, และ `radial-gradient` ambient backdrop ด้านบนบทความ (บรรทัด 259-281)
    - แผนปรับ: หุ้มพื้นที่เนื้อหาหลักด้วย `.ds-reading-surface` พร้อม attribute `data-reading-theme`, เปลี่ยนความกว้างบทความเริ่มต้นจาก `760px` เป็น `720px` (`--container-reading`) พร้อมตัวเลือกขยาย `760px` (`--container-longform`), ถอด Ambient radial-gradient และเปลี่ยนปุ่ม CTA จาก `bg-gradient-to-br` (บรรทัด 466) เป็น Solid Button `--color-bronze-dark` และปรับกล่อง Caution (บรรทัด 367) ให้ใช้ Semantic Warning border + Graphite/Ink text ที่ผ่าน Contrast `>= 4.5:1`
    - ปรับ `FontSizeControl` เดิมให้ขยายเป็น `ReadingControls` ที่คุมได้ทั้ง Theme (Paper/White/Sepia/Dark), Font Size (`17px` default), Line Height (`1.8` default), Content Width (`720px` default), และ Mode Switcher
 2. **`reading-dock.tsx`:**
@@ -381,15 +381,15 @@ ARCHRON คือคลังความรู้ภาษาไทยว่า
 | **Fast** | ปุ่มกด, Toggle, Tab indicator, Tooltip | `--duration-fast` | `150ms` |
 | **Normal** | Dropdown, Card border highlight, Input focus | `--duration-normal` | `200ms` |
 | **Moderate** | Modal, Drawer, Accordion expand/collapse | `--duration-moderate` | `300ms` |
-| **Slow** | การเปลี่ยนธีมการอ่าน หรือสลับโหมดหน้าจอขนาดใหญ่ | `--duration-slow` (CSS §14–16 = `300ms`) / `--duration-slower` (§11 = `400ms`) | `300ms` / `400ms` |
+| **Slow** | การเปลี่ยนธีมการอ่าน หรือสลับโหมดหน้าจอขนาดใหญ่ | `--duration-slow` (CSS §14-16 = `300ms`) / `--duration-slower` (§11 = `400ms`) | `300ms` / `400ms` |
 
-> **หมายเหตุการประสานโทเค็นระหว่าง §11 กับ §14–16:**  
-> ในบล็อก CSS มาตรฐานของ Design Bible v1.0 (§14–16) ระบุ `--duration-slow: 300ms;` ขณะที่ตาราง §11 ระบุ `Moderate 300ms` และ `Slow 400ms` เพื่อไม่ให้เกิดความขัดแย้ง ระบบโทเค็นใน Phase 1 จึงคง `--duration-slow: 300ms;` ไว้ตามโค้ดอ้างอิง §14–16 และเพิ่ม `--duration-moderate: 300ms;` กับ `--duration-slower: 400ms;` (พร้อมบันทึก Mapping นี้ใน `src/design-system/tokens.ts`)
+> **หมายเหตุการประสานโทเค็นระหว่าง §11 กับ §14-16:**  
+> ในบล็อก CSS มาตรฐานของ Design Bible v1.0 (§14-16) ระบุ `--duration-slow: 300ms;` ขณะที่ตาราง §11 ระบุ `Moderate 300ms` และ `Slow 400ms` เพื่อไม่ให้เกิดความขัดแย้ง ระบบโทเค็นใน Phase 1 จึงคง `--duration-slow: 300ms;` ไว้ตามโค้ดอ้างอิง §14-16 และเพิ่ม `--duration-moderate: 300ms;` กับ `--duration-slower: 400ms;` (พร้อมบันทึก Mapping นี้ใน `src/design-system/tokens.ts`)
 
 - **Easing Curves:**
-  - **Standard:** `--ease-standard: cubic-bezier(0.2, 0, 0, 1);` — การเคลื่อนไหวหลักที่เริ่มเร็วและหยุดนุ่มนวล
-  - **Enter:** `--ease-enter: cubic-bezier(0, 0, 0.2, 1);` — องค์ประกอบที่ปรากฏเข้าสู่หน้าจอ (Modal, Toast, Dropdown)
-  - **Exit:** `--ease-exit: cubic-bezier(0.4, 0, 1, 1);` — องค์ประกอบที่ถอยออกจากหน้าจอ
+  - **Standard:** `--ease-standard: cubic-bezier(0.2, 0, 0, 1);` - การเคลื่อนไหวหลักที่เริ่มเร็วและหยุดนุ่มนวล
+  - **Enter:** `--ease-enter: cubic-bezier(0, 0, 0.2, 1);` - องค์ประกอบที่ปรากฏเข้าสู่หน้าจอ (Modal, Toast, Dropdown)
+  - **Exit:** `--ease-exit: cubic-bezier(0.4, 0, 1, 1);` - องค์ประกอบที่ถอยออกจากหน้าจอ
 
 ### 10.2 กฎเหล็กด้านสมรรถนะและการเคลื่อนไหว
 1. **Animate เฉพาะ `transform` และ `opacity`:** ห้าม Animate `width`, `height`, `top`, `left`, `margin` เพื่อหลีกเลี่ยง Layout Thrashing (ยกเว้น Accordion ที่ใช้ `grid-template-rows` หรือ `transform` เมื่อจำเป็น)
@@ -429,7 +429,7 @@ ARCHRON ตั้งเป้าผ่านมาตรฐาน **WCAG 2.2 Lev
 | **Success on Paper / White** | `#47745B` / `#F7F6F2` (`#FFFFFF`) | **4.96:1** (`5.36:1`) | ผ่าน | ผ่าน | ข้อความและไอคอนสถานะสำเร็จ |
 | **Danger on Paper / White** | `#A34F4A` / `#F7F6F2` (`#FFFFFF`) | **5.14:1** (`5.56:1`) | ผ่าน | ผ่าน | ข้อความแจ้งข้อผิดพลาดและอันตราย |
 | **Info on Paper / White** | `#526F8A` / `#F7F6F2` (`#FFFFFF`) | **4.86:1** (`5.25:1`) | ผ่าน | ผ่าน | ข้อความและไอคอนหมายเหตุข้อมูล |
-| **Warning on Paper / White** | `#A77B35` / `#F7F6F2` (`#FFFFFF`) | **3.51:1** (`3.80:1`) | *ไม่ผ่าน (<4.5)* | ผ่าน | **ใช้กับขอบ/ไอคอน/ป้ายขนาดใหญ่เท่านั้น** — ข้อความคำเตือนขนาดปกติใช้ `#76613F` หรือ `#20201E` |
+| **Warning on Paper / White** | `#A77B35` / `#F7F6F2` (`#FFFFFF`) | **3.51:1** (`3.80:1`) | *ไม่ผ่าน (<4.5)* | ผ่าน | **ใช้กับขอบ/ไอคอน/ป้ายขนาดใหญ่เท่านั้น** - ข้อความคำเตือนขนาดปกติใช้ `#76613F` หรือ `#20201E` |
 | **Disabled on Paper** | `#B9B7B0` / `#F7F6F2` | **1.86:1** | *ยกเว้นตามมาตรฐาน* | *ยกเว้นตามมาตรฐาน* | ได้รับการยกเว้นภายใต้ WCAG 2.2 SC 1.4.3 (Inactive User Interface Components) |
 
 ### 11.2 ข้อกำหนดด้านโครงสร้างและการโต้ตอบ (WCAG 2.2 AA Behavioral Requirements)
@@ -444,13 +444,13 @@ ARCHRON ตั้งเป้าผ่านมาตรฐาน **WCAG 2.2 Lev
 
 ## §12. Responsive Design (การออกแบบรองรับทุกขนาดหน้าจอ)
 
-- **Mobile-First CSS Architecture:** เขียนสไตล์ฐานสำหรับ `0–639px` ก่อน แล้วขยายด้วย `@media (min-width: 640px)` (Tablet), `@media (min-width: 1024px)` (Desktop), และ `@media (min-width: 1440px)` (Wide)
+- **Mobile-First CSS Architecture:** เขียนสไตล์ฐานสำหรับ `0-639px` ก่อน แล้วขยายด้วย `@media (min-width: 640px)` (Tablet), `@media (min-width: 1024px)` (Desktop), และ `@media (min-width: 1440px)` (Wide)
 - **Stepped Typography Scaling:** ใช้ Breakpoint เดียวกันที่ `1024px` เพื่อขยับจาก Mobile Type Scale (`16px` Body, `32px` H1) เป็น Desktop Type Scale (`17px` Body, `40px` H1) ทำให้พฤติกรรมคาดเดาได้แม่นยำกว่าการใช้สูตร `clamp()` หลายสูตรที่ไม่ตรงกันระหว่าง `globals.css` กับ `typography.css`
 - **Safe-Area Insets:** รองรับจอที่มี Notch และ Home Indicator บนมือถือด้วย `env(safe-area-inset-bottom)` / `env(safe-area-inset-top)` สำหรับ Mobile Tabbar และ Reading Controls Drawer
 - **Reading Dock & TOC Responsive Behavior:**
   - บนหน้าจอ `< 1024px`: ซ่อน Sticky Left TOC และ Floating Reading Dock ด้านขวา ย้ายการเข้าถึง TOC และ Reading Controls ไปที่ Drawer/Sheet ด้านล่างหรือหัวบทความ เพื่อไม่ให้บังคอลัมน์อ่าน `4 cols`
-  - บนหน้าจอ `1024px–1279px`: แสดง Left TOC + คอลัมน์กลาง `720px` + Reading Dock ด้านขวา
-  - บนหน้าจอ `>= 1280px` (`xl` / `1440px+`): แสดงครบทั้ง Left TOC, คอลัมน์กลาง `720px`–`760px`, และ Right Context Panel (Local Graph + Backlinks)
+  - บนหน้าจอ `1024px-1279px`: แสดง Left TOC + คอลัมน์กลาง `720px` + Reading Dock ด้านขวา
+  - บนหน้าจอ `>= 1280px` (`xl` / `1440px+`): แสดงครบทั้ง Left TOC, คอลัมน์กลาง `720px`-`760px`, และ Right Context Panel (Local Graph + Backlinks)
 - **การป้องกัน Horizontal Overflow:** ใช้ `overflow-x: clip` กับ `html, body` (ไม่ใช้ `overflow-x: hidden` เพื่อรักษาการทำงานของ `position: sticky` ใน TOC) และกำหนด `min-width: 0` ให้ Grid Children ทุกตัว
 
 ---
@@ -458,9 +458,9 @@ ARCHRON ตั้งเป้าผ่านมาตรฐาน **WCAG 2.2 Lev
 ## §13. Design Tokens (สัญญาโทเค็นระดับ CSS และ TypeScript)
 
 ### 13.1 ชั้นข้อมูลของ Design Tokens (3-Tier Token Architecture)
-1. **CSS Custom Properties (`src/design-system/tokens.css`, `themes.css`):** Single Source of Truth สำหรับเบราว์เซอร์ (รองรับตัวแปรอ้างอิงตาม Design Bible v1.0 §14–16 ทั้งหมด)
+1. **CSS Custom Properties (`src/design-system/tokens.css`, `themes.css`):** Single Source of Truth สำหรับเบราว์เซอร์ (รองรับตัวแปรอ้างอิงตาม Design Bible v1.0 §14-16 ทั้งหมด)
 2. **Tailwind v4 `@theme` Bridge (`src/design-system/tailwind-bridge.css`):** แมปโทเค็นสู่ยูทิลิตีของ Tailwind v4 ด้วยคำนำหน้า **`--*-ds-*`** (เช่น `--color-ds-ink`, `--color-ds-paper`, `--color-ds-bronze`, `--font-ds-sans`, `--font-ds-serif`, `--font-ds-mono`, `--spacing-ds-4`, `--radius-ds-md`) โดยวางให้ `@import` **ต่อท้าย `@import "tailwindcss";` ทันที** เมื่อเริ่มนำเข้าใน Phase 2+ เพื่อไม่ให้ชนกับยูทิลิตีเดิมใน `src/app/globals.css`
-3. **TypeScript Contract (`src/design-system/tokens.ts`, `contrast.ts`, `index.ts`):** ส่งออกค่าโทเค็นทั้งหมดในรูป `as const` objects พร้อม Union Types (`erasableSyntaxOnly: true` — ห้ามใช้ `enum`) และเครื่องมือคำนวณ/ตรวจสอบ WCAG 2.2 AA Contrast ที่ตรวจสอบความตรงกัน 1:1 กับไฟล์ CSS ผ่าน Vitest
+3. **TypeScript Contract (`src/design-system/tokens.ts`, `contrast.ts`, `index.ts`):** ส่งออกค่าโทเค็นทั้งหมดในรูป `as const` objects พร้อม Union Types (`erasableSyntaxOnly: true` - ห้ามใช้ `enum`) และเครื่องมือคำนวณ/ตรวจสอบ WCAG 2.2 AA Contrast ที่ตรวจสอบความตรงกัน 1:1 กับไฟล์ CSS ผ่าน Vitest
 
 ### 13.2 รายการโทเค็นหลัก (Canonical CSS Token Contract)
 - **Colors:** `--color-ink` (`#20201E`), `--color-paper` (`#F7F6F2`), `--color-white` (`#FFFFFF`), `--color-graphite` (`#454541`), `--color-stone` (`#8C8981`), `--color-line` (`#E4E1D9`), `--color-bronze` (`#9A8057`), `--color-bronze-dark` (`#76613F`), `--color-input-border` (`#D8D5CD`), `--color-success` (`#47745B`), `--color-warning` (`#A77B35`), `--color-danger` (`#A34F4A`), `--color-info` (`#526F8A`), `--color-disabled` (`#B9B7B0`)
@@ -510,25 +510,25 @@ src/design-system/
 
 ---
 
-## §15. Implementation Roadmap Phase 1–6 (แผนการพัฒนา 6 ระยะ)
+## §15. Implementation Roadmap Phase 1-6 (แผนการพัฒนา 6 ระยะ)
 
 | Phase | ชื่อระยะ | Deliverables หลัก | Entry Criteria | Exit Criteria | Dependencies |
 |---|---|---|---|---|---|
-| **Phase 1** | **Visual Foundation** *(รอบปัจจุบัน — Isolated)* | `docs/design-system/archron-design-bible-v1-architecture-plan.md`, `src/design-system/*.css` (6 ไฟล์), `src/design-system/*.ts` (3 ไฟล์), `tests/unit/design-system/*.test.ts` (3 ไฟล์) | Design Bible v1.0 Spec และ `AGENTS.md` Guardrails | `npm run test:unit`, `npx tsc --noEmit`, `npm run lint`, `npm run build` ผ่านทั้งหมด และ **โค้ดเดิม 0 ไฟล์ถูกแก้ไข (R3)** | ไม่มี (ทำงานแยกส่วนสมบูรณ์) |
+| **Phase 1** | **Visual Foundation** *(รอบปัจจุบัน - Isolated)* | `docs/design-system/archron-design-bible-v1-architecture-plan.md`, `src/design-system/*.css` (6 ไฟล์), `src/design-system/*.ts` (3 ไฟล์), `tests/unit/design-system/*.test.ts` (3 ไฟล์) | Design Bible v1.0 Spec และ `AGENTS.md` Guardrails | `npm run test:unit`, `npx tsc --noEmit`, `npm run lint`, `npm run build` ผ่านทั้งหมด และ **โค้ดเดิม 0 ไฟล์ถูกแก้ไข (R3)** | ไม่มี (ทำงานแยกส่วนสมบูรณ์) |
 | **Phase 2** | **Core UI Primitives** | `src/design-system/primitives/`: `Button` (S/M/L, 3 variants, no gradient), `Card` (20px pad, 6px radius, 0 shadow), `Input`/`Textarea`/`Select` (44px height, `#D8D5CD`), `Badge`, `Modal` (`560px`, focus trap, `Esc`), `Tabs` + Unit/A11y tests + `@import "./tailwind-bridge.css"` opt-in sandbox | Phase 1 ผ่าน Gate ทั้งหมด | ทุก Primitive ผ่าน Vitest + Keyboard/ARIA verification + ไม่มี Visual regression ในหน้าเดิม | Phase 1 (`tokens.css`, `tailwind-bridge.css`, `tokens.ts`, `contrast.ts`) |
 | **Phase 3** | **Page Templates** | 6 Page Template wrappers/layouts (`Home`, `Library`, `Discipline`, `Article`, `Learning`, `Reader`), การเปลี่ยน `next/font/google` ใน `src/app/layout.tsx` (ตามแผน §4.5), โครงสร้าง `.ds-foundation` opt-in ราย Route และ EDS 6-layer wrappers (`Identity`..`Navigation`) | Phase 2 Primitives พร้อมใช้งาน และตรวจ Bundle budget ของเว็บฟอนต์แล้ว | Route กลุ่มทดสอบ (เช่น `/articles/[slug]` และ `/concepts/[slug]`) เรนเดอร์ด้วยกริด 4/8/12 และฟอนต์ชุดใหม่ได้สมบูรณ์บน SSR/ISR | Phase 1 + Phase 2 |
 | **Phase 4** | **Reading Experience** | `ReadingSurface` (4 ธีม: Paper/White/Sepia/Dark), `ReadingControls` (Font Size `17px` default, Line Height `1.8`, Width `720px`/`760px`), 4 Reading Modes (`Standard`, `Focus`, `Distraction-Free`, `Study`), Reading Progress bar + TOC sync, ปรับปรุง `reading-page.tsx` และ `reading-dock.tsx` | Phase 3 Article/Reader Templates และ Font swap เสร็จสมบูรณ์ | สลับ 4 ธีมและ 4 โหมดได้โดยไม่เกิด FOUC/Layout shift; ทุกธีมผ่าน WCAG 2.2 AA; Persistence ทำงานถูกต้อง | Phase 2 + Phase 3 |
 | **Phase 5** | **Learning Experience** | ปรับโฉม `/constellation` (สีเส้น/โหนดตาม Palette ใหม่ + `Bronze`), `/reading-sets/[slug]` (Guided Paths), `/compare` (Comparative Matrix), `/timeline`, และ `/profile` (Academic Seals + Study Notes) | Phase 3 Page Templates และ Phase 4 Reading Experience เสถียร | โมดูลการเรียนรู้ทั้งหมดใช้โทเค็นจาก `src/design-system/` โดยตรง ไม่เหลือค่าสี VOS/Cardinal Red ค้าง | Phase 3 + Phase 4 |
-| **Phase 6** | **Quality Assurance & Legacy Retirement** | ตรวจสอบ WCAG 2.2 AA แบบ Automated + Manual Screen Reader/Keyboard, Playwright visual & responsive checks (`320px`, `640px`, `1024px`, `1440px`, Zoom `400%`), Performance & CLS budget, และถอดถอนไฟล์ CSS เก่าใน `src/app/*.css` ที่ย้ายครบแล้ว | Phase 1–5 ครบทุก Route ของระบบ | 0 Critical/Serious A11y issues, `npm run test`, `npm run test:unit`, `npm run lint`, `npm run build` ผ่าน 100%, ปิด Legacy CSS ได้สะอาด | Phase 1–5 |
+| **Phase 6** | **Quality Assurance & Legacy Retirement** | ตรวจสอบ WCAG 2.2 AA แบบ Automated + Manual Screen Reader/Keyboard, Playwright visual & responsive checks (`320px`, `640px`, `1024px`, `1440px`, Zoom `400%`), Performance & CLS budget, และถอดถอนไฟล์ CSS เก่าใน `src/app/*.css` ที่ย้ายครบแล้ว | Phase 1-5 ครบทุก Route ของระบบ | 0 Critical/Serious A11y issues, `npm run test`, `npm run test:unit`, `npm run lint`, `npm run build` ผ่าน 100%, ปิด Legacy CSS ได้สะอาด | Phase 1-5 |
 
 ### 15.1 การบริหารความเสี่ยง (Risk Mitigations Matrix)
 | ความเสี่ยง (Risk) | ผลกระทบ | มาตรการป้องกันและลดความเสี่ยง (Mitigation) |
 |---|---|---|
-| **`:root` CSS Variable Collision** ระหว่าง `src/app/*.css` เดิมกับ Design Bible v1.0 | สี/ฟอนต์/Spacing ในหน้าเดิมเพี้ยนทันทีหากนำเข้า CSS ใหม่ตรงๆ | Phase 1 แยกไฟล์โดยไม่ Import เข้า `src/app/globals.css`; Phase 2–3 ใช้ `.ds-foundation` scope และ `--*-ds-*` ใน `tailwind-bridge.css` |
+| **`:root` CSS Variable Collision** ระหว่าง `src/app/*.css` เดิมกับ Design Bible v1.0 | สี/ฟอนต์/Spacing ในหน้าเดิมเพี้ยนทันทีหากนำเข้า CSS ใหม่ตรงๆ | Phase 1 แยกไฟล์โดยไม่ Import เข้า `src/app/globals.css`; Phase 2-3 ใช้ `.ds-foundation` scope และ `--*-ds-*` ใน `tailwind-bridge.css` |
 | **Typography FOUT / Layout Shift** เมื่อสลับจาก 5 ฟอนต์เดิมเป็นฟอนต์ IBM Plex / Source Serif 4 | ค่า CLS พุ่งสูงหรือโหลดฟอนต์ภาษาไทยช้าบนมือถือ | ใช้ `next/font/google` พร้อม `display: "swap"`, จำกัดไม่เกิน 3 Families ต่อหน้าทั่วไป, Subset เฉพาะ `thai` + `latin` |
 | **Thai Diacritic Collision** จาก Negative Letter-Spacing | สระบน/วรรณยุกต์ซ้อนหรือขาดบนหัวข้อและย่อหน้า | บังคับ `letter-spacing: 0` บน `:lang(th)` body prose และใช้ `line-height: 1.8` เป็นฐาน |
 | **Contrast Failure บนปุ่ม/ลิงก์สี Bronze `#9A8057`** | ข้อความปกติบน Paper/White ไม่ผ่านเกณฑ์ AA `4.5:1` | แยกบทบาทเชิงสัญญาชัดเจน: ใช้ `#76613F` (`5.47:1`) สำหรับข้อความ/ลิงก์/ปุ่มทึบในธีมสว่าง และใช้ `#9A8057` (`4.64:1`) ในธีม Dark หรือเส้นขอบ UI |
-| **การแตะต้อง Global Chrome เกินขอบเขต (`AGENTS.md` Rule #2)** | กระทบ Navigation/Footer ทั่วทั้งเว็บไซต์โดยไม่ได้รับคำสั่ง | ยึดกฎ R3 อย่างเคร่งครัดใน Phase 1–2; ปรับ Chrome ใน Phase 3–6 เฉพาะเมื่อมีการอนุมัติแผนย้ายแต่ละขั้น |
+| **การแตะต้อง Global Chrome เกินขอบเขต (`AGENTS.md` Rule #2)** | กระทบ Navigation/Footer ทั่วทั้งเว็บไซต์โดยไม่ได้รับคำสั่ง | ยึดกฎ R3 อย่างเคร่งครัดใน Phase 1-2; ปรับ Chrome ใน Phase 3-6 เฉพาะเมื่อมีการอนุมัติแผนย้ายแต่ละขั้น |
 
 ---
 
@@ -542,7 +542,7 @@ src/design-system/
 | `--font-sans` | `Figtree` + `Prompt` | `"IBM Plex Sans Thai", "IBM Plex Sans", sans-serif` | ฟอนต์ UI ทั่วเว็บเปลี่ยนกะทันหันโดยที่ `layout.tsx` ยังไม่ได้โหลดฟอนต์ใหม่ |
 | `--font-serif` | `EB Garamond` + `Noto Serif Thai` | `"Noto Serif Thai", "Source Serif 4", serif` | หัวข้อเปลี่ยนไปใช้ Fallback serif หากยังไม่โหลด `Source Serif 4` |
 | `--font-mono` | `"JetBrains Mono", ...` | `"IBM Plex Mono", monospace` | ฟอนต์โค้ด/ตัวเลขเปลี่ยนทันที |
-| `--text-xs` .. `--text-4xl` | `typography.css` ใช้ `clamp(...)` ฐาน `15–16px` / `globals.css` ใช้ `clamp` อื่น | ค่าคงที่ `0.75rem` .. `2.5rem` (ฐาน `17px` สำหรับ `--text-base`) | ขนาดตัวอักษรหน้าเดิมทั้งหมดเปลี่ยนสัดส่วน |
+| `--text-xs` .. `--text-4xl` | `typography.css` ใช้ `clamp(...)` ฐาน `15-16px` / `globals.css` ใช้ `clamp` อื่น | ค่าคงที่ `0.75rem` .. `2.5rem` (ฐาน `17px` สำหรับ `--text-base`) | ขนาดตัวอักษรหน้าเดิมทั้งหมดเปลี่ยนสัดส่วน |
 | `--space-1` .. `--space-12` | `globals.css` ใช้ระบบ 8pt (`space-5: 1.5rem` = `24px`, `space-12: 8rem` = `128px`) | ฐาน 4px (`space-5: 20px`, `space-12: 48px`) | Padding/Margin หน้าที่อ้าง `--space-5`..`--space-12` หดตัวผิดรูป |
 | `--color-success/warning/info` | `#6AAA7A` / `#D4AA50` / `#7A8ABA` | `#47745B` / `#A77B35` / `#526F8A` | สี Badge/Alert ในหน้า Studio และ Admin เปลี่ยนโทน |
 | `--radius-sm` .. `--radius-lg` | `0.25rem` (`4px`), `0.5rem` (`8px`), `0.85rem` (`13.6px`) | `2px`, `4px`, `6px` | ความโค้งของ `.card-panel` และ Overlay เปลี่ยน |
@@ -553,7 +553,7 @@ src/design-system/
 ### 16.2 ตารางเทียบเคียงโทเค็น (Token-Mapping Table: Current → Design Bible v1.0)
 | หมวดหมู่ | ระบบเดิม (`globals.css` / `*.css` / `doc/design-tokens.json`) | ระบบใหม่ (Design Bible v1.0) | กลยุทธ์การย้าย |
 |---|---|---|---|
-| **Page Background** | `--color-bg: #F9F5F3` | `--color-paper: #F7F6F2` | ย้ายเป็น `--color-ds-paper` ใน Phase 2–3 |
+| **Page Background** | `--color-bg: #F9F5F3` | `--color-paper: #F7F6F2` | ย้ายเป็น `--color-ds-paper` ใน Phase 2-3 |
 | **Card Surface** | `--color-bg-card: #FFFFFF` | `--color-white: #FFFFFF` | ตรงกัน คงค่า `#FFFFFF` |
 | **Elevated Surface** | `--color-bg-elevated: #EDEBE9` | `--reader-surface` (`#EFECE5` / `#F7F6F2`) | แยกตาม Theme ใน `themes.css` |
 | **Borders** | `--color-border: #D7D5CD` / `#D7D5D3` | `--color-line: #E4E1D9`, `--color-input-border: #D8D5CD` | แยกขอบ Layout กับขอบ Input ชัดเจน |
@@ -565,21 +565,21 @@ src/design-system/
 | **Motion** | `--dur-fast: 200ms`, `--dur-base: 300ms`, `--dur-slow: 850ms` | `--duration-instant: 100ms`, `--duration-fast: 150ms`, `--duration-normal: 200ms`, `--duration-moderate: 300ms`, `--duration-slow: 300ms`, `--duration-slower: 400ms` | ลดความหน่วงจาก `850ms` เพื่อความฉับไวเชิงวิชาการ |
 
 ### 16.3 ลำดับขั้นการอยู่ร่วมกันและการย้ายระบบ (Coexistence & Migration Sequence)
-1. **Stage 0 (Phase 1 — สถานะปัจจุบัน):**  
+1. **Stage 0 (Phase 1 - สถานะปัจจุบัน):**  
    `src/design-system/` ดำรงอยู่แบบ **Isolated 100%** ไม่มีไฟล์ใดใน `src/app/` ทำการ `@import` เพื่อรับประกันความเสถียรของ Production และกฎ R3
-2. **Stage 1 (Phase 2 — Opt-in Bridge & Scoped Tokens):**  
+2. **Stage 1 (Phase 2 - Opt-in Bridge & Scoped Tokens):**  
    - สร้าง Alias/Bridge ใน `src/design-system/tailwind-bridge.css` ด้วยคำนำหน้า `--*-ds-*` (ไม่ชน `--color-bg`, `--space-*`, `--text-*` ของเดิม) และนำเข้าหลัง `@import "tailwindcss";` เฉพาะเมื่อพร้อมเปิดใช้ Design System Primitives
    - ในหน้า Sandbox หรือคอมโพเนนต์ใหม่ ให้ครอบด้วยคลาส **`.ds-foundation`** และใช้คลาส `.ds-*` (`.ds-grid`, `.ds-container`, `.ds-prose`, `.ds-reading-surface`) แทนการปล่อยให้กฎ Base รั่วไปที่ `:root` ทั่วเว็บ
-3. **Stage 2 (Phase 3 — Route-by-Route Adoption & Font Swap):**  
+3. **Stage 2 (Phase 3 - Route-by-Route Adoption & Font Swap):**  
    - อัปเดต `src/app/layout.tsx` เพื่อโหลด `IBM_Plex_Sans_Thai`, `IBM_Plex_Sans`, `Noto_Serif_Thai`, `Source_Serif_4`, `IBM_Plex_Mono` (คง Alias ชั่วคราวให้ `--font-heading`, `--font-body`, `--font-ui` ของหน้าเดิมยังอ่านออกระหว่างทยอยย้าย)
    - ย้ายทีละกลุ่ม Route โดยเริ่มจาก **Article & Concept Reading Routes** (`/articles/[slug]`, `/concepts/[slug]`) → **Library Routes** (`/articles`, `/concepts`, `/search`, `/discover`) → **Learning Routes** (`/reading-sets`, `/constellation`, `/profile`) → **Home & Studio** (`/`, `/studio/editor`)
-4. **Stage 3 (Phase 4–5 — Reading & Learning Unification):**  
+4. **Stage 3 (Phase 4-5 - Reading & Learning Unification):**  
    - ผูก `ReadingPage` และ `ReadingDock` เข้ากับ `[data-reading-theme]` ครบ 4 ธีม และ Reading Controls ทั้ง 4 โหมด
-5. **Stage 4 (Phase 6 — Legacy CSS Retirement):**  
+5. **Stage 4 (Phase 6 - Legacy CSS Retirement):**  
    - เมื่อทุก Route ถูกหุ้มหรือย้ายสู่ `.ds-foundation` / `--*-ds-*` ครบ 100% จึงยุบเลิกไฟล์ CSS เดิมที่ซ้ำซ้อนใน `src/app/` ได้แก่ `spacing.css`, `typography.css`, `grid.css`, `motion.css`, `containers.css`, `layout.css`, `cards.css`, `buttons.css`, `inputs.css`, `responsive.css` และ `doc/design-tokens.json` (เก็บเฉพาะสิ่งที่จำเป็นใน `globals.css` ที่ผสานกับ `src/design-system/`)
 
 ### 16.4 แผนสำรองและการย้อนกลับแบบ Zero-Downtime (Zero-Downtime Rollback Plan)
 เนื่องจากสถาปัตยกรรมแยกโฟลเดอร์ `src/design-system/` ออกจากโค้ดหลักอย่างชัดเจนตั้งแต่ Phase 1:
-- **ระดับ Route (Instant Component Rollback):** หากพบความผิดปกติของ Layout หรือ Contrast บน Route ใดหลังเปิดใช้งานใน Phase 3–5 สามารถถอด Wrapper `.ds-foundation` / `[data-reading-theme]` หรือสลับ Route นั้นกลับไปใช้ Component/CSS เดิมได้ภายใน 1 Commit โดยไม่กระทบ Route อื่น
+- **ระดับ Route (Instant Component Rollback):** หากพบความผิดปกติของ Layout หรือ Contrast บน Route ใดหลังเปิดใช้งานใน Phase 3-5 สามารถถอด Wrapper `.ds-foundation` / `[data-reading-theme]` หรือสลับ Route นั้นกลับไปใช้ Component/CSS เดิมได้ภายใน 1 Commit โดยไม่กระทบ Route อื่น
 - **ระดับระบบฟอนต์ (Font Rollback):** ระหว่าง Stage 2 ให้คงตัวแปรฟอนต์ชุดเดิมไว้ชั่วคราวใน `layout.tsx` (Dual-variable bridge) จนกว่า Verification ใน Phase 6 จะผ่านครบทุก Viewport จึงค่อยลบ Loader เก่าออก
 - **ระดับการ Deploy:** ทุก Phase ต้องผ่านการตรวจสอบ `npm run test:unit`, `npx tsc --noEmit`, `npm run lint`, และ `npm run build` ก่อน Merge ลง `main` เสมอ หากเกิด Incident หลัง Deploy สามารถ `git revert` Commit ของ Phase นั้นได้ทันทีโดยไม่มี Database Schema หรือ RLS Migration ผูกติดอยู่

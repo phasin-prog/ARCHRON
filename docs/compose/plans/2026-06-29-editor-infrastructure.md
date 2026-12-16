@@ -26,7 +26,7 @@ import { createClient } from "@supabase/supabase-js";
 
 /**
  * Server-side: get Clerk userId + create Supabase client with Clerk JWT.
- * Use in Server Actions / API routes only — never in client components.
+ * Use in Server Actions / API routes only - never in client components.
  */
 export async function getAuthedSupabase() {
   const { userId, getToken } = await auth();
@@ -178,7 +178,7 @@ import { addRevision, getRevisions } from "@/lib/content/entries-db";
 import type { EditorDraft } from "@/lib/content/publish-validation";
 import { invalidateEntry } from "@/lib/cache/cache";
 
-// E7 — revalidate public pages after publish
+// E7 - revalidate public pages after publish
 export async function revalidatePublic(slug: string) {
   revalidatePath("/articles");
   revalidatePath("/concepts");
@@ -392,7 +392,7 @@ Replace the `handlePublish` function (around line 175-218):
   async function handlePublish() {
     setPublishTried(true);
     if (!userId) {
-      showError("ยังไม่ได้เข้าสู่ระบบ — เผยแพร่ไม่ได้");
+      showError("ยังไม่ได้เข้าสู่ระบบ - เผยแพร่ไม่ได้");
       return;
     }
     if (!canSave) {
@@ -400,12 +400,12 @@ Replace the `handlePublish` function (around line 175-218):
       return;
     }
     if (!canPublish(getPublishChecklist(draft))) {
-      showError("ยังเผยแพร่ไม่ได้ — ทำรายการใน Publish Checklist ให้ครบก่อน");
+      showError("ยังเผยแพร่ไม่ได้ - ทำรายการใน Publish Checklist ให้ครบก่อน");
       return;
     }
     if (deadLinks.length > 0) {
       showError(
-        `พบลิงก์เสีย (dead links) ${deadLinks.length} รายการ: ${deadLinks.join(", ")} — แก้หรือลบก่อนเผยแพร่`,
+        `พบลิงก์เสีย (dead links) ${deadLinks.length} รายการ: ${deadLinks.join(", ")} - แก้หรือลบก่อนเผยแพร่`,
       );
       return;
     }
@@ -435,7 +435,7 @@ import { useAuth, useUser, UserButton } from "@clerk/nextjs";
 
 - [ ] **Step 7: Update MyContentSearch to not pass supabase**
 
-The `<MyContentSearch>` component currently receives `supabase` prop. Check if it needs updating — if it uses the supabase client directly, it needs to be migrated too. For now, keep it as-is if it works with the existing client, or update it to use Server Actions.
+The `<MyContentSearch>` component currently receives `supabase` prop. Check if it needs updating - if it uses the supabase client directly, it needs to be migrated too. For now, keep it as-is if it works with the existing client, or update it to use Server Actions.
 
 - [ ] **Step 8: Commit**
 
@@ -488,7 +488,7 @@ export async function getPublicEntries(): Promise<ContentEntry[]> {
         return fromDb.length > 0 ? fromDb : null;
       });
     } catch {
-      // DB เข้าถึงไม่ได้ — ใช้ static แทน
+      // DB เข้าถึงไม่ได้ - ใช้ static แทน
     }
   }
   return staticPublished();
@@ -503,7 +503,7 @@ export async function getPublicEntryBySlug(
         return getPublishedEntryBySlug(slug);
       });
     } catch {
-      // DB เข้าถึงไม่ได้ — fallback ไป static
+      // DB เข้าถึงไม่ได้ - fallback ไป static
     }
   }
   return getStaticEntryBySlug(slug) ?? null;

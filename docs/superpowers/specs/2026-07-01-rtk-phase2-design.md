@@ -1,7 +1,7 @@
-# RTK Phase 2 — Metadata Retrieval Architecture (Design Spec)
+# RTK Phase 2 - Metadata Retrieval Architecture (Design Spec)
 
 - **Date:** 2026-07-01
-- **Scope:** Full spec + implementation (overrides `AGENTS.md` Rule 7 for this work — explicit user authorization given)
+- **Scope:** Full spec + implementation (overrides `AGENTS.md` Rule 7 for this work - explicit user authorization given)
 - **Status:** Approved (all 5 design sections), pending implementation
 
 ---
@@ -11,9 +11,9 @@
 The RTK Phase 2 spec (provided in the task prompt) defines a metadata retrieval architecture for minimizing retrieval latency while maximizing relevant context. It describes Cloudflare R2 (storage), Supabase PostgreSQL (metadata), and Upstash Redis (cache) as the three systems, with MCP as the only entry point.
 
 This codebase (Archron) **already has** all three infrastructural primitives:
-- Cloudflare R2 — `lib/storage/` (`r2-client.ts`, `upload.ts`, `delete.ts`, `read.ts`), env `R2_*` present
-- Upstash Redis — `lib/cache/` (`redis.ts`, `cache.ts` with `cached<T>()` helper), env `UPSTASH_REDIS_REST_*` present
-- Supabase — `lib/supabase/`, schema has `entries` / `entry_revisions` / `profiles` / `comments` / `page_views`
+- Cloudflare R2 - `lib/storage/` (`r2-client.ts`, `upload.ts`, `delete.ts`, `read.ts`), env `R2_*` present
+- Upstash Redis - `lib/cache/` (`redis.ts`, `cache.ts` with `cached<T>()` helper), env `UPSTASH_REDIS_REST_*` present
+- Supabase - `lib/supabase/`, schema has `entries` / `entry_revisions` / `profiles` / `comments` / `page_views`
 
 **Missing (greenfield) for RTK Phase 2:**
 - `library` / `chunks` tables in Supabase (no schema, no migrations)
@@ -31,7 +31,7 @@ This codebase (Archron) **already has** all three infrastructural primitives:
 | Ranking | Postgres FTS (`tsvector` + `ts_rank` + GIN, `simple` config) |
 | Auth | Clerk session (same as app) |
 | Implementation scope | All 8 tools + ingestion + cache in one pass |
-| Architecture approach | **Approach A — Derived Chunk Table** (chunks = derived index of entries; entries remain source of truth) |
+| Architecture approach | **Approach A - Derived Chunk Table** (chunks = derived index of entries; entries remain source of truth) |
 
 ---
 
@@ -79,7 +79,7 @@ RTK Phase 2 is a metadata index layer sitting on top of the existing Archron app
 
 ### Data Model
 
-#### Table `library` — document-level metadata
+#### Table `library` - document-level metadata
 
 Maps 1:1 to `entries` where `status='published'`, via `entry_id` FK.
 
@@ -95,13 +95,13 @@ Maps 1:1 to `entries` where `status='published'`, via `entry_id` FK.
 | `language` | text | `'th'` (Thai-first) |
 | `author` | text | entries.author_name |
 | `token_count` | int | total tokens across all chunks |
-| `hash` | text | sha256(body_markdown) — change detection |
+| `hash` | text | sha256(body_markdown) - change detection |
 | `r2_key` | text | key of full doc in R2 (optional, used by getLibrary) |
 | `fts` | tsvector | generated column: title+slug+tags+summary (weighted) |
 | `updated_at` | timestamptz | |
 | `indexed_at` | timestamptz | last refresh |
 
-#### Table `chunks` — chunk-level metadata
+#### Table `chunks` - chunk-level metadata
 
 Split by heading in `body_markdown`.
 
@@ -119,13 +119,13 @@ Split by heading in `body_markdown`.
 
 ### RLS
 
-- `library` + `chunks`: **read public** (anon + authenticated) — these mirror published entries, consistent with the existing `entries_select` policy that exposes published rows.
-- **Write only via service role** (server-side ingestion) — no insert/update/delete policies for client roles.
+- `library` + `chunks`: **read public** (anon + authenticated) - these mirror published entries, consistent with the existing `entries_select` policy that exposes published rows.
+- **Write only via service role** (server-side ingestion) - no insert/update/delete policies for client roles.
 - `library.entry_id` FK with `on delete cascade`: entry deleted → library + chunks removed automatically.
 
 ### FTS configuration
 
-- Use `simple` configuration (not `thai`) — Supabase typically lacks a thai dictionary; `simple` splits on whitespace/punctuation, which works reasonably for Thai.
+- Use `simple` configuration (not `thai`) - Supabase typically lacks a thai dictionary; `simple` splits on whitespace/punctuation, which works reasonably for Thai.
 - GIN index on `library.fts` and `chunks.fts`.
 - `searchLibrary()` query: `WHERE fts @@ plainto_tsquery('simple', $q) ORDER BY ts_rank(fts, q) DESC`.
 
@@ -181,7 +181,7 @@ Weight A (title) > B (slug/tags) > C (summary) → `ts_rank` scores by priority 
 
 ### Retrieval Flow (RTK spec compliance)
 
-Every read tool follows this order — never reversed:
+Every read tool follows this order - never reversed:
 
 ```
 searchLibrary(q)
@@ -191,7 +191,7 @@ Step 1: Redis Cache (rtk:search:lib:{q}:{limit})
   │ HIT → return immediately ✅
   │ MISS ↓
   ▼
-Step 2: Supabase — searchLibrary query
+Step 2: Supabase - searchLibrary query
   SELECT id,title,slug,summary,category,tags,token_count
   FROM library
   WHERE fts @@ plainto_tsquery('simple', $q)
@@ -211,7 +211,7 @@ Step 6: Return Context + write cache (fire-and-forget)
 ### Context limits enforcement
 
 - `limit` default 5, hard max 8 (tool rejects `limit > 8` with `InvalidParams`).
-- `getChunk` returns exactly 1 chunk — to get more, call again (incremental retrieval).
+- `getChunk` returns exactly 1 chunk - to get more, call again (incremental retrieval).
 - No tool returns an entire library.
 
 ---
@@ -224,13 +224,13 @@ All new files live under `lib/rtk/`:
 
 ```
 lib/rtk/
-├── ingest.ts          — chunking + upsert library/chunks + R2 writes
-├── chunker.ts         — pure function: markdown → Chunk[]
-├── tokens.ts          — token estimation (no heavy tokenizer)
-├── search.ts          — query helpers (searchLibrary/searchChunks/searchRelated)
-├── cache.ts           — RTK cache keys + warm/invalidate
+├── ingest.ts          - chunking + upsert library/chunks + R2 writes
+├── chunker.ts         - pure function: markdown → Chunk[]
+├── tokens.ts          - token estimation (no heavy tokenizer)
+├── search.ts          - query helpers (searchLibrary/searchChunks/searchRelated)
+├── cache.ts           - RTK cache keys + warm/invalidate
 ├── mcp/
-│   ├── server.ts      — create McpServer + register 8 tools
+│   ├── server.ts      - create McpServer + register 8 tools
 │   ├── tools/
 │   │   ├── search-library.ts
 │   │   ├── search-chunks.ts
@@ -240,13 +240,13 @@ lib/rtk/
 │   │   ├── get-related.ts
 │   │   ├── warm-cache.ts
 │   │   └── refresh-library.ts
-│   └── auth.ts        — Clerk session → Supabase RLS client
-└── types.ts           — LibraryMeta, ChunkMeta, Chunk, etc.
+│   └── auth.ts        - Clerk session → Supabase RLS client
+└── types.ts           - LibraryMeta, ChunkMeta, Chunk, etc.
 ```
 
 ### Chunking Algorithm (heading-based)
 
-`chunker.ts` — pure function, no side effects, independently testable:
+`chunker.ts` - pure function, no side effects, independently testable:
 
 ```typescript
 type RawChunk = {
@@ -260,15 +260,15 @@ export function chunkByHeading(markdown: string): RawChunk[]
 ```
 
 **Logic:**
-1. Split into lines; scan for `^#{2,3}\s` (`##` or `###` — single `#` is treated as title, not a section).
+1. Split into lines; scan for `^#{2,3}\s` (`##` or `###` - single `#` is treated as title, not a section).
 2. Each heading starts a new chunk; content before the first heading = preamble chunk (`heading=null`).
 3. Each chunk stores heading text (stripped of `#`) + content under the heading until the next heading.
 4. **Merge rule:** a chunk shorter than 150 tokens is merged into the previous chunk (unless it is the first chunk).
-5. **Split rule:** a chunk exceeding 800 tokens is split further at paragraph breaks (`\n\n`) — sub-chunks keep the same heading + increment `chunk_no`.
+5. **Split rule:** a chunk exceeding 800 tokens is split further at paragraph breaks (`\n\n`) - sub-chunks keep the same heading + increment `chunk_no`.
 
 ### Token Estimation
 
-`tokens.ts` — does not use tiktoken (heavy + inaccurate for Thai):
+`tokens.ts` - does not use tiktoken (heavy + inaccurate for Thai):
 
 ```typescript
 // Thai: ~1 token ≈ 1.5 characters (heuristic)
@@ -277,7 +277,7 @@ export function chunkByHeading(markdown: string): RawChunk[]
 export function estimateTokens(text: string): number
 ```
 
-Accuracy ±15% — sufficient for metadata + limit checks (not used for billing).
+Accuracy ±15% - sufficient for metadata + limit checks (not used for billing).
 
 ### refreshLibrary(slug?) flow
 
@@ -304,7 +304,7 @@ refreshLibrary(slug?)
 
 ### Trigger Points
 
-Ingestion is hooked into the points where entries change — no cron needed:
+Ingestion is hooked into the points where entries change - no cron needed:
 
 | Hook location | Event | Action |
 |---|---|---|
@@ -312,7 +312,7 @@ Ingestion is hooked into the points where entries change — no cron needed:
 | `upsertEntryRow()` in `lib/content/entries-db.ts` | published entry edited | `refreshLibrary(slug)` (if status='published') |
 | `deleteEntry()` in `lib/content/entries-db.ts` | entry deleted | FK cascade removes library+chunks + `invalidateRTK(slug)` |
 
-**Non-blocking:** refresh runs fire-and-forget — does not block the user response (entry saved successfully → refresh runs in the background; if it fails, only log, does not affect the user).
+**Non-blocking:** refresh runs fire-and-forget - does not block the user response (entry saved successfully → refresh runs in the background; if it fails, only log, does not affect the user).
 
 ### R2 layout
 
@@ -331,7 +331,7 @@ rtk/                          ← new prefix, does not collide with media/upload
 Uses the existing `lib/storage/upload.ts` (S3-compatible putObject).
 
 **`library.r2_key` semantics:** This field holds the R2 key for the entry's **full document markdown** (used by `getLibrary()` when a caller wants the whole doc rather than chunks). It is populated as follows:
-- If the entry already has a non-null `r2_content_key` (e.g. schools/thinkers imported via `import-schools.ts`), `library.r2_key` reuses that same key — no duplicate storage.
+- If the entry already has a non-null `r2_content_key` (e.g. schools/thinkers imported via `import-schools.ts`), `library.r2_key` reuses that same key - no duplicate storage.
 - Otherwise, ingestion writes the full `body_markdown` to `rtk/docs/{slug}.md` and stores that key. Chunk content is always written separately under `rtk/chunks/{library_id}/{chunk_no}.md`, independent of `library.r2_key`.
 
 ---
@@ -352,7 +352,7 @@ rtk:                          ← new namespace
 └── related:{slug}:{limit}    TTL 300s
 ```
 
-**File:** `lib/rtk/cache.ts` — wraps `redisGet`/`redisSet`/`redisDel`/`redisDelPattern` with the `rtk:` prefix.
+**File:** `lib/rtk/cache.ts` - wraps `redisGet`/`redisSet`/`redisDel`/`redisDelPattern` with the `rtk:` prefix.
 
 ### Cache rules
 
@@ -361,7 +361,7 @@ rtk:                          ← new namespace
 | Read tools (search/get) | Check cache → HIT return / MISS query DB → write cache fire-and-forget |
 | `refreshLibrary` | **Invalidate** all `rtk:*` keys for affected slug + pattern delete `rtk:search:*` + `rtk:recent:*` |
 | `warmCache` | Pre-populate: run getChunk/getLibrary for target slugs → write results to cache |
-| Redis unavailable | **Graceful fallback** — skip cache, query DB directly (mirrors the existing `cache.ts` that checks `hasRedis()`) |
+| Redis unavailable | **Graceful fallback** - skip cache, query DB directly (mirrors the existing `cache.ts` that checks `hasRedis()`) |
 
 ### Cache invalidation matrix
 
@@ -379,26 +379,26 @@ rtk:                          ← new namespace
 
 | Failure | Behavior | MCP error code |
 |---|---|---|
-| Clerk auth fails (no/invalid session) | 401 + tools not exposed | — (HTTP) |
+| Clerk auth fails (no/invalid session) | 401 + tools not exposed | - (HTTP) |
 | Supabase query error | Return MCP error, log to console | `Internal error` |
 | R2 read error (getChunk) | Return chunk meta without content + `error: "content_unavailable"` field | Tool returns partial |
-| Redis error | Skip cache, query DB (never block on cache) | — (transparent) |
+| Redis error | Skip cache, query DB (never block on cache) | - (transparent) |
 | `refreshLibrary` partial fail (1 entry fails) | Continue the rest, return `{reindexed, chunks, errors: [{slug, reason}]}` | Tool returns partial |
 | `limit > 8` | Reject before query | `InvalidParams` |
-| Empty query `q` | Return `[]` (no error) | — |
-| Slug not found | Return `null` | — |
+| Empty query `q` | Return `[]` (no error) | - |
+| Slug not found | Return `null` | - |
 
 ### Non-blocking refresh safety
 
-Because refresh runs fire-and-forget after publish — if it fails, the entry is still published normally, but library/chunks may be stale. Mitigations:
+Because refresh runs fire-and-forget after publish - if it fails, the entry is still published normally, but library/chunks may be stale. Mitigations:
 1. Wrap refresh in try/catch that logs errors without throwing.
-2. Expose `refreshLibrary(slug)` as an MCP tool — users/admins can re-run on demand.
+2. Expose `refreshLibrary(slug)` as an MCP tool - users/admins can re-run on demand.
 3. hash check (sha256) prevents redundant reindex when content is unchanged.
 
 ### Concurrency
 
-- If refresh overlaps (user edits an entry twice in quick succession) — the hash check makes the second call a no-op if content is unchanged.
-- If content differs — both run; the later write wins at upsert (last-write-wins) — acceptable because hash guarantees final consistency.
+- If refresh overlaps (user edits an entry twice in quick succession) - the hash check makes the second call a no-op if content is unchanged.
+- If content differs - both run; the later write wins at upsert (last-write-wins) - acceptable because hash guarantees final consistency.
 
 ---
 
@@ -427,11 +427,11 @@ The project currently uses **Playwright** for e2e tests (`npm test` → `playwri
 
 #### MCP tool tests
 
-Manual smoke test with an MCP client (e.g. ZCode calling the tool live) after deploy — not automated in CI because it requires a Clerk session + live Supabase.
+Manual smoke test with an MCP client (e.g. ZCode calling the tool live) after deploy - not automated in CI because it requires a Clerk session + live Supabase.
 
 #### Existing Playwright suite
 
-Unaffected — RTK touches no UI; everything is under `/api/mcp` + `lib/rtk/`. No page component changes.
+Unaffected - RTK touches no UI; everything is under `/api/mcp` + `lib/rtk/`. No page component changes.
 
 ### File Inventory
 
@@ -464,14 +464,14 @@ Unaffected — RTK touches no UI; everything is under `/api/mcp` + `lib/rtk/`. N
 | `package.json` | add `@modelcontextprotocol/sdk`, `zod`, `vitest` (devDep) |
 | `lib/content/draft-db.ts` | add `refreshLibrary(slug)` call after `publishEntry()` (fire-and-forget) |
 | `lib/content/entries-db.ts` | add `refreshLibrary(slug)` call after `upsertEntryRow()` if published; `invalidateRTK()` after `deleteEntry()` |
-| `.env.example` | (no new env — uses existing CLERK + SUPABASE + UPSTASH + R2) |
+| `.env.example` | (no new env - uses existing CLERK + SUPABASE + UPSTASH + R2) |
 
 #### NOT touched (guardrail compliance)
 
 - ❌ `site-header.tsx`, `site-footer.tsx`, `app/layout.tsx`, `app/template.tsx` (Rule 2)
 - ❌ No new pages/routes outside `/api/mcp` (Rule 1)
 - ❌ No brand/identity change (Rule 5)
-- ❌ No existing schema change — only adds new tables (Rule 7, authorized)
+- ❌ No existing schema change - only adds new tables (Rule 7, authorized)
 - ❌ No secrets in code (Rule 8)
 
 ### Rollout Plan
@@ -479,7 +479,7 @@ Unaffected — RTK touches no UI; everything is under `/api/mcp` + `lib/rtk/`. N
 | Step | Action | Verification |
 |---|---|---|
 | 1 | Add dependencies: `@modelcontextprotocol/sdk`, `zod`, `vitest` (dev) | `npm install` succeeds |
-| 2 | Create migration `rtk_phase2.sql` — run in Supabase SQL Editor | tables + indexes + RLS created |
+| 2 | Create migration `rtk_phase2.sql` - run in Supabase SQL Editor | tables + indexes + RLS created |
 | 3 | Implement `lib/rtk/` (chunker → tokens → ingest → search → cache) | unit tests green |
 | 4 | Wire hooks in `draft-db.ts` + `entries-db.ts` | build passes |
 | 5 | Implement MCP server + 8 tools + `/api/mcp/route.ts` | build passes |
@@ -499,7 +499,7 @@ Unaffected — RTK touches no UI; everything is under `/api/mcp` + `lib/rtk/`. N
 | Upstash Redis caches search/metadata/chunks | `rtk:` namespace with TTL'd keys |
 | MCP is the only entry point, 8 allowed APIs | `/api/mcp` exposes exactly the 8 named tools |
 | Retrieval order: Redis → Supabase → rank → select chunks → R2 → return | Enforced in every read tool's handler |
-| Context limits: 1–5 chunks preferred, max 8 | `limit` default 5, hard max 8 |
+| Context limits: 1-5 chunks preferred, max 8 | `limit` default 5, hard max 8 |
 | Search strategy priority: title → slug → tags → heading → summary | FTS weighted columns A/B/C + chunk heading FTS |
 | Chunk policy: chunks have library_id, chunk_no, summary, token_count, r2_key | All present in `chunks` table |
 | Cache policy: metadata, recent searches, chunk content, popular docs | `rtk:lib:*`, `rtk:search:*`, `rtk:chunk:*`, `rtk:recent:*` keys |

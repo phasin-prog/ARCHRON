@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { putRecord } from "@/lib/persistence/indexed-db";
 
-// ตัวติดตาม "อ่านจบ" อัตโนมัติ (ไม่มีปุ่มกด — Decisions ข้อ 2)
+// ตัวติดตาม "อ่านจบ" อัตโนมัติ (ไม่มีปุ่มกด - Decisions ข้อ 2)
 // เงื่อนไข: เลื่อนถึง sentinel ท้ายเนื้อหา (IntersectionObserver) และ
 //           ค้างหน้าครบเวลาขั้นต่ำ (dwell) → เรียก server action หนึ่งครั้ง
 // กันยิงซ้ำ: ref ภายในหน้า + sessionStorage per-slug
@@ -34,7 +34,7 @@ export function ReadCompletionTracker({
         return;
       }
     } catch {
-      // sessionStorage อาจถูกปิด — เดินหน้าต่อโดยไม่ persist
+      // sessionStorage อาจถูกปิด - เดินหน้าต่อโดยไม่ persist
     }
 
     const maybeFire = () => {
@@ -88,6 +88,6 @@ export function ReadCompletionTracker({
     };
   }, [slug, contentType]);
 
-  // sentinel ล่องหน — วางไว้ท้ายเนื้อหา
+  // sentinel ล่องหน - วางไว้ท้ายเนื้อหา
   return <div ref={sentinelRef} aria-hidden="true" className="h-px w-full" />;
 }

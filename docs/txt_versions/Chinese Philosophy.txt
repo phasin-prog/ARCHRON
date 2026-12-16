@@ -15,15 +15,15 @@ Laozi / Lao-tzu
 Daodejing / Tao Te Ching
 หมายเหตุ: ตัวตนทางประวัติศาสตร์ของ Laozi มีปัญหาเรื่องตำนานและ attribution ต้องใช้แบบระวัง
 แนวคิดสำคัญ:
-Dao / 道 — ทาง, วิถี, ระเบียบลึกของธรรมชาติและความเป็นไป
-De / 德 — พลังคุณธรรม / potency / virtue ที่เกิดจากการสอดคล้องกับ Dao
-Wu Wei / 無為 — ไม่ฝืน, ไม่กระทำแบบบังคับ, action without coercive forcing
-Ziran / 自然 — ความเป็นไปเอง / self-so / natural spontaneity
-Wu / 無 — ความว่าง / non-being / no-thing ในฐานะพื้นที่ให้สิ่งต่าง ๆ เกิดขึ้น
-Softness over Hardness — ความอ่อนสามารถชนะความแข็ง
-Return / Fan / 反 — การหวนกลับสู่รากเดิม
-Simplicity / Pu / 樸 — ความเรียบง่ายดิบก่อนถูกเจียระไนด้วยระบบสังคม
-Non-domination — การปกครองที่ดีไม่ใช่การควบคุมทุกสิ่ง
+Dao / 道 - ทาง, วิถี, ระเบียบลึกของธรรมชาติและความเป็นไป
+De / 德 - พลังคุณธรรม / potency / virtue ที่เกิดจากการสอดคล้องกับ Dao
+Wu Wei / 無為 - ไม่ฝืน, ไม่กระทำแบบบังคับ, action without coercive forcing
+Ziran / 自然 - ความเป็นไปเอง / self-so / natural spontaneity
+Wu / 無 - ความว่าง / non-being / no-thing ในฐานะพื้นที่ให้สิ่งต่าง ๆ เกิดขึ้น
+Softness over Hardness - ความอ่อนสามารถชนะความแข็ง
+Return / Fan / 反 - การหวนกลับสู่รากเดิม
+Simplicity / Pu / 樸 - ความเรียบง่ายดิบก่อนถูกเจียระไนด้วยระบบสังคม
+Non-domination - การปกครองที่ดีไม่ใช่การควบคุมทุกสิ่ง
 Britannica อธิบายว่า dao เป็นแนวคิดพื้นฐานของปรัชญาจีน แปลได้หลายชั้น เช่น way, path, course, speech, method และใน Daoism มักสัมพันธ์กับธรรมชาติที่แปรเปลี่ยนเองอย่าง ziran และกับ wu ในฐานะไม่ใช่สิ่งเฉพาะใด ๆ แต่เป็น matrix ที่สิ่งต่าง ๆ เกิดขึ้นและดับไป (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Laozi เหมาะกับบทความเรื่อง flow, non-forcing, letting go, psyche as river, softness, inner return, minimalism, anti-overcontrol
@@ -31,17 +31,17 @@ Laozi เหมาะกับบทความเรื่อง flow, non-for
 Laozi ทำให้การเปลี่ยนแปลงไม่ใช่การบังคับตัวเองให้กลายเป็นคนใหม่ แต่คือการเลิกฝืนกระแสชีวิตจนจิตเริ่มกลับไปสู่จังหวะที่ลึกกว่า ego
 Zhuangzi / Chuang-tzu
 ผลงานหลัก:
-Zhuangzi — โดยเฉพาะ Inner Chapters มักถูกถือว่าเก่าและสำคัญที่สุด
+Zhuangzi - โดยเฉพาะ Inner Chapters มักถูกถือว่าเก่าและสำคัญที่สุด
 แนวคิดสำคัญ:
-Free and Easy Wandering / Xiaoyao You — การล่องไปอย่างอิสระ ไม่ติดกรอบคับแคบของตัวตน
-Transformation of Things / Wuhua — สิ่งทั้งหลายเปลี่ยนรูปกันไป ไม่ควรถูกจับแข็ง
-Perspectivism — สิ่งที่จริงในมุมหนึ่ง อาจไม่จริงในอีกมุมหนึ่ง
-Dream of the Butterfly — ความไม่มั่นคงของเส้นแบ่งระหว่างตัวตน ความฝัน และความจริง
-Fasting of the Mind / Xinzhai — ทำให้ heart-mind ว่างจากเสียงรบกวนของความยึดติด
-Sitting in Forgetfulness / Zuowang — การนั่งลืมตัวตน/บทบาท/กรอบรู้
-Skill Stories — เช่น Cook Ding: ทักษะที่ทำงานผ่านการสอดคล้องกับ Dao ไม่ใช่ฝืนด้วย ego
-Critique of Fixed Language — ภาษาและการแบ่งหมวดทำให้จิตติดกับโลกที่แข็งเกินจริง
-Anti-Rigid Morality — ต่อต้านคุณธรรมแบบท่องจำที่ตัดขาดจากชีวิตจริง
+Free and Easy Wandering / Xiaoyao You - การล่องไปอย่างอิสระ ไม่ติดกรอบคับแคบของตัวตน
+Transformation of Things / Wuhua - สิ่งทั้งหลายเปลี่ยนรูปกันไป ไม่ควรถูกจับแข็ง
+Perspectivism - สิ่งที่จริงในมุมหนึ่ง อาจไม่จริงในอีกมุมหนึ่ง
+Dream of the Butterfly - ความไม่มั่นคงของเส้นแบ่งระหว่างตัวตน ความฝัน และความจริง
+Fasting of the Mind / Xinzhai - ทำให้ heart-mind ว่างจากเสียงรบกวนของความยึดติด
+Sitting in Forgetfulness / Zuowang - การนั่งลืมตัวตน/บทบาท/กรอบรู้
+Skill Stories - เช่น Cook Ding: ทักษะที่ทำงานผ่านการสอดคล้องกับ Dao ไม่ใช่ฝืนด้วย ego
+Critique of Fixed Language - ภาษาและการแบ่งหมวดทำให้จิตติดกับโลกที่แข็งเกินจริง
+Anti-Rigid Morality - ต่อต้านคุณธรรมแบบท่องจำที่ตัดขาดจากชีวิตจริง
 SEP วาง Laozi และ Zhuangzi เป็นบุคคล/ข้อความตั้งต้นของ Daoism เชิงปรัชญา และชี้ว่า Daoism มีลักษณะวิจารณ์กรอบ Confucian-Mohist ที่เน้น human/social dao มากเกินไป โดยหันกลับไปถามถึง natural dao และความเป็นไปของสิ่งต่าง ๆ ในธรรมชาติ (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Zhuangzi เหมาะมากกับบทความเรื่อง identity fluidity, dream, transformation, ego looseness, symbolic play, language trap, not overthinking
@@ -52,15 +52,15 @@ Confucius / Kongzi
 Analects / Lunyu
 หมายเหตุ: เป็นบันทึกคำพูด บทสนทนา และเรื่องเล่าของ Confucius กับศิษย์ ไม่ใช่งานที่เขาเขียนเป็นระบบแบบปรัชญาตะวันตก
 แนวคิดสำคัญ:
-Ren / 仁 — ความเป็นมนุษย์, humaneness, benevolence
-Li / 禮 — ritual, propriety, form of conduct
-Yi / 義 — ความถูกต้องเหมาะสมทางศีลธรรม
-Junzi / 君子 — บุคคลผู้มีคุณธรรม / exemplary person
-Xiao / 孝 — filial piety / ความกตัญญูและความสัมพันธ์ระหว่างรุ่น
-Self-Cultivation — การฝึกตนผ่านการกระทำซ้ำในความสัมพันธ์
-Rectification of Names — ชื่อ บทบาท และการกระทำต้องสอดคล้องกัน
-Moral Education — การเรียนรู้เพื่อกลายเป็นคน ไม่ใช่แค่รู้ข้อมูล
-Ritual as Human Formation — พิธีกรรมไม่ใช่ของปลอม แต่เป็นรูปที่ฝึกใจ
+Ren / 仁 - ความเป็นมนุษย์, humaneness, benevolence
+Li / 禮 - ritual, propriety, form of conduct
+Yi / 義 - ความถูกต้องเหมาะสมทางศีลธรรม
+Junzi / 君子 - บุคคลผู้มีคุณธรรม / exemplary person
+Xiao / 孝 - filial piety / ความกตัญญูและความสัมพันธ์ระหว่างรุ่น
+Self-Cultivation - การฝึกตนผ่านการกระทำซ้ำในความสัมพันธ์
+Rectification of Names - ชื่อ บทบาท และการกระทำต้องสอดคล้องกัน
+Moral Education - การเรียนรู้เพื่อกลายเป็นคน ไม่ใช่แค่รู้ข้อมูล
+Ritual as Human Formation - พิธีกรรมไม่ใช่ของปลอม แต่เป็นรูปที่ฝึกใจ
 Confucius ถูก SEP อธิบายว่าเป็นทั้งครู ที่ปรึกษา นักปฏิรูป และสัญลักษณ์ใหญ่ของวัฒนธรรมเอเชียตะวันออก โดย Analects เก็บภาพของเขาในหลายมิติ และกลายเป็นฐานของแนวคิดสำคัญอย่าง ritual, virtue, relation และ moral cultivation (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Confucius เหมาะกับบทความเรื่อง relational self, role, ritual, discipline, moral habit, family system, ethical formation
@@ -70,18 +70,18 @@ Mencius / Mengzi
 ผลงานหลัก:
 Mengzi / Mencius
 แนวคิดสำคัญ:
-Human Nature is Good / Xing Shan — ธรรมชาติมนุษย์มีแนวโน้มไปสู่ความดี
-Four Sprouts / Siduan — เมล็ดอ่อนของคุณธรรม 4 อย่าง
+Human Nature is Good / Xing Shan - ธรรมชาติมนุษย์มีแนวโน้มไปสู่ความดี
+Four Sprouts / Siduan - เมล็ดอ่อนของคุณธรรม 4 อย่าง
 compassion → ren
 shame/disdain → yi
 respect/deference → li
 approval/disapproval → zhi
-Heart-Mind / Xin — ใจ-จิตในฐานะที่ตั้งของทั้งความรู้สึกและการรู้
-Moral Cultivation as Nourishing — คุณธรรมต้องถูกหล่อเลี้ยงเหมือนต้นกล้า
-Extension of Care — ขยายความเมตตาจากใกล้ไปไกล
-Moral Emotion — อารมณ์บางชนิดเป็นต้นทางของคุณธรรม ไม่ใช่ศัตรูของเหตุผล
-Benevolent Government — ผู้ปกครองต้องดูแลประชาชน ไม่ใช่แค่ปกครองด้วยอำนาจ
-Great Man / Da Ren — คนที่ไม่สูญเสีย heart-mind เดิมของตน
+Heart-Mind / Xin - ใจ-จิตในฐานะที่ตั้งของทั้งความรู้สึกและการรู้
+Moral Cultivation as Nourishing - คุณธรรมต้องถูกหล่อเลี้ยงเหมือนต้นกล้า
+Extension of Care - ขยายความเมตตาจากใกล้ไปไกล
+Moral Emotion - อารมณ์บางชนิดเป็นต้นทางของคุณธรรม ไม่ใช่ศัตรูของเหตุผล
+Benevolent Government - ผู้ปกครองต้องดูแลประชาชน ไม่ใช่แค่ปกครองด้วยอำนาจ
+Great Man / Da Ren - คนที่ไม่สูญเสีย heart-mind เดิมของตน
 SEP ระบุว่า Mencius เป็น “Second Sage” ของ Confucianism และเป็นที่รู้จักจากข้อเสนอว่า human nature is good โดยไม่ได้หมายความว่ามนุษย์ทุกคนดีสมบูรณ์ตั้งแต่เกิด แต่หมายถึงทุกคนมี “sprouts” หรือแนวโน้มเริ่มต้นของคุณธรรมที่ต้องถูกหล่อเลี้ยงให้เติบโต (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Mencius เหมาะกับบทความเรื่อง moral emotion, compassion, shame, character growth, wounded goodness, inner seed
@@ -91,15 +91,15 @@ Xunzi
 ผลงานหลัก:
 Xunzi
 แนวคิดสำคัญ:
-Human Nature is Bad / Xing E — ธรรมชาติที่ติดตัวมา ถ้าปล่อยตามแรงดิบ จะนำไปสู่ความวุ่นวาย
-Artifice / Wei — ความดีเกิดจากการฝึก การสร้าง การขัดเกลา ไม่ใช่ปล่อยตามธรรมชาติ
-Ritual / Li — พิธีกรรมเป็นเทคโนโลยีทางสังคมที่จัดรูปความปรารถนา
-Music / Yue — ดนตรีช่วยปรับอารมณ์และสร้างความกลมกลืน
-Learning and Teachers — มนุษย์ต้องอาศัยครู แบบอย่าง และวัฒนธรรม
-Rectification of Names — ภาษาต้องถูกจัดให้แม่นเพื่อไม่ให้สังคมสับสน
-Heaven / Tian as Nature — Heaven ไม่ใช่ผู้ตัดสินศีลธรรมแบบมีเจตจำนง
-Heart-Mind Discipline — xin ต้องถูกฝึกให้ว่าง เป็นหนึ่ง และสงบ
-External Models — คนไม่ควรมองหาคุณธรรมในใจอย่างเดียว แต่ต้องอาศัยแบบแผนภายนอก
+Human Nature is Bad / Xing E - ธรรมชาติที่ติดตัวมา ถ้าปล่อยตามแรงดิบ จะนำไปสู่ความวุ่นวาย
+Artifice / Wei - ความดีเกิดจากการฝึก การสร้าง การขัดเกลา ไม่ใช่ปล่อยตามธรรมชาติ
+Ritual / Li - พิธีกรรมเป็นเทคโนโลยีทางสังคมที่จัดรูปความปรารถนา
+Music / Yue - ดนตรีช่วยปรับอารมณ์และสร้างความกลมกลืน
+Learning and Teachers - มนุษย์ต้องอาศัยครู แบบอย่าง และวัฒนธรรม
+Rectification of Names - ภาษาต้องถูกจัดให้แม่นเพื่อไม่ให้สังคมสับสน
+Heaven / Tian as Nature - Heaven ไม่ใช่ผู้ตัดสินศีลธรรมแบบมีเจตจำนง
+Heart-Mind Discipline - xin ต้องถูกฝึกให้ว่าง เป็นหนึ่ง และสงบ
+External Models - คนไม่ควรมองหาคุณธรรมในใจอย่างเดียว แต่ต้องอาศัยแบบแผนภายนอก
 SEP อธิบายว่า Xunzi เป็นหนึ่งในนักคิดใหญ่ของยุค Warring States และถูกมองใหม่ในยุคปัจจุบันว่าเป็นนักปรัชญาจีนที่สำคัญมาก ไม่ใช่แค่ “คนที่เถียง Mencius ว่ามนุษย์เลว” เท่านั้น; เขาเน้น ritual, music, education, naming และ heart-mind ในฐานะกลไกฝึกมนุษย์ให้กลายเป็นคนดี (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Xunzi สำคัญมากกับเว็บ เพราะเขาเตือนว่า การเป็นตัวเองตามธรรมชาติ อาจไม่พอ
@@ -111,14 +111,14 @@ Wang Bi
 Commentary on Daodejing
 Commentary on Yijing / Classic of Changes
 แนวคิดสำคัญ:
-Xuanxue / Learning of the Mysterious — กระแส Neo-Daoist / metaphysical reinterpretation
-Dao as Wu — Dao ถูกอ่านผ่านความว่าง/ไม่เป็นสิ่งเฉพาะ
-Ben / Root — รากหรือฐานลึกของสิ่งทั้งหลาย
-Mo / Branches — สิ่งปรากฏที่แตกออกจากราก
-Non-being and Being — ความสัมพันธ์ระหว่าง wu กับ you
-Simplicity and Governance — การปกครองที่ดีต้องไม่แทรกแซงเกินจำเป็น
-Commentarial Philosophy — ปรัชญาผ่านการอธิบายคัมภีร์
-Daoist Metaphysics + Confucian Order — ผสานความว่างเชิง Daoist กับระเบียบทางสังคม
+Xuanxue / Learning of the Mysterious - กระแส Neo-Daoist / metaphysical reinterpretation
+Dao as Wu - Dao ถูกอ่านผ่านความว่าง/ไม่เป็นสิ่งเฉพาะ
+Ben / Root - รากหรือฐานลึกของสิ่งทั้งหลาย
+Mo / Branches - สิ่งปรากฏที่แตกออกจากราก
+Non-being and Being - ความสัมพันธ์ระหว่าง wu กับ you
+Simplicity and Governance - การปกครองที่ดีต้องไม่แทรกแซงเกินจำเป็น
+Commentarial Philosophy - ปรัชญาผ่านการอธิบายคัมภีร์
+Daoist Metaphysics + Confucian Order - ผสานความว่างเชิง Daoist กับระเบียบทางสังคม
 Britannica ระบุว่า Wang Bi เสียชีวิตตั้งแต่อายุเพียง 23 ปี แต่เขียน commentary สำคัญต่อ Daodejing และ Yijing และมีบทบาทในการนำ metaphysics เข้าสู่ความคิดจีน โดยตีความ Dao ผ่านแนวคิด nothingness / benwu (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Wang Bi เหมาะกับบทความเรื่อง void, root, symbolic emptiness, source, metaphysical minimalism, interpretation of Dao
@@ -130,15 +130,15 @@ Commentaries on the Four Books
 Reflections on Things at Hand
 งานเขียนและจดหมายจำนวนมากในสาย Neo-Confucianism
 แนวคิดสำคัญ:
-Li / 理 — principle / pattern / ระเบียบเชิงหลักการ
-Qi / 氣 — vital material force / พลัง-สสารที่ทำให้สิ่งเป็นรูปเฉพาะ
-Investigation of Things / Gewu — ศึกษาสิ่งต่าง ๆ เพื่อเข้าถึง principle
-Self-Cultivation through Study — การเรียนรู้เป็นส่วนหนึ่งของการฝึกจริยธรรม
-Sincerity / Cheng — ความจริงใจที่ทำให้ความรู้ทางศีลธรรมดำรงอยู่จริง
-Human Nature as Li — ธรรมชาติมนุษย์มีรากใน principle
-Obscuration by Qi — qi ที่ขุ่นมัวทำให้คุณธรรมไม่ปรากฏเต็ม
-Four Books Orthodoxy — ทำให้ Four Books กลายเป็นฐานการศึกษาขงจื๊อ
-Moral Metaphysics — ontology, psychology และ ethics ถูกผูกเข้าด้วยกัน
+Li / 理 - principle / pattern / ระเบียบเชิงหลักการ
+Qi / 氣 - vital material force / พลัง-สสารที่ทำให้สิ่งเป็นรูปเฉพาะ
+Investigation of Things / Gewu - ศึกษาสิ่งต่าง ๆ เพื่อเข้าถึง principle
+Self-Cultivation through Study - การเรียนรู้เป็นส่วนหนึ่งของการฝึกจริยธรรม
+Sincerity / Cheng - ความจริงใจที่ทำให้ความรู้ทางศีลธรรมดำรงอยู่จริง
+Human Nature as Li - ธรรมชาติมนุษย์มีรากใน principle
+Obscuration by Qi - qi ที่ขุ่นมัวทำให้คุณธรรมไม่ปรากฏเต็ม
+Four Books Orthodoxy - ทำให้ Four Books กลายเป็นฐานการศึกษาขงจื๊อ
+Moral Metaphysics - ontology, psychology และ ethics ถูกผูกเข้าด้วยกัน
 SEP อธิบายว่า Zhu Xi มองการฝึกตนทางจริยธรรมผ่านการตั้งปณิธานเป็น junzi และวางระบบ Neo-Confucianism โดยผูก human nature, li, qi, study, sincerity และ moral cultivation เข้าด้วยกัน (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Zhu Xi เหมาะกับบทความเรื่อง pattern, principle, moral study, self-cultivation, clarity/turbidity, psyche as li + qi
@@ -150,14 +150,14 @@ Instructions for Practical Living
 Inquiry on the Great Learning
 จดหมาย บทสนทนา และคำสอนที่ศิษย์รวบรวม
 แนวคิดสำคัญ:
-Mind is Principle / Xin ji Li — principle ไม่ได้อยู่ไกลนอกใจ
-Innate Knowing / Liangzhi — ความรู้ทางศีลธรรมเดิมในใจ
-Unity of Knowing and Acting / Zhi Xing He Yi — รู้จริงต้องแสดงออกเป็นการกระทำ
-Critique of Externalist Study — วิจารณ์การค้น principle นอกตัวจนลืมใจ
-Sincerity of Will — เจตจำนงต้องตรงกับความรู้ทางศีลธรรม
-Moral Awakening — การตื่นรู้ทางจริยธรรมเกิดในชีวิตจริง ไม่ใช่แค่ตำรา
-Active Self-Cultivation — ฝึกใจผ่านการกระทำต่อโลก
-Anti-Bookish Moralism — รู้มากแต่ไม่ทำ = ยังไม่รู้จริง
+Mind is Principle / Xin ji Li - principle ไม่ได้อยู่ไกลนอกใจ
+Innate Knowing / Liangzhi - ความรู้ทางศีลธรรมเดิมในใจ
+Unity of Knowing and Acting / Zhi Xing He Yi - รู้จริงต้องแสดงออกเป็นการกระทำ
+Critique of Externalist Study - วิจารณ์การค้น principle นอกตัวจนลืมใจ
+Sincerity of Will - เจตจำนงต้องตรงกับความรู้ทางศีลธรรม
+Moral Awakening - การตื่นรู้ทางจริยธรรมเกิดในชีวิตจริง ไม่ใช่แค่ตำรา
+Active Self-Cultivation - ฝึกใจผ่านการกระทำต่อโลก
+Anti-Bookish Moralism - รู้มากแต่ไม่ทำ = ยังไม่รู้จริง
 SEP ระบุว่า Wang Yangming เป็นรัฐบุรุษ แม่ทัพ และนักปรัชญา Neo-Confucian คนสำคัญ ผู้วิจารณ์ Zhu Xi และโด่งดังจากหลัก unity of knowing and acting โดยเขายืนยันว่าคนที่ “รู้แต่ไม่ทำ” ยังไม่รู้จริงในความหมายทางศีลธรรม (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Wang Yangming โคตรเหมาะกับโปรเจกต์ของสินเรื่อง ลด AI / กลับมาคิดเอง / ไม่ใช่แค่รู้ แต่ต้องทำจริง

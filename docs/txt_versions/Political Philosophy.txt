@@ -10,14 +10,14 @@ Plato
 ผลงานหลัก:
 Republic, Laws, Statesman, Gorgias, Apology
 แนวคิดสำคัญ:
-Justice as Harmony — ความยุติธรรมคือแต่ละส่วนทำหน้าที่ของตนอย่างถูกที่
-Tripartite Soul and City — เมืองกับวิญญาณสะท้อนกัน: reason / spirit / appetite
-Philosopher-King — ผู้ปกครองควรรู้ความดี ไม่ใช่แค่มีอำนาจ
-Noble Lie — myth ทางการเมืองที่ใช้จัดระเบียบเมือง
-Critique of Democracy — ประชาธิปไตยอาจเสื่อมเป็น mob desire ถ้าไร้ปัญญา
-Tyranny as Psychic Disorder — ทรราชไม่ใช่แค่ปัญหาการเมือง แต่เป็นจิตที่ถูก appetite ครอบงำ
-Education of Guardians — การเมืองเริ่มจากการสร้าง soul ของพลเมือง
-Justice in Soul / Justice in City — เมืองยุติธรรมต้องสัมพันธ์กับวิญญาณที่ยุติธรรม
+Justice as Harmony - ความยุติธรรมคือแต่ละส่วนทำหน้าที่ของตนอย่างถูกที่
+Tripartite Soul and City - เมืองกับวิญญาณสะท้อนกัน: reason / spirit / appetite
+Philosopher-King - ผู้ปกครองควรรู้ความดี ไม่ใช่แค่มีอำนาจ
+Noble Lie - myth ทางการเมืองที่ใช้จัดระเบียบเมือง
+Critique of Democracy - ประชาธิปไตยอาจเสื่อมเป็น mob desire ถ้าไร้ปัญญา
+Tyranny as Psychic Disorder - ทรราชไม่ใช่แค่ปัญหาการเมือง แต่เป็นจิตที่ถูก appetite ครอบงำ
+Education of Guardians - การเมืองเริ่มจากการสร้าง soul ของพลเมือง
+Justice in Soul / Justice in City - เมืองยุติธรรมต้องสัมพันธ์กับวิญญาณที่ยุติธรรม
 ใน Republic Plato ตั้งคำถามว่า “ชีวิตที่ยุติธรรมดีกว่าชีวิตอยุติธรรมหรือไม่” แล้วใช้เมืองในอุดมคติเป็นกระจกขยายเพื่ออธิบาย justice ในตัวมนุษย์ โดยเชื่อมการเมืองกับโครงสร้างของ soul อย่างแน่นมาก (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Plato เหมาะกับบทความเรื่อง political soul, collective psyche, tyranny, moral education, justice as psychic order
@@ -27,14 +27,14 @@ Aristotle
 ผลงานหลัก:
 Politics, Nicomachean Ethics, Constitution of the Athenians, Rhetoric
 แนวคิดสำคัญ:
-Human as Political Animal — มนุษย์เป็นสัตว์การเมือง
-Polis — เมืองรัฐในฐานะพื้นที่ที่มนุษย์บรรลุชีวิตที่ดีร่วมกัน
-Common Good — รัฐที่ดีต้องมุ่งความดีร่วม ไม่ใช่ประโยชน์ของผู้ปกครอง
-Citizenship — พลเมืองคือผู้มีส่วนร่วมในการตัดสินและปกครอง
-Constitutional Analysis — วิเคราะห์รูปแบบรัฐหลายชนิด
-Correct / Deviant Regimes — ระบอบที่มุ่ง common good กับระบอบที่มุ่งประโยชน์เฉพาะกลุ่ม
-Middle Class Stability — ชนชั้นกลางช่วยลดความสุดโต่งทางการเมือง
-Politics as Extension of Ethics — การเมืองคือเงื่อนไขของชีวิตที่ดี ไม่ใช่แค่อำนาจ
+Human as Political Animal - มนุษย์เป็นสัตว์การเมือง
+Polis - เมืองรัฐในฐานะพื้นที่ที่มนุษย์บรรลุชีวิตที่ดีร่วมกัน
+Common Good - รัฐที่ดีต้องมุ่งความดีร่วม ไม่ใช่ประโยชน์ของผู้ปกครอง
+Citizenship - พลเมืองคือผู้มีส่วนร่วมในการตัดสินและปกครอง
+Constitutional Analysis - วิเคราะห์รูปแบบรัฐหลายชนิด
+Correct / Deviant Regimes - ระบอบที่มุ่ง common good กับระบอบที่มุ่งประโยชน์เฉพาะกลุ่ม
+Middle Class Stability - ชนชั้นกลางช่วยลดความสุดโต่งทางการเมือง
+Politics as Extension of Ethics - การเมืองคือเงื่อนไขของชีวิตที่ดี ไม่ใช่แค่อำนาจ
 Aristotle ใช้คำว่า polis เป็นแกนของการเมือง และมองว่า political science เกี่ยวข้องกับการจัดชุมชนให้มนุษย์ใช้ชีวิตดีได้จริง ไม่ใช่แค่การครองอำนาจหรือรักษาความสงบแบบว่างเปล่า (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Aristotle เหมาะกับบทความเรื่อง community, civic virtue, common good, character and politics, law as condition of flourishing
@@ -44,14 +44,14 @@ Thomas Hobbes
 ผลงานหลัก:
 Leviathan, De Cive, The Elements of Law
 แนวคิดสำคัญ:
-State of Nature — ภาวะก่อนอำนาจรัฐที่มนุษย์อยู่ในความไม่มั่นคง
-War of All against All — เมื่อไม่มีอำนาจกลาง ความหวาดระแวงอาจทำให้ทุกคนเป็นภัยต่อกัน
-Fear of Violent Death — ความกลัวตายเป็นแรงก่อรัฐ
-Social Contract — มนุษย์ยอมมอบอำนาจบางส่วนเพื่อได้ความสงบ
-Sovereign Power — อำนาจสูงสุดที่รักษาสันติภาพ
-Covenant — ข้อตกลงที่ต้องมีอำนาจบังคับจึงไม่เป็นแค่คำพูด
-Security before Liberty — ความปลอดภัยเป็นเงื่อนไขก่อนเสรีภาพ
-Political Order as Artificial Person — รัฐเป็นบุคคลประดิษฐ์ที่รวมเจตจำนงคนจำนวนมาก
+State of Nature - ภาวะก่อนอำนาจรัฐที่มนุษย์อยู่ในความไม่มั่นคง
+War of All against All - เมื่อไม่มีอำนาจกลาง ความหวาดระแวงอาจทำให้ทุกคนเป็นภัยต่อกัน
+Fear of Violent Death - ความกลัวตายเป็นแรงก่อรัฐ
+Social Contract - มนุษย์ยอมมอบอำนาจบางส่วนเพื่อได้ความสงบ
+Sovereign Power - อำนาจสูงสุดที่รักษาสันติภาพ
+Covenant - ข้อตกลงที่ต้องมีอำนาจบังคับจึงไม่เป็นแค่คำพูด
+Security before Liberty - ความปลอดภัยเป็นเงื่อนไขก่อนเสรีภาพ
+Political Order as Artificial Person - รัฐเป็นบุคคลประดิษฐ์ที่รวมเจตจำนงคนจำนวนมาก
 Hobbes เป็นหนึ่งในผู้วางราก social contract theory สมัยใหม่ และ Leviathan เสนอว่าคนที่อยู่ในภาวะไร้อำนาจกลางย่อมมีเหตุผลให้ยอมตั้ง sovereign เพื่อหนีความไม่มั่นคงและความรุนแรง (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Hobbes เหมาะกับบทความเรื่อง fear, security, authoritarian desire, political anxiety, trauma and control
@@ -61,14 +61,14 @@ John Locke
 ผลงานหลัก:
 Two Treatises of Government, A Letter Concerning Toleration, An Essay Concerning Human Understanding
 แนวคิดสำคัญ:
-Natural Rights — สิทธิในชีวิต เสรีภาพ และทรัพย์สิน
-Natural Law — กฎศีลธรรมที่มีอยู่ก่อนรัฐ
-Consent of the Governed — รัฐชอบธรรมได้จากความยินยอมของผู้ถูกปกครอง
-Limited Government — รัฐต้องจำกัดอำนาจเพื่อคุ้มครองสิทธิ
-Right of Resistance — รัฐที่ละเมิดสิทธิอาจถูกต่อต้านและเปลี่ยนได้
-Property and Labor — ทรัพย์สินสัมพันธ์กับแรงงานและการถือครอง
-Toleration — การอยู่ร่วมของความเชื่อต่างกัน
-Public Good — อำนาจรัฐต้องรับใช้ประโยชน์สาธารณะ
+Natural Rights - สิทธิในชีวิต เสรีภาพ และทรัพย์สิน
+Natural Law - กฎศีลธรรมที่มีอยู่ก่อนรัฐ
+Consent of the Governed - รัฐชอบธรรมได้จากความยินยอมของผู้ถูกปกครอง
+Limited Government - รัฐต้องจำกัดอำนาจเพื่อคุ้มครองสิทธิ
+Right of Resistance - รัฐที่ละเมิดสิทธิอาจถูกต่อต้านและเปลี่ยนได้
+Property and Labor - ทรัพย์สินสัมพันธ์กับแรงงานและการถือครอง
+Toleration - การอยู่ร่วมของความเชื่อต่างกัน
+Public Good - อำนาจรัฐต้องรับใช้ประโยชน์สาธารณะ
 Locke เสนอว่ามนุษย์โดยธรรมชาติเสรีและเท่าเทียม รัฐจึงมีหน้าที่คุ้มครองสิทธิพื้นฐาน เช่น life, liberty, property และถ้ารัฐล้มเหลวในหน้าที่นี้ ประชาชนมีเหตุผลในการต่อต้านหรือเปลี่ยนรัฐบาล (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Locke เหมาะกับบทความเรื่อง rights, consent, personhood, legal subject, freedom, abuse of authority
@@ -78,14 +78,14 @@ Jean-Jacques Rousseau
 ผลงานหลัก:
 The Social Contract, Discourse on the Origin of Inequality, Discourse on Political Economy, Émile
 แนวคิดสำคัญ:
-General Will — เจตจำนงร่วมที่มุ่ง common good
-Social Contract — สัญญาที่ทำให้คนอยู่ร่วมกันโดยยังรักษาเสรีภาพเชิงศีลธรรม
-Natural Freedom vs Civil Freedom — เสรีภาพตามธรรมชาติกับเสรีภาพของพลเมือง
-Moral Freedom — เสรีภาพจากการถูกตัณหา/แรงดิบลาก
-Inequality — ความไม่เท่าเทียมจำนวนมากเกิดจากสถาบันสังคม
-Amour de soi / Amour-propre — รักตนแบบธรรมชาติ vs ตัวตนที่ถูกสายตาสังคมบิด
-Corruption by Society — สังคมอาจทำให้มนุษย์หลงสถานะ เปรียบเทียบ และแปลกแยก
-Popular Sovereignty — อำนาจอธิปไตยอยู่ที่ประชาชนในฐานะองค์รวม
+General Will - เจตจำนงร่วมที่มุ่ง common good
+Social Contract - สัญญาที่ทำให้คนอยู่ร่วมกันโดยยังรักษาเสรีภาพเชิงศีลธรรม
+Natural Freedom vs Civil Freedom - เสรีภาพตามธรรมชาติกับเสรีภาพของพลเมือง
+Moral Freedom - เสรีภาพจากการถูกตัณหา/แรงดิบลาก
+Inequality - ความไม่เท่าเทียมจำนวนมากเกิดจากสถาบันสังคม
+Amour de soi / Amour-propre - รักตนแบบธรรมชาติ vs ตัวตนที่ถูกสายตาสังคมบิด
+Corruption by Society - สังคมอาจทำให้มนุษย์หลงสถานะ เปรียบเทียบ และแปลกแยก
+Popular Sovereignty - อำนาจอธิปไตยอยู่ที่ประชาชนในฐานะองค์รวม
 Rousseau ตั้งคำถามหลักใน The Social Contract ว่าจะ reconcile เสรีภาพของปัจเจกกับอำนาจของรัฐได้อย่างไร และเสนอว่า legitimacy ของรัฐต้องสัมพันธ์กับ general will ที่มุ่ง common good ไม่ใช่ผลรวมของความอยากส่วนตัว (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Rousseau เหมาะกับบทความเรื่อง social self, comparison, shame, inequality, political alienation, collective will
@@ -95,14 +95,14 @@ Karl Marx
 ผลงานหลัก:
 Economic and Philosophic Manuscripts of 1844, The German Ideology, The Communist Manifesto, Capital, Grundrisse, Critique of the Gotha Programme
 แนวคิดสำคัญ:
-Alienation — มนุษย์แปลกแยกจากแรงงาน ผลผลิต ตนเอง และผู้อื่น
-Class Struggle — ประวัติศาสตร์สังคมจำนวนมากขับเคลื่อนด้วยความขัดแย้งทางชนชั้น
-Capitalism — ระบบที่แรงงานถูกจัดภายใต้ทุนและการสะสมมูลค่า
-Exploitation — การดึง surplus จากแรงงาน
-Ideology — ระบบความคิดที่ทำให้ความสัมพันธ์อำนาจดูเป็นธรรมชาติ
-Commodity Fetishism — สินค้าดูเหมือนมีอำนาจในตัว ทั้งที่ซ่อนความสัมพันธ์แรงงาน
-Historical Materialism — โครงสร้างวัตถุ เศรษฐกิจ และการผลิตมีผลต่อรูปชีวิตสังคม
-Praxis — การเปลี่ยนโลก ไม่ใช่แค่ตีความโลก
+Alienation - มนุษย์แปลกแยกจากแรงงาน ผลผลิต ตนเอง และผู้อื่น
+Class Struggle - ประวัติศาสตร์สังคมจำนวนมากขับเคลื่อนด้วยความขัดแย้งทางชนชั้น
+Capitalism - ระบบที่แรงงานถูกจัดภายใต้ทุนและการสะสมมูลค่า
+Exploitation - การดึง surplus จากแรงงาน
+Ideology - ระบบความคิดที่ทำให้ความสัมพันธ์อำนาจดูเป็นธรรมชาติ
+Commodity Fetishism - สินค้าดูเหมือนมีอำนาจในตัว ทั้งที่ซ่อนความสัมพันธ์แรงงาน
+Historical Materialism - โครงสร้างวัตถุ เศรษฐกิจ และการผลิตมีผลต่อรูปชีวิตสังคม
+Praxis - การเปลี่ยนโลก ไม่ใช่แค่ตีความโลก
 Marx ไม่ได้เป็นแค่นักปฏิวัติทางการเมือง แต่เป็นนักปรัชญาที่เขียนเรื่อง alienation, history, capitalism, ideology, morality, state และ human flourishing อย่างมีอิทธิพลมาก โดยงานยุคต้นของเขาเด่นเรื่อง alienation ในฐานะ social ill ของมนุษย์ในสังคมทุนนิยม (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Marx เหมาะกับบทความเรื่อง alienation, ideology, consumer self, labor, class trauma, capitalism and psyche
@@ -112,14 +112,14 @@ John Stuart Mill
 ผลงานหลัก:
 On Liberty, Utilitarianism, The Subjection of Women, Considerations on Representative Government
 แนวคิดสำคัญ:
-Liberty Principle — เสรีภาพเป็นเงื่อนไขของการพัฒนามนุษย์
-Harm Principle — จำกัดเสรีภาพได้เมื่อป้องกัน harm ต่อผู้อื่น
-Tyranny of the Majority — สังคมประชาธิปไตยก็อาจกดทับปัจเจกได้
-Individuality — มนุษย์ต้องมีพื้นที่ทดลองชีวิตของตนเอง
-Free Speech — ความเห็นผิดยังมีประโยชน์ต่อการตรวจความจริง
-Experiments in Living — ชีวิตเป็นพื้นที่ทดลองรูปแบบการอยู่
-Women’s Equality — วิจารณ์ระบบชายเป็นใหญ่
-Representative Government — การเมืองที่ดีต้องให้พลเมืองมีส่วนร่วมและพัฒนา capacity
+Liberty Principle - เสรีภาพเป็นเงื่อนไขของการพัฒนามนุษย์
+Harm Principle - จำกัดเสรีภาพได้เมื่อป้องกัน harm ต่อผู้อื่น
+Tyranny of the Majority - สังคมประชาธิปไตยก็อาจกดทับปัจเจกได้
+Individuality - มนุษย์ต้องมีพื้นที่ทดลองชีวิตของตนเอง
+Free Speech - ความเห็นผิดยังมีประโยชน์ต่อการตรวจความจริง
+Experiments in Living - ชีวิตเป็นพื้นที่ทดลองรูปแบบการอยู่
+Women’s Equality - วิจารณ์ระบบชายเป็นใหญ่
+Representative Government - การเมืองที่ดีต้องให้พลเมืองมีส่วนร่วมและพัฒนา capacity
 Mill แยกความต่างระหว่าง harm กับ mere offense และมองว่าอำนาจสังคมหรือรัฐจะจำกัดเสรีภาพได้เมื่อมีเหตุเรื่องการป้องกัน harm ต่อผู้อื่น ไม่ใช่เพียงเพราะคนส่วนใหญ่ไม่ชอบ ไม่พอใจ หรือเห็นว่าชีวิตแบบนั้นไม่เหมาะสม (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Mill เหมาะกับบทความเรื่อง freedom, individuality, censorship, social pressure, gender, moral conformity
@@ -129,14 +129,14 @@ John Rawls
 ผลงานหลัก:
 A Theory of Justice, Political Liberalism, The Law of Peoples, Justice as Fairness: A Restatement
 แนวคิดสำคัญ:
-Justice as Fairness — ความยุติธรรมในฐานะความเป็นธรรม
-Original Position — สถานการณ์สมมติที่ทุกคนเลือกหลักความยุติธรรมอย่างเป็นกลาง
-Veil of Ignorance — ไม่รู้ว่าตัวเองจะเกิดเป็นใคร ชนชั้นไหน เพศไหน ความสามารถแบบไหน
-Equal Basic Liberties — เสรีภาพพื้นฐานที่เท่าเทียม
-Fair Equality of Opportunity — โอกาสต้องเป็นธรรมจริง ไม่ใช่แค่ในนาม
-Difference Principle — ความเหลื่อมล้ำยอมรับได้เมื่อเป็นประโยชน์ต่อผู้เสียเปรียบที่สุด
-Well-Ordered Society — สังคมที่ทุกคนยอมรับหลักความยุติธรรมร่วม
-Public Reason — เหตุผลสาธารณะในสังคมประชาธิปไตยที่มีความเห็นหลากหลาย
+Justice as Fairness - ความยุติธรรมในฐานะความเป็นธรรม
+Original Position - สถานการณ์สมมติที่ทุกคนเลือกหลักความยุติธรรมอย่างเป็นกลาง
+Veil of Ignorance - ไม่รู้ว่าตัวเองจะเกิดเป็นใคร ชนชั้นไหน เพศไหน ความสามารถแบบไหน
+Equal Basic Liberties - เสรีภาพพื้นฐานที่เท่าเทียม
+Fair Equality of Opportunity - โอกาสต้องเป็นธรรมจริง ไม่ใช่แค่ในนาม
+Difference Principle - ความเหลื่อมล้ำยอมรับได้เมื่อเป็นประโยชน์ต่อผู้เสียเปรียบที่สุด
+Well-Ordered Society - สังคมที่ทุกคนยอมรับหลักความยุติธรรมร่วม
+Public Reason - เหตุผลสาธารณะในสังคมประชาธิปไตยที่มีความเห็นหลากหลาย
 Rawls ใช้ original position และ veil of ignorance เป็นเครื่องมือคิดเรื่อง justice อย่างเป็นกลาง โดยให้คนเลือกหลักของสังคมโดยไม่รู้ตำแหน่งของตนเองในสังคมนั้น เพื่อกันไม่ให้หลักความยุติธรรมถูกออกแบบเพื่อประโยชน์ของกลุ่มตนเอง (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Rawls เหมาะกับบทความเรื่อง fairness, disability, inequality, social design, AI fairness, law, institutional justice
@@ -146,15 +146,15 @@ Hannah Arendt
 ผลงานหลัก:
 The Origins of Totalitarianism, The Human Condition, On Revolution, Eichmann in Jerusalem, On Violence, The Life of the Mind
 แนวคิดสำคัญ:
-Totalitarianism — ระบอบที่ทำให้มนุษย์กลายเป็นสิ่งเกินจำเป็น
-Banality of Evil — ความชั่วอาจเกิดจากความคิดไม่ทำงาน ไม่ใช่ปีศาจในใจอย่างเดียว
-Vita Activa — labor, work, action
-Action — การกระทำทางการเมืองที่เปิดสิ่งใหม่ในโลก
-Public Realm — พื้นที่ที่มนุษย์ปรากฏต่อกันในฐานะพลเมือง
-Plurality — มนุษย์อยู่ร่วมกันในความแตกต่าง
-Power vs Violence — power เกิดจากการกระทำร่วม ส่วน violence เป็นเครื่องมือ
-Natality — ความสามารถเริ่มต้นสิ่งใหม่
-Worldlessness — การสูญเสียโลกส่วนร่วมที่ทำให้คนโดดเดี่ยวและพร้อมถูกกลืนโดยอุดมการณ์
+Totalitarianism - ระบอบที่ทำให้มนุษย์กลายเป็นสิ่งเกินจำเป็น
+Banality of Evil - ความชั่วอาจเกิดจากความคิดไม่ทำงาน ไม่ใช่ปีศาจในใจอย่างเดียว
+Vita Activa - labor, work, action
+Action - การกระทำทางการเมืองที่เปิดสิ่งใหม่ในโลก
+Public Realm - พื้นที่ที่มนุษย์ปรากฏต่อกันในฐานะพลเมือง
+Plurality - มนุษย์อยู่ร่วมกันในความแตกต่าง
+Power vs Violence - power เกิดจากการกระทำร่วม ส่วน violence เป็นเครื่องมือ
+Natality - ความสามารถเริ่มต้นสิ่งใหม่
+Worldlessness - การสูญเสียโลกส่วนร่วมที่ทำให้คนโดดเดี่ยวและพร้อมถูกกลืนโดยอุดมการณ์
 Arendt เป็นหนึ่งในนักคิดการเมืองสำคัญของศตวรรษที่ 20 งานของเธอเริ่มจากคำถามเรื่องการอยู่ร่วมกันของมนุษย์ในโลกส่วนร่วม และ The Origins of Totalitarianism ทำให้เธอมีชื่อเสียงในฐานะผู้วิเคราะห์ totalitarianism อย่างลึก ขณะที่ The Human Condition วิเคราะห์ labor, work และ action ใน vita activa (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Arendt เหมาะกับบทความเรื่อง totalitarian psyche, loneliness, ideology, obedience, evil, public life, collective shadow
@@ -164,15 +164,15 @@ Michel Foucault
 ผลงานหลัก:
 Discipline and Punish, The History of Sexuality, Madness and Civilization, The Birth of the Clinic, The Order of Things, Security, Territory, Population
 แนวคิดสำคัญ:
-Power/Knowledge — อำนาจกับความรู้ผลิตกันและกัน
-Discipline — อำนาจที่ฝึกร่างกายให้เชื่องผ่านโรงเรียน คุก โรงพยาบาล กองทัพ
-Surveillance — การมองเห็นและถูกมองเห็นเป็นเทคนิคควบคุม
-Panopticism — แบบแผนการเฝ้าระวังที่ทำให้คนควบคุมตัวเอง
-Biopower — อำนาจที่จัดการชีวิต ประชากร สุขภาพ เพศ และร่างกาย
-Governmentality — ศิลปะการปกครองที่ทำให้คนปกครองตัวเองตาม rationality ของระบบ
-Subjectivation — subject ถูกผลิตผ่าน discourse และ practice
-Genealogy — สืบรากประวัติศาสตร์ของสิ่งที่เราคิดว่าเป็นธรรมชาติ
-Madness / Sexuality / Crime — หมวดหมู่เหล่านี้ถูกผลิตผ่านสถาบัน ความรู้ และอำนาจ
+Power/Knowledge - อำนาจกับความรู้ผลิตกันและกัน
+Discipline - อำนาจที่ฝึกร่างกายให้เชื่องผ่านโรงเรียน คุก โรงพยาบาล กองทัพ
+Surveillance - การมองเห็นและถูกมองเห็นเป็นเทคนิคควบคุม
+Panopticism - แบบแผนการเฝ้าระวังที่ทำให้คนควบคุมตัวเอง
+Biopower - อำนาจที่จัดการชีวิต ประชากร สุขภาพ เพศ และร่างกาย
+Governmentality - ศิลปะการปกครองที่ทำให้คนปกครองตัวเองตาม rationality ของระบบ
+Subjectivation - subject ถูกผลิตผ่าน discourse และ practice
+Genealogy - สืบรากประวัติศาสตร์ของสิ่งที่เราคิดว่าเป็นธรรมชาติ
+Madness / Sexuality / Crime - หมวดหมู่เหล่านี้ถูกผลิตผ่านสถาบัน ความรู้ และอำนาจ
 Foucault วิเคราะห์การเปลี่ยนจาก sovereign power ที่เน้นสิทธิในการฆ่า/ลงโทษ ไปสู่ biopower ที่จัดการชีวิต ประชากร สุขภาพ พฤติกรรม และความปกติผ่านเทคนิคต่อเนื่องของความรู้และสถาบัน (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Foucault สำคัญมากกับบทความเรื่อง madness, psychiatry, diagnosis, sexuality, surveillance, AI, digital self, normativity, power in knowledge
@@ -182,15 +182,15 @@ Robert Nozick
 ผลงานหลัก:
 Anarchy, State, and Utopia, Philosophical Explanations, The Examined Life
 แนวคิดสำคัญ:
-Minimal State — รัฐชอบธรรมควรถูกจำกัดให้คุ้มครองสิทธิพื้นฐาน
-Entitlement Theory — ความยุติธรรมของการถือครองขึ้นกับประวัติการได้มาและการโอน
-Justice in Acquisition — ได้ทรัพย์สินมาอย่างยุติธรรมหรือไม่
-Justice in Transfer — โอนทรัพย์สินอย่างยุติธรรมหรือไม่
-Rectification — ถ้าได้มาไม่ยุติธรรม ต้องแก้ไขอย่างไร
-Side Constraints — สิทธิของคนเป็นข้อจำกัดต่อสิ่งที่รัฐ/คนอื่นทำได้
-Against Patterned Distribution — วิจารณ์ทฤษฎีที่กำหนดรูปแบบการกระจายทรัพย์สินไว้ล่วงหน้า
-Self-Ownership — มนุษย์มีสิทธิในตัวเองและแรงงานของตน
-Libertarian Political Philosophy — เสรีภาพและสิทธิส่วนบุคคลเป็นแกนตัดสินรัฐ
+Minimal State - รัฐชอบธรรมควรถูกจำกัดให้คุ้มครองสิทธิพื้นฐาน
+Entitlement Theory - ความยุติธรรมของการถือครองขึ้นกับประวัติการได้มาและการโอน
+Justice in Acquisition - ได้ทรัพย์สินมาอย่างยุติธรรมหรือไม่
+Justice in Transfer - โอนทรัพย์สินอย่างยุติธรรมหรือไม่
+Rectification - ถ้าได้มาไม่ยุติธรรม ต้องแก้ไขอย่างไร
+Side Constraints - สิทธิของคนเป็นข้อจำกัดต่อสิ่งที่รัฐ/คนอื่นทำได้
+Against Patterned Distribution - วิจารณ์ทฤษฎีที่กำหนดรูปแบบการกระจายทรัพย์สินไว้ล่วงหน้า
+Self-Ownership - มนุษย์มีสิทธิในตัวเองและแรงงานของตน
+Libertarian Political Philosophy - เสรีภาพและสิทธิส่วนบุคคลเป็นแกนตัดสินรัฐ
 Nozick เป็นที่รู้จักจาก Anarchy, State, and Utopia ซึ่งโต้แย้ง Rawls และเสนอว่า respect for individual rights เป็นมาตรฐานสำคัญของการประเมินรัฐ รัฐที่ชอบธรรมจึงควรเป็น minimal state ที่จำกัดตนเองอยู่กับการคุ้มครองชีวิต เสรีภาพ ทรัพย์สิน และสัญญา (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Nozick เหมาะกับบทความเรื่อง property, liberty, state limits, consent, redistribution, individual rights, coercion

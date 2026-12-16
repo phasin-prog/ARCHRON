@@ -1,5 +1,5 @@
 /* ============================================================================
-   ARCHRON Design Bible v1.0 — Icon Contract (§02 brand graphics, §06 proximity)
+   ARCHRON Design Bible v1.0 - Icon Contract (§02 brand graphics, §06 proximity)
    ----------------------------------------------------------------------------
    One stroke glyph set (src/components/icons.tsx, 24 viewBox, currentColor).
    Sizes come ONLY from --icon-* tokens: xs 14 (badge/micro), sm 16 (inline
@@ -7,7 +7,7 @@
    Optical stroke per Vol.10 §2.2: smaller displays get heavier user-unit
    stroke so the rendered line stays ~1.3-1.5px instead of vanishing.
    Icons never shrink inside a flex row and never sit on the text baseline
-   (display:block removes the inline-baseline gap) — Gestalt proximity +
+   (display:block removes the inline-baseline gap) - Gestalt proximity +
    Similarity: same role => same size everywhere.
    ============================================================================ */
 

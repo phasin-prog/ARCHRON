@@ -57,11 +57,11 @@ This specification outlines the systematic architectural upgrade across all 7 st
 * **Core Principle:** *Invariant Knowledge Chain Ontology.*
 * **Upgrade Strategy:**
   * Structure discovery hubs to support deep cross-referencing across 6 axes:
-    * `/knowledge` — Primary unified directory.
-    * `/constellation` — Interactive radial focus map.
-    * `/themes` — Cross-disciplinary philosophical bridges.
-    * `/schools` & `/thinkers` — Traditions and intellectual lineages.
-    * `/search` — Semantic and faceted exploration.
+    * `/knowledge` - Primary unified directory.
+    * `/constellation` - Interactive radial focus map.
+    * `/themes` - Cross-disciplinary philosophical bridges.
+    * `/schools` & `/thinkers` - Traditions and intellectual lineages.
+    * `/search` - Semantic and faceted exploration.
 
 ---
 

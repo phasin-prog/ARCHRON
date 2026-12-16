@@ -1,4 +1,4 @@
-// Metacognitive Calibration (Bible Vol.04 §3) — เก็บสถิติ JOL ในเครื่องเท่านั้น
+// Metacognitive Calibration (Bible Vol.04 §3) - เก็บสถิติ JOL ในเครื่องเท่านั้น
 // (localStorage) ไม่มีข้อมูลออกนอกเครื่อง: { topic, confidence 0-100, correct, at }
 
 export interface CalibrationRecord {
@@ -28,7 +28,7 @@ export function saveCalibrationRecord(record: CalibrationRecord): void {
     localStorage.setItem(KEY, JSON.stringify(all));
     window.dispatchEvent(new Event(CALIBRATION_EVENT));
   } catch {
-    // storage ไม่พร้อม — การเล่นไม่ควรพังเพราะบันทึกสถิติ
+    // storage ไม่พร้อม - การเล่นไม่ควรพังเพราะบันทึกสถิติ
   }
 }
 
@@ -66,7 +66,7 @@ export function calibrationVerdict(summary: CalibrationSummary): string {
   if (summary.count < 3) {
     return "เล่น Prediction Lock อีกสักสองสามรอบก่อน กระจกจะเริ่มสะท้อนให้ชัด";
   }
-  if (summary.bias >= 15) return "คะแนนมั่นใจนำความแม่นยำไปไกล — มีแวว Overconfidence ติดตัว ลองลดความมั่นใจตัวเองลงสัก 15% ดู";
-  if (summary.bias <= -15) return "ประเมินตัวเองต่ำกว่าจริง — ความรู้ที่มีอาจมากกว่าที่คิด กล้าทายให้มั่นใจขึ้นอีกหน่อยได้";
-  return "ความมั่นใจกับความแม่นยำใกล้เคียงกันดี — การสอบเทียบ (calibration) ค่อนข้างตรง";
+  if (summary.bias >= 15) return "คะแนนมั่นใจนำความแม่นยำไปไกล - มีแวว Overconfidence ติดตัว ลองลดความมั่นใจตัวเองลงสัก 15% ดู";
+  if (summary.bias <= -15) return "ประเมินตัวเองต่ำกว่าจริง - ความรู้ที่มีอาจมากกว่าที่คิด กล้าทายให้มั่นใจขึ้นอีกหน่อยได้";
+  return "ความมั่นใจกับความแม่นยำใกล้เคียงกันดี - การสอบเทียบ (calibration) ค่อนข้างตรง";
 }

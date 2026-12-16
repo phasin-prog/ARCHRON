@@ -13,7 +13,7 @@ describe("generatePageMetadata", () => {
 
   it("generates title with ARCHRON suffix", () => {
     const meta = generatePageMetadata(entry);
-    expect(meta.title).toBe("Psyche — ARCHRON");
+    expect(meta.title).toBe("Psyche | ARCHRON");
   });
 
   it("includes OpenGraph data", () => {

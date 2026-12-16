@@ -1,5 +1,5 @@
 /* ============================================================================
-   ARCHRON Design Bible & Design System v1.0 — Phase 1 Barrel Exports
+   ARCHRON Design Bible & Design System v1.0 - Phase 1 Barrel Exports
    ============================================================================ */
 
 export {

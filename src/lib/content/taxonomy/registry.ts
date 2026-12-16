@@ -1,6 +1,6 @@
-// ARCHRON Taxonomy Registry — แหล่งกลางของการจัดหมวดหมู่เนื้อหา (Bible Vol.02/03)
+// ARCHRON Taxonomy Registry - แหล่งกลางของการจัดหมวดหมู่เนื้อหา (Bible Vol.02/03)
 // รวม: ประเภทเนื้อหา 17 ชนิด · 10 Strata ธรรมชาติมนุษย์ · สถานะความรู้ 4 ระดับ (Vol.01)
-// ไฟล์นี้คือ "ระบบจัดหมวดหมู่" ที่เนื้อหาใหม่ทุกชิ้นต้องผ่าน — เพิ่มหมวดต้องแก้ที่นี่ที่เดียว
+// ไฟล์นี้คือ "ระบบจัดหมวดหมู่" ที่เนื้อหาใหม่ทุกชิ้นต้องผ่าน - เพิ่มหมวดต้องแก้ที่นี่ที่เดียว
 
 import type { ContentType } from "@/types/content";
 import type { DisciplineKey } from "@/components/discipline-meta";
@@ -52,7 +52,7 @@ export function stratumOfDiscipline(key: DisciplineKey): Stratum | undefined {
   return mapping ? stratumByIndex(mapping.primary) : undefined;
 }
 
-// ── ประเภทเนื้อหา 17 ชนิด (types/content.ts ContentType) — กลุ่ม + ไอคอนประจำชนิด ──
+// ── ประเภทเนื้อหา 17 ชนิด (types/content.ts ContentType) - กลุ่ม + ไอคอนประจำชนิด ──
 export type ContentGroup = "knowledge" | "learning" | "reference" | "media";
 
 export interface ContentTypeMeta {

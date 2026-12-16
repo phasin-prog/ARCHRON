@@ -140,7 +140,7 @@ export function LexiconBrowser({ terms }: { terms: CanonicalLexiconTerm[] }) {
       </div>
 
       <p className="ds-num mt-4 text-[length:var(--type-caption)] text-[color:var(--color-stone)]">
-        แสดง {filtered.length} จาก {terms.length} ศัพท์บัญญัติ (Zero-API Local Search)
+        แสดง {filtered.length} จาก {terms.length} ศัพท์บัญญัติ
       </p>
 
       {/* Cards Grid */}
@@ -192,7 +192,7 @@ export function LexiconBrowser({ terms }: { terms: CanonicalLexiconTerm[] }) {
                           {v.context}:
                         </strong>{" "}
                         {v.rendering}
-                        {v.usage_note ? ` — ${v.usage_note}` : ""}
+                        {v.usage_note ? ` - ${v.usage_note}` : ""}
                       </li>
                     ))}
                   </ul>
@@ -308,7 +308,7 @@ export function LexiconBrowser({ terms }: { terms: CanonicalLexiconTerm[] }) {
                   <p className="mt-1.5 text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
                     {collidedTarget
                       ? collidedTarget.definition
-                      : "คำคู่ชนจากต่างสำนักคิด — ห้ามใช้แทนกันโดยไม่ระบุกรอบอ้างอิง"}
+                      : "คำคู่ชนจากต่างสำนักคิด - ห้ามใช้แทนกันโดยไม่ระบุกรอบอ้างอิง"}
                   </p>
                 </div>
               </div>

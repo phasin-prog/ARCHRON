@@ -15,14 +15,14 @@ Max Horkheimer
 ผลงานหลัก:
 Traditional and Critical Theory, Eclipse of Reason, Dialectic of Enlightenment ร่วมกับ Adorno
 แนวคิดสำคัญ:
-Traditional Theory vs Critical Theory — ทฤษฎีแบบเดิมมักทำตัวเหมือนเป็นกลาง แต่ critical theory ถามว่า ความรู้นี้รับใช้สังคมแบบไหน
-Instrumental Reason — เหตุผลที่ลดทุกอย่างเป็นเครื่องมือเพื่อเป้าหมาย
-Critique of Positivism — วิจารณ์ความรู้ที่คิดว่าการวัด/ข้อเท็จจริงแยกจากคุณค่าได้หมด
-Interdisciplinary Materialism — ผสานปรัชญา สังคมวิทยา เศรษฐศาสตร์ และจิตวิเคราะห์
-Social Totality — ปัจเจกต้องถูกอ่านในระบบสังคมทั้งชุด
-Domination through Reason — เหตุผลสมัยใหม่อาจกลายเป็นเทคนิคควบคุม
-Emancipation — ทฤษฎีต้องช่วยให้มนุษย์เห็นและพ้นจากโครงสร้างกดทับ
-Dialectic of Enlightenment — Enlightenment ที่ตั้งใจปลดปล่อยมนุษย์ อาจกลับกลายเป็นระบบครอบงำรูปใหม่
+Traditional Theory vs Critical Theory - ทฤษฎีแบบเดิมมักทำตัวเหมือนเป็นกลาง แต่ critical theory ถามว่า ความรู้นี้รับใช้สังคมแบบไหน
+Instrumental Reason - เหตุผลที่ลดทุกอย่างเป็นเครื่องมือเพื่อเป้าหมาย
+Critique of Positivism - วิจารณ์ความรู้ที่คิดว่าการวัด/ข้อเท็จจริงแยกจากคุณค่าได้หมด
+Interdisciplinary Materialism - ผสานปรัชญา สังคมวิทยา เศรษฐศาสตร์ และจิตวิเคราะห์
+Social Totality - ปัจเจกต้องถูกอ่านในระบบสังคมทั้งชุด
+Domination through Reason - เหตุผลสมัยใหม่อาจกลายเป็นเทคนิคควบคุม
+Emancipation - ทฤษฎีต้องช่วยให้มนุษย์เห็นและพ้นจากโครงสร้างกดทับ
+Dialectic of Enlightenment - Enlightenment ที่ตั้งใจปลดปล่อยมนุษย์ อาจกลับกลายเป็นระบบครอบงำรูปใหม่
 Horkheimer เป็นหัวหน้าสถาบัน Institute for Social Research ตั้งแต่ปี 1930 และเป็นคนสำคัญในการวาง Critical Theory ให้ต่างจาก theory แบบดั้งเดิม โดยเน้นว่า theory ต้องสัมพันธ์กับบริบททางประวัติศาสตร์ สังคม และการปลดปล่อย ไม่ใช่ทำตัวเป็นความรู้ลอย ๆ ที่ไม่รับผิดชอบต่อโลก. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Horkheimer เหมาะกับบทความเรื่อง AI slop, instrumental reason, content factory, knowledge as domination, psychology that serves system
@@ -32,15 +32,15 @@ Theodor W. Adorno
 ผลงานหลัก:
 Dialectic of Enlightenment ร่วมกับ Horkheimer, Minima Moralia, Negative Dialectics, Aesthetic Theory, The Authoritarian Personality
 แนวคิดสำคัญ:
-Negative Dialectics — ความคิดต้องไม่รีบปิดสิ่งจริงให้เข้ากับ concept
-Identity Thinking — การคิดที่บังคับสิ่งต่าง ๆ ให้เหมือน concept ที่เรามี
-Non-identity — สิ่งจริงมีส่วนที่เกิน concept เสมอ
-Culture Industry — วัฒนธรรมมวลชนถูกผลิตแบบอุตสาหกรรม ทำให้ความต่างกลายเป็นสินค้า
-Pseudo-individualization — ระบบให้ความรู้สึกว่าเราเลือกเอง ทั้งที่ตัวเลือกถูกผลิตให้เหมือนกัน
-Administered World — โลกที่ถูกจัดการ ควบคุม วัด และบริหารจนชีวิตถูกทำให้เชื่อง
-Authoritarian Personality — บุคลิกภาพที่พร้อมเชื่อฟังอำนาจและก้าวร้าวต่อคนนอกกลุ่ม
-Aesthetic Resistance — ศิลปะจริงอาจต่อต้านโลกที่ทำให้ทุกอย่างกลายเป็นสินค้าได้
-Suffering as Truth Content — ความทุกข์ของมนุษย์เป็นหลักฐานว่าระบบยังไม่ยุติธรรม
+Negative Dialectics - ความคิดต้องไม่รีบปิดสิ่งจริงให้เข้ากับ concept
+Identity Thinking - การคิดที่บังคับสิ่งต่าง ๆ ให้เหมือน concept ที่เรามี
+Non-identity - สิ่งจริงมีส่วนที่เกิน concept เสมอ
+Culture Industry - วัฒนธรรมมวลชนถูกผลิตแบบอุตสาหกรรม ทำให้ความต่างกลายเป็นสินค้า
+Pseudo-individualization - ระบบให้ความรู้สึกว่าเราเลือกเอง ทั้งที่ตัวเลือกถูกผลิตให้เหมือนกัน
+Administered World - โลกที่ถูกจัดการ ควบคุม วัด และบริหารจนชีวิตถูกทำให้เชื่อง
+Authoritarian Personality - บุคลิกภาพที่พร้อมเชื่อฟังอำนาจและก้าวร้าวต่อคนนอกกลุ่ม
+Aesthetic Resistance - ศิลปะจริงอาจต่อต้านโลกที่ทำให้ทุกอย่างกลายเป็นสินค้าได้
+Suffering as Truth Content - ความทุกข์ของมนุษย์เป็นหลักฐานว่าระบบยังไม่ยุติธรรม
 Adorno เป็นหนึ่งในนักคิดสำคัญของ Frankfurt School และสนใจเป็นพิเศษว่าระบบสมัยใหม่ทำให้ความทุกข์ของมนุษย์ถูกผลิตผ่านเศรษฐกิจ วัฒนธรรม การเมือง และ consciousness อย่างไร; งานเรื่อง culture industry ของเขามองว่าวัฒนธรรมบริโภคจำนวนมากไม่ได้ปลดปล่อยปัจเจก แต่ช่วยผูกคนให้เข้ากับระบบทุนนิยมสมัยใหม่มากขึ้น. (Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Adorno สำคัญมากกับบทความเรื่อง AI content, mass culture, algorithmic taste, self-help industry, spiritual consumerism, typology as commodity
@@ -50,15 +50,15 @@ Herbert Marcuse
 ผลงานหลัก:
 Eros and Civilization, One-Dimensional Man, Reason and Revolution, An Essay on Liberation, The Aesthetic Dimension
 แนวคิดสำคัญ:
-One-Dimensional Man — มนุษย์ในสังคมอุตสาหกรรมถูกทำให้คิดและปรารถนาในมิติเดียว
-False Needs — ความต้องการที่ระบบผลิตขึ้นเพื่อรักษาการบริโภคและการควบคุม
-Repressive Desublimation — ระบบปล่อยความพึงพอใจบางแบบเพื่อทำให้การกดทับลึกขึ้น
-Performance Principle — หลักชีวิตที่บังคับให้มนุษย์ทำงาน ผลิต แข่งขัน และปรับตัวเข้ากับ apparatus
-Eros and Liberation — เอา Freud มาคิดใหม่เพื่อถามว่าความปรารถนาอาจเป็นพลังปลดปล่อยได้ไหม
-Great Refusal — การปฏิเสธระบบชีวิตที่ลดมนุษย์เหลือฟังก์ชัน
-Technological Rationality — เทคโนโลยีไม่เป็นกลางถ้ามันถูกฝังในระบบอำนาจ
-New Sensibility — ความรู้สึกแบบใหม่ที่ไม่ยอมรับโลกกดทับเป็นธรรมชาติ
-Aesthetic Dimension — ศิลปะเปิดพื้นที่ให้จินตนาการถึงโลกที่เป็นอื่นได้
+One-Dimensional Man - มนุษย์ในสังคมอุตสาหกรรมถูกทำให้คิดและปรารถนาในมิติเดียว
+False Needs - ความต้องการที่ระบบผลิตขึ้นเพื่อรักษาการบริโภคและการควบคุม
+Repressive Desublimation - ระบบปล่อยความพึงพอใจบางแบบเพื่อทำให้การกดทับลึกขึ้น
+Performance Principle - หลักชีวิตที่บังคับให้มนุษย์ทำงาน ผลิต แข่งขัน และปรับตัวเข้ากับ apparatus
+Eros and Liberation - เอา Freud มาคิดใหม่เพื่อถามว่าความปรารถนาอาจเป็นพลังปลดปล่อยได้ไหม
+Great Refusal - การปฏิเสธระบบชีวิตที่ลดมนุษย์เหลือฟังก์ชัน
+Technological Rationality - เทคโนโลยีไม่เป็นกลางถ้ามันถูกฝังในระบบอำนาจ
+New Sensibility - ความรู้สึกแบบใหม่ที่ไม่ยอมรับโลกกดทับเป็นธรรมชาติ
+Aesthetic Dimension - ศิลปะเปิดพื้นที่ให้จินตนาการถึงโลกที่เป็นอื่นได้
 Marcuse เป็นสมาชิกสำคัญของ Frankfurt School และโดดเด่นมากในช่วงทศวรรษ 1960 โดยงานของเขาเชื่อม Marx, Freud, Heidegger และการวิจารณ์สังคมอุตสาหกรรมเข้าด้วยกัน; SEP ระบุว่าเขามีแกนสำคัญเรื่อง one-dimensional thinking, performance principle, technology, repression, aesthetics และความเป็นไปได้ของ liberation. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Marcuse เหมาะกับบทความเรื่อง digital capitalism, productivity cult, AI workflow, burnout, desire, false needs, content economy
@@ -68,33 +68,33 @@ Walter Benjamin
 ผลงานหลัก:
 The Work of Art in the Age of Mechanical Reproduction, The Arcades Project, Theses on the Philosophy of History, Illuminations, Origin of German Tragic Drama
 แนวคิดสำคัญ:
-Aura — ความเป็นเอกลักษณ์ ระยะห่าง ประวัติ และการปรากฏเฉพาะของงานศิลปะ
-Mechanical Reproduction — การผลิตซ้ำทางเทคนิคเปลี่ยนสถานะของศิลปะ การรับรู้ และการเมือง
-Politicization of Art — ศิลปะในยุคสื่อมวลชนเข้าสู่สนามการเมืองชัดขึ้น
-Aestheticization of Politics — fascism ทำการเมืองให้กลายเป็นภาพสวย ความตื่นตา และพิธีกรรมมวลชน
-Arcades / Commodity Dreamworld — เมืองสมัยใหม่ ห้าง ทางเดิน สินค้า และภาพฝันของทุนนิยม
-Dialectical Image — ภาพที่ทำให้อดีตกับปัจจุบันปะทะกัน
-Messianic Time — เวลาที่แตกจาก linear progress
-History from the Ruins — ประวัติศาสตร์ต้องอ่านจากซาก เศษ เสียงที่ถูกกด
-Flâneur — ผู้เดินเมืองที่อ่านสัญญะของ modernity
+Aura - ความเป็นเอกลักษณ์ ระยะห่าง ประวัติ และการปรากฏเฉพาะของงานศิลปะ
+Mechanical Reproduction - การผลิตซ้ำทางเทคนิคเปลี่ยนสถานะของศิลปะ การรับรู้ และการเมือง
+Politicization of Art - ศิลปะในยุคสื่อมวลชนเข้าสู่สนามการเมืองชัดขึ้น
+Aestheticization of Politics - fascism ทำการเมืองให้กลายเป็นภาพสวย ความตื่นตา และพิธีกรรมมวลชน
+Arcades / Commodity Dreamworld - เมืองสมัยใหม่ ห้าง ทางเดิน สินค้า และภาพฝันของทุนนิยม
+Dialectical Image - ภาพที่ทำให้อดีตกับปัจจุบันปะทะกัน
+Messianic Time - เวลาที่แตกจาก linear progress
+History from the Ruins - ประวัติศาสตร์ต้องอ่านจากซาก เศษ เสียงที่ถูกกด
+Flâneur - ผู้เดินเมืองที่อ่านสัญญะของ modernity
 Benjamin ไม่ใช่ Frankfurt School แบบเป็นระบบเหมือน Horkheimer/Adorno แต่เกี่ยวข้องแน่นมากกับวง critical theory และเป็นนักคิดสำคัญด้าน media, aesthetics, history และ commodity culture; งานของเขาเรื่อง mechanical reproduction และ Arcades Project ยังถูกอ่านใหม่มากในยุค digital image, AI image และ culture industry ร่วมสมัย. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Benjamin เหมาะกับบทความเรื่อง AI image, aura, symbolic art, tarot image, web aesthetics, media, algorithmic reproduction, commodity dream
 ประโยคใช้งานเว็บ:
-Benjamin ทำให้ภาพไม่ใช่ของสวยที่ลอยอยู่เฉย ๆ แต่เป็นจุดที่เทคโนโลยี ความทรงจำ ประวัติศาสตร์ สินค้า และการเมืองมาพบกัน — ภาพหนึ่งจึงอาจปลุกเรา หรือกล่อมเราให้ฝันแทนระบบก็ได้
+Benjamin ทำให้ภาพไม่ใช่ของสวยที่ลอยอยู่เฉย ๆ แต่เป็นจุดที่เทคโนโลยี ความทรงจำ ประวัติศาสตร์ สินค้า และการเมืองมาพบกัน - ภาพหนึ่งจึงอาจปลุกเรา หรือกล่อมเราให้ฝันแทนระบบก็ได้
 Erich Fromm
 ผลงานหลัก:
 Escape from Freedom, The Sane Society, The Art of Loving, Man for Himself, To Have or To Be?
 แนวคิดสำคัญ:
-Escape from Freedom — มนุษย์สมัยใหม่กลัวเสรีภาพจนหนีไปหาอำนาจ การเชื่อง หรือ conformity
-Authoritarian Character — บุคลิกที่ยอมจำนนต่อผู้แข็งแรงกว่าและกดคนอ่อนแอกว่า
-Social Character — character ไม่ได้เกิดจากครอบครัวเท่านั้น แต่ถูกผลิตโดยโครงสร้างเศรษฐกิจสังคม
-Having vs Being — ชีวิตแบบครอบครองกับชีวิตแบบดำรงอยู่
-Humanistic Psychoanalysis — จิตวิเคราะห์ที่เห็นมนุษย์ในฐานะสิ่งมีชีวิตทางสังคม ศีลธรรม และความรัก
-Love as Art — ความรักไม่ใช่อารมณ์ตกใส่เรา แต่เป็นศิลปะที่ต้องฝึก
-Alienation — ความแปลกแยกจากตนเอง ผู้อื่น และงาน
-Sane Society — สังคมทั้งสังคมอาจป่วยได้ ไม่ใช่แค่ปัจเจก
-Marketing Orientation — คนสมัยใหม่ขายตัวเองเป็นสินค้าในตลาดสังคม
+Escape from Freedom - มนุษย์สมัยใหม่กลัวเสรีภาพจนหนีไปหาอำนาจ การเชื่อง หรือ conformity
+Authoritarian Character - บุคลิกที่ยอมจำนนต่อผู้แข็งแรงกว่าและกดคนอ่อนแอกว่า
+Social Character - character ไม่ได้เกิดจากครอบครัวเท่านั้น แต่ถูกผลิตโดยโครงสร้างเศรษฐกิจสังคม
+Having vs Being - ชีวิตแบบครอบครองกับชีวิตแบบดำรงอยู่
+Humanistic Psychoanalysis - จิตวิเคราะห์ที่เห็นมนุษย์ในฐานะสิ่งมีชีวิตทางสังคม ศีลธรรม และความรัก
+Love as Art - ความรักไม่ใช่อารมณ์ตกใส่เรา แต่เป็นศิลปะที่ต้องฝึก
+Alienation - ความแปลกแยกจากตนเอง ผู้อื่น และงาน
+Sane Society - สังคมทั้งสังคมอาจป่วยได้ ไม่ใช่แค่ปัจเจก
+Marketing Orientation - คนสมัยใหม่ขายตัวเองเป็นสินค้าในตลาดสังคม
 Fromm เป็นนักจิตวิเคราะห์และนักปรัชญาสังคมที่ศึกษาความสัมพันธ์ระหว่างจิตวิทยากับสังคม โดยเขาเห็นว่าการเยียวยามนุษย์ต้องดู cultural ills และบทบาทของเงื่อนไขสังคม ไม่ใช่ลดจิตใจเหลือแรงขับภายในแบบแยกขาดจากโลก. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Fromm สำคัญมากกับบทความเรื่อง freedom anxiety, authoritarianism, love, consumer identity, sane society, social character, AI-era self
@@ -104,15 +104,15 @@ Jürgen Habermas
 ผลงานหลัก:
 The Structural Transformation of the Public Sphere, Knowledge and Human Interests, The Theory of Communicative Action, Moral Consciousness and Communicative Action, Between Facts and Norms, Also a History of Philosophy
 แนวคิดสำคัญ:
-Public Sphere — พื้นที่สาธารณะของการถกเถียงด้วยเหตุผล
-Communicative Action — การกระทำผ่านภาษาโดยมุ่งความเข้าใจร่วม
-Communicative Rationality — เหตุผลที่ไม่ใช่แค่คำนวณประสิทธิภาพ แต่เกิดในบทสนทนาที่ตรวจสอบกันได้
-System / Lifeworld — ระบบเศรษฐกิจ-รัฐกับโลกชีวิตของความหมาย ความสัมพันธ์ และการสื่อสาร
-Colonization of the Lifeworld — ระบบตลาด/รัฐรุกรานโลกชีวิต
-Discourse Ethics — บรรทัดฐานควรถูกทดสอบในกระบวนการสื่อสารที่เสรีและเท่าเทียม
-Legitimation Crisis — วิกฤตความชอบธรรมของสังคมสมัยใหม่
-Postmetaphysical Thinking — เหตุผลหลังยุคอภิปรัชญาใหญ่
-Democracy through Communication — ประชาธิปไตยต้องอาศัยการสื่อสารสาธารณะที่ไม่ถูกบิดเบือน
+Public Sphere - พื้นที่สาธารณะของการถกเถียงด้วยเหตุผล
+Communicative Action - การกระทำผ่านภาษาโดยมุ่งความเข้าใจร่วม
+Communicative Rationality - เหตุผลที่ไม่ใช่แค่คำนวณประสิทธิภาพ แต่เกิดในบทสนทนาที่ตรวจสอบกันได้
+System / Lifeworld - ระบบเศรษฐกิจ-รัฐกับโลกชีวิตของความหมาย ความสัมพันธ์ และการสื่อสาร
+Colonization of the Lifeworld - ระบบตลาด/รัฐรุกรานโลกชีวิต
+Discourse Ethics - บรรทัดฐานควรถูกทดสอบในกระบวนการสื่อสารที่เสรีและเท่าเทียม
+Legitimation Crisis - วิกฤตความชอบธรรมของสังคมสมัยใหม่
+Postmetaphysical Thinking - เหตุผลหลังยุคอภิปรัชญาใหญ่
+Democracy through Communication - ประชาธิปไตยต้องอาศัยการสื่อสารสาธารณะที่ไม่ถูกบิดเบือน
 Habermas เป็นนักคิดรุ่นที่สองของ Frankfurt School และเป็นหนึ่งในนักปรัชญาสังคม-การเมืองสำคัญหลังสงครามโลกครั้งที่สอง; SEP บันทึกว่าเขาเสียชีวิตในปี 2026 และอธิบายงานใหญ่ของเขาผ่าน public sphere, communicative action, discourse ethics, law and democracy และ postmetaphysical thinking. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Habermas เหมาะกับบทความเรื่อง AI discourse, misinformation, public reason, comment culture, social media, distorted communication, democracy, debate ethics
@@ -122,14 +122,14 @@ Axel Honneth
 ผลงานหลัก:
 The Struggle for Recognition, Disrespect, Reification, Freedom’s Right, The Critique of Power
 แนวคิดสำคัญ:
-Recognition — มนุษย์ต้องการการยอมรับเพื่อสร้างความสัมพันธ์ที่ดีกับตนเอง
-Misrecognition — การไม่ยอมรับหรือดูหมิ่นทำลาย self-relation
-Struggle for Recognition — ความขัดแย้งทางสังคมจำนวนมากคือการต่อสู้เพื่อให้ถูกนับเป็นมนุษย์เต็มคน
-Love / Rights / Solidarity — spheres ของการยอมรับในความสัมพันธ์ส่วนตัว กฎหมาย และสังคม
-Disrespect — การถูกทำให้ไร้ค่า ไม่ใช่แค่ความรู้สึกเจ็บ แต่เป็นความเสียหายทางสังคม-จิต
-Reification as Forgetting Recognition — การทำคนเป็นวัตถุเกิดจากการลืมความสัมพันธ์เชิงยอมรับที่มาก่อน
-Social Freedom — เสรีภาพต้องอาศัยสถาบันและความสัมพันธ์ที่ทำให้เราเป็นตัวเองได้
-Recognition and Identity — identity ไม่ได้เกิดเดี่ยว ๆ ในหัว แต่เกิดผ่าน feedback ของคนอื่นและสังคม
+Recognition - มนุษย์ต้องการการยอมรับเพื่อสร้างความสัมพันธ์ที่ดีกับตนเอง
+Misrecognition - การไม่ยอมรับหรือดูหมิ่นทำลาย self-relation
+Struggle for Recognition - ความขัดแย้งทางสังคมจำนวนมากคือการต่อสู้เพื่อให้ถูกนับเป็นมนุษย์เต็มคน
+Love / Rights / Solidarity - spheres ของการยอมรับในความสัมพันธ์ส่วนตัว กฎหมาย และสังคม
+Disrespect - การถูกทำให้ไร้ค่า ไม่ใช่แค่ความรู้สึกเจ็บ แต่เป็นความเสียหายทางสังคม-จิต
+Reification as Forgetting Recognition - การทำคนเป็นวัตถุเกิดจากการลืมความสัมพันธ์เชิงยอมรับที่มาก่อน
+Social Freedom - เสรีภาพต้องอาศัยสถาบันและความสัมพันธ์ที่ทำให้เราเป็นตัวเองได้
+Recognition and Identity - identity ไม่ได้เกิดเดี่ยว ๆ ในหัว แต่เกิดผ่าน feedback ของคนอื่นและสังคม
 Recognition theory มีทั้งมิติ normative และ psychological เพราะการถูกยอมรับไม่ได้แค่ยืนยันสถานะทางศีลธรรมของคนหนึ่ง แต่ยังเกี่ยวข้องกับความสามารถของเขาในการมีความสัมพันธ์กับตนเองอย่างมั่นคงและเห็นคุณค่าในชีวิตของตน; SEP ระบุว่าการ misrecognition สามารถทำลาย self-relation และเป็นแรงให้เกิด struggle for recognition ในการเมืองอัตลักษณ์และความยุติธรรมร่วมสมัย. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Honneth เหมาะกับบทความเรื่อง shame, dignity, identity, trauma from disrespect, online recognition, typology community, AI companionship, social healing

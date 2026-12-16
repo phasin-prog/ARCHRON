@@ -3,7 +3,7 @@
 import type { ReactNode } from "react";
 import { useState } from "react";
 
-// Tooltip — กล่องคำอธิบายสั้นเมื่อ hover/focus (รองรับคีย์บอร์ด)
+// Tooltip - กล่องคำอธิบายสั้นเมื่อ hover/focus (รองรับคีย์บอร์ด)
 // ไม่รก: ทริกเกอร์ปกติดูเรียบ, กล่องผุดเหนือเฉพาะตอนชี้/โฟกัส
 export function Tooltip({
   label,

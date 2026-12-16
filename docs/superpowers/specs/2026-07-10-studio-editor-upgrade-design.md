@@ -1,4 +1,4 @@
-# Studio Editor Upgrade — ICON + Rendering + Color
+# Studio Editor Upgrade - ICON + Rendering + Color
 
 ## 1. ปัญหา
 
@@ -79,7 +79,7 @@ type Props = {
 - เรียก `<EditorHeader>`, `<EditorForm>`, `<EditorSidebar>`, `<PublishChecklist>`
 - Loading skeleton, role gate, content type selector, mobile bar
 
-### 2.3 Publish Validation — Content-Type-Aware
+### 2.3 Publish Validation - Content-Type-Aware
 
 **ไฟล์**: `src/lib/content/publish-validation.ts`
 
@@ -115,13 +115,13 @@ type Props = {
 --editor-label: var(--color-text-body);
 ```
 
-### 2.5 Feedback System — Editor Feedback Center
+### 2.5 Feedback System - Editor Feedback Center
 
 **ปัญหา**: `FeedbackToast` เดิมเป็น modal กลางจอทึบ บัง content, ใช้ emoji, แสดงผลไม่งาม, ไม่มี indicator ว่าอยู่ section ไหน
 
 **แนวทาง**: แบ่ง feedback เป็น 3 ชั้น
 
-#### Status Bar (ใน EditorHeader) — ถาวร, ไม่หาย
+#### Status Bar (ใน EditorHeader) - ถาวร, ไม่หาย
 ```
 [Saved 12:34]         ← success/green
 [Saving...]           ← accent/animate pulse
@@ -131,11 +131,11 @@ type Props = {
 - ใช้ EditorIcon component (check_circle / edit_note / schedule)
 - อยู่มุมขวาของ EditorHeader ถัดจากปุ่ม action
 
-#### Editor Feedback Center (Modal กลางจอ) — สำหรับ action สำคัญ
+#### Editor Feedback Center (Modal กลางจอ) - สำหรับ action สำคัญ
 - **ตำแหน่ง**: fixed center, glass-effect (bg-bg/80 backdrop-blur)
 - **กรณีใช้**: publish success, publish error (รุนแรง), save error, dead link error
 - **ดีไซน์**:
-  - ไอคอนใหญ่ (EditorIcon, 48px — success=check_circle / error=error)
+  - ไอคอนใหญ่ (EditorIcon, 48px - success=check_circle / error=error)
   - หัวข้อ (16px bold)
   - รายละเอียด/ข้อความ
   - ปุ่ม action (optional เช่น "ดูรายละเอียด")
@@ -154,14 +154,14 @@ type Props = {
 - ไม่แสดง section ที่ถูกซ่อนตาม content type (show object)
 
 #### ไฟล์ใหม่
-- `src/components/studio/editor-feedback.tsx` — Feedback Center modal + logic
-- `src/components/studio/editor-status-bar.tsx` — Status bar component (ใช้ใน EditorHeader)
-- `src/components/studio/section-indicator.tsx` — Section indicator breadcrumb
+- `src/components/studio/editor-feedback.tsx` - Feedback Center modal + logic
+- `src/components/studio/editor-status-bar.tsx` - Status bar component (ใช้ใน EditorHeader)
+- `src/components/studio/section-indicator.tsx` - Section indicator breadcrumb
 
 #### ไฟล์แก้ไข
-- `src/components/studio/editor-header.tsx` — ใส่ StatusBar
-- `src/components/studio/editor-form.tsx` — ใส่ SectionIndicator
-- `src/app/studio/editor/page.tsx` — ใช้ EditorFeedback แทน FeedbackToast
+- `src/components/studio/editor-header.tsx` - ใส่ StatusBar
+- `src/components/studio/editor-form.tsx` - ใส่ SectionIndicator
+- `src/app/studio/editor/page.tsx` - ใช้ EditorFeedback แทน FeedbackToast
 
 ## 3. ไฟล์ที่เกี่ยวข้อง
 
@@ -176,20 +176,20 @@ type Props = {
 - `src/components/studio/section-indicator.tsx`
 
 ### ไฟล์แก้ไข (7)
-- `src/app/studio/editor/page.tsx` — orchestrator
-- `src/components/studio/searchable-select.tsx` — ใช้ EditorIcon
-- `src/components/studio/searchable-multi-select.tsx` — ✕ → EditorIcon
-- `src/components/studio/content-type-selector.tsx` — emoji → EditorIcon
-- `src/lib/content/publish-validation.ts` — content-type-aware
-- `src/app/globals.css` — editor CSS variables
-- `src/app/studio/dashboard/page.tsx` — emoji → EditorIcon แก้เฉพาะ ✎
-- `src/app/studio/users/page.tsx` — emoji → EditorIcon
-- `src/app/studio/profile/page.tsx` — emoji → EditorIcon
-- `src/app/studio/page.tsx` — emoji → EditorIcon
+- `src/app/studio/editor/page.tsx` - orchestrator
+- `src/components/studio/searchable-select.tsx` - ใช้ EditorIcon
+- `src/components/studio/searchable-multi-select.tsx` - ✕ → EditorIcon
+- `src/components/studio/content-type-selector.tsx` - emoji → EditorIcon
+- `src/lib/content/publish-validation.ts` - content-type-aware
+- `src/app/globals.css` - editor CSS variables
+- `src/app/studio/dashboard/page.tsx` - emoji → EditorIcon แก้เฉพาะ ✎
+- `src/app/studio/users/page.tsx` - emoji → EditorIcon
+- `src/app/studio/profile/page.tsx` - emoji → EditorIcon
+- `src/app/studio/page.tsx` - emoji → EditorIcon
 
 ## 4. ข้อควรระวัง
 
 - EditorIcon fallback สำหรับชื่อที่ไม่มี mapping → ◆ diamond (รักษา backward compat)
-- Component decomposition ต้องไม่เปลี่ยน behavior — props interface เดียวกัน
+- Component decomposition ต้องไม่เปลี่ยน behavior - props interface เดียวกัน
 - Server actions, draft state, URL params logic ยังอยู่ที่ page.tsx เหมือนเดิม
-- ไม่แตะ global chrome (site-header, footer, layout, template) — ยึดตาม Guardrails
+- ไม่แตะ global chrome (site-header, footer, layout, template) - ยึดตาม Guardrails

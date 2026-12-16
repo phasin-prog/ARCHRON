@@ -8,14 +8,14 @@ Plato
 ผลงานหลัก:
 Republic, Symposium, Phaedrus, Phaedo, Timaeus, Parmenides, Theaetetus, Sophist, Laws
 แนวคิดสำคัญ:
-Theory of Forms / Ideas — สิ่งเฉพาะหน้ามีส่วนร่วมกับแบบรูปที่สูงกว่า
-The Good — ความดีสูงสุด เป็นหลักที่ทำให้ความจริงและความรู้เป็นไปได้
-Beauty as Ascent — ความงามเป็นบันไดพาวิญญาณขึ้นสู่สิ่งสูงกว่า
-Tripartite Soul — reason / spirit / appetite
-Anamnesis — ความรู้บางชนิดคือการระลึกถึงสิ่งที่วิญญาณเคยรู้
-Allegory of the Cave — มนุษย์ติดอยู่กับเงา ภาพแทน และโลกที่ถูกจัดฉาก
-Dialectic — การไต่ความคิดขึ้นไปหาหลักที่สูงกว่า
-Philosophical Eros — ความปรารถนาไม่ได้มีแต่ด้านกาม แต่เป็นแรงยกวิญญาณ
+Theory of Forms / Ideas - สิ่งเฉพาะหน้ามีส่วนร่วมกับแบบรูปที่สูงกว่า
+The Good - ความดีสูงสุด เป็นหลักที่ทำให้ความจริงและความรู้เป็นไปได้
+Beauty as Ascent - ความงามเป็นบันไดพาวิญญาณขึ้นสู่สิ่งสูงกว่า
+Tripartite Soul - reason / spirit / appetite
+Anamnesis - ความรู้บางชนิดคือการระลึกถึงสิ่งที่วิญญาณเคยรู้
+Allegory of the Cave - มนุษย์ติดอยู่กับเงา ภาพแทน และโลกที่ถูกจัดฉาก
+Dialectic - การไต่ความคิดขึ้นไปหาหลักที่สูงกว่า
+Philosophical Eros - ความปรารถนาไม่ได้มีแต่ด้านกาม แต่เป็นแรงยกวิญญาณ
 Plato วางความต่างระหว่าง “สิ่งสวยงามหลายสิ่ง” กับ “Beauty itself” หรือ “Form” ที่ทำให้สิ่งเหล่านั้นถูกเรียกว่าสวยได้ และเขาผูกเรื่องนี้เข้ากับ soul โดยมองว่าวิญญาณต่างจากร่างกาย และเข้าใกล้ Forms ได้ดีขึ้นเมื่อไม่ถูกพันธนาการด้วยกายภาพ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Plato คือฐานของคำว่า form, archetypal pattern, ideal, ascent, eros, symbolic truth
@@ -37,16 +37,16 @@ Encounter with deep psychic pattern
 Plato ทำให้เราถามว่า สิ่งที่เราเห็นอยู่ตรงหน้าเป็นความจริง หรือเป็นเพียงเงาของแบบรูปที่ลึกกว่าในวิญญาณ
 Plotinus
 ผลงานหลัก:
-Enneads — รวบรวมและจัดเรียงโดย Porphyry
+Enneads - รวบรวมและจัดเรียงโดย Porphyry
 แนวคิดสำคัญ:
-The One — เอกภาพสูงสุด เหนือ being, thought, language
-Nous / Intellect — ปัญญาสูง ระดับของ Forms
-Soul — ตัวกลางระหว่างโลก intelligible กับโลก sensible
-Emanation — ความจริงไหลออกจาก The One เป็นลำดับชั้น
-Return / Reversion — สิ่งที่ไหลออก ย่อมหวนกลับสู่แหล่งกำเนิด
-Contemplation — การเพ่งพินิจเป็นกิจกรรมสูงของวิญญาณ
-Interior Ascent — การไต่ขึ้นไม่ใช่เดินออกนอกโลก แต่หันกลับเข้าด้านใน
-Purification — การชำระวิญญาณจากการติดอยู่กับระดับต่ำกว่า
+The One - เอกภาพสูงสุด เหนือ being, thought, language
+Nous / Intellect - ปัญญาสูง ระดับของ Forms
+Soul - ตัวกลางระหว่างโลก intelligible กับโลก sensible
+Emanation - ความจริงไหลออกจาก The One เป็นลำดับชั้น
+Return / Reversion - สิ่งที่ไหลออก ย่อมหวนกลับสู่แหล่งกำเนิด
+Contemplation - การเพ่งพินิจเป็นกิจกรรมสูงของวิญญาณ
+Interior Ascent - การไต่ขึ้นไม่ใช่เดินออกนอกโลก แต่หันกลับเข้าด้านใน
+Purification - การชำระวิญญาณจากการติดอยู่กับระดับต่ำกว่า
 Plotinus มักถูกมองว่าเป็นผู้ก่อตั้ง Late Antique Platonism หรือ Neoplatonism และระบบของเขาวางลำดับหลักเป็น The One / Intellect / Soul โดย Porphyry เป็นผู้จัดงานของเขาเป็น Enneads หกหมวด หมวดละเก้าบท (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Plotinus เหมาะมากกับบทความเรื่อง Self, center, wholeness, spiritual ascent, symbolic return, soul’s descent and return
@@ -58,13 +58,13 @@ Proclus
 ผลงานหลัก:
 Elements of Theology, Platonic Theology, Commentary on Plato’s Parmenides, Commentary on Plato’s Timaeus, Commentary on Plato’s Republic, Commentary on Euclid
 แนวคิดสำคัญ:
-Systematic Neoplatonism — ทำ Neoplatonism ให้เป็นระบบละเอียดมาก
-Triadic Structure — remaining / procession / return
-Henads — หน่วยเอกภาพศักดิ์สิทธิ์หลายระดับ
-Hierarchy of Reality — ความจริงมีลำดับชั้นซับซ้อน
-Theurgy — พิธีกรรม/สัญลักษณ์ศักดิ์สิทธิ์ในฐานะทางกลับสู่เทพหรือหลักสูงสุด
-Symbolic Mediation — สัญลักษณ์ไม่ได้เป็นแค่ภาพแทน แต่เป็นตัวกลางเชื่อมระดับความจริง
-Platonic Theology — การอ่าน Plato ในฐานะระบบเทววิทยาเชิงปรัชญา
+Systematic Neoplatonism - ทำ Neoplatonism ให้เป็นระบบละเอียดมาก
+Triadic Structure - remaining / procession / return
+Henads - หน่วยเอกภาพศักดิ์สิทธิ์หลายระดับ
+Hierarchy of Reality - ความจริงมีลำดับชั้นซับซ้อน
+Theurgy - พิธีกรรม/สัญลักษณ์ศักดิ์สิทธิ์ในฐานะทางกลับสู่เทพหรือหลักสูงสุด
+Symbolic Mediation - สัญลักษณ์ไม่ได้เป็นแค่ภาพแทน แต่เป็นตัวกลางเชื่อมระดับความจริง
+Platonic Theology - การอ่าน Plato ในฐานะระบบเทววิทยาเชิงปรัชญา
 Proclus เป็นหนึ่งในนักคิดปลายยุคโบราณที่มีอิทธิพลมากที่สุด และมีบทบาทสำคัญในการส่งต่อ Platonic philosophy จากโลกโบราณเข้าสู่ยุคกลาง เขาเป็นหัวหน้าสำนัก Platonic Academy ที่ Athens เกือบห้าสิบปี และเขียนทั้งคอมเมนทารีและงานระบบด้าน metaphysics, theology, physics, mathematics และ ethics (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Proclus เหมาะกับการทำบทความเรื่อง symbolic system, sacred hierarchy, ritual, image, myth, tarot, archetypal cosmology
@@ -76,12 +76,12 @@ Porphyry
 ผลงานหลัก:
 Life of Plotinus, Isagoge, Sententiae, On Abstinence from Animal Food, Letter to Marcella, Life of Pythagoras, On the Cave of the Nymphs
 แนวคิดสำคัญ:
-Editor of Plotinus — ผู้จัดระบบ Enneads
-Isagoge — บทนำสู่ตรรกะของ Aristotle มีอิทธิพลต่อยุคกลางมาก
-Philosophical Discipline — ชีวิตนักปรัชญาในฐานะการฝึกตน
-Soul Purification — การชำระวิญญาณผ่านปัญญา จริยธรรม และวินัย
-Allegorical Interpretation — อ่าน myth และ text ในฐานะสัญลักษณ์
-Bridge Figure — เชื่อม Plotinus กับโลก Late Antique / Medieval / Christian debate
+Editor of Plotinus - ผู้จัดระบบ Enneads
+Isagoge - บทนำสู่ตรรกะของ Aristotle มีอิทธิพลต่อยุคกลางมาก
+Philosophical Discipline - ชีวิตนักปรัชญาในฐานะการฝึกตน
+Soul Purification - การชำระวิญญาณผ่านปัญญา จริยธรรม และวินัย
+Allegorical Interpretation - อ่าน myth และ text ในฐานะสัญลักษณ์
+Bridge Figure - เชื่อม Plotinus กับโลก Late Antique / Medieval / Christian debate
 Porphyry เกิดที่ Tyre ราว ค.ศ. 234 ศึกษากับ Plotinus ที่ Rome และกลายเป็นผู้สืบสาย Platonism ของ Plotinus เขาเป็นผู้จัดและเผยแพร่ Enneads รวมถึงเขียนงานหลากหลายมาก ตั้งแต่ชีวประวัติ ปรัชญา ศาสนา ตรรกะ ไปจนถึงการตีความ myth (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Porphyry ดีมากกับหมวด interpretation, symbolic reading, philosophical life, discipline, myth as psyche
@@ -91,12 +91,12 @@ Marsilio Ficino
 ผลงานหลัก:
 Platonic Theology, Commentary on Plato’s Symposium, Three Books on Life, Letters, translations of Plato and Plotinus
 แนวคิดสำคัญ:
-Renaissance Platonism — ฟื้น Plato / Plotinus ในยุค Renaissance
-Platonic Love — ความรักเป็นแรงยกวิญญาณสู่ความงามและพระเจ้า
-Prisca Theologia / Ancient Theology — ความเชื่อว่ามีสายปัญญาโบราณร่วมกัน
-Soul as Middle — วิญญาณมนุษย์เป็นตัวกลางระหว่างโลกสูงและโลกต่ำ
-Beauty and Spirit — ความงาม ศิลปะ ดนตรี และดวงดาวเกี่ยวข้องกับชีวิตภายใน
-Spiritual Humanism — มนุษย์เป็นสิ่งมีชีวิตที่มีศักยภาพจะไต่ขึ้นสู่สิ่งสูงกว่า
+Renaissance Platonism - ฟื้น Plato / Plotinus ในยุค Renaissance
+Platonic Love - ความรักเป็นแรงยกวิญญาณสู่ความงามและพระเจ้า
+Prisca Theologia / Ancient Theology - ความเชื่อว่ามีสายปัญญาโบราณร่วมกัน
+Soul as Middle - วิญญาณมนุษย์เป็นตัวกลางระหว่างโลกสูงและโลกต่ำ
+Beauty and Spirit - ความงาม ศิลปะ ดนตรี และดวงดาวเกี่ยวข้องกับชีวิตภายใน
+Spiritual Humanism - มนุษย์เป็นสิ่งมีชีวิตที่มีศักยภาพจะไต่ขึ้นสู่สิ่งสูงกว่า
 Ficino เป็นนักปรัชญา Renaissance สำคัญมาก ผู้ผสม Plato, Plotinus, Platonism, Christian thought และวัฒนธรรมมนุษยนิยมเข้าด้วยกัน งานแปลภาษาละตินของเขาทำให้ Plato, Plotinus และนักคิด Platonist กลายเป็นฐานสำคัญของยุโรปตะวันตกอยู่นานหลายศตวรรษ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Ficino เหมาะกับบทความเรื่อง beauty, love, soul, Renaissance imagination, spiritual psychology, art as ascent

@@ -1,10 +1,10 @@
-# Cosmology Activation — Design Spec
+# Cosmology Activation - Design Spec
 
 ## Goal
 Activate the 6-theme `data-cosmology` system across all pages so that `SymbolicBackground`, `glass-nav`, surface tints, and accent colors change per route.
 
 ## Background
-The CSS has 6 fully-defined cosmology themes (`prima`, `psyche`, `lumen`, `sapientia`, `mercurius`, `humanitas`) triggered by `:root[data-cosmology="..."]`. However, `data-cosmology` is never set on `<html>`. A parallel `.atmo-*` class system on `<main>` fills the gap by setting `--cosmology-accent` directly — but 5 pages lack any atmosphere class.
+The CSS has 6 fully-defined cosmology themes (`prima`, `psyche`, `lumen`, `sapientia`, `mercurius`, `humanitas`) triggered by `:root[data-cosmology="..."]`. However, `data-cosmology` is never set on `<html>`. A parallel `.atmo-*` class system on `<main>` fills the gap by setting `--cosmology-accent` directly - but 5 pages lack any atmosphere class.
 
 ## Changes
 
@@ -14,7 +14,7 @@ A tiny client component (`"use client"`) that:
 - Maps route prefix → cosmology value
 - Sets `document.documentElement.dataset.cosmology` via `useEffect`
 
-**Route map:** (values aligned with existing `.atmo-*` classes for consistency — outside-main elements match page content accent)
+**Route map:** (values aligned with existing `.atmo-*` classes for consistency - outside-main elements match page content accent)
 
 | Route | data-cosmology | atmo class | Color |
 |---|---|---|---|
@@ -33,12 +33,12 @@ A tiny client component (`"use client"`) that:
 | `/support` | `sapientia` | `atmo-biography` | gold `#C79A4A` |
 | `/manifesto` | `sapientia` | `atmo-observatory` | gold `#C79A4A` |
 | `/studio/*` | `mercurius` | (studio layout separate) | sage `#8AA395` |
-| default | `sapientia` | — | gold `#C79A4A` |
+| default | `sapientia` | - | gold `#C79A4A` |
 
-**Matching logic:** exact match for leaf routes (`/`, `/faq`, `/search`, `/constellation`, `/guide`, `/sources`, `/support`, `/manifesto`, `/timeline`, `/external-links`, `/reading-sets`); `startsWith` for parameterized routes (`/articles/`, `/concepts/`, `/schools/`, `/thinkers/`, `/reading-sets/`, `/studio/`). `/articles` (exact) must not match `/articles/` (prefix) — handle both.
+**Matching logic:** exact match for leaf routes (`/`, `/faq`, `/search`, `/constellation`, `/guide`, `/sources`, `/support`, `/manifesto`, `/timeline`, `/external-links`, `/reading-sets`); `startsWith` for parameterized routes (`/articles/`, `/concepts/`, `/schools/`, `/thinkers/`, `/reading-sets/`, `/studio/`). `/articles` (exact) must not match `/articles/` (prefix) - handle both.
 
 ### 2. Wire into `app/layout.tsx`
-Add `<CosmologyProvider />` inside `<body>` — renders nothing visually (fragment-only).
+Add `<CosmologyProvider />` inside `<body>` - renders nothing visually (fragment-only).
 
 ### 3. Add missing atmosphere classes on 5 pages
 | Page | File | Add class |

@@ -1,4 +1,4 @@
-# Studio My Content Page — Design
+# Studio My Content Page - Design
 
 ## Summary
 
@@ -11,7 +11,7 @@ Add a dedicated page at `/studio/my-content` that shows all content authored by 
 
 ## Data
 
-- Fetch from existing `listMyEntriesAction()` in `features/editor/actions.ts` — returns `{ entries: ContentEntry[] }`
+- Fetch from existing `listMyEntriesAction()` in `features/editor/actions.ts` - returns `{ entries: ContentEntry[] }`
 - Merge all statuses (draft, published, archived, etc.) into one list
 - Filter on client by type and status; search by title/slug
 
@@ -35,7 +35,7 @@ Card grid: responsive grid (1 col mobile → 2 col tablet → 3 col desktop)
 ## Components
 
 - One file: `app/studio/my-content/page.tsx`
-- No new components needed — uses existing patterns from `/studio/dashboard`
+- No new components needed - uses existing patterns from `/studio/dashboard`
 - Reuses `colors.ts` for type/status color mapping and `contentTypeMeta` if available
 
 ## States
@@ -60,4 +60,4 @@ page.tsx
 ## Guardrails
 
 - Writer-only: if `!canWrite(role)`, show restricted message (same pattern as editor page)
-- No direct DB access — only server actions
+- No direct DB access - only server actions

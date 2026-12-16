@@ -6,7 +6,7 @@ import { BridgeFinder } from "@/components/constellation/bridge-finder";
 import { PageScaffold } from "@/components/page-scaffold";
 
 export const metadata: Metadata = {
-  title: "รากแนวคิดและตระกูลแนวคิด — ARCHRON",
+  title: "รากแนวคิดและตระกูลแนวคิด | ARCHRON",
   description:
     "สำรวจสายตระกูลและรากที่มาของแนวคิดใน ARCHRON ตั้งแต่รากต้นทาง แขนงหลัก ไปจนถึงแนวคิดสืบสาน",
 };

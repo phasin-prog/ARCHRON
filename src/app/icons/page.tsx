@@ -68,7 +68,7 @@ import {
 import { IconBox } from "@/components/icon-box";
 
 export const metadata: Metadata = {
-  title: "ไอคอนทั้งหมด — ARCHRON",
+  title: "ไอคอนทั้งหมด | ARCHRON",
   description: "ชุดไอคอน SVG ทั้งหมดของ ARCHRON",
 };
 
@@ -168,7 +168,7 @@ export default function IconsPage() {
     <main className="tpl-reference py-16">
       <h1 className="font-heading text-3xl text-text-heading">ชุดไอคอน ARCHRON</h1>
       <p className="mt-2 text-sm text-text-secondary">
-        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว — Archival Engraving Stroke-First ตาม Volume 10: currentColor, stroke หลัก 1.5 (ชดเชยตามขนาดแสดงผล), 24×24 viewBox, keyline 20×20
+        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว - Archival Engraving Stroke-First ตาม Volume 10: currentColor, stroke หลัก 1.5 (ชดเชยตามขนาดแสดงผล), 24×24 viewBox, keyline 20×20
       </p>
 
       {CATEGORIES.map((cat) => (

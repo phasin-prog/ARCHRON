@@ -86,7 +86,7 @@ export function CommentSection({
         </h2>
         <span className="inline-flex items-center gap-1.5 text-[length:var(--type-micro)] text-[color:var(--color-stone)]">
           <LocalVaultIcon className="ds-icon ds-icon-xs" />
-          เก็บเฉพาะในเครื่องนี้ · Zero-API
+          บันทึกส่วนตัวบนอุปกรณ์นี้
         </span>
       </div>
 

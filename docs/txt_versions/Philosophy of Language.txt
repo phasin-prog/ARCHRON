@@ -8,20 +8,20 @@ Philosophy of Language / Semiotics
 ภาษา สัญญะ ความหมาย การอ้างถึง การสื่อสาร การกระทำด้วยคำพูด metaphor, symbol, myth, discourse, code, interpretation และความสัมพันธ์ระหว่างคำ ภาพ โลก ผู้พูด ผู้ฟัง และระบบสังคม
 เหมาะกับเว็บ:
 ใช้กับ Lacan, symbol, metaphor, myth, narrative, writing theory, AI language, tarot image, dream interpretation, semiotic UI/UX, sign system, branding, rhetoric, speech act, discourse
-Semiotics คือการศึกษาสัญญะและพฤติกรรมการใช้สัญญะ โดย Britannica อธิบายว่ามันเกิดเป็นสาขาสหวิทยาการชัดในช่วงปลายศตวรรษที่ 19–ต้นศตวรรษที่ 20 ผ่านงานของ Ferdinand de Saussure และ Charles Sanders Peirce; Saussure เน้น signifier/signified และ langue/parole ส่วน Peirce เสนอ sign แบบสามองค์ประกอบและจำแนก icon, index, symbol อย่างมีอิทธิพลมาก. (Encyclopedia Britannica)
+Semiotics คือการศึกษาสัญญะและพฤติกรรมการใช้สัญญะ โดย Britannica อธิบายว่ามันเกิดเป็นสาขาสหวิทยาการชัดในช่วงปลายศตวรรษที่ 19-ต้นศตวรรษที่ 20 ผ่านงานของ Ferdinand de Saussure และ Charles Sanders Peirce; Saussure เน้น signifier/signified และ langue/parole ส่วน Peirce เสนอ sign แบบสามองค์ประกอบและจำแนก icon, index, symbol อย่างมีอิทธิพลมาก. (Encyclopedia Britannica)
 Ferdinand de Saussure
 ผลงานหลัก:
 Course in General Linguistics
 หมายเหตุ: เป็นบันทึกการสอนที่ถูกรวบรวมหลังเสียชีวิต ไม่ใช่หนังสือที่ Saussure เรียบเรียงเองแบบสมบูรณ์
 แนวคิดสำคัญ:
-Signifier / Signified — รูปสัญญะ / แนวคิดที่ถูกสื่อ
-Sign — หน่วยความหมายที่เกิดจากความสัมพันธ์ของ signifier และ signified
-Arbitrariness of the Sign — ความสัมพันธ์ระหว่างคำกับความหมายไม่ได้เป็นธรรมชาติตายตัว
-Langue / Parole — ระบบภาษา / การใช้ภาษาเฉพาะครั้ง
-Difference — ความหมายเกิดจากความต่างในระบบ ไม่ใช่แก่นโดด ๆ ของคำ
-Synchronic / Diachronic — ศึกษาภาษาในระบบ ณ เวลาใดเวลาหนึ่ง / ศึกษาการเปลี่ยนแปลงตามเวลา
-Semiology — การศึกษาชีวิตของสัญญะในสังคม
-Language as System — ภาษาเป็นระบบความสัมพันธ์ ไม่ใช่กองคำแยกกัน
+Signifier / Signified - รูปสัญญะ / แนวคิดที่ถูกสื่อ
+Sign - หน่วยความหมายที่เกิดจากความสัมพันธ์ของ signifier และ signified
+Arbitrariness of the Sign - ความสัมพันธ์ระหว่างคำกับความหมายไม่ได้เป็นธรรมชาติตายตัว
+Langue / Parole - ระบบภาษา / การใช้ภาษาเฉพาะครั้ง
+Difference - ความหมายเกิดจากความต่างในระบบ ไม่ใช่แก่นโดด ๆ ของคำ
+Synchronic / Diachronic - ศึกษาภาษาในระบบ ณ เวลาใดเวลาหนึ่ง / ศึกษาการเปลี่ยนแปลงตามเวลา
+Semiology - การศึกษาชีวิตของสัญญะในสังคม
+Language as System - ภาษาเป็นระบบความสัมพันธ์ ไม่ใช่กองคำแยกกัน
 Saussure ทำให้ภาษาไม่ใช่แค่ “ชื่อของสิ่งต่าง ๆ” แต่เป็นระบบความต่างที่ทำให้สิ่งต่าง ๆ ถูกแบ่งและเข้าใจได้ เช่นคำหนึ่งไม่ได้มีความหมายเพราะมันจับสิ่งในโลกโดยตรงเท่านั้น แต่เพราะมันต่างจากคำอื่นในระบบภาษา. Britannica สรุปว่า Saussure แยก parole หรือคำพูดเฉพาะออกจาก langue หรือระบบข้อตกลงที่ทำให้คำพูดเข้าใจได้ และนี่กลายเป็นฐานสำคัญของ structural linguistics และ semiotics. (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Saussure เป็นฐานของ Lacan, symbolic order, signifier, identity through language, AI language, typology term audit
@@ -31,15 +31,15 @@ Charles Sanders Peirce
 ผลงานหลัก:
 Collected Papers, Writings of Charles S. Peirce, How to Make Our Ideas Clear, The Fixation of Belief
 แนวคิดสำคัญ:
-Triadic Sign — sign / object / interpretant
-Representamen — ตัวสัญญะหรือสิ่งที่ทำหน้าที่แทน
-Object — สิ่งที่ sign อ้างถึงหรือเกี่ยวข้อง
-Interpretant — ผลทางความหมาย/ความเข้าใจที่ sign ก่อขึ้น
-Icon — sign ที่สัมพันธ์กับ object ด้วยความคล้าย
-Index — sign ที่สัมพันธ์กับ object ด้วยการชี้ร่องรอยหรือความเกี่ยวเนื่องจริง
-Symbol — sign ที่สัมพันธ์กับ object ผ่าน convention
-Infinite Semiosis — ความหมายเดินต่อจาก interpretant หนึ่งไปสู่อีก sign หนึ่ง
-Pragmatic Semiotics — ความหมายสัมพันธ์กับการใช้ ผล และการสืบค้น
+Triadic Sign - sign / object / interpretant
+Representamen - ตัวสัญญะหรือสิ่งที่ทำหน้าที่แทน
+Object - สิ่งที่ sign อ้างถึงหรือเกี่ยวข้อง
+Interpretant - ผลทางความหมาย/ความเข้าใจที่ sign ก่อขึ้น
+Icon - sign ที่สัมพันธ์กับ object ด้วยความคล้าย
+Index - sign ที่สัมพันธ์กับ object ด้วยการชี้ร่องรอยหรือความเกี่ยวเนื่องจริง
+Symbol - sign ที่สัมพันธ์กับ object ผ่าน convention
+Infinite Semiosis - ความหมายเดินต่อจาก interpretant หนึ่งไปสู่อีก sign หนึ่ง
+Pragmatic Semiotics - ความหมายสัมพันธ์กับการใช้ ผล และการสืบค้น
 Peirce ต่างจาก Saussure ตรงที่เขาเสนอ sign แบบสามองค์ประกอบ ไม่ใช่คู่ signifier/signified อย่างเดียว และให้ interpretant เป็นหัวใจสำคัญ เพราะความหมายไม่ได้หยุดที่การแทนสิ่งหนึ่ง แต่เกิดเป็นผลทางความเข้าใจที่นำไปสู่การตีความต่อ. SEP อธิบายโครงสร้างพื้นฐานของ Peirce ผ่าน sign-vehicle, object และ interpretant และยังแสดงว่า Peirce พัฒนาระบบจำแนก sign อย่างซับซ้อนมากกว่าแค่ icon/index/symbol. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Peirce สำคัญมากกับ symbol, tarot, dream, UX icon, AI prompt, interpretation loop, meaning as process
@@ -49,15 +49,15 @@ Ludwig Wittgenstein
 ผลงานหลัก:
 Tractatus Logico-Philosophicus, Philosophical Investigations, On Certainty, Blue and Brown Books
 แนวคิดสำคัญ:
-Picture Theory — ภาษาช่วงต้นทำหน้าที่วาดภาพโครงสร้างของโลก
-Logical Form — ภาษาและโลกต้องมีรูปตรรกะบางอย่างร่วมกันเพื่อแทนกันได้
-Limits of Language — ขอบเขตภาษาเกี่ยวข้องกับขอบเขตโลกที่พูดได้
-Language-games — ความหมายเกิดจากเกมภาษาในชีวิตจริง
-Meaning as Use — ความหมายของคำดูจากการใช้
-Form of Life — ภาษาอยู่ในรูปชีวิต ไม่ใช่ระบบลอย ๆ
-Family Resemblance — คำบางคำไม่มี essence เดียว แต่มีความคล้ายซ้อนกัน
-Private Language Argument — ภาษาส่วนตัวล้วนที่ตรวจไม่ได้มีปัญหา
-Philosophy as Therapy — ปรัชญาคลายปมที่เกิดจากภาษา
+Picture Theory - ภาษาช่วงต้นทำหน้าที่วาดภาพโครงสร้างของโลก
+Logical Form - ภาษาและโลกต้องมีรูปตรรกะบางอย่างร่วมกันเพื่อแทนกันได้
+Limits of Language - ขอบเขตภาษาเกี่ยวข้องกับขอบเขตโลกที่พูดได้
+Language-games - ความหมายเกิดจากเกมภาษาในชีวิตจริง
+Meaning as Use - ความหมายของคำดูจากการใช้
+Form of Life - ภาษาอยู่ในรูปชีวิต ไม่ใช่ระบบลอย ๆ
+Family Resemblance - คำบางคำไม่มี essence เดียว แต่มีความคล้ายซ้อนกัน
+Private Language Argument - ภาษาส่วนตัวล้วนที่ตรวจไม่ได้มีปัญหา
+Philosophy as Therapy - ปรัชญาคลายปมที่เกิดจากภาษา
 เหมาะกับเว็บเรา:
 Wittgenstein ใช้คุมคำว่า soul, psyche, self, shadow, type, consciousness ได้ดีมาก เพราะต้องถามว่า คำเหล่านี้ถูกใช้ใน language-game ไหน: วิชาการ, ศาสนา, จิตบำบัด, Jungian, typology, marketing หรือบทกวี
 ประโยคใช้งานเว็บ:
@@ -66,14 +66,14 @@ J. L. Austin
 ผลงานหลัก:
 How to Do Things with Words, Sense and Sensibilia, Philosophical Papers
 แนวคิดสำคัญ:
-Speech Act Theory — การพูดไม่ใช่แค่บรรยายโลก แต่เป็นการกระทำ
-Performative Utterance — คำพูดที่ทำบางสิ่ง เช่น สัญญา แต่งตั้ง ขอโทษ พิพากษา
-Locutionary Act — การกล่าวถ้อยคำที่มีความหมาย
-Illocutionary Act — การกระทำที่ทำในการพูด เช่น สั่ง ขอ สัญญา ประกาศ
-Perlocutionary Act — ผลที่เกิดกับผู้ฟัง เช่น ทำให้กลัว เชื่อ โกรธ ยอมทำตาม
-Felicity Conditions — เงื่อนไขที่ทำให้ speech act สำเร็จ
-Ordinary Language Philosophy — ภาษาในชีวิตจริงมีตรรกะละเอียดกว่าภาษาแบบตำรา
-Descriptive Fallacy — ความผิดพลาดที่คิดว่าภาษามีหน้าที่บรรยายอย่างเดียว
+Speech Act Theory - การพูดไม่ใช่แค่บรรยายโลก แต่เป็นการกระทำ
+Performative Utterance - คำพูดที่ทำบางสิ่ง เช่น สัญญา แต่งตั้ง ขอโทษ พิพากษา
+Locutionary Act - การกล่าวถ้อยคำที่มีความหมาย
+Illocutionary Act - การกระทำที่ทำในการพูด เช่น สั่ง ขอ สัญญา ประกาศ
+Perlocutionary Act - ผลที่เกิดกับผู้ฟัง เช่น ทำให้กลัว เชื่อ โกรธ ยอมทำตาม
+Felicity Conditions - เงื่อนไขที่ทำให้ speech act สำเร็จ
+Ordinary Language Philosophy - ภาษาในชีวิตจริงมีตรรกะละเอียดกว่าภาษาแบบตำรา
+Descriptive Fallacy - ความผิดพลาดที่คิดว่าภาษามีหน้าที่บรรยายอย่างเดียว
 Austin สำคัญมากเพราะเขาทำลายภาพว่า “ประโยคมีไว้บอกจริง/เท็จเท่านั้น” แล้วชี้ว่าคำพูดจำนวนมากคือการกระทำ เช่น การสัญญา การขอโทษ การแต่งตั้ง การตัดสิน หรือการสั่ง. SEP อธิบาย speech act ผ่านมิติอย่าง illocutionary force และชี้ว่างานหลัง Austin พยายามจำแนกแรงของคำพูด เช่น assertives, commissives, directives, declaratives และ expressives. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Austin ใช้กับ กฎหมาย, therapy, confession, diagnosis, promise, branding, AI output, prompt, content harm
@@ -83,15 +83,15 @@ John Searle
 ผลงานหลัก:
 Speech Acts, Expression and Meaning, Intentionality, The Construction of Social Reality, Mind, Language and Society
 แนวคิดสำคัญ:
-Illocutionary Acts — การกระทำผ่านคำพูด
-Assertives / Directives / Commissives / Expressives / Declarations — การจำแนก speech acts
-Intentionality — จิตมุ่งไปยัง object หรือ state of affairs
-Background — ความสามารถและฉากหลังที่ทำให้ภาษาและการกระทำเข้าใจได้
-Institutional Facts — ข้อเท็จจริงทางสถาบัน เช่น เงิน กฎหมาย ตำแหน่ง
-Status Function — สิ่งหนึ่งทำหน้าที่ทางสังคมเพราะได้รับสถานะ
-Constitutive Rules — กฎที่สร้างกิจกรรม เช่น “X counts as Y in context C”
-Chinese Room Argument — วิจารณ์ความคิดว่า computation อย่างเดียวพอสำหรับ understanding
-Social Reality through Language — ภาษาไม่ได้แค่สะท้อนสังคม แต่สร้างข้อเท็จจริงทางสังคม
+Illocutionary Acts - การกระทำผ่านคำพูด
+Assertives / Directives / Commissives / Expressives / Declarations - การจำแนก speech acts
+Intentionality - จิตมุ่งไปยัง object หรือ state of affairs
+Background - ความสามารถและฉากหลังที่ทำให้ภาษาและการกระทำเข้าใจได้
+Institutional Facts - ข้อเท็จจริงทางสถาบัน เช่น เงิน กฎหมาย ตำแหน่ง
+Status Function - สิ่งหนึ่งทำหน้าที่ทางสังคมเพราะได้รับสถานะ
+Constitutive Rules - กฎที่สร้างกิจกรรม เช่น “X counts as Y in context C”
+Chinese Room Argument - วิจารณ์ความคิดว่า computation อย่างเดียวพอสำหรับ understanding
+Social Reality through Language - ภาษาไม่ได้แค่สะท้อนสังคม แต่สร้างข้อเท็จจริงทางสังคม
 เหมาะกับเว็บเรา:
 Searle ใช้กับ กฎหมาย, สถาบัน, เงิน, diagnosis, AI understanding, speech act, social identity
 ประโยคใช้งานเว็บ:
@@ -100,15 +100,15 @@ Jacques Derrida
 ผลงานหลัก:
 Of Grammatology, Writing and Difference, Speech and Phenomena, Margins of Philosophy, Dissemination, Limited Inc.
 แนวคิดสำคัญ:
-Deconstruction — อ่านรอยร้าวและสิ่งที่ระบบความหมายกดทับไว้
-Différance — ความหมายเกิดจากความต่างและการเลื่อนออกไป
-Trace — ทุกความหมายมีร่องรอยของสิ่งที่ไม่อยู่
-Supplement — สิ่งที่ดูเหมือนส่วนเพิ่มเผยว่าศูนย์กลางไม่สมบูรณ์
-Writing vs Speech — วิจารณ์การให้สิทธิพิเศษแก่ speech/presence เหนือ writing
-Iterability — sign ถูกทำซ้ำในบริบทใหม่ได้ และจึงไม่ถูกควบคุมโดยเจตนาเดิมทั้งหมด
-Context is Never Closed — บริบทไม่มีวันถูกปิดสมบูรณ์
-Critique of Logocentrism — วิจารณ์ความฝันว่าความหมายจะปรากฏตรง เต็ม และบริสุทธิ์
-Undecidability — ความหมายบางจุดไม่ปิดด้วยคำตัดสินง่าย ๆ
+Deconstruction - อ่านรอยร้าวและสิ่งที่ระบบความหมายกดทับไว้
+Différance - ความหมายเกิดจากความต่างและการเลื่อนออกไป
+Trace - ทุกความหมายมีร่องรอยของสิ่งที่ไม่อยู่
+Supplement - สิ่งที่ดูเหมือนส่วนเพิ่มเผยว่าศูนย์กลางไม่สมบูรณ์
+Writing vs Speech - วิจารณ์การให้สิทธิพิเศษแก่ speech/presence เหนือ writing
+Iterability - sign ถูกทำซ้ำในบริบทใหม่ได้ และจึงไม่ถูกควบคุมโดยเจตนาเดิมทั้งหมด
+Context is Never Closed - บริบทไม่มีวันถูกปิดสมบูรณ์
+Critique of Logocentrism - วิจารณ์ความฝันว่าความหมายจะปรากฏตรง เต็ม และบริสุทธิ์
+Undecidability - ความหมายบางจุดไม่ปิดด้วยคำตัดสินง่าย ๆ
 Derrida สำคัญกับ Philosophy of Language เพราะเขาทำให้คำถามเรื่อง writing, context, intention และ repeatability ของ sign กลายเป็นปัญหาหนักมาก โดยเฉพาะแนวคิดอย่าง différance, trace, supplement ที่ชี้ว่าความหมายไม่เคย present เต็ม ๆ แบบที่ metaphysics ดั้งเดิมหวังไว้. SEP อธิบายว่า différance เป็นคำที่ Derrida ใช้เพื่อสั่นลำดับชั้นเดิมของปรัชญาตะวันตกและชี้ไปยังทรัพยากรก่อนการตัดสินเชิง metaphysics. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Derrida ใช้กับ AI writing, author intention, prompt, text, unstable meaning, Lacan, symbolic slippage
@@ -118,15 +118,15 @@ Roland Barthes
 ผลงานหลัก:
 Mythologies, Elements of Semiology, S/Z, Image-Music-Text, Camera Lucida, The Pleasure of the Text
 แนวคิดสำคัญ:
-Myth as Second-order Signification — myth คือระบบความหมายชั้นสอง
-Denotation / Connotation — ความหมายตรง / ความหมายแฝงทางวัฒนธรรม
-Death of the Author — ความหมายไม่ถูกผูกขาดโดยเจตนาผู้เขียน
-Readerly / Writerly Text — ข้อความที่ปิดความหมาย / ข้อความที่เปิดให้ผู้อ่านร่วมผลิต
-Codes — รหัสหลายชุดที่ทำให้ข้อความอ่านได้
-Semiotics of Everyday Life — วัฒนธรรมประจำวันอ่านเป็น sign system ได้
-Studium / Punctum — ความหมายเชิงวัฒนธรรมของภาพ / จุดแทงเฉพาะตัวผู้ดู
-Pleasure of the Text — การอ่านมีร่างกาย ความสุข และแรงปะทะทางภาษา
-Mythologies of Modern Culture — โฆษณา ภาพข่าว แฟชั่น อาหาร การเมือง ล้วนผลิต myth ได้
+Myth as Second-order Signification - myth คือระบบความหมายชั้นสอง
+Denotation / Connotation - ความหมายตรง / ความหมายแฝงทางวัฒนธรรม
+Death of the Author - ความหมายไม่ถูกผูกขาดโดยเจตนาผู้เขียน
+Readerly / Writerly Text - ข้อความที่ปิดความหมาย / ข้อความที่เปิดให้ผู้อ่านร่วมผลิต
+Codes - รหัสหลายชุดที่ทำให้ข้อความอ่านได้
+Semiotics of Everyday Life - วัฒนธรรมประจำวันอ่านเป็น sign system ได้
+Studium / Punctum - ความหมายเชิงวัฒนธรรมของภาพ / จุดแทงเฉพาะตัวผู้ดู
+Pleasure of the Text - การอ่านมีร่างกาย ความสุข และแรงปะทะทางภาษา
+Mythologies of Modern Culture - โฆษณา ภาพข่าว แฟชั่น อาหาร การเมือง ล้วนผลิต myth ได้
 เหมาะกับเว็บเรา:
 Barthes ใช้กับ branding, UI, tarot image, AI content, self-help myth, typology culture, webpage aesthetics
 ประโยคใช้งานเว็บ:
@@ -135,15 +135,15 @@ Umberto Eco
 ผลงานหลัก:
 A Theory of Semiotics, Semiotics and the Philosophy of Language, The Role of the Reader, The Open Work, The Name of the Rose, Kant and the Platypus
 แนวคิดสำคัญ:
-General Semiotics — ทฤษฎีสัญญะในฐานะระบบกว้างของความหมาย
-Code — ระบบข้อตกลงที่ทำให้ sign ถูกอ่านได้
-Unlimited Semiosis — ความหมายเดินต่อได้ไม่รู้จบ แต่ไม่ใช่อะไรก็ได้
-Model Reader — ผู้อ่านที่ข้อความออกแบบหรือเรียกร้อง
-Open Work — งานศิลปะที่เปิดต่อการตีความหลายทาง
-Encyclopedia — ความรู้ทางวัฒนธรรมที่ทำให้ตีความ sign ได้
-Limits of Interpretation — การตีความมีขอบเขต ไม่ใช่ปล่อยให้เดาได้หมด
-Abduction in Interpretation — การอ่านคือการตั้งสมมติฐานต่อ sign
-Semiotics and Fiction — นิยายเป็นห้องทดลองของ sign, code, interpretation
+General Semiotics - ทฤษฎีสัญญะในฐานะระบบกว้างของความหมาย
+Code - ระบบข้อตกลงที่ทำให้ sign ถูกอ่านได้
+Unlimited Semiosis - ความหมายเดินต่อได้ไม่รู้จบ แต่ไม่ใช่อะไรก็ได้
+Model Reader - ผู้อ่านที่ข้อความออกแบบหรือเรียกร้อง
+Open Work - งานศิลปะที่เปิดต่อการตีความหลายทาง
+Encyclopedia - ความรู้ทางวัฒนธรรมที่ทำให้ตีความ sign ได้
+Limits of Interpretation - การตีความมีขอบเขต ไม่ใช่ปล่อยให้เดาได้หมด
+Abduction in Interpretation - การอ่านคือการตั้งสมมติฐานต่อ sign
+Semiotics and Fiction - นิยายเป็นห้องทดลองของ sign, code, interpretation
 เหมาะกับเว็บเรา:
 Eco สำคัญมากเพราะช่วยคุมสมดุลระหว่าง “ความหมายเปิด” กับ “ไม่ใช่อะไรก็ได้” เหมาะสุดกับการอ่าน tarot, dream, myth, symbol, AI output, article interpretation
 ประโยคใช้งานเว็บ:

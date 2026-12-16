@@ -10,13 +10,13 @@ Heraclitus
 ผลงานหลัก:
 เหลือเป็น fragments มักเรียกรวมว่า On Nature ภายหลัง
 แนวคิดสำคัญ:
-Flux — ทุกสิ่งอยู่ในภาวะเปลี่ยนแปลง
-Becoming — ความจริงคือการแปรสภาพ ไม่ใช่การหยุดนิ่ง
-Logos — ระเบียบลึกที่อยู่ในความเปลี่ยนแปลง
-Unity of Opposites — สิ่งตรงข้ามพัวพันกัน
-Fire — ภาพของพลังที่เปลี่ยนรูปตลอดเวลา
-Conflict as Order — ความขัดแย้งไม่ใช่ความพัง แต่เป็นโครงสร้างของโลก
-Same and Not-Same — สิ่งหนึ่งคงอยู่ผ่านการเปลี่ยนแปลง ไม่ใช่เพราะหยุดเปลี่ยน
+Flux - ทุกสิ่งอยู่ในภาวะเปลี่ยนแปลง
+Becoming - ความจริงคือการแปรสภาพ ไม่ใช่การหยุดนิ่ง
+Logos - ระเบียบลึกที่อยู่ในความเปลี่ยนแปลง
+Unity of Opposites - สิ่งตรงข้ามพัวพันกัน
+Fire - ภาพของพลังที่เปลี่ยนรูปตลอดเวลา
+Conflict as Order - ความขัดแย้งไม่ใช่ความพัง แต่เป็นโครงสร้างของโลก
+Same and Not-Same - สิ่งหนึ่งคงอยู่ผ่านการเปลี่ยนแปลง ไม่ใช่เพราะหยุดเปลี่ยน
 Heraclitus เป็นนักคิดกรีกแห่ง Ephesus ราว 500 BCE และเป็นที่รู้จักจากแนวคิดเรื่อง universal flux, unity of opposites และ fire ในฐานะภาพหลักของโลกที่แปรเปลี่ยนอยู่เสมอ (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Heraclitus คือรากแรกของ psyche as becoming
@@ -27,14 +27,14 @@ Henri Bergson
 ผลงานหลัก:
 Time and Free Will, Matter and Memory, Creative Evolution, The Two Sources of Morality and Religion, An Introduction to Metaphysics
 แนวคิดสำคัญ:
-Duration / Durée — เวลาแท้ในฐานะประสบการณ์ที่ไหล ไม่ใช่เวลานาฬิกาที่ถูกหั่นเป็นหน่วย
-Memory — ความจำไม่ใช่แค่คลังเก็บข้อมูล แต่เป็นอดีตที่ยังทำงานในปัจจุบัน
-Intuition — วิธีรู้ที่เข้าไปสัมผัสการไหลของชีวิตจากภายใน
-Élan Vital — แรงผลักสร้างสรรค์ของชีวิต
-Creative Evolution — วิวัฒนาการเป็นการสร้างใหม่ ไม่ใช่กลไกตายตัว
-Multiplicity — ความหลากหลายที่ไม่ใช่แค่จำนวน แต่เป็นคุณภาพของประสบการณ์
-Life vs Mechanism — ชีวิตไม่อาจถูกลดเหลือเป็นเครื่องจักร
-Open Future — อนาคตไม่ใช่สิ่งที่ถูกคำนวณเสร็จแล้ว
+Duration / Durée - เวลาแท้ในฐานะประสบการณ์ที่ไหล ไม่ใช่เวลานาฬิกาที่ถูกหั่นเป็นหน่วย
+Memory - ความจำไม่ใช่แค่คลังเก็บข้อมูล แต่เป็นอดีตที่ยังทำงานในปัจจุบัน
+Intuition - วิธีรู้ที่เข้าไปสัมผัสการไหลของชีวิตจากภายใน
+Élan Vital - แรงผลักสร้างสรรค์ของชีวิต
+Creative Evolution - วิวัฒนาการเป็นการสร้างใหม่ ไม่ใช่กลไกตายตัว
+Multiplicity - ความหลากหลายที่ไม่ใช่แค่จำนวน แต่เป็นคุณภาพของประสบการณ์
+Life vs Mechanism - ชีวิตไม่อาจถูกลดเหลือเป็นเครื่องจักร
+Open Future - อนาคตไม่ใช่สิ่งที่ถูกคำนวณเสร็จแล้ว
 Bergson พยายามทำให้ปรัชญาคิดเรื่องเวลา ชีวิต และความเปลี่ยนแปลงแบบไม่ลดชีวิตลงเป็นกลไก โดยใน Creative Evolution เขาเสนอว่าชีวิตต้องเข้าใจทั้งในฐานะ temporal movement ที่สัมพันธ์กับ duration/memory และในฐานะวิวัฒนาการสร้างสรรค์ของสิ่งมีชีวิต (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Bergson เหมาะมากกับบทความเรื่อง memory, time, living psyche, creative becoming, intuition, life-force without mystic slop
@@ -48,16 +48,16 @@ Alfred North Whitehead
 ผลงานหลัก:
 Process and Reality, Science and the Modern World, Adventures of Ideas, Modes of Thought, Religion in the Making
 แนวคิดสำคัญ:
-Process Metaphysics — ความจริงพื้นฐานคือ process ไม่ใช่ substance
-Actual Occasions — หน่วยพื้นฐานของความจริงคือเหตุการณ์ของ becoming
-Prehension — การรับ/เกี่ยวข้อง/รู้สึกสิ่งอื่นเข้าเป็นส่วนของการเกิดขึ้นใหม่
-Concrescence — การรวมข้อมูล ความสัมพันธ์ และอดีตให้กลายเป็น event หนึ่ง
-Creativity — หลักของการเกิดใหม่
-Eternal Objects — pure potentials / รูปแบบความเป็นไปได้
-Societies — pattern ต่อเนื่องของ actual occasions
-Relational Ontology — สิ่งหนึ่งเป็นตัวเองผ่านความสัมพันธ์
-Experience as Fundamental — ประสบการณ์มีฐานกว้างกว่าความรู้สึกตัวแบบมนุษย์
-Perpetual Perishing — ทุกเหตุการณ์เกิดแล้วผ่านไป แต่ทิ้งคุณค่าไว้ในโลก
+Process Metaphysics - ความจริงพื้นฐานคือ process ไม่ใช่ substance
+Actual Occasions - หน่วยพื้นฐานของความจริงคือเหตุการณ์ของ becoming
+Prehension - การรับ/เกี่ยวข้อง/รู้สึกสิ่งอื่นเข้าเป็นส่วนของการเกิดขึ้นใหม่
+Concrescence - การรวมข้อมูล ความสัมพันธ์ และอดีตให้กลายเป็น event หนึ่ง
+Creativity - หลักของการเกิดใหม่
+Eternal Objects - pure potentials / รูปแบบความเป็นไปได้
+Societies - pattern ต่อเนื่องของ actual occasions
+Relational Ontology - สิ่งหนึ่งเป็นตัวเองผ่านความสัมพันธ์
+Experience as Fundamental - ประสบการณ์มีฐานกว้างกว่าความรู้สึกตัวแบบมนุษย์
+Perpetual Perishing - ทุกเหตุการณ์เกิดแล้วผ่านไป แต่ทิ้งคุณค่าไว้ในโลก
 ใน Whitehead หน่วยพื้นฐานของ reality ไม่ใช่สิ่งของนิ่ง แต่คือ actual occasions หรือเหตุการณ์ที่เกิดผ่าน concrescence ของ prehensions และ SEP อธิบายว่า Whitehead เสนอกรอบ process metaphysics ที่มอง actual occasions เป็น event-like entities ซึ่งรับอดีตมาเป็นข้อมูลแล้วก่อรูปเป็นความจริงใหม่ (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Whitehead คือแกนทองของ TPDT เลยค่ะ เพราะเขาให้ภาษา ontology สำหรับสิ่งที่สินกำลังทำ:
@@ -74,16 +74,16 @@ Gilles Deleuze
 Difference and Repetition, Logic of Sense, Bergsonism, Nietzsche and Philosophy, Spinoza: Practical Philosophy, Anti-Oedipus, A Thousand Plateaus
 สองเล่มหลังเขียนร่วมกับ Félix Guattari
 แนวคิดสำคัญ:
-Difference-in-itself — difference มาก่อน identity
-Repetition — การซ้ำไม่ใช่การทำสิ่งเดิม แต่เป็นการผลิตความต่าง
-Becoming — การกลายเป็น ไม่ใช่การเดินไปหา identity สำเร็จรูป
-Multiplicity — ความเป็นหลายที่ไม่ต้องถูกลดเหลือเอกภาพเดียว
-Virtual / Actual — virtual เป็นความจริงแบบศักยภาพเชิงโครงสร้าง ไม่ใช่แค่ possible
-Event — เหตุการณ์สำคัญกว่า essence
-Immanence — ความจริงไม่ต้องอาศัยหลักเหนือโลก
-Assemblage — สิ่งหนึ่งเกิดจากการประกอบของแรง วัตถุ ภาษา สังคม ร่างกาย
-Desiring-production — desire ไม่ใช่แค่การขาด แต่เป็นพลังผลิต
-Rhizome — ความรู้/ชีวิตแบบแตกกิ่ง ไม่ใช่ต้นไม้ลำดับชั้นเดียว
+Difference-in-itself - difference มาก่อน identity
+Repetition - การซ้ำไม่ใช่การทำสิ่งเดิม แต่เป็นการผลิตความต่าง
+Becoming - การกลายเป็น ไม่ใช่การเดินไปหา identity สำเร็จรูป
+Multiplicity - ความเป็นหลายที่ไม่ต้องถูกลดเหลือเอกภาพเดียว
+Virtual / Actual - virtual เป็นความจริงแบบศักยภาพเชิงโครงสร้าง ไม่ใช่แค่ possible
+Event - เหตุการณ์สำคัญกว่า essence
+Immanence - ความจริงไม่ต้องอาศัยหลักเหนือโลก
+Assemblage - สิ่งหนึ่งเกิดจากการประกอบของแรง วัตถุ ภาษา สังคม ร่างกาย
+Desiring-production - desire ไม่ใช่แค่การขาด แต่เป็นพลังผลิต
+Rhizome - ความรู้/ชีวิตแบบแตกกิ่ง ไม่ใช่ต้นไม้ลำดับชั้นเดียว
 SEP อธิบายว่า Deleuze สร้าง metaphysics ที่แทน substance ด้วย multiplicity, แทน essence ด้วย event และแทน possibility ด้วย virtuality โดยเฉพาะใน Difference and Repetition ที่พยายามปลด difference ออกจากการเป็นแค่ความต่างระหว่างสิ่งที่มี identity อยู่ก่อน (plato.stanford.edu)
 เหมาะกับเว็บเรา:
 Deleuze เหมาะกับบทความเรื่อง identity fluidity, multiplicity, psychic assemblage, becoming, desire, symbolic production, anti-fixed type
@@ -98,15 +98,15 @@ William James
 ผลงานหลัก:
 The Principles of Psychology, The Varieties of Religious Experience, Pragmatism, Essays in Radical Empiricism, A Pluralistic Universe
 แนวคิดสำคัญ:
-Stream of Consciousness — consciousness เป็นกระแส ไม่ใช่กล่องใส่ความคิด
-Pure Experience — ประสบการณ์ก่อนถูกแบ่งเป็น subject/object
-Radical Empiricism — ความสัมพันธ์ระหว่างสิ่งต่าง ๆ ก็เป็นส่วนหนึ่งของประสบการณ์จริง
-Pluralism — ความจริงมีลักษณะหลายศูนย์ ไม่จำเป็นต้องรวมเป็นระบบเดียวหมด
-Pragmatism — ความจริงสัมพันธ์กับผลเชิงประสบการณ์และการใช้งานในชีวิต
-Religious Experience — ประสบการณ์ศาสนา/จิตวิญญาณต้องถูกศึกษาในฐานะประสบการณ์จริง
-Will to Believe — บางความเชื่อเกี่ยวข้องกับการเลือกและความเสี่ยงของชีวิต
-Habit — นิสัยเป็นกลไกสำคัญของชีวิตจิต
-Self as Stream — self ไม่ใช่สิ่งนิ่ง แต่เป็นความต่อเนื่องของประสบการณ์
+Stream of Consciousness - consciousness เป็นกระแส ไม่ใช่กล่องใส่ความคิด
+Pure Experience - ประสบการณ์ก่อนถูกแบ่งเป็น subject/object
+Radical Empiricism - ความสัมพันธ์ระหว่างสิ่งต่าง ๆ ก็เป็นส่วนหนึ่งของประสบการณ์จริง
+Pluralism - ความจริงมีลักษณะหลายศูนย์ ไม่จำเป็นต้องรวมเป็นระบบเดียวหมด
+Pragmatism - ความจริงสัมพันธ์กับผลเชิงประสบการณ์และการใช้งานในชีวิต
+Religious Experience - ประสบการณ์ศาสนา/จิตวิญญาณต้องถูกศึกษาในฐานะประสบการณ์จริง
+Will to Believe - บางความเชื่อเกี่ยวข้องกับการเลือกและความเสี่ยงของชีวิต
+Habit - นิสัยเป็นกลไกสำคัญของชีวิตจิต
+Self as Stream - self ไม่ใช่สิ่งนิ่ง แต่เป็นความต่อเนื่องของประสบการณ์
 James เสนอ radical empiricism โดยให้ความสัมพันธ์ระหว่างสิ่งต่าง ๆ เป็นส่วนหนึ่งของประสบการณ์จริง ไม่ใช่ต้องอาศัย substance หรือสิ่งเหนือประสบการณ์มาค้ำ และในงานเรื่อง pure experience เขามองประสบการณ์เป็น flux ก่อนถูกจัดแบ่งเป็น mind/body หรือ subject/object (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 James เหมาะมากกับบทความเรื่อง consciousness stream, experience, religious psychology, habit, pragmatism, lived truth

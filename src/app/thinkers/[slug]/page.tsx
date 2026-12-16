@@ -77,9 +77,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const schools = await getPublicSchools();
   const res = findThinkerAndSchool(slug, schools);
-  if (!res) return { title: "ไม่พบข้อมูลนักคิด — ARCHRON" };
+  if (!res) return { title: "ไม่พบข้อมูลนักคิด | ARCHRON" };
   return {
-    title: `ประวัตินักปราชญ์: ${res.thinker.nameTh} (${res.thinker.nameEn}) — ARCHRON`,
+    title: `ประวัตินักปราชญ์: ${res.thinker.nameTh} (${res.thinker.nameEn}) | ARCHRON`,
     description: res.thinker.bio || `ประวัติ ผลงาน และความสัมพันธ์เชิงปรัชญาของ ${res.thinker.nameTh}`,
   };
 }
@@ -196,7 +196,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
             )
           ) : (
             <p className="mt-6 text-base leading-ds-body text-text-body whitespace-pre-line">
-              — ไม่มีข้อมูลประวัติชีวิตเพิ่มเติมในขณะนี้ —
+              - ไม่มีข้อมูลประวัติชีวิตเพิ่มเติมในขณะนี้ -
             </p>
           )}
         </section>

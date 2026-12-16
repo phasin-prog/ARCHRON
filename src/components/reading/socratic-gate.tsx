@@ -6,9 +6,9 @@ import { putRecord } from "@/lib/persistence/indexed-db";
 import { SocraticGateIcon } from "@/components/icons";
 import { haptic } from "@/lib/mobile/feedback";
 
-// Socratic Gate (Bible Vol.04 ขั้น Think) — หยุดก่อนอ่านต่อ ให้ผู้เรียนเรียบเรียง
+// Socratic Gate (Bible Vol.04 ขั้น Think) - หยุดก่อนอ่านต่อ ให้ผู้เรียนเรียบเรียง
 // คำอธิบายด้วยภาษาตัวเองก่อนเทียบกับเนื้อหา (Generation Effect)
-// คำตอบเก็บใน IndexedDB (notes store) บนเครื่องเท่านั้น — ไม่ส่งออกนอกเครื่อง
+// คำตอบเก็บใน IndexedDB (notes store) บนเครื่องเท่านั้น - ไม่ส่งออกนอกเครื่อง
 export function SocraticGate({
   slug,
   title,
@@ -55,7 +55,7 @@ export function SocraticGate({
         <span className="text-[length:var(--type-micro)] font-normal text-[color:var(--color-stone)]">(Socratic Gate)</span>
       </h2>
       <p className="mt-2 font-serif text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-graphite)]">
-        ลองอธิบาย “{term}” ด้วยคำของตัวเองใน 2–3 ประโยชน์ก่อนอ่านส่วนที่เหลือ —
+        ลองอธิบาย “{term}” ด้วยคำของตัวเองใน 2-3 ประโยชน์ก่อนอ่านส่วนที่เหลือ -
         การสร้างคำอธิบายเองก่อนเห็นเฉลยทำให้จำและเข้าใจลึกกว่าแค่อ่านผ่านตา
       </p>
 
@@ -85,10 +85,10 @@ export function SocraticGate({
         </button>
         <span aria-live="polite" className="text-[length:var(--type-caption)] leading-ds-caption text-[color:var(--color-graphite)]">
           {saved
-            ? "บันทึกไว้ในเครื่องแล้ว — ดูย้อนหลังได้ที่"
+            ? "บันทึกไว้ในเครื่องแล้ว - ดูย้อนหลังได้ที่"
             : error
               ? "บันทึกไม่สำเร็จในรอบนี้ ลองอีกครั้ง"
-              : "เก็บเฉพาะในเครื่องนี้ (IndexedDB) ไม่ส่งออกไปไหน"}
+              : "บันทึกส่วนตัวบนอุปกรณ์นี้"}
           {saved ? (
             <>
               {" "}

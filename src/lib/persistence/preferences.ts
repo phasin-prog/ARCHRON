@@ -1,4 +1,4 @@
-// LocalStorage Preferences — Reading & Interface Preferences (PRD Sec 11.4 & 18)
+// LocalStorage Preferences - Reading & Interface Preferences (PRD Sec 11.4 & 18)
 
 export type ReadingTheme = "paper" | "sepia" | "night" | "contrast";
 export type ReadingFontFamily = "serif" | "sans";
@@ -11,7 +11,7 @@ export type ReadingPreferences = {
   fontFamily: ReadingFontFamily;
   focusMode: boolean;
   distractionFree: boolean;
-  /** Study Mode — เน้นเชิงอรรถ/แหล่งอ้างอิง/รากศัพท์ให้เห็นพร้อมกันขณะอ่าน */
+  /** Study Mode - เน้นเชิงอรรถ/แหล่งอ้างอิง/รากศัพท์ให้เห็นพร้อมกันขณะอ่าน */
   studyMode: boolean;
 };
 

@@ -32,7 +32,7 @@ export const getPublicEntries = cache(
 );
 
 /**
- * Summary payload สำหรับหน้า list/ดัชนี — ตัดเนื้อหายาวออกจาก RSC payload
+ * Summary payload สำหรับหน้า list/ดัชนี - ตัดเนื้อหายาวออกจาก RSC payload
  * เก็บ bodyLength ไว้คำนวณเวลาอ่านแทน
  */
 export const getPublicEntrySummaries = cache(
@@ -73,6 +73,6 @@ export const getPublicReadingSetBySlug = cache(
 );
 
 export async function revalidateEntry(_slug: string) {
-  // Zero-API static build — no runtime revalidation needed
+  // Zero-API static build - no runtime revalidation needed
   void _slug;
 }

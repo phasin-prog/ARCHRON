@@ -1,4 +1,4 @@
-# Dashboard Delete & Select-Content System — Design
+# Dashboard Delete & Select-Content System - Design
 
 - **Date:** 2026-07-14
 - **Route:** `/studio/dashboard`
@@ -22,10 +22,10 @@ This spec adds:
 | Delete semantics | **Both**: "เก็บถาวร" (archive, reversible) for published content + "ลบถาวร" (hard delete) for drafts/own content |
 | Writer permission | Writer can hard-delete **all their own** content (drafts + published); Admin can delete any (but UI is only in "my" tab this scope) |
 | Which dashboard sections | **Only "บทความของฉัน" tab** (not Quick Drafts, not School, not "บทความทั้งหมด" admin tab) |
-| Multi-select interaction | **Select-mode toggle** ("เลือกเพื่อลบ" button) — checkboxes + bulk bar appear only while active; prevents accidental ticking |
-| Confirmation UX | **Designed modal** — reuse existing `FeedbackModal` with `severity="warning"` |
-| Architecture | **Inline in `dashboard/page.tsx`** (Approach A) — no new component file; new server actions in `dashboard-actions.ts` |
-| Restore (un-archive) | **Out of scope** — not part of the request |
+| Multi-select interaction | **Select-mode toggle** ("เลือกเพื่อลบ" button) - checkboxes + bulk bar appear only while active; prevents accidental ticking |
+| Confirmation UX | **Designed modal** - reuse existing `FeedbackModal` with `severity="warning"` |
+| Architecture | **Inline in `dashboard/page.tsx`** (Approach A) - no new component file; new server actions in `dashboard-actions.ts` |
+| Restore (un-archive) | **Out of scope** - not part of the request |
 
 ## 3. Architecture
 
@@ -42,7 +42,7 @@ src/app/studio/dashboard/page.tsx                  (+state, +UI, +handlers, +mod
 Two new `"use server"` functions, bulk-capable (a single-item action is an array of one id).
 
 **`deleteEntriesAction(ids: string[]): Promise<{ ok: boolean; count: number; error?: string }>`**
-- `const { userId, supabase } = await getAuthedSupabase();` (service-role client, bypasses RLS — ownership checked manually).
+- `const { userId, supabase } = await getAuthedSupabase();` (service-role client, bypasses RLS - ownership checked manually).
 - `const role = await getUserRole();`
 - Build the delete query: `supabase.from("entries").delete()`. Apply `.in("id", ids)`. For non-admin, also apply `.eq("author_id", userId)` so Supabase only deletes rows matching id **AND** ownership. Admin omits the author filter.
 - `await invalidateRTK();` (fire-and-forget, same as `deleteEntry`).
@@ -78,7 +78,7 @@ A `useCallback` handler `runAction(kind, ids, titles)`:
    - Set `result` (success count or error message).
    - Clear `selectedIds`, set `selectMode=false`, set `acting=false`, clear `confirm`.
 
-### 3.3 UI — "บทความของฉัน" tab only
+### 3.3 UI - "บทความของฉัน" tab only
 
 All changes are inside the existing `tab === "my"` branch (the entry list section).
 
@@ -97,11 +97,11 @@ All changes are inside the existing `tab === "my"` branch (the entry list sectio
 - A checkbox renders at the left of each row (before the type badge). `aria-checked` reflects state.
 - The per-row action buttons are hidden (bulk bar replaces them).
 - A sticky **bulk action bar** renders above (or pinned to the bottom of) the list while `selectedIds.size > 0`:
-  - "เลือกทั้งหมด" / "ยกเลิกการเลือก" (select-all / clear — operates on the currently filtered `myFilteredEntries`).
+  - "เลือกทั้งหมด" / "ยกเลิกการเลือก" (select-all / clear - operates on the currently filtered `myFilteredEntries`).
   - "{N} รายการที่เลือก".
-  - "เก็บถาวร (N)" — shown only when the selection includes at least one `published` item. On click, the handler computes `ids = [...selectedIds].filter(id => entry.status === "published")` and passes **only those** to `archiveEntriesAction`, so non-published items in the selection are untouched.
-  - "ลบถาวร (N)" — always available when selection non-empty; deletes all selected.
-  - "เลิกเลือก" — exits select mode and clears selection.
+  - "เก็บถาวร (N)" - shown only when the selection includes at least one `published` item. On click, the handler computes `ids = [...selectedIds].filter(id => entry.status === "published")` and passes **only those** to `archiveEntriesAction`, so non-published items in the selection are untouched.
+  - "ลบถาวร (N)" - always available when selection non-empty; deletes all selected.
+  - "เลิกเลือก" - exits select mode and clears selection.
 - All bulk buttons disabled when `acting` or selection empty (except "เลิกเลือก").
 
 ### 3.4 Confirmation & result modal
@@ -112,7 +112,7 @@ Reuse `src/components/feedback-modal.tsx` (unchanged). Two modal instances:
 - `severity="warning"`
 - `title`: `"ยืนยันการลบถาวร"` (delete) / `"ยืนยันการเก็บถาวร"` (archive)
 - `message`:
-  - delete: `กำลังลบถาวร ${N} รายการ — การลบไม่สามารถย้อนกลับได้` plus the first 3 titles and "และอีก X รายการ" when `N > 3`.
+  - delete: `กำลังลบถาวร ${N} รายการ - การลบไม่สามารถย้อนกลับได้` plus the first 3 titles and "และอีก X รายการ" when `N > 3`.
   - archive: `เนื้อหา ${N} รายการจะไม่แสดงต่อสาธารณะ แต่ยังอยู่ในระบบ (ไม่ถูกลบถาวร)`.
 - `primaryActionText`: `"ลบถาวร"` / `"เก็บถาวร"`.
 - `onPrimaryAction`: calls `runAction` execution path.
@@ -131,7 +131,7 @@ The stats cards (ฉบับร่าง / เผยแพร่แล้ว / 
 
 ## 4. Permissions & Security
 
-- Server actions use the service-role client (`getAuthedSupabase`), so RLS is bypassed — ownership is enforced in the query via `.eq("author_id", userId)` for non-admins.
+- Server actions use the service-role client (`getAuthedSupabase`), so RLS is bypassed - ownership is enforced in the query via `.eq("author_id", userId)` for non-admins.
 - Admin (role from `getUserRole()` → Clerk `publicMetadata.role`) may act on any id (no author filter). This scope's UI only exposes the writer's own entries in the "my" tab, so admin-delete-of-others is not reachable from this UI (it remains available at the data layer for future admin tooling).
 - Empty `ids` is a no-op (returns `ok: true, count: 0`).
 - `userId` is required (`getAuthedSupabase` throws if not signed in).
@@ -151,11 +151,11 @@ The stats cards (ฉบับร่าง / เผยแพร่แล้ว / 
 
 ## 6. Out of Scope
 
-- Restore (un-archive) UI — not requested.
+- Restore (un-archive) UI - not requested.
 - Delete UI in Quick Drafts, School entries, or the admin "บทความทั้งหมด" tab.
-- Soft-delete via a new status — reuses the existing `archived` status.
+- Soft-delete via a new status - reuses the existing `archived` status.
 - Schema/RLS/migration changes.
-- Optimistic UI / skeleton states during delete — the list updates from local state on success.
+- Optimistic UI / skeleton states during delete - the list updates from local state on success.
 
 ## 7. Verification
 

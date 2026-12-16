@@ -1,8 +1,8 @@
-# SEP Color System Blend — Implementation Plan
+# SEP Color System Blend - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Replace Archon's color foundation tokens with SEP-inspired palette — Cardinal red accent, SEP bg/border/text — while keeping all other tokens, fonts, icons, and component language intact.
+**Goal:** Replace Archon's color foundation tokens with SEP-inspired palette - Cardinal red accent, SEP bg/border/text - while keeping all other tokens, fonts, icons, and component language intact.
 
 **Architecture:** Single-file change in `src/app/globals.css` @theme block (~15 tokens), plus build/lint verification and visual QA pass.
 
@@ -10,7 +10,7 @@
 
 ## Global Constraints
 
-- Only touch `src/app/globals.css` — no component CSS changes (auto-propagates via CSS variables)
+- Only touch `src/app/globals.css` - no component CSS changes (auto-propagates via CSS variables)
 - All new values must maintain WCAG AA contrast (4.5:1+)
 - Thai-first: no language changes
 - Run `npm run build && npm run lint` before commit
@@ -20,7 +20,7 @@
 ### Task 1: Update foundation color tokens
 
 **Files:**
-- Modify: `src/app/globals.css:29-55` (@theme block — Neutral Canvas, Accent, Focus First Accent)
+- Modify: `src/app/globals.css:29-55` (@theme block - Neutral Canvas, Accent, Focus First Accent)
 
 **Interfaces:**
 - Consumes: existing CSS variable structure
@@ -82,7 +82,7 @@ Read `src/app/globals.css` lines 28-56 to confirm the new values are in place.
 
 ### Task 2: Build + lint verification
 
-**Files:** None — just running commands
+**Files:** None - just running commands
 
 - [ ] **Step 1: Run build**
 
@@ -100,9 +100,9 @@ Expected: exit code 0, no warnings/errors
 
 ---
 
-### Task 3: Visual QA — Key pages
+### Task 3: Visual QA - Key pages
 
-**Files:** None — visual inspection
+**Files:** None - visual inspection
 
 - [ ] **Step 1: Start dev server**
 
@@ -126,7 +126,7 @@ npm run dev
   - Tab underline accent changed
   - Breadcrumb hover color changed
 
-- [ ] **Step 5: Check cards** — any page with .archron-card
+- [ ] **Step 5: Check cards** - any page with .archron-card
   - Card hover glow uses Cardinal red
   - Card border updated
 
@@ -154,5 +154,5 @@ npm run dev
 
 ```bash
 git add src/app/globals.css
-git commit -m "feat: blend SEP color system — Cardinal red accent, SEP bg/border/text"
+git commit -m "feat: blend SEP color system - Cardinal red accent, SEP bg/border/text"
 ```

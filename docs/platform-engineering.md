@@ -15,7 +15,7 @@
 
 ### โครงสร้างตาราง
 
-#### 1. `entries` — ตารางหลักสำหรับเนื้อหาทุกประเภท
+#### 1. `entries` - ตารางหลักสำหรับเนื้อหาทุกประเภท
 ```sql
 create table if not exists public.entries (
   id uuid primary key default gen_random_uuid(),
@@ -55,7 +55,7 @@ create table if not exists public.entries (
 );
 ```
 
-#### 2. `entry_revisions` — ประวัติเวอร์ชัน
+#### 2. `entry_revisions` - ประวัติเวอร์ชัน
 ```sql
 create table if not exists public.entry_revisions (
   id uuid primary key default gen_random_uuid(),
@@ -67,7 +67,7 @@ create table if not exists public.entry_revisions (
 );
 ```
 
-#### 3. `page_views` — นับจำนวนผู้เข้าชม
+#### 3. `page_views` - นับจำนวนผู้เข้าชม
 ```sql
 create table if not exists public.page_views (
   slug text primary key,
@@ -76,7 +76,7 @@ create table if not exists public.page_views (
 );
 ```
 
-#### 4. `drafts` — แบบร่างชั่วคราว
+#### 4. `drafts` - แบบร่างชั่วคราว
 ```sql
 create table if not exists public.drafts (
   id uuid primary key default gen_random_uuid(),
@@ -112,8 +112,8 @@ create policy "entries_update_service" on public.entries
 ## Phase 62: SQL Architecture
 
 ### ไฟล์ที่เกี่ยวข้อง
-- `supabase/schema.sql` — Schema หลัก (420 บรรทัด)
-- `supabase/seed.sql` — ข้อมูลเริ่มต้น (ถ้ามี)
+- `supabase/schema.sql` - Schema หลัก (420 บรรทัด)
+- `supabase/seed.sql` - ข้อมูลเริ่มต้น (ถ้ามี)
 
 ### วิธีใช้งาน
 1. เปิด Supabase Dashboard
@@ -156,9 +156,9 @@ Client → /api/media → Cloudflare R2 (private bucket)
 ```
 
 ### API Routes
-- `POST /api/media/upload` — อัปโหลดไฟล์
-- `GET /api/media/[key]` — ดึงไฟล์ (proxy)
-- `DELETE /api/media/[key]` — ลบไฟล์
+- `POST /api/media/upload` - อัปโหลดไฟล์
+- `GET /api/media/[key]` - ดึงไฟล์ (proxy)
+- `DELETE /api/media/[key]` - ลบไฟล์
 
 ---
 
@@ -200,10 +200,10 @@ Client → /search → buildSearchIndex() → Filter + Sort → Results
 ```
 
 ### ประเภทการค้นหา
-1. **Full-text search** — ค้นหาจาก title, body, tags
-2. **Filter by type** — กรองตาม content_type
-3. **Filter by framework** — กรองตาม framework
-4. **Filter by difficulty** — กรองตาม difficulty
+1. **Full-text search** - ค้นหาจาก title, body, tags
+2. **Filter by type** - กรองตาม content_type
+3. **Filter by framework** - กรองตาม framework
+4. **Filter by difficulty** - กรองตาม difficulty
 
 ### ตัวอย่างโค้ด
 ```typescript
@@ -274,7 +274,7 @@ const ConstellationMindmap = dynamic(
    - Service role สำหรับ server-side operations
 
 3. **Proxy Routes**
-   - `/api/media/*` — proxy ไปยัง R2
+   - `/api/media/*` - proxy ไปยัง R2
    - ป้องกัน direct access ไปยัง storage
 
 4. **Environment Guards**
@@ -307,21 +307,21 @@ export async function getAuthedSupabase() {
 app/
   api/
     media/
-      upload/route.ts    — POST อัปโหลดไฟล์
-      [key]/route.ts     — GET/DELETE จัดการไฟล์
+      upload/route.ts    - POST อัปโหลดไฟล์
+      [key]/route.ts     - GET/DELETE จัดการไฟล์
     draft/
-      save/route.ts      — POST บันทึกแบบร่าง
-      load/route.ts      — POST โหลดแบบร่าง
+      save/route.ts      - POST บันทึกแบบร่าง
+      load/route.ts      - POST โหลดแบบร่าง
     entries/
-      publish/route.ts   — POST เผยแพร่บทความ
-      revalidate/route.ts — POST revalidate cache
+      publish/route.ts   - POST เผยแพร่บทความ
+      revalidate/route.ts - POST revalidate cache
 ```
 
 ### หลักการออกแบบ
-1. **RESTful** — ใช้ HTTP methods ถูกต้อง
-2. **Error handling** — จัดการ error ทุกระดับ
-3. **Rate limiting** — จำกัดจำนวน requests
-4. **Validation** — Validate ทุก input
+1. **RESTful** - ใช้ HTTP methods ถูกต้อง
+2. **Error handling** - จัดการ error ทุกระดับ
+3. **Rate limiting** - จำกัดจำนวน requests
+4. **Validation** - Validate ทุก input
 
 ---
 
@@ -362,8 +362,8 @@ app/
 ## Phase 70: Agent Handoff
 
 ### ไฟล์ที่เกี่ยวข้อง
-- `docs/AGENT-HANDOFF.md` — Master Operational Constitution (496 บรรทัด)
-- `AGENTS.md` — Agent Rules (root)
+- `docs/AGENT-HANDOFF.md` - Master Operational Constitution (496 บรรทัด)
+- `AGENTS.md` - Agent Rules (root)
 
 ### สารบัญ
 1. โครงสร้างรัฐธรรมนูญ (§0)

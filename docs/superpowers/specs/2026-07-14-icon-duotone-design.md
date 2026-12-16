@@ -1,14 +1,14 @@
-# Icon System Redesign — Filled Duotone (Phase 1: Navigation + Core)
+# Icon System Redesign - Filled Duotone (Phase 1: Navigation + Core)
 
 **Date:** 2026-07-14  
 **Status:** Design approved, pending implementation  
-**Scope:** Phase 1 — 24 Navigation + Core icons (7 custom, 17 Phosphor)
+**Scope:** Phase 1 - 24 Navigation + Core icons (7 custom, 17 Phosphor)
 
 ---
 
 ## 1. Motivation
 
-Current icons are **stroke-based outlines** (1.5px, fill="none"). User wants **Facebook-style filled duotone icons** — cleaner, more modern, consistent visual weight across the entire site.
+Current icons are **stroke-based outlines** (1.5px, fill="none"). User wants **Facebook-style filled duotone icons** - cleaner, more modern, consistent visual weight across the entire site.
 
 ## 2. Visual Design
 
@@ -18,16 +18,16 @@ Every icon has two visual layers:
 
 | Layer | Opacity | Purpose |
 |---|---|---|
-| **Primary** | 100% | Main shape — the instantly recognizable silhouette |
-| **Detail** | ~40% | Secondary elements — depth, context, nuance |
+| **Primary** | 100% | Main shape - the instantly recognizable silhouette |
+| **Detail** | ~40% | Secondary elements - depth, context, nuance |
 
-Both layers use `fill="currentColor"` — consumers control color via `text-*` or `style={{ color }}` on the parent.
+Both layers use `fill="currentColor"` - consumers control color via `text-*` or `style={{ color }}` on the parent.
 
 ### 2.2 Design Language
 
-- **Rounded, soft geometry** — circles, rounded rects, smooth arcs
-- **Consistent optical weight** — all primary shapes have similar visual density
-- **No strokes** — pure fill, no outlines
+- **Rounded, soft geometry** - circles, rounded rects, smooth arcs
+- **Consistent optical weight** - all primary shapes have similar visual density
+- **No strokes** - pure fill, no outlines
 - **24×24 viewBox** (custom icons)
 - **currentColor** for everything
 
@@ -41,24 +41,24 @@ src/components/
 └── phosphor-map.tsx    # 17 standard icons mapped from @phosphor-icons/react
 ```
 
-Note: `icons.tsx` remains a flat file (no directory restructuring needed). Consumers import `from "@/components/icons"` as before — resolves to `icons.tsx`. The file internally imports from `./phosphor-map` and re-exports.
+Note: `icons.tsx` remains a flat file (no directory restructuring needed). Consumers import `from "@/components/icons"` as before - resolves to `icons.tsx`. The file internally imports from `./phosphor-map` and re-exports.
 
 ### 3.2 Consumer API (Zero Breaking Changes)
 
 All 51 consumer files continue to import the same named exports:
 
 ```tsx
-// Before and after — identical import
+// Before and after - identical import
 import { SearchIcon, ArrowRightIcon, ConceptIcon } from "@/components/icons";
 
-// Usage — identical
+// Usage - identical
 <SearchIcon className="h-5 w-5 text-accent" />
 ```
 
 ### 3.3 Phosphor Integration
 
-- **Library:** `@phosphor-icons/react` — MIT license, tree-shakeable
-- **Weight:** `"duotone"` — provides 2-layer opacity natively
+- **Library:** `@phosphor-icons/react` - MIT license, tree-shakeable
+- **Weight:** `"duotone"` - provides 2-layer opacity natively
 - **Size:** Phosphor's 256×256 viewBox scales down to any size via className
 - **Import map:**
 
@@ -68,23 +68,23 @@ import { MagnifyingGlass } from "@phosphor-icons/react";
 export const SearchIcon = (props) => <MagnifyingGlass weight="duotone" {...props} />;
 ```
 
-No new component wrapping — just named re-exports.
+No new component wrapping - just named re-exports.
 
 ## 4. Icon Registry
 
-### 4.1 Custom Icons (7 — Archron Identity)
+### 4.1 Custom Icons (7 - Archron Identity)
 
 | Icon | Primary (100%) | Detail (40%) | Concept |
 |---|---|---|---|
 | `ArchronMark` | Inner circle + center dot | Outer ring | Open circle → center is the point of knowledge |
 | `ArchronLogomark` | Vesica piscis (middle) + 2 polar dots | Outer ring + center dot | Sacred geometry, compressed |
-| `KnowledgeHubIcon` | 5 nodes (circles) | 4 connecting lines | Star topology — nodes prominent, edges subtle |
-| `SynthesisIcon` | Left circle | Right circle + overlap zone | Venn diagram — one side dominant, synthesis secondary |
-| `PathIcon` | Center node | 2 endpoint nodes + connecting lines | Path — destination prominent, journey subtle |
+| `KnowledgeHubIcon` | 5 nodes (circles) | 4 connecting lines | Star topology - nodes prominent, edges subtle |
+| `SynthesisIcon` | Left circle | Right circle + overlap zone | Venn diagram - one side dominant, synthesis secondary |
+| `PathIcon` | Center node | 2 endpoint nodes + connecting lines | Path - destination prominent, journey subtle |
 | `RootIcon` | Trunk / solid base shape | Branches / leaves on sides | Root prominent, growth secondary |
-| `SchoolIcon` | 2 central pillars | Outer columns + roof | Hall of wisdom — main pillars solid |
+| `SchoolIcon` | 2 central pillars | Outer columns + roof | Hall of wisdom - main pillars solid |
 
-### 4.2 Phosphor Library Icons (17 — Standard)
+### 4.2 Phosphor Library Icons (17 - Standard)
 
 > **Note:** Phosphor icon names verified during implementation. Some names may need adjustment if the exact icon or duotone variant differs from the Phosphor catalog.
 
@@ -126,7 +126,7 @@ As part of Phase 1, the mobile bottom tabbar is redesigned to Facebook-style:
 | Label size | `text-[10px]` |
 | Active color | `text-accent` (#8C1515) |
 | Inactive color | `text-text-secondary/50` |
-| Animation | None — static |
+| Animation | None - static |
 | Scroll behavior | Always visible (no scroll-hide) |
 | Visibility | `max-lg:flex lg:hidden` |
 | Safe area | `pb-[env(safe-area-inset-bottom)]` |
@@ -176,10 +176,10 @@ Manual verification:
 
 ## 9. Out of Scope (Future Phases)
 
-- Phase 2: Discipline rings (12 icons) — PsychologyIcon, PhilosophyIcon, etc.
-- Phase 3: Manifesto section icons (10) — PreambleIcon, WhyExistIcon, etc.
-- Phase 4: Content type + badges — SymbolIcon, TermIcon, SourceIcon, CollectionIcon, etc.
-- Phase 5: Remaining utility icons — ScrollToTop, Carousel, etc.
+- Phase 2: Discipline rings (12 icons) - PsychologyIcon, PhilosophyIcon, etc.
+- Phase 3: Manifesto section icons (10) - PreambleIcon, WhyExistIcon, etc.
+- Phase 4: Content type + badges - SymbolIcon, TermIcon, SourceIcon, CollectionIcon, etc.
+- Phase 5: Remaining utility icons - ScrollToTop, Carousel, etc.
 - `/icons` showcase page update
 - `icon.css` refactor
 - `ReadingPage` section icons redesign

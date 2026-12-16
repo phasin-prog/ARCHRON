@@ -6,7 +6,7 @@ This document defines the complete development roadmap of ARCHRON. Every phase b
 
 ---
 
-# LAYER I — Brand Foundation
+# LAYER I - Brand Foundation
 The identity of ARCHRON.
 
 ## Phase 01: Brand DNA
@@ -51,7 +51,7 @@ The identity of ARCHRON.
 
 ---
 
-# LAYER II — Knowledge Architecture
+# LAYER II - Knowledge Architecture
 The architecture of information.
 
 ## Phase 11: Knowledge Ontology
@@ -67,7 +67,7 @@ The architecture of information.
 
 ---
 
-# LAYER III — UX Architecture
+# LAYER III - UX Architecture
 How knowledge is experienced.
 
 ## Phase 21: Editorial DNA (`EDS.md`)
@@ -83,7 +83,7 @@ How knowledge is experienced.
 
 ---
 
-# LAYER IV — Design System
+# LAYER IV - Design System
 Reusable interface.
 
 ## Phase 31: Typography (Noto Serif Thai, IBM Plex Sans Thai, EB Garamond, Cinzel)
@@ -99,7 +99,7 @@ Reusable interface.
 
 ---
 
-# LAYER V — Knowledge Platform
+# LAYER V - Knowledge Platform
 The content platform.
 
 ## Phase 41: Article System (`/articles`)
@@ -115,7 +115,7 @@ The content platform.
 
 ---
 
-# LAYER VI — Editorial Studio
+# LAYER VI - Editorial Studio
 Content production.
 
 ## Phase 51: Studio UX (`/studio`)
@@ -131,7 +131,7 @@ Content production.
 
 ---
 
-# LAYER VII — Platform Engineering
+# LAYER VII - Platform Engineering
 Production architecture.
 
 ## Phase 61: Database Constitution (`SQL Generation Protocol`)

@@ -1,4 +1,4 @@
-# Inline Booking Section with Slip Upload — Guide Page
+# Inline Booking Section with Slip Upload - Guide Page
 
 ## Overview
 Replace the modal-based `BookingDialog` with an inline booking form section on the Guide page, positioned directly under the `PricingSection`. Add slip attachment as part of the booking form so users can upload payment evidence at booking time.
@@ -31,7 +31,7 @@ Replace the modal-based `BookingDialog` with an inline booking form section on t
 - Container styling: consistent with surrounding sections (max-w-5xl, bg-bg-card, rounded-xl, border)
 
 ### Removed: `BookingDialog` (`components/guide/booking-dialog.tsx`)
-- Delete this file — no longer used
+- Delete this file - no longer used
 
 ### Modified: `JungianServicePlatform` (`components/guide/jungian-service-platform.tsx`)
 - Remove `bookingOpen` state
@@ -44,7 +44,7 @@ Replace the modal-based `BookingDialog` with an inline booking form section on t
 - Keep all other logic unchanged
 
 ### Unchanged: `InvoiceModal` (`components/guide/invoice-modal.tsx`)
-- Same flow — opens after booking with invoice data
+- Same flow - opens after booking with invoice data
 - User can still upload slip here if they didn't at booking time
 
 ### Unchanged: Types (`components/guide/types.ts`)
@@ -78,9 +78,9 @@ BookingSection (inline form)
 | `components/guide/booking-dialog.tsx` | DELETE |
 
 ## Files NOT Changed
-- `components/guide/invoice-modal.tsx` — stays the same
-- `components/guide/types.ts` — stays the same
-- `components/guide/pricing-card.tsx` — stays the same
-- `app/guide/page.tsx` — stays the same
-- `lib/content/invoices-db.ts` — stays the same
-- `app/api/upload/slip/route.ts` — stays the same
+- `components/guide/invoice-modal.tsx` - stays the same
+- `components/guide/types.ts` - stays the same
+- `components/guide/pricing-card.tsx` - stays the same
+- `app/guide/page.tsx` - stays the same
+- `lib/content/invoices-db.ts` - stays the same
+- `app/api/upload/slip/route.ts` - stays the same

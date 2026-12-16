@@ -1,5 +1,5 @@
 // src/lib/content/studio/blueprints.ts
-// ARCHRON Studio v2 — Knowledge Blueprint Templates
+// ARCHRON Studio v2 - Knowledge Blueprint Templates
 // Blueprints คือ semantic templates ที่ช่วยสร้างโครงสร้าง MDX (YAML Frontmatter + Headings + Semantic Tags/Components)
 // โดยยึดหลัก "MDX is Single Source of Truth" ในพื้นที่แก้ไขเดียว (Single Editor Workspace)
 
@@ -70,7 +70,7 @@ tags:
 
 ## แหล่งอ้างอิง (References)
 
-* Jung, C. G. (1953–1979). *The Collected Works of C. G. Jung*. Princeton University Press.
+* Jung, C. G. (1953-1979). *The Collected Works of C. G. Jung*. Princeton University Press.
 * บันทึกการเรียบเรียงและวิเคราะห์โดย ARCHRON
 `,
   },
@@ -201,7 +201,7 @@ tags:
 
 ## แหล่งอ้างอิงและข้อความสำคัญ (Key Citations)
 
-* > "ข้อความอ้างอิงสำคัญจากตำรา (Key Quote)" — หน้า/บทที่อ้างถึง
+* > "ข้อความอ้างอิงสำคัญจากตำรา (Key Quote)" - หน้า/บทที่อ้างถึง
 * บรรณานุกรมฉบับมาตรฐานและบทวิจารณ์วิชาการที่เกี่ยวข้อง
 `,
   },

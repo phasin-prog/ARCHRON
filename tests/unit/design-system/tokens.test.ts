@@ -22,7 +22,7 @@ import {
   TYPE_SCALE,
 } from "@/design-system";
 
-describe("ARCHRON Design Bible v1.0 — Color Tokens", () => {
+describe("ARCHRON Design Bible v1.0 - Color Tokens", () => {
   it("defines exact Primary & Neutral Brand Colors", () => {
     expect(BRAND_COLORS).toEqual({
       ink: "#20201E",
@@ -103,7 +103,7 @@ describe("ARCHRON Design Bible v1.0 — Color Tokens", () => {
   );
 });
 
-describe("ARCHRON Design Bible v1.0 — Typography & Composition Tokens", () => {
+describe("ARCHRON Design Bible v1.0 - Typography & Composition Tokens", () => {
   it("defines the 5 Design Bible Font Families and CSS stacks", () => {
     expect(FONT_FAMILIES.thaiSans).toBe("IBM Plex Sans Thai");
     expect(FONT_FAMILIES.latinSans).toBe("IBM Plex Sans");
@@ -217,7 +217,7 @@ describe("ARCHRON Design Bible v1.0 — Typography & Composition Tokens", () => 
   });
 });
 
-describe("ARCHRON Design Bible v1.0 — Spacing, Grid, Surfaces & Motion", () => {
+describe("ARCHRON Design Bible v1.0 - Spacing, Grid, Surfaces & Motion", () => {
   it("defines the 4px base Spacing Scale (Space 1..24 -> 4px..96px)", () => {
     expect(SPACING_SCALE).toEqual({
       1: "4px",

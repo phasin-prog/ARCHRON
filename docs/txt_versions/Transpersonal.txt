@@ -81,7 +81,7 @@ Anthony Sutich
 สถานะ: ผู้ร่วมก่อตั้งขบวนการ Transpersonal Psychology
 แนวคิดสำคัญ: human potential, transpersonal psychology, peak experience, altered states, fourth force psychology
 ผลงานสำคัญ:
-Readings in Humanistic Psychology — co-edited with Miles Vich
+Readings in Humanistic Psychology - co-edited with Miles Vich
 งานก่อตั้ง / พัฒนา Journal of Humanistic Psychology
 งานก่อตั้ง / พัฒนา Journal of Transpersonal Psychology
 งานผลักดันขบวนการ Transpersonal Psychology
@@ -109,10 +109,10 @@ Christina Grof
 สถานะ: ผู้ร่วมพัฒนา Holotropic Breathwork และงานเรื่อง spiritual emergency
 แนวคิดสำคัญ: spiritual emergency, addiction recovery, psychospiritual crisis, holotropic breathwork, transformation
 ผลงานสำคัญ:
-Spiritual Emergency — edited with Stanislav Grof
-The Stormy Search for the Self — with Stanislav Grof
+Spiritual Emergency - edited with Stanislav Grof
+The Stormy Search for the Self - with Stanislav Grof
 The Thirst for Wholeness
-Holotropic Breathwork — with Stanislav Grof
+Holotropic Breathwork - with Stanislav Grof
 ความสำคัญ:
 Christina Grof สำคัญเพราะช่วยทำให้ความแตกต่างระหว่าง psychosis, crisis และ spiritual emergency ถูกพูดถึงอย่างจริงจังมากขึ้นในสาย transpersonal
 Frances Vaughan
@@ -134,8 +134,8 @@ Roger Walsh
 ผลงานสำคัญ:
 The Spirit of Shamanism
 Essential Spirituality
-Paths Beyond Ego — edited with Frances Vaughan
-Higher Wisdom — with Charles Grob
+Paths Beyond Ego - edited with Frances Vaughan
+Higher Wisdom - with Charles Grob
 The World of Shamanism
 ความสำคัญ:
 Walsh สำคัญเพราะเขาพยายามทำให้ transpersonal psychology มีความรอบคอบทางวิชาการมากขึ้น เชื่อม meditation, contemplative traditions, consciousness studies และ psychotherapy เข้าด้วยกัน
@@ -158,9 +158,9 @@ Robert Frager
 สถานะ: นักจิตวิทยา transpersonal และผู้ก่อตั้ง Institute of Transpersonal Psychology
 แนวคิดสำคัญ: Sufi psychology, heart-self-soul, spiritual development, transpersonal education
 ผลงานสำคัญ:
-Personality and Personal Growth — with James Fadiman
+Personality and Personal Growth - with James Fadiman
 Heart, Self, and Soul
-Essential Sufism — edited with James Fadiman
+Essential Sufism - edited with James Fadiman
 งานก่อตั้ง Institute of Transpersonal Psychology
 ความสำคัญ:
 Frager สำคัญในฐานะนักคิดที่เชื่อม transpersonal psychology เข้ากับ Sufism และการศึกษาเชิงจิตวิญญาณ
@@ -169,7 +169,7 @@ James Fadiman
 สถานะ: นักจิตวิทยา transpersonal และนักวิจัย psychedelic experience
 แนวคิดสำคัญ: psychedelic research, transpersonal experience, personality, self-exploration, microdosing
 ผลงานสำคัญ:
-Personality and Personal Growth — with Robert Frager
+Personality and Personal Growth - with Robert Frager
 The Psychedelic Explorer’s Guide
 The Other Side of Haight
 งานเขียนและงานวิจัยด้าน psychedelic experience
@@ -194,7 +194,7 @@ Jorge N. Ferrer
 ผลงานสำคัญ:
 Revisioning Transpersonal Theory
 Participation and the Mystery
-The Participatory Turn — edited with Jacob Sherman
+The Participatory Turn - edited with Jacob Sherman
 ความสำคัญ:
 Ferrer สำคัญเพราะวิจารณ์ transpersonal psychology แบบที่ชอบจัดลำดับศาสนาและประสบการณ์ทางจิตวิญญาณเป็นขั้นสูง-ต่ำแบบตายตัว เขาเสนอให้มอง spiritual knowing แบบมีส่วนร่วม หลากหลาย และมีร่างกาย-วัฒนธรรม-ความสัมพันธ์เข้ามาเกี่ยวข้อง
 Michael Daniels
@@ -308,7 +308,7 @@ Education and Ecstasy
 The Transformation
 The Ultimate Athlete
 Mastery
-The Life We Are Given — with Michael Murphy
+The Life We Are Given - with Michael Murphy
 ความสำคัญ:
 Leonard สำคัญเพราะทำให้แนวคิด human potential และ integral practice ไม่ใช่แค่ประสบการณ์พิเศษ แต่เป็นการฝึกระยะยาวผ่านร่างกาย วินัย ความสัมพันธ์ และการเรียนรู้
 Clare W. Graves
@@ -326,7 +326,7 @@ Don Edward Beck
 สถานะ: ผู้ร่วมพัฒนา Spiral Dynamics
 แนวคิดสำคัญ: value memes, spiral dynamics, cultural change, large-scale systems, levels of existence
 ผลงานสำคัญ:
-Spiral Dynamics — with Christopher Cowan
+Spiral Dynamics - with Christopher Cowan
 The Crucible
 งานประยุกต์ Spiral Dynamics กับองค์กร สังคม และการเปลี่ยนแปลงวัฒนธรรม
 ความสำคัญ:
@@ -338,7 +338,7 @@ Christopher C. Cowan
 สถานะ: ผู้ร่วมพัฒนา Spiral Dynamics
 แนวคิดสำคัญ: value systems, memetics, cultural codes, human emergence
 ผลงานสำคัญ:
-Spiral Dynamics — with Don Beck
+Spiral Dynamics - with Don Beck
 งานพัฒนา Spiral Dynamics
 งานเขียนด้าน values systems และ cultural change
 ความสำคัญ:
@@ -359,7 +359,7 @@ Sean Esbjörn-Hargens
 สถานะ: นักวิชาการและผู้จัดระบบ Integral Theory รุ่นหลัง
 แนวคิดสำคัญ: integral research, integral ecology, AQAL, integrative metatheory, multiple perspectives
 ผลงานสำคัญ:
-Integral Ecology — with Michael Zimmerman
+Integral Ecology - with Michael Zimmerman
 Integral Theory in Action
 งานก่อตั้ง / พัฒนา Integral Theory Conference
 งานเขียนด้าน integral metatheory
@@ -370,7 +370,7 @@ Michael E. Zimmerman
 สถานะ: นักปรัชญาที่เชื่อม integral theory กับ ecology
 แนวคิดสำคัญ: integral ecology, environmental philosophy, deep ecology, Heidegger, ecological consciousness
 ผลงานสำคัญ:
-Integral Ecology — with Sean Esbjörn-Hargens
+Integral Ecology - with Sean Esbjörn-Hargens
 Contesting Earth’s Future
 Heidegger’s Confrontation with Modernity
 งานเขียนด้าน environmental philosophy

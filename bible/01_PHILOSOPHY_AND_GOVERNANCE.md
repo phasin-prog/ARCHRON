@@ -1,4 +1,4 @@
-# VOLUME 01 — Philosophy, Epistemology & Institutional Governance
+# VOLUME 01 - Philosophy, Epistemology & Institutional Governance
 ## ปรัชญา ญาณวิทยา และรัฐธรรมนูญธรรมาภิบาลแห่ง Archron Protokalia
 
 > **บทนำ:** เว็บแอปที่ไร้ปรัชญาเป็นฐานจะกลายเป็นเพียง "กล่องแสดงข้อความ" ที่ไหลตามกระแส UX ชั่วคราว เล่มนี้วางรากฐานว่า *เหตุใด* กฎทุกข้อใน Archron Protokalia จึงต้องสอดคล้องกับสัจพจน์ทางปรัชญาและธรรมาภิบาลระดับสถาบัน

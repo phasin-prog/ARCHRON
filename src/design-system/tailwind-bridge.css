@@ -1,5 +1,5 @@
 /* ============================================================================
-   ARCHRON Design Bible & Design System v1.0 — Tailwind CSS v4 Bridge (Phase 2)
+   ARCHRON Design Bible & Design System v1.0 - Tailwind CSS v4 Bridge (Phase 2)
    ----------------------------------------------------------------------------
    OPT-IN FOR PHASE 2 ONLY:
    Import this file immediately AFTER `@import "tailwindcss";` in a Tailwind v4
@@ -69,7 +69,7 @@
   --radius-ds-md: 4px;
   --radius-ds-lg: 6px;
 
-  /* ---- Leading (Bible §05) — use leading-ds-* instead of Tailwind
+  /* ---- Leading (Bible §05) - use leading-ds-* instead of Tailwind
      leading-tight/snug/relaxed defaults, which collide Thai vowels ---- */
   --leading-ds-tight: 1.15;
   --leading-ds-h1: 1.3;

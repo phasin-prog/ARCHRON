@@ -33,7 +33,7 @@ export default function HomePage() {
               Choice writes our Story.
             </h1>
             <p className="mt-4 font-serif text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-graphite)] sm:text-[length:var(--type-body-lg)] sm:leading-ds-body-lg">
-              ห้องสมุดวิชาการเพื่อความเข้าใจมนุษย์ — สงบ เป็นระบบ และตรวจสอบแหล่งที่มาได้
+              ห้องสมุดวิชาการเพื่อความเข้าใจมนุษย์ - สงบ เป็นระบบ และตรวจสอบแหล่งที่มาได้
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <Link
@@ -59,7 +59,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. Featured Knowledge (Max 3 cards — low cognitive load) */}
+      {/* 2. Featured Knowledge (Max 3 cards - low cognitive load) */}
       {featured.length > 0 && (
         <section className="mx-auto max-w-[var(--container-main)] px-5 py-12 sm:px-8 lg:px-12">
           <div className="flex items-baseline justify-between border-b border-[var(--color-line)] pb-3">

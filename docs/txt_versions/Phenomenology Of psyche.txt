@@ -14,15 +14,15 @@ Edmund Husserl
 ผลงานหลัก:
 Logical Investigations, Ideas I, Cartesian Meditations, The Crisis of European Sciences and Transcendental Phenomenology, Experience and Judgment
 แนวคิดสำคัญ:
-Intentionality — consciousness มุ่งไปยังบางสิ่งเสมอ
-Phenomenological Reduction — ลด/พักท่าทีธรรมชาติ เพื่อดูว่าประสบการณ์ปรากฏอย่างไร
-Epoché — bracket หรือพักการตัดสินเรื่องการมีอยู่ของโลกภายนอก เพื่อหันไปดูโครงสร้างการปรากฏ
-Noesis / Noema — act ของ consciousness / object-as-intended
-Lifeworld / Lebenswelt — โลกชีวิตก่อนการทำให้เป็นทฤษฎีหรือวิทยาศาสตร์
-Time-Consciousness — ประสบการณ์เวลามี retention, primal impression, protention
-Horizon — สิ่งที่รับรู้มีฉากหลังและความเป็นไปได้ที่ยังไม่ถูกทำให้ชัด
-Intersubjectivity — objectivity เกิดผ่านโลกที่มีผู้อื่นร่วมรับรู้
-Return to the Things Themselves — กลับไปดูสิ่งที่ปรากฏก่อนทฤษฎีจะทับมัน
+Intentionality - consciousness มุ่งไปยังบางสิ่งเสมอ
+Phenomenological Reduction - ลด/พักท่าทีธรรมชาติ เพื่อดูว่าประสบการณ์ปรากฏอย่างไร
+Epoché - bracket หรือพักการตัดสินเรื่องการมีอยู่ของโลกภายนอก เพื่อหันไปดูโครงสร้างการปรากฏ
+Noesis / Noema - act ของ consciousness / object-as-intended
+Lifeworld / Lebenswelt - โลกชีวิตก่อนการทำให้เป็นทฤษฎีหรือวิทยาศาสตร์
+Time-Consciousness - ประสบการณ์เวลามี retention, primal impression, protention
+Horizon - สิ่งที่รับรู้มีฉากหลังและความเป็นไปได้ที่ยังไม่ถูกทำให้ชัด
+Intersubjectivity - objectivity เกิดผ่านโลกที่มีผู้อื่นร่วมรับรู้
+Return to the Things Themselves - กลับไปดูสิ่งที่ปรากฏก่อนทฤษฎีจะทับมัน
 Husserl เป็นผู้ก่อตั้ง phenomenology สมัยใหม่ และงานของเขาครอบคลุม logic, meaning, intentionality, epoché, time-consciousness, intersubjectivity และ lifeworld; เขาไม่ได้ต้องการ “เล่าอารมณ์ส่วนตัว” แต่ต้องการวิธีบรรยายโครงสร้างของประสบการณ์อย่างเข้มงวด. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Husserl คือฐานของบทความเรื่อง ประสบการณ์ก่อนทฤษฎี, perception, symbolic image, dream, first-person psyche, writing from lived experience
@@ -32,51 +32,51 @@ Martin Heidegger
 ผลงานหลัก:
 Being and Time, Introduction to Metaphysics, What Is Metaphysics?, The Question Concerning Technology, Contributions to Philosophy
 แนวคิดสำคัญ:
-Dasein — ผู้ดำรงอยู่ที่ความเป็นอยู่ของตนเป็นคำถาม
-Being-in-the-world — มนุษย์ไม่ได้เป็น subject แยกจากโลก แต่ดำรงอยู่ในโลกตั้งแต่แรก
-Worldhood — โลกไม่ใช่กองวัตถุ แต่เป็นเครือข่ายความหมาย การใช้ และความสัมพันธ์
-Ready-to-hand / Present-at-hand — สิ่งของในชีวิตจริงปรากฏผ่านการใช้ ก่อนจะกลายเป็นวัตถุให้มอง
-Care / Sorge — โครงสร้างพื้นฐานของการดำรงอยู่
-Thrownness — ถูกโยนมาในภาษา ประวัติศาสตร์ ร่างกาย ครอบครัว และโลกที่ไม่ได้เลือก
-Mood / Stimmung — อารมณ์ไม่ใช่แค่ความรู้สึกส่วนตัว แต่เปิดโลกแบบหนึ่งให้เราอยู่
-Being-toward-death — ความตายเปิดความเป็นไปได้ของชีวิตตนเอง
-Hermeneutic Phenomenology — phenomenology แบบตีความ ไม่ใช่แค่บรรยาย consciousness
+Dasein - ผู้ดำรงอยู่ที่ความเป็นอยู่ของตนเป็นคำถาม
+Being-in-the-world - มนุษย์ไม่ได้เป็น subject แยกจากโลก แต่ดำรงอยู่ในโลกตั้งแต่แรก
+Worldhood - โลกไม่ใช่กองวัตถุ แต่เป็นเครือข่ายความหมาย การใช้ และความสัมพันธ์
+Ready-to-hand / Present-at-hand - สิ่งของในชีวิตจริงปรากฏผ่านการใช้ ก่อนจะกลายเป็นวัตถุให้มอง
+Care / Sorge - โครงสร้างพื้นฐานของการดำรงอยู่
+Thrownness - ถูกโยนมาในภาษา ประวัติศาสตร์ ร่างกาย ครอบครัว และโลกที่ไม่ได้เลือก
+Mood / Stimmung - อารมณ์ไม่ใช่แค่ความรู้สึกส่วนตัว แต่เปิดโลกแบบหนึ่งให้เราอยู่
+Being-toward-death - ความตายเปิดความเป็นไปได้ของชีวิตตนเอง
+Hermeneutic Phenomenology - phenomenology แบบตีความ ไม่ใช่แค่บรรยาย consciousness
 Heidegger เปลี่ยน phenomenology จากการวิเคราะห์ consciousness ไปสู่การวิเคราะห์ Dasein ในฐานะผู้ดำรงอยู่ที่อยู่ในโลกอยู่แล้ว โดย being-in-the-world เป็นโครงสร้างหน่วยเดียว ไม่ใช่ subject ที่ค่อยไปสัมพันธ์กับ world ทีหลัง. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Heidegger เหมาะกับบทความเรื่อง depression as world-collapse, anxiety, meaning, thrownness, existential therapy, worldhood, being-in-the-world
 ประโยคใช้งานเว็บ:
-Heidegger ทำให้ความทุกข์ไม่ใช่แค่สิ่งที่เกิด “ในหัว” แต่เป็นการที่โลกทั้งใบเปลี่ยนวิธีปรากฏต่อเรา — สิ่งเดิม ๆ อาจยังอยู่ตรงนั้น แต่ไม่เรียก ไม่เปิด ไม่ให้ทาง และไม่รู้สึกเป็นบ้านอีกต่อไป
+Heidegger ทำให้ความทุกข์ไม่ใช่แค่สิ่งที่เกิด “ในหัว” แต่เป็นการที่โลกทั้งใบเปลี่ยนวิธีปรากฏต่อเรา - สิ่งเดิม ๆ อาจยังอยู่ตรงนั้น แต่ไม่เรียก ไม่เปิด ไม่ให้ทาง และไม่รู้สึกเป็นบ้านอีกต่อไป
 Maurice Merleau-Ponty
 ผลงานหลัก:
 Phenomenology of Perception, The Structure of Behavior, The Visible and the Invisible, Sense and Non-Sense, Signs
 แนวคิดสำคัญ:
-Lived Body / Corps propre — ร่างกายที่มีชีวิต ไม่ใช่ร่างกายแบบวัตถุแพทย์
-Embodiment — consciousness ไม่ได้ลอยเหนือร่าง แต่รับรู้โลกผ่านร่าง
-Perception as Primary — การรับรู้มาก่อนการคิดเชิงนามธรรม
-I Can — ตัวตนเชิงร่างกายไม่ได้เริ่มจาก “ฉันคิด” แต่จาก “ฉันทำได้”
-Motor Intentionality — ร่างกายมุ่งไปยังโลกผ่านทักษะ การเคลื่อนไหว และความเป็นไปได้
-Body Schema — โครงสร้างร่างกายที่ทำให้เราเคลื่อนและอยู่ในโลกได้
-Flesh / Chair — ความพัวพันระหว่างผู้เห็นกับสิ่งที่ถูกเห็น โลกกับร่างกาย
-Ambiguity — ประสบการณ์มนุษย์มีความกำกวม ไม่ใช่แยก subject/object เรียบ ๆ
-Perception as World-Involvement — โลกไม่ได้เป็นภาพตรงหน้า แต่เป็นสนามที่ร่างกายเข้าไปอยู่และกระทำ
+Lived Body / Corps propre - ร่างกายที่มีชีวิต ไม่ใช่ร่างกายแบบวัตถุแพทย์
+Embodiment - consciousness ไม่ได้ลอยเหนือร่าง แต่รับรู้โลกผ่านร่าง
+Perception as Primary - การรับรู้มาก่อนการคิดเชิงนามธรรม
+I Can - ตัวตนเชิงร่างกายไม่ได้เริ่มจาก “ฉันคิด” แต่จาก “ฉันทำได้”
+Motor Intentionality - ร่างกายมุ่งไปยังโลกผ่านทักษะ การเคลื่อนไหว และความเป็นไปได้
+Body Schema - โครงสร้างร่างกายที่ทำให้เราเคลื่อนและอยู่ในโลกได้
+Flesh / Chair - ความพัวพันระหว่างผู้เห็นกับสิ่งที่ถูกเห็น โลกกับร่างกาย
+Ambiguity - ประสบการณ์มนุษย์มีความกำกวม ไม่ใช่แยก subject/object เรียบ ๆ
+Perception as World-Involvement - โลกไม่ได้เป็นภาพตรงหน้า แต่เป็นสนามที่ร่างกายเข้าไปอยู่และกระทำ
 Merleau-Ponty ทำให้ phenomenology กลับมาที่ร่างกายอย่างหนัก โดย Phenomenology of Perception ใช้ทั้ง Husserl, Heidegger, Gestalt psychology และกรณีทางประสาทวิทยาเพื่ออธิบาย perception, embodiment, sexuality, language, space, intersubjectivity, time และ freedom. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Merleau-Ponty สำคัญมากกับบทความเรื่อง embodied psyche, trauma in body, depression in body-world relation, UI/UX as embodied perception, writing voice as bodily style
 ประโยคใช้งานเว็บ:
-Merleau-Ponty ทำให้ร่างกายไม่ใช่ภาชนะของจิต แต่เป็นวิธีที่จิตมีโลก — เราไม่ได้มีร่างกายเหมือนมีเครื่องมือ แต่เราเป็นร่างกายที่เปิดโลกให้ปรากฏ
+Merleau-Ponty ทำให้ร่างกายไม่ใช่ภาชนะของจิต แต่เป็นวิธีที่จิตมีโลก - เราไม่ได้มีร่างกายเหมือนมีเครื่องมือ แต่เราเป็นร่างกายที่เปิดโลกให้ปรากฏ
 Jean-Paul Sartre
 ผลงานหลัก:
 Being and Nothingness, Nausea, Existentialism Is a Humanism, No Exit, The Transcendence of the Ego, Critique of Dialectical Reason
 แนวคิดสำคัญ:
-Consciousness as Nothingness — consciousness ไม่ใช่สิ่งเต็มแน่น แต่เป็นช่องว่าง/การปฏิเสธ
-Being-for-itself / Pour-soi — consciousness ที่ก้าวพ้นสิ่งที่มันเป็น
-Being-in-itself / En-soi — สิ่งของที่เต็มแน่นในตัวเอง
-Intentional Consciousness — consciousness มุ่งไปสู่โลก ไม่ใช่กล่องปิด
-Bad Faith — การโกหกตัวเองเพื่อหนีเสรีภาพ
-The Look / Le Regard — สายตาของผู้อื่นทำให้เราประสบตนเองเป็น object
-Shame — อารมณ์ที่เผยว่าเราถูกผู้อื่นมอง
-Freedom — มนุษย์ต้องรับผิดชอบต่อการให้ความหมายแก่ชีวิต
-Situation — เสรีภาพเกิดในเงื่อนไข ไม่ใช่สุญญากาศ
+Consciousness as Nothingness - consciousness ไม่ใช่สิ่งเต็มแน่น แต่เป็นช่องว่าง/การปฏิเสธ
+Being-for-itself / Pour-soi - consciousness ที่ก้าวพ้นสิ่งที่มันเป็น
+Being-in-itself / En-soi - สิ่งของที่เต็มแน่นในตัวเอง
+Intentional Consciousness - consciousness มุ่งไปสู่โลก ไม่ใช่กล่องปิด
+Bad Faith - การโกหกตัวเองเพื่อหนีเสรีภาพ
+The Look / Le Regard - สายตาของผู้อื่นทำให้เราประสบตนเองเป็น object
+Shame - อารมณ์ที่เผยว่าเราถูกผู้อื่นมอง
+Freedom - มนุษย์ต้องรับผิดชอบต่อการให้ความหมายแก่ชีวิต
+Situation - เสรีภาพเกิดในเงื่อนไข ไม่ใช่สุญญากาศ
 Sartre ใช้ phenomenology ผ่านการบรรยายประสบการณ์อย่างเข้มข้น เช่น shame, gaze, freedom, nothingness และ bad faith; ใน Being and Nothingness เขาเชื่อม phenomenological description กับ existential freedom โดยแยก being-for-itself จาก being-in-itself. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Sartre เหมาะกับบทความเรื่อง self-deception, shame, gaze, persona, social objectification, freedom, existential responsibility
@@ -86,15 +86,15 @@ Emmanuel Levinas
 ผลงานหลัก:
 Totality and Infinity, Otherwise than Being, Ethics and Infinity, Difficult Freedom, God, Death, and Time
 แนวคิดสำคัญ:
-Face-to-Face — การพบผู้อื่นในฐานะใบหน้าที่เรียกเรา
-The Other / Autrui — ผู้อื่นที่ไม่ถูกลดเหลือเป็น object หรือ concept
-Ethics as First Philosophy — จริยธรรมมาก่อน ontology
-Responsibility before Freedom — ความรับผิดชอบต่อผู้อื่นมาก่อนเสรีภาพของ ego
-Totality vs Infinity — ระบบที่กลืนทุกอย่าง vs สิ่งที่เกินการครอบครอง
-Sensibility and Vulnerability — ความเปราะบางของเราและผู้อื่นเป็นฐานของจริยธรรม
-Transcendence of the Other — ผู้อื่นเกินสิ่งที่เรารู้เกี่ยวกับเขา
-Against Objectification — การรู้ที่ครอบงำอาจกลายเป็นความรุนแรง
-Ethical Phenomenology — การบรรยายประสบการณ์ที่ผู้อื่นเรียกความรับผิดชอบจากเรา
+Face-to-Face - การพบผู้อื่นในฐานะใบหน้าที่เรียกเรา
+The Other / Autrui - ผู้อื่นที่ไม่ถูกลดเหลือเป็น object หรือ concept
+Ethics as First Philosophy - จริยธรรมมาก่อน ontology
+Responsibility before Freedom - ความรับผิดชอบต่อผู้อื่นมาก่อนเสรีภาพของ ego
+Totality vs Infinity - ระบบที่กลืนทุกอย่าง vs สิ่งที่เกินการครอบครอง
+Sensibility and Vulnerability - ความเปราะบางของเราและผู้อื่นเป็นฐานของจริยธรรม
+Transcendence of the Other - ผู้อื่นเกินสิ่งที่เรารู้เกี่ยวกับเขา
+Against Objectification - การรู้ที่ครอบงำอาจกลายเป็นความรุนแรง
+Ethical Phenomenology - การบรรยายประสบการณ์ที่ผู้อื่นเรียกความรับผิดชอบจากเรา
 Levinas พัฒนา phenomenological description ของ face-to-face encounter โดยมองว่าการพบผู้อื่นในระดับ precognitive เรียกให้เราตอบสนองก่อนที่เราจะลดเขาเป็น object, case หรือ concept; งานของเขาจึงถูกเรียกว่า ethics as first philosophy. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Levinas เหมาะกับบทความเรื่อง therapy ethics, AI-human relation, trauma, testimony, otherness, shame, moral responsibility
@@ -104,14 +104,14 @@ Edith Stein
 ผลงานหลัก:
 On the Problem of Empathy, Philosophy of Psychology and the Humanities, Finite and Eternal Being, Potency and Act
 แนวคิดสำคัญ:
-Empathy / Einfühlung — การรับรู้ผู้อื่นในฐานะ embodied subject
-Other Minds — ผู้อื่นไม่ได้เป็นปัญหานามธรรมล้วน แต่ถูกให้ผ่านร่างกาย ท่าทาง สีหน้า การกระทำ
-Embodied Personhood — บุคคลไม่ใช่ consciousness ลอย ๆ แต่เป็นร่าง จิต วิญญาณ และประวัติชีวิต
-Affectivity — อารมณ์มีบทบาทในการรับรู้ตนเองและผู้อื่น
-Person and Community — ตัวตนสัมพันธ์กับชุมชนและโลกสังคม
-Empathic Re-enactment — การเข้าใจผู้อื่นมีชั้นของการตามเข้าไปในประสบการณ์เขา โดยไม่กลายเป็นเขา
-Phenomenological Anthropology — วิเคราะห์มนุษย์ในฐานะบุคคลทั้งองค์
-Women, Education, Personhood — งานบางส่วนของ Stein เชื่อมปรัชญากับการศึกษาและสถานะของผู้หญิง
+Empathy / Einfühlung - การรับรู้ผู้อื่นในฐานะ embodied subject
+Other Minds - ผู้อื่นไม่ได้เป็นปัญหานามธรรมล้วน แต่ถูกให้ผ่านร่างกาย ท่าทาง สีหน้า การกระทำ
+Embodied Personhood - บุคคลไม่ใช่ consciousness ลอย ๆ แต่เป็นร่าง จิต วิญญาณ และประวัติชีวิต
+Affectivity - อารมณ์มีบทบาทในการรับรู้ตนเองและผู้อื่น
+Person and Community - ตัวตนสัมพันธ์กับชุมชนและโลกสังคม
+Empathic Re-enactment - การเข้าใจผู้อื่นมีชั้นของการตามเข้าไปในประสบการณ์เขา โดยไม่กลายเป็นเขา
+Phenomenological Anthropology - วิเคราะห์มนุษย์ในฐานะบุคคลทั้งองค์
+Women, Education, Personhood - งานบางส่วนของ Stein เชื่อมปรัชญากับการศึกษาและสถานะของผู้หญิง
 Stein เป็น phenomenologist สาย Göttingen และเป็นที่รู้จักมากจากงานเรื่อง empathy; SEP สรุปว่าเธอเสนอ empathy เป็นรูปแบบพื้นฐานที่ผู้อื่นในฐานะ embodied experiencing subjects ถูกให้แก่เรา ไม่ใช่แค่ inference ทางทฤษฎีว่าคนอื่นน่าจะมีจิต. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Stein เหมาะกับบทความเรื่อง empathy, therapy, relation, trauma testimony, social cognition, embodied otherness
@@ -121,14 +121,14 @@ Max Scheler
 ผลงานหลัก:
 Formalism in Ethics and Non-Formal Ethics of Values, The Nature of Sympathy, Ressentiment, Man’s Place in Nature, On the Eternal in Man
 แนวคิดสำคัญ:
-Phenomenology of Values — คุณค่าถูกให้ในประสบการณ์ ไม่ใช่แค่ถูกสร้างโดยเหตุผล
-Emotional Intuition — อารมณ์บางชนิดเปิดเผยคุณค่า
-Hierarchy of Values — คุณค่ามีลำดับ เช่น sensory, vital, spiritual, holy
-Love and Hate — ความรักเปิดโลกคุณค่า ความเกลียดปิดหรือบิดมัน
-Sympathy / Fellow-feeling — วิเคราะห์ความรู้สึกร่วมหลายรูปแบบ
-Ressentiment — ความคับแค้นที่บิดการรับรู้คุณค่า
-Person — บุคคลไม่ใช่ object แต่เป็นศูนย์ของ acts
-Critique of Formalism — วิจารณ์ ethics ที่เป็นรูปแบบเหตุผลล้วนจนหลุดจาก value-experience
+Phenomenology of Values - คุณค่าถูกให้ในประสบการณ์ ไม่ใช่แค่ถูกสร้างโดยเหตุผล
+Emotional Intuition - อารมณ์บางชนิดเปิดเผยคุณค่า
+Hierarchy of Values - คุณค่ามีลำดับ เช่น sensory, vital, spiritual, holy
+Love and Hate - ความรักเปิดโลกคุณค่า ความเกลียดปิดหรือบิดมัน
+Sympathy / Fellow-feeling - วิเคราะห์ความรู้สึกร่วมหลายรูปแบบ
+Ressentiment - ความคับแค้นที่บิดการรับรู้คุณค่า
+Person - บุคคลไม่ใช่ object แต่เป็นศูนย์ของ acts
+Critique of Formalism - วิจารณ์ ethics ที่เป็นรูปแบบเหตุผลล้วนจนหลุดจาก value-experience
 Scheler เป็น phenomenologist ยุคต้นที่สร้างงานลึกมากใน value theory, emotion, sympathy, personhood และ community โดย SEP ชี้ว่าเขาเป็นหนึ่งใน phenomenologists ที่สร้างสรรค์ที่สุดในยุคแรก และเน้น emotional life, love, value และ social experience อย่างโดดเด่น. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Scheler เหมาะกับบทความเรื่อง value distortion, ressentiment, moral emotion, love, hate, shame, ethical perception
@@ -138,14 +138,14 @@ Dan Zahavi
 ผลงานหลัก:
 Self-Awareness and Alterity, Subjectivity and Selfhood, Husserl’s Phenomenology, Phenomenology: The Basics, The Phenomenological Mind ร่วมกับ Shaun Gallagher
 แนวคิดสำคัญ:
-Pre-reflective Self-consciousness — ประสบการณ์มีความเป็น “ของฉัน” ก่อนการสะท้อนคิด
-Minimal Self — self ขั้นพื้นฐานในฐานะ first-personal givenness
-For-me-ness — ประสบการณ์หนึ่งถูกมีชีวิตอยู่ใน mode ของ “สำหรับฉัน”
-Against Higher-order Theory แบบแข็ง — self-awareness ไม่จำเป็นต้องเกิดจากการสังเกตประสบการณ์อีกชั้น
-Phenomenology of Subjectivity — วิเคราะห์ subjectivity โดยไม่ลดเป็น inner object
-Intersubjectivity — self ไม่ได้แยกขาดจากผู้อื่น
-Dialogue with Cognitive Science — เชื่อม phenomenology กับ philosophy of mind และ cognitive science
-Self-experience without Ego-Substance — มี self-givenness โดยไม่ต้องมี self เป็นวัตถุแข็งกลางหัว
+Pre-reflective Self-consciousness - ประสบการณ์มีความเป็น “ของฉัน” ก่อนการสะท้อนคิด
+Minimal Self - self ขั้นพื้นฐานในฐานะ first-personal givenness
+For-me-ness - ประสบการณ์หนึ่งถูกมีชีวิตอยู่ใน mode ของ “สำหรับฉัน”
+Against Higher-order Theory แบบแข็ง - self-awareness ไม่จำเป็นต้องเกิดจากการสังเกตประสบการณ์อีกชั้น
+Phenomenology of Subjectivity - วิเคราะห์ subjectivity โดยไม่ลดเป็น inner object
+Intersubjectivity - self ไม่ได้แยกขาดจากผู้อื่น
+Dialogue with Cognitive Science - เชื่อม phenomenology กับ philosophy of mind และ cognitive science
+Self-experience without Ego-Substance - มี self-givenness โดยไม่ต้องมี self เป็นวัตถุแข็งกลางหัว
 ใน phenomenological approaches to self-consciousness ประสบการณ์ถูกอธิบายว่ามี pre-reflective self-consciousness อยู่แล้ว กล่าวคือ ก่อนที่เราจะนั่ง introspect หรือเรียกตัวเองด้วยคำว่า “ฉัน” ประสบการณ์ที่กำลังถูก lived through ก็มีความเป็น first-personal givenness อยู่ในตัว. (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Zahavi เหมาะมากกับบทความเรื่อง self-experience, ego, minimal self, no-self debate, consciousness, AI consciousness, first-person structure

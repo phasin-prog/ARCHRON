@@ -1,4 +1,4 @@
-// Publish validation (Phase 8/9) — ตรวจความพร้อมก่อน publish ตาม Publish Checklist v0.1
+// Publish validation (Phase 8/9) - ตรวจความพร้อมก่อน publish ตาม Publish Checklist v0.1
 
 import { isPricingPageData } from "@/lib/content/guide/pricing-data";
 

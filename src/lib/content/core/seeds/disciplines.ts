@@ -1,4 +1,4 @@
-// ARCHRON — 12 ศาสตร์ที่ศึกษา (single source)
+// ARCHRON - 12 ศาสตร์ที่ศึกษา (single source)
 // label / ไอคอน / สี ดึงจาก components/discipline-meta.ts · ไฟล์นี้เก็บเนื้อหาของแต่ละแขนง
 // ใช้ร่วมกันทั้งหน้า Home, /disciplines (สารบัญ) และ /disciplines/[slug] (หน้ารายศาสตร์)
 import type { DisciplineKey } from "@/components/discipline-meta";

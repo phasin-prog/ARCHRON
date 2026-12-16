@@ -1,4 +1,4 @@
-# Studio My Content Page — Implementation Plan
+# Studio My Content Page - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -13,7 +13,7 @@
 - Writer-only access (same guard as editor page)
 - Use `contentTypeMeta` from `@/lib/content/cosmology` for type badges
 - Follow dashboard patterns for styling (`archron-card`, spacing tokens)
-- No new server actions or DB queries — reuse existing
+- No new server actions or DB queries - reuse existing
 
 ---
 
@@ -277,7 +277,7 @@ export default function StudioMyContentPage() {
                             month: "short",
                             year: "numeric",
                           })
-                        : "—"}
+                        : "-"}
                     </span>
                   </div>
                 </Link>

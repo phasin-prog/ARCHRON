@@ -1,18 +1,18 @@
 Ancient Greek Philosophy / Classical Philosophy
 แกนกลาง:
 จุดกำเนิดใหญ่ของคำถามเรื่อง ความจริง, ความดี, วิญญาณ, เหตุผล, เมือง, ความรู้, ชีวิตที่ดี, การรู้จักตนเอง, และระเบียบของจักรวาล
-สายนี้ครอบตั้งแต่ Presocratics ที่ถามว่าโลกคืออะไร / ความจริงคืออะไร ไปจนถึง Socrates–Plato–Aristotle ที่ทำให้ปรัชญากลายเป็นระบบคำถามเรื่องชีวิต ความรู้ จริยธรรม การเมือง และจิตวิญญาณอย่างจริงจัง Britannica สรุปภาพรวมไว้ว่า Greek philosophy เป็นฐานสำคัญของปรัชญาตะวันตก ตั้งแต่ Presocratics จนถึง Classical Athens และ Hellenistic schools (Encyclopedia Britannica)
+สายนี้ครอบตั้งแต่ Presocratics ที่ถามว่าโลกคืออะไร / ความจริงคืออะไร ไปจนถึง Socrates-Plato-Aristotle ที่ทำให้ปรัชญากลายเป็นระบบคำถามเรื่องชีวิต ความรู้ จริยธรรม การเมือง และจิตวิญญาณอย่างจริงจัง Britannica สรุปภาพรวมไว้ว่า Greek philosophy เป็นฐานสำคัญของปรัชญาตะวันตก ตั้งแต่ Presocratics จนถึง Classical Athens และ Hellenistic schools (Encyclopedia Britannica)
 นักคิดหลักและแนวคิดสำคัญ
 Socrates
 ผลงานหลัก:
 Socrates ไม่ได้เขียนงานของตัวเองโดยตรง เรารู้จักเขาผ่าน Plato, Xenophon, Aristophanes และแหล่งร่วมสมัยอื่น ๆ SEP ระบุชัดว่า Socrates เป็นปริศนาทางประวัติศาสตร์ เพราะข้อมูลทั้งหมดเกี่ยวกับเขาเป็นข้อมูลมือสอง แต่ชีวิต การไต่ถาม และการตายของเขากลายเป็น “mythic foundation” ของชีวิตนักปรัชญา (Stanford Encyclopedia of Philosophy)
 แนวคิดสำคัญ:
-The examined life — ชีวิตที่ไม่ถูกตรวจสอบ ไม่น่ามีชีวิตอยู่
-Care of the soul — การดูแลวิญญาณ/จิตใจ สำคัญกว่าชื่อเสียง เงินทอง หรืออำนาจ
-Elenchus — วิธีถามย้อนจนอีกฝ่ายเห็นความไม่มั่นคงของความเชื่อตัวเอง
-Socratic ignorance — ปัญญาเริ่มจากการรู้ว่าตนยังไม่รู้
-Virtue as knowledge — ความดีเกี่ยวข้องกับความรู้ ไม่ใช่แค่การเชื่อฟังกฎ
-Moral self-examination — การหันกลับมาตรวจสอบตนเองอย่างจริงจัง
+The examined life - ชีวิตที่ไม่ถูกตรวจสอบ ไม่น่ามีชีวิตอยู่
+Care of the soul - การดูแลวิญญาณ/จิตใจ สำคัญกว่าชื่อเสียง เงินทอง หรืออำนาจ
+Elenchus - วิธีถามย้อนจนอีกฝ่ายเห็นความไม่มั่นคงของความเชื่อตัวเอง
+Socratic ignorance - ปัญญาเริ่มจากการรู้ว่าตนยังไม่รู้
+Virtue as knowledge - ความดีเกี่ยวข้องกับความรู้ ไม่ใช่แค่การเชื่อฟังกฎ
+Moral self-examination - การหันกลับมาตรวจสอบตนเองอย่างจริงจัง
 เหมาะกับเว็บเรา:
 ใช้เป็นฐานของบทความเรื่อง การรู้จักตนเอง, การถามตัวเอง, shadow work, moral responsibility, self-deception, inner dialogue
 Socrates คือรากของประโยคแบบเว็บเรา:
@@ -22,14 +22,14 @@ Plato
 Apology, Crito, Phaedo, Symposium, Republic, Phaedrus, Timaeus, Theaetetus, Parmenides, Sophist, Laws
 Plato เป็นหนึ่งในนักเขียนและนักคิดที่ทรงอิทธิพลที่สุดในประวัติศาสตร์ปรัชญา SEP ระบุว่าเขาเปลี่ยนกระแสความคิดเดิมให้กลายเป็นการตรวจสอบเชิงระบบของ ethics, politics, metaphysics และ epistemology และยังเป็นผู้ที่ทำให้ “philosophy” มีรูปทรงชัดเจนในแบบที่เรารู้จัก (Stanford Encyclopedia of Philosophy)
 แนวคิดสำคัญ:
-Forms / Ideas — แบบรูปอันเป็นจริงกว่าโลกประสาทสัมผัส
-The Good — ความดีสูงสุด เป็นหลักที่ทำให้ความรู้และความจริงเป็นไปได้
-Tripartite Soul — วิญญาณแบ่งเป็น reason, spirit, appetite
-Allegory of the Cave — มนุษย์ติดอยู่กับเงาและภาพแทนของความจริง
-Eros as ascent — ความปรารถนาเป็นแรงยกวิญญาณขึ้นสู่ความงามและความดี
-Dialectic — การไต่ถามขึ้นไปหาหลักการที่สูงกว่า
-Philosopher-ruler — ผู้ปกครองต้องรู้จักความดี ไม่ใช่แค่มีอำนาจ
-Anamnesis — การรู้ในบางแง่คือการระลึกถึงความจริงที่วิญญาณเคยสัมผัส
+Forms / Ideas - แบบรูปอันเป็นจริงกว่าโลกประสาทสัมผัส
+The Good - ความดีสูงสุด เป็นหลักที่ทำให้ความรู้และความจริงเป็นไปได้
+Tripartite Soul - วิญญาณแบ่งเป็น reason, spirit, appetite
+Allegory of the Cave - มนุษย์ติดอยู่กับเงาและภาพแทนของความจริง
+Eros as ascent - ความปรารถนาเป็นแรงยกวิญญาณขึ้นสู่ความงามและความดี
+Dialectic - การไต่ถามขึ้นไปหาหลักการที่สูงกว่า
+Philosopher-ruler - ผู้ปกครองต้องรู้จักความดี ไม่ใช่แค่มีอำนาจ
+Anamnesis - การรู้ในบางแง่คือการระลึกถึงความจริงที่วิญญาณเคยสัมผัส
 เหมาะกับเว็บเรา:
 Plato สำคัญมากสำหรับการวางฐานคำว่า archetype, image, symbol, ideal, form, ascent, soul, beauty, truth
 ถ้าเชื่อม Jung ให้คม ต้องระวังว่า Platonic Form ไม่เท่ากับ Jungian archetype แต่ใช้เป็นสะพานได้ เพราะทั้งคู่พูดถึง “โครงสร้างที่ลึกกว่าภาพเฉพาะหน้า”
@@ -40,15 +40,15 @@ Aristotle
 Nicomachean Ethics, De Anima, Metaphysics, Physics, Politics, Poetics, Categories, Prior Analytics, Posterior Analytics, Rhetoric
 Aristotle สำคัญเพราะเขาดึงปรัชญาจากโลกแบบรูปของ Plato กลับมาสู่โลกของสิ่งมีชีวิต การเติบโต เหตุและผล คุณธรรม นิสัย และจุดมุ่งหมายของชีวิต SEP อธิบายว่า ethics ของ Aristotle มุ่งเรื่อง human well-being และเห็น virtues เป็นแกนของชีวิตที่ดี (Stanford Encyclopedia of Philosophy)
 แนวคิดสำคัญ:
-Eudaimonia — ชีวิตที่เจริญงอกงาม / flourishing
-Virtue ethics — จริยธรรมแบบคุณธรรม ไม่ใช่แค่กฎหรือผลลัพธ์
-Habit — มนุษย์กลายเป็นคนแบบหนึ่งผ่านการฝึกซ้ำ
-Golden Mean — คุณธรรมคือสมดุลที่เหมาะสม ไม่ใช่กลางแบบเฉื่อย ๆ
-Telos — จุดหมาย/ปลายทางของสิ่งหนึ่ง
-Four Causes — material, formal, efficient, final cause
-Hylomorphism — สรรพสิ่งประกอบด้วย matter และ form
-Soul as form of living body — วิญญาณคือรูปแบบ/หลักชีวิตของร่างมีชีวิต
-Practical wisdom / phronesis — ปัญญาในการตัดสินใจในชีวิตจริง
+Eudaimonia - ชีวิตที่เจริญงอกงาม / flourishing
+Virtue ethics - จริยธรรมแบบคุณธรรม ไม่ใช่แค่กฎหรือผลลัพธ์
+Habit - มนุษย์กลายเป็นคนแบบหนึ่งผ่านการฝึกซ้ำ
+Golden Mean - คุณธรรมคือสมดุลที่เหมาะสม ไม่ใช่กลางแบบเฉื่อย ๆ
+Telos - จุดหมาย/ปลายทางของสิ่งหนึ่ง
+Four Causes - material, formal, efficient, final cause
+Hylomorphism - สรรพสิ่งประกอบด้วย matter และ form
+Soul as form of living body - วิญญาณคือรูปแบบ/หลักชีวิตของร่างมีชีวิต
+Practical wisdom / phronesis - ปัญญาในการตัดสินใจในชีวิตจริง
 ทฤษฎีเหตุของ Aristotle สำคัญมาก เพราะ SEP อธิบายว่า Aristotle เห็นการรู้จริงเป็นการรู้ “สาเหตุ” และพัฒนาแนวคิด four causes เพื่อใช้อธิบายสิ่งต่าง ๆ อย่างเป็นระบบ (Stanford Encyclopedia of Philosophy) ส่วนเรื่อง soul ใน De Anima SEP อธิบายว่า Aristotle มอง soul เป็น principle ที่อธิบายชีวิต การเปลี่ยนแปลง และการทำงานของสิ่งมีชีวิต ไม่ใช่แค่ “ผีในร่าง” (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 ใช้กับบทความเรื่อง character, habit, telos, growth, flourishing, virtue, ethics of becoming, psyche as living process
@@ -59,12 +59,12 @@ Heraclitus
 เหลือเป็น fragments มักถูกจัดภายใต้ชื่อ On Nature แบบภายหลัง
 SEP อธิบายว่า Heraclitus เป็นนักคิดแห่ง Ephesus ราว 500 BCE และเป็นที่รู้จักจากแนวคิดเรื่อง flux, unity of opposites, และ fire ในฐานะหลักพื้นฐานของโลก รวมถึงการใช้ภาษาคล้ายคำพยากรณ์ที่ตีความยาก (Stanford Encyclopedia of Philosophy)
 แนวคิดสำคัญ:
-Panta rhei — ทุกสิ่งไหลเปลี่ยน
-Logos — ระเบียบ/เหตุผล/หลักการที่ซ่อนอยู่ในความเปลี่ยนแปลง
-Unity of opposites — สิ่งตรงข้ามไม่ได้แยกขาด แต่พัวพันกัน
-Fire — ภาพแทนของพลังแปรเปลี่ยน
-Conflict as order — ความขัดแย้งไม่ใช่ความผิดปกติ แต่อาจเป็นโครงสร้างของโลก
-Becoming — ความจริงไม่ใช่สิ่งนิ่ง แต่เป็นการเกิดขึ้น เปลี่ยนผ่าน และแปรสภาพ
+Panta rhei - ทุกสิ่งไหลเปลี่ยน
+Logos - ระเบียบ/เหตุผล/หลักการที่ซ่อนอยู่ในความเปลี่ยนแปลง
+Unity of opposites - สิ่งตรงข้ามไม่ได้แยกขาด แต่พัวพันกัน
+Fire - ภาพแทนของพลังแปรเปลี่ยน
+Conflict as order - ความขัดแย้งไม่ใช่ความผิดปกติ แต่อาจเป็นโครงสร้างของโลก
+Becoming - ความจริงไม่ใช่สิ่งนิ่ง แต่เป็นการเกิดขึ้น เปลี่ยนผ่าน และแปรสภาพ
 เหมาะกับเว็บเรา:
 สำคัญมากกับ Transformative Psyche Dynamics Theory เพราะ Heraclitus อ่าน psyche แบบพลวัต ไม่ใช่ก้อนนิ่ง
 ใช้กับบทความเรื่อง inner conflict, shadow, transformation, psychic tension, change, becoming, symbolic fire
@@ -75,29 +75,29 @@ Parmenides
 บทกวีปรัชญาที่เรียกกันภายหลังว่า On Nature
 SEP ระบุว่า Parmenides เป็นหนึ่งในนักคิด Presocratic ที่ลึกและยากที่สุด งานของเขาทำให้ Greek philosophy ต้องเผชิญปัญหาเรื่อง Being อย่างจริงจัง และบีบให้นักคิดรุ่นหลังต้องตอบคำถามว่า ความเปลี่ยนแปลงที่เราเห็นนั้นจริงแค่ไหน (Stanford Encyclopedia of Philosophy)
 แนวคิดสำคัญ:
-Being is — สิ่งที่เป็น ย่อมเป็น
-Non-being is not — สิ่งที่ไม่เป็น ไม่อาจถูกคิดในฐานะสิ่งที่เป็น
-Way of Truth vs Way of Opinion — ทางแห่งความจริงกับทางแห่งความเห็นของมนุษย์
-Critique of change — ความเปลี่ยนแปลงอาจเป็นเพียงระดับของ appearance
-Ontological rigor — บังคับให้คิดเรื่อง “ความมีอยู่” อย่างเข้มงวด
-Being vs becoming — คู่ตรงข้ามใหญ่ของปรัชญาตะวันตก
+Being is - สิ่งที่เป็น ย่อมเป็น
+Non-being is not - สิ่งที่ไม่เป็น ไม่อาจถูกคิดในฐานะสิ่งที่เป็น
+Way of Truth vs Way of Opinion - ทางแห่งความจริงกับทางแห่งความเห็นของมนุษย์
+Critique of change - ความเปลี่ยนแปลงอาจเป็นเพียงระดับของ appearance
+Ontological rigor - บังคับให้คิดเรื่อง “ความมีอยู่” อย่างเข้มงวด
+Being vs becoming - คู่ตรงข้ามใหญ่ของปรัชญาตะวันตก
 เหมาะกับเว็บเรา:
 ใช้วางฐานบทความเรื่อง being, identity, permanence, illusion, self, metaphysics of psyche
 Parmenides เป็นขั้วตรงข้ามของ Heraclitus ดีมาก:
 Heraclitus = ทุกสิ่งเปลี่ยน
 Parmenides = ความจริงแท้ต้องไม่เปลี่ยน
-คู่ Heraclitus–Parmenides ใช้เป็นแกนบทความเรื่อง จิตมนุษย์ระหว่างความคงตัวกับการเปลี่ยนแปลง ได้สวยมาก
+คู่ Heraclitus-Parmenides ใช้เป็นแกนบทความเรื่อง จิตมนุษย์ระหว่างความคงตัวกับการเปลี่ยนแปลง ได้สวยมาก
 Pythagoras / Pythagoreanism
 ผลงานหลัก:
 Pythagoras เองไม่มีงานเขียนที่เหลือรอดอย่างแน่ชัด สิ่งที่เรารู้จำนวนมากผ่านประเพณี Pythagorean ภายหลัง
 SEP อธิบายว่า Pythagoreanism อาจหมายถึงทั้งปรัชญาของ Pythagoras เอง และกลุ่มนักคิด Pythagorean รุ่นหลัง โดยมีแกนสำคัญคือวิถีชีวิตที่มีระเบียบและความเชื่อเรื่อง metempsychosis หรือการย้ายภพของวิญญาณ (Stanford Encyclopedia of Philosophy)
 แนวคิดสำคัญ:
-Number as structure — จำนวนเป็นหลักโครงสร้างของความจริง
-Harmony — จักรวาลมีระเบียบเชิงสัดส่วน
-Music and cosmos — ดนตรี สัดส่วน และจักรวาลสัมพันธ์กัน
-Metempsychosis — วิญญาณเวียนเกิด/ย้ายร่าง
-Purification — การใช้ชีวิตเป็นการชำระวิญญาณ
-Mathematical mysticism — คณิตศาสตร์ไม่ใช่แค่เครื่องมือ แต่เป็นภาษาของความจริง
+Number as structure - จำนวนเป็นหลักโครงสร้างของความจริง
+Harmony - จักรวาลมีระเบียบเชิงสัดส่วน
+Music and cosmos - ดนตรี สัดส่วน และจักรวาลสัมพันธ์กัน
+Metempsychosis - วิญญาณเวียนเกิด/ย้ายร่าง
+Purification - การใช้ชีวิตเป็นการชำระวิญญาณ
+Mathematical mysticism - คณิตศาสตร์ไม่ใช่แค่เครื่องมือ แต่เป็นภาษาของความจริง
 เหมาะกับเว็บเรา:
 ใช้กับบทความเรื่อง symbolic number, harmony, cosmos, soul discipline, sacred order, typology as pattern
 แต่ต้องระวังมาก: อย่าเอาไปลากเป็น numerology แบบตลาดจิตวิญญาณตื้น ๆ
@@ -111,13 +111,13 @@ Plotinus จริง ๆ อยู่ยุค Late Antiquity และเห�
 Enneads รวบรวมและจัดเรียงโดย Porphyry
 SEP ระบุว่า Plotinus เป็นผู้ก่อตั้ง Late Antique Platonism หรือที่มักเรียกว่า Neoplatonism และระบบของเขามีแกนเรื่อง The One, Intellect, Soul (Stanford Encyclopedia of Philosophy)
 แนวคิดสำคัญ:
-The One — เอกภาพสูงสุด เหนือ being และ intellect
-Nous / Intellect — ระดับของปัญญาและ Forms
-Soul — ตัวกลางระหว่างโลก intelligible กับโลก sensible
-Emanation — ความจริงไหลออกจากเอกภาพสู่ความหลากหลาย
-Return / Ascent — วิญญาณหวนกลับสู่แหล่งกำเนิด
-Contemplation / theoria — การเพ่งพินิจในฐานะกิจกรรมสูงสุดของวิญญาณ
-Inner purification — การปลดวิญญาณจากการยึดติดกับสิ่งต่ำกว่า
+The One - เอกภาพสูงสุด เหนือ being และ intellect
+Nous / Intellect - ระดับของปัญญาและ Forms
+Soul - ตัวกลางระหว่างโลก intelligible กับโลก sensible
+Emanation - ความจริงไหลออกจากเอกภาพสู่ความหลากหลาย
+Return / Ascent - วิญญาณหวนกลับสู่แหล่งกำเนิด
+Contemplation / theoria - การเพ่งพินิจในฐานะกิจกรรมสูงสุดของวิญญาณ
+Inner purification - การปลดวิญญาณจากการยึดติดกับสิ่งต่ำกว่า
 เหมาะกับเว็บเรา:
 เชื่อมได้แรงมากกับ Self, individuation, symbolic ascent, inner hierarchy, spiritual psychology, Jungian depth psychology
 แต่ต้องระวังว่า Plotinus เป็น metaphysics จริงจัง ไม่ใช่ self-help เรื่อง “vibe สูง”

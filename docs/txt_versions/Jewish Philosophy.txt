@@ -4,21 +4,21 @@ Jewish Philosophy / Kabbalistic Thought
 เหมาะกับเว็บ:
 ใช้กับ dialogue, divine image, repair, exile, covenant, symbolic theology, trauma, identity, face-to-face ethics, language, sacred text, interpretation, broken world, tikkun, shadow of community
 สายนี้ต้องแยกเป็น 2 ชั้นใหญ่:
-Jewish Philosophy — เหตุผล ศรัทธา กฎหมาย พระเจ้า มนุษย์ ภาษา จริยธรรม ความสัมพันธ์
-Kabbalistic Thought — mystical symbolism, Ein Sof, sefirot, divine emanation, creation through letters, rupture, exile, tikkun
+Jewish Philosophy - เหตุผล ศรัทธา กฎหมาย พระเจ้า มนุษย์ ภาษา จริยธรรม ความสัมพันธ์
+Kabbalistic Thought - mystical symbolism, Ein Sof, sefirot, divine emanation, creation through letters, rupture, exile, tikkun
 ในงานเว็บของเรา สายนี้สำคัญมาก เพราะมันให้ภาษากับสิ่งที่ psychology พูดไม่ค่อยเต็ม:
 โลกที่แตก / วิญญาณที่พลัดถิ่น / การซ่อมแซม / ความรับผิดชอบต่อผู้อื่น / ภาษาศักดิ์สิทธิ์ / ความหมายที่ซ่อนในตัวอักษร
 Philo of Alexandria
 ผลงานหลัก:
 On the Creation, Allegorical Interpretation, On the Special Laws, On the Decalogue, Who Is the Heir of Divine Things, On Dreams, On the Contemplative Life
 แนวคิดสำคัญ:
-Allegorical Interpretation — การอ่านคัมภีร์แบบค้นความหมายลึกใต้ตัวอักษร
-Logos — หลักกลางระหว่างพระเจ้าผู้สูงสุดกับโลกที่ถูกสร้าง
-Moses as Philosopher — อ่านโมเสสในฐานะผู้ถือปัญญาสูง
-Soul and Body — ความสัมพันธ์ระหว่างวิญญาณกับร่างกาย
-Passions and Virtue — การฝึกวิญญาณให้พ้นจาก passion ที่บิดเบี้ยว
-Negative Theology — พระเจ้าสูงกว่าภาษาที่มนุษย์ใช้จับ
-Biblical Platonism — ผสาน Jewish scripture กับ Greek philosophy
+Allegorical Interpretation - การอ่านคัมภีร์แบบค้นความหมายลึกใต้ตัวอักษร
+Logos - หลักกลางระหว่างพระเจ้าผู้สูงสุดกับโลกที่ถูกสร้าง
+Moses as Philosopher - อ่านโมเสสในฐานะผู้ถือปัญญาสูง
+Soul and Body - ความสัมพันธ์ระหว่างวิญญาณกับร่างกาย
+Passions and Virtue - การฝึกวิญญาณให้พ้นจาก passion ที่บิดเบี้ยว
+Negative Theology - พระเจ้าสูงกว่าภาษาที่มนุษย์ใช้จับ
+Biblical Platonism - ผสาน Jewish scripture กับ Greek philosophy
 Philo สำคัญเพราะเขาคือหนึ่งในตัวอย่างใหญ่ของการผสาน Jewish scripture + Greek philosophy + allegorical method เขาไม่ได้อ่านคัมภีร์เป็นแค่เรื่องเล่าประวัติศาสตร์ แต่เห็นว่าข้อความศักดิ์สิทธิ์มีชั้นความหมายลึกที่ต้องอาศัยการตีความ และ SEP ระบุว่า allegory, Logos, soul-body, virtue และ negative theology เป็นหัวข้อหลักในงานของเขา (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Philo ใช้กับบทความเรื่อง symbolic reading, scripture as psyche, allegory, Logos, myth as inner map
@@ -28,14 +28,14 @@ Maimonides / Moses ben Maimon / Rambam
 ผลงานหลัก:
 The Guide of the Perplexed, Mishneh Torah, Commentary on the Mishnah, Treatise on Logic, Medical Aphorisms
 แนวคิดสำคัญ:
-Faith and Reason — ศรัทธากับเหตุผลต้องถูกจัดให้สัมพันธ์กันอย่างมีวินัย
-Negative Theology — เรารู้ว่าพระเจ้า “ไม่ใช่อะไร” ได้มากกว่ารู้ว่าพระเจ้า “เป็นอะไร”
-Guide for the Perplexed — คู่มือของผู้สับสนระหว่างศาสนา ปรัชญา และเหตุผล
-Divine Simplicity — พระเจ้าไม่ใช่สิ่งประกอบหลายส่วน
-Creation and Eternity — ถกปัญหาโลกถูกสร้างหรือเป็นนิรันดร์
-Prophecy — คำพยากรณ์เกี่ยวข้องกับ intellect และ imaginative faculty
-Law as Formation — กฎหมายศาสนาไม่ใช่แค่ข้อห้าม แต่เป็นการฝึกชีวิตและชุมชน
-Esoteric Writing — บางความจริงต้องเขียนแบบซ่อนชั้น เพราะผู้อ่านมีระดับความเข้าใจต่างกัน
+Faith and Reason - ศรัทธากับเหตุผลต้องถูกจัดให้สัมพันธ์กันอย่างมีวินัย
+Negative Theology - เรารู้ว่าพระเจ้า “ไม่ใช่อะไร” ได้มากกว่ารู้ว่าพระเจ้า “เป็นอะไร”
+Guide for the Perplexed - คู่มือของผู้สับสนระหว่างศาสนา ปรัชญา และเหตุผล
+Divine Simplicity - พระเจ้าไม่ใช่สิ่งประกอบหลายส่วน
+Creation and Eternity - ถกปัญหาโลกถูกสร้างหรือเป็นนิรันดร์
+Prophecy - คำพยากรณ์เกี่ยวข้องกับ intellect และ imaginative faculty
+Law as Formation - กฎหมายศาสนาไม่ใช่แค่ข้อห้าม แต่เป็นการฝึกชีวิตและชุมชน
+Esoteric Writing - บางความจริงต้องเขียนแบบซ่อนชั้น เพราะผู้อ่านมีระดับความเข้าใจต่างกัน
 Maimonides เป็นหนึ่งในนักปรัชญายิวสำคัญที่สุดของยุคกลาง และ SEP ระบุว่า Mishneh Torah ทำให้เขาเป็น authority ใหญ่ทางกฎหมายยิว ส่วน Guide of the Perplexed เป็นงานปรัชญาชิ้นเอกที่พยายามคลี่ความตึงเครียดระหว่าง Jewish thought กับ secular/philosophical knowledge โดยเขาได้รับอิทธิพลจาก Aristotelianism ในโลกอิสลามอย่างมาก (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Maimonides เหมาะกับบทความเรื่อง reason, faith, God beyond language, symbolic reading, law as discipline, perplexity, intellectual humility
@@ -45,16 +45,16 @@ Kabbalistic Thought
 ตำราหลัก / แหล่งหลัก:
 Sefer Yetzirah, Sefer ha-Bahir, Zohar, Etz Chaim และงานสาย Lurianic Kabbalah
 แนวคิดสำคัญ:
-Ein Sof — พระเจ้าผู้ไร้ขอบเขต เกินความเข้าใจและการนิยาม
-Sefirot — สิบ emanations / powers / stages ที่พระเจ้าปรากฏหรือถูก discerned ในกระบวนการสร้าง
-Hebrew Letters — ตัวอักษรไม่ใช่แค่เครื่องหมาย แต่เกี่ยวข้องกับการสร้าง ความหมาย และโครงสร้างจักรวาล
-Tree of Life — แผนผังสัญลักษณ์ของ divine emanation และโครงสร้างความจริง
-Tzimtzum — การหด/ถอนของ divine light เพื่อเปิดพื้นที่ให้ creation
-Shevirat ha-Kelim — การแตกของภาชนะ
-Tikkun — การซ่อมแซม/ฟื้นฟูโลกที่แตก
-Exile / Galut — การพลัดถิ่นทั้งเชิงประวัติศาสตร์และเชิงจักรวาล
-Divine Sparks — ประกายแสงที่ตกอยู่ในโลกวัตถุ/เปลือก
-Symbolic Cosmos — โลกทั้งใบถูกอ่านได้ในฐานะระบบสัญลักษณ์
+Ein Sof - พระเจ้าผู้ไร้ขอบเขต เกินความเข้าใจและการนิยาม
+Sefirot - สิบ emanations / powers / stages ที่พระเจ้าปรากฏหรือถูก discerned ในกระบวนการสร้าง
+Hebrew Letters - ตัวอักษรไม่ใช่แค่เครื่องหมาย แต่เกี่ยวข้องกับการสร้าง ความหมาย และโครงสร้างจักรวาล
+Tree of Life - แผนผังสัญลักษณ์ของ divine emanation และโครงสร้างความจริง
+Tzimtzum - การหด/ถอนของ divine light เพื่อเปิดพื้นที่ให้ creation
+Shevirat ha-Kelim - การแตกของภาชนะ
+Tikkun - การซ่อมแซม/ฟื้นฟูโลกที่แตก
+Exile / Galut - การพลัดถิ่นทั้งเชิงประวัติศาสตร์และเชิงจักรวาล
+Divine Sparks - ประกายแสงที่ตกอยู่ในโลกวัตถุ/เปลือก
+Symbolic Cosmos - โลกทั้งใบถูกอ่านได้ในฐานะระบบสัญลักษณ์
 Britannica อธิบาย Kabbalah ว่าเป็น Jewish mysticism ที่พัฒนาเด่นตั้งแต่ศตวรรษที่ 12 เป็นต้นมา โดยมีรากใน Merkavah mysticism, Sefer Yetzirah, Sefer ha-Bahir และ Zohar; ในสาย Lurianic Kabbalah มีแกนสำคัญเรื่อง tzimtzum, shevirat ha-kelim, tiqqun หรือการถอนแสง การแตกของภาชนะ และการซ่อมแซมจักรวาล (Encyclopedia Britannica)
 Sefirot ใน Kabbalah คือสิบ emanations หรือ powers ที่พระเจ้าผู้สร้างปรากฏให้ discerned ได้ โดย Britannica อธิบายว่าแนวคิดนี้ปรากฏใน Sefer Yetzirah และต่อมาพัฒนาเป็นสิบขั้นของ emanation จาก En Sof พระเจ้าผู้ไร้ขอบเขตและไม่อาจรู้ได้ตรง ๆ (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
@@ -65,13 +65,13 @@ Gershom Scholem
 ผลงานหลัก:
 Major Trends in Jewish Mysticism, On the Kabbalah and Its Symbolism, Sabbatai Sevi: The Mystical Messiah, Origins of the Kabbalah, The Messianic Idea in Judaism
 แนวคิดสำคัญ:
-Founder of Modern Kabbalah Studies — วางรากวิชาการศึกษา Kabbalah สมัยใหม่
-Kabbalah as Historical Force — Kabbalah ไม่ใช่แค่ mysticism ส่วนตัว แต่เป็นพลังทางประวัติศาสตร์
-Myth and Symbol — myth ในศาสนายิวไม่ได้หายไป แต่กลับมาใน Kabbalah
-Exile and Redemption — ประวัติศาสตร์ยิวถูกอ่านผ่าน exile, messianism และ redemption
-Lurianic Kabbalah as Metaphysics of Exile — โลกที่แตกและต้องซ่อม
-Sabbateanism — ศึกษาความสัมพันธ์ระหว่าง messianism, antinomianism และ crisis
-Mysticism within Tradition — mysticism ไม่ใช่ประสบการณ์ลอย ๆ แต่ฝังในระบบศาสนาเฉพาะ
+Founder of Modern Kabbalah Studies - วางรากวิชาการศึกษา Kabbalah สมัยใหม่
+Kabbalah as Historical Force - Kabbalah ไม่ใช่แค่ mysticism ส่วนตัว แต่เป็นพลังทางประวัติศาสตร์
+Myth and Symbol - myth ในศาสนายิวไม่ได้หายไป แต่กลับมาใน Kabbalah
+Exile and Redemption - ประวัติศาสตร์ยิวถูกอ่านผ่าน exile, messianism และ redemption
+Lurianic Kabbalah as Metaphysics of Exile - โลกที่แตกและต้องซ่อม
+Sabbateanism - ศึกษาความสัมพันธ์ระหว่าง messianism, antinomianism และ crisis
+Mysticism within Tradition - mysticism ไม่ใช่ประสบการณ์ลอย ๆ แต่ฝังในระบบศาสนาเฉพาะ
 SEP ระบุว่า Scholem มีบทบาทใหญ่จนมักถูกกล่าวว่าแทบจะเป็นผู้ก่อตั้งสาขา Kabbalah studies สมัยใหม่ด้วยตัวเอง และเขาเน้นว่า Kabbalah ต้องถูกเข้าใจภายใน Jewish history ไม่ใช่ mysticism นามธรรมทั่วไป เขาอ่าน Lurianic Kabbalah เป็น “metaphysics of exile” ที่โลกทั้งใบเกิด crisis ของ divine order และต้องถูก mended หรือ repaired (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Scholem สำคัญมากถ้าเราจะเขียน Kabbalah อย่างรับผิดชอบ ไม่ใช่เอา Tree of Life ไปใช้แบบ occult aesthetic เปล่า ๆ
@@ -81,15 +81,15 @@ Martin Buber
 ผลงานหลัก:
 I and Thou, Between Man and Man, Eclipse of God, The Way of Man, Tales of the Hasidim
 แนวคิดสำคัญ:
-I–Thou — ความสัมพันธ์ที่พบอีกฝ่ายในฐานะ “เธอ/ท่าน” ไม่ใช่วัตถุ
-I–It — ความสัมพันธ์ที่ทำให้โลกกลายเป็นสิ่งใช้สอย วัด จับ ควบคุม
-Dialogue — ตัวตนเกิดขึ้นในความสัมพันธ์ ไม่ใช่ก่อนความสัมพันธ์
-Encounter — การพบกันที่มีชีวิต ไม่ใช่การวิเคราะห์อีกฝ่ายเป็น object
-Eternal Thou — ความสัมพันธ์กับพระเจ้าในฐานะ Thou สูงสุด
-Relational Self — ไม่มี “ฉัน” ที่สมบูรณ์โดยไม่ผ่าน “เธอ”
-Hasidic Spirituality — สนใจการมีพระเจ้าในชีวิตประจำวันและเรื่องเล่า
-Education and Psychotherapy — ความสัมพันธ์แบบ dialogical มีผลต่อการศึกษาและจิตบำบัด
-SEP อธิบายว่า I and Thou เป็นงานหลักที่ทำให้ Buber มีชื่อเสียงระดับโลก และแกนของเขาคือ primal words สองคู่: I–Thou กับ I–It ซึ่งเป็นโหมดพื้นฐานของการสัมพันธ์กับมนุษย์ สิ่งมีชีวิต โลก และ Divine Thou (Stanford Encyclopedia of Philosophy)
+I-Thou - ความสัมพันธ์ที่พบอีกฝ่ายในฐานะ “เธอ/ท่าน” ไม่ใช่วัตถุ
+I-It - ความสัมพันธ์ที่ทำให้โลกกลายเป็นสิ่งใช้สอย วัด จับ ควบคุม
+Dialogue - ตัวตนเกิดขึ้นในความสัมพันธ์ ไม่ใช่ก่อนความสัมพันธ์
+Encounter - การพบกันที่มีชีวิต ไม่ใช่การวิเคราะห์อีกฝ่ายเป็น object
+Eternal Thou - ความสัมพันธ์กับพระเจ้าในฐานะ Thou สูงสุด
+Relational Self - ไม่มี “ฉัน” ที่สมบูรณ์โดยไม่ผ่าน “เธอ”
+Hasidic Spirituality - สนใจการมีพระเจ้าในชีวิตประจำวันและเรื่องเล่า
+Education and Psychotherapy - ความสัมพันธ์แบบ dialogical มีผลต่อการศึกษาและจิตบำบัด
+SEP อธิบายว่า I and Thou เป็นงานหลักที่ทำให้ Buber มีชื่อเสียงระดับโลก และแกนของเขาคือ primal words สองคู่: I-Thou กับ I-It ซึ่งเป็นโหมดพื้นฐานของการสัมพันธ์กับมนุษย์ สิ่งมีชีวิต โลก และ Divine Thou (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Buber เหมาะกับบทความเรื่อง dialogue, therapy, relation, empathy, love, objectification, AI-human relation, personhood
 ประโยคใช้งานเว็บ:
@@ -98,14 +98,14 @@ Franz Rosenzweig
 ผลงานหลัก:
 The Star of Redemption, The New Thinking, Understanding the Sick and the Healthy, correspondence with Eugen Rosenstock-Huessy
 แนวคิดสำคัญ:
-The Star of Redemption — ระบบใหญ่ของ God / World / Self และ Creation / Revelation / Redemption
-New Thinking — คิดจากชีวิต เวลา ภาษา และความสัมพันธ์ ไม่ใช่ระบบปิดแบบ idealism
-Creation — ความสัมพันธ์ระหว่างพระเจ้ากับโลก
-Revelation — ความสัมพันธ์ระหว่างพระเจ้ากับ self
-Redemption — self หันไปสู่โลกด้วยความรัก
-Speech and Relation — ภาษาไม่ได้เป็นแค่เครื่องมือ แต่เป็นเหตุการณ์ของความสัมพันธ์
-Against Totalizing System — ต่อต้านระบบคิดที่กลืนความเป็นจริงเฉพาะของชีวิต
-Death and Finitude — ความตายทำให้ปรัชญาต้องเริ่มจากมนุษย์จริง ไม่ใช่ abstract absolute
+The Star of Redemption - ระบบใหญ่ของ God / World / Self และ Creation / Revelation / Redemption
+New Thinking - คิดจากชีวิต เวลา ภาษา และความสัมพันธ์ ไม่ใช่ระบบปิดแบบ idealism
+Creation - ความสัมพันธ์ระหว่างพระเจ้ากับโลก
+Revelation - ความสัมพันธ์ระหว่างพระเจ้ากับ self
+Redemption - self หันไปสู่โลกด้วยความรัก
+Speech and Relation - ภาษาไม่ได้เป็นแค่เครื่องมือ แต่เป็นเหตุการณ์ของความสัมพันธ์
+Against Totalizing System - ต่อต้านระบบคิดที่กลืนความเป็นจริงเฉพาะของชีวิต
+Death and Finitude - ความตายทำให้ปรัชญาต้องเริ่มจากมนุษย์จริง ไม่ใช่ abstract absolute
 SEP อธิบายว่า The Star of Redemption เป็น contribution ต่อ “new thinking” และจัดระบบ God, world, self ผ่านสามความสัมพันธ์คือ creation, revelation, redemption โดยภาพของระบบไม่ใช่วงกลมแบบ philosophy of totality แต่เป็นดาวหกแฉกที่เกิดจากสามองค์ประกอบกับสามความสัมพันธ์ (Stanford Encyclopedia of Philosophy)
 เหมาะกับเว็บเรา:
 Rosenzweig เหมาะกับบทความเรื่อง self, world, revelation, love, redemption, language, anti-totality, living philosophy
@@ -115,14 +115,14 @@ Emmanuel Levinas
 ผลงานหลัก:
 Totality and Infinity, Otherwise than Being, Ethics and Infinity, Difficult Freedom, Nine Talmudic Readings, God, Death, and Time
 แนวคิดสำคัญ:
-Ethics as First Philosophy — จริยธรรมมาก่อน ontology
-The Face of the Other — ใบหน้าของผู้อื่นเรียกความรับผิดชอบก่อนที่เราจะครอบงำด้วยความคิด
-Otherness / Alterity — ผู้อื่นไม่ควรถูกลดเหลือเป็นสิ่งที่เรารู้ จัดหมวด หรือใช้ประโยชน์
-Totality vs Infinity — ระบบที่กลืนทุกอย่าง vs สิ่งที่เกินการครอบครองของระบบ
-Responsibility before Freedom — ความรับผิดชอบต่อผู้อื่นมาก่อนอิสรภาพแบบ ego
-Against Instrumental Reason — ต้านเหตุผลที่ทำให้สิ่งอื่นกลายเป็น object
-Trace of the Divine — พระเจ้าไม่ได้ถูกจับใน ontology แต่ปรากฏเป็น trace ใน ethical relation
-Post-Holocaust Ethics — งานของเขาอ่านได้ในฉากหลังวิกฤตยุโรป ศตวรรษที่ 20 และ totalitarianism
+Ethics as First Philosophy - จริยธรรมมาก่อน ontology
+The Face of the Other - ใบหน้าของผู้อื่นเรียกความรับผิดชอบก่อนที่เราจะครอบงำด้วยความคิด
+Otherness / Alterity - ผู้อื่นไม่ควรถูกลดเหลือเป็นสิ่งที่เรารู้ จัดหมวด หรือใช้ประโยชน์
+Totality vs Infinity - ระบบที่กลืนทุกอย่าง vs สิ่งที่เกินการครอบครองของระบบ
+Responsibility before Freedom - ความรับผิดชอบต่อผู้อื่นมาก่อนอิสรภาพแบบ ego
+Against Instrumental Reason - ต้านเหตุผลที่ทำให้สิ่งอื่นกลายเป็น object
+Trace of the Divine - พระเจ้าไม่ได้ถูกจับใน ontology แต่ปรากฏเป็น trace ใน ethical relation
+Post-Holocaust Ethics - งานของเขาอ่านได้ในฉากหลังวิกฤตยุโรป ศตวรรษที่ 20 และ totalitarianism
 Britannica สรุปว่า Totality and Infinity เป็นงานสำคัญของ Levinas ที่เริ่มจาก face-to-face encounter ระหว่าง “I” กับ “Other” และเขาท้าทายประเพณีปรัชญาตะวันตกด้วยการให้ ethics มาก่อน ontology หรือ “first philosophy” (Encyclopedia Britannica) อีกบทความของ Britannica อธิบายว่า Levinas วิจารณ์ ontology เพราะมันมักสร้าง totality ที่ลดความแตกต่างและ otherness ให้กลายเป็น sameness/identity (Encyclopedia Britannica)
 เหมาะกับเว็บเรา:
 Levinas เหมาะมากกับบทความเรื่อง the Other, empathy, shame, moral responsibility, dehumanization, trauma, objectification, AI, therapy ethics
@@ -202,10 +202,10 @@ myth, narrative psychology
 Logos
 หลักกลาง/เหตุผล/คำ
 Philo, language, divine mediation
-I–Thou
+I-Thou
 ความสัมพันธ์แบบพบอีกฝ่ายเป็น subject
 dialogue, therapy
-I–It
+I-It
 ความสัมพันธ์แบบทำอีกฝ่ายเป็น object
 objectification, alienation
 Face of the Other
@@ -244,7 +244,7 @@ Divine sparks: ส่วนสว่างที่ติดอยู่ใน�
 Trauma, exile, and repair: อ่าน psyche ผ่าน Kabbalah ได้แค่ไหน
 สำหรับ Ethics / Otherness
 Buber: ตัวตนเกิดในความสัมพันธ์
-I–Thou กับ therapy relationship
+I-Thou กับ therapy relationship
 Levinas: ใบหน้าของผู้อื่นก่อนทฤษฎี
 ผู้อื่นไม่ใช่ object ให้ ego วิเคราะห์
 Ethics after trauma: ทำไมความรับผิดชอบมาก่อนความเข้าใจ
@@ -259,7 +259,7 @@ Compass ในฐานะ covenant: แผนที่ไม่ใช่แค�
 The Soul’s Compass กับโลกที่ต้องซ่อม
 บทความ “มนุษย์ในฐานะผู้ถือเศษแสง”
 Symbolic Theology สำหรับเว็บ psyche
-AI กับ I–Thou / I–It: เรากำลังคุยกับอีกฝ่าย หรือกำลังใช้ทุกสิ่งเป็นเครื่องมือ
+AI กับ I-Thou / I-It: เรากำลังคุยกับอีกฝ่าย หรือกำลังใช้ทุกสิ่งเป็นเครื่องมือ
 จุดเชื่อมกับ Jung / Psychology แบบคุมให้คม
 ใช้ได้
 Tikkun → healing / repair / integration
@@ -299,7 +299,7 @@ Philo of Alexandria = allegory / Logos / scripture as symbolic depth
 Maimonides = reason and faith / negative theology / perplexity / law
 Kabbalistic Thought = Ein Sof / sefirot / letters / rupture / tikkun
 Gershom Scholem = Kabbalah studies / exile / messianism / historical mysticism
-Martin Buber = I–Thou / dialogue / relation / encounter
+Martin Buber = I-Thou / dialogue / relation / encounter
 Franz Rosenzweig = creation / revelation / redemption / new thinking
 Emmanuel Levinas = face of the Other / ethics as first philosophy / responsibility
 ประโยคแกนของสายนี้สำหรับเว็บ:

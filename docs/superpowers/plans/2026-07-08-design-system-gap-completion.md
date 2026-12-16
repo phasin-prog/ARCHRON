@@ -1,10 +1,10 @@
-# ARCHRON Design System Gap Completion — Implementation Plan
+# ARCHRON Design System Gap Completion - Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Close all gaps between ARCHRON's current state and the Archron Humanizer design docs — colors, typography, icons, navigation, homepage, MDX, Academic Seals UI, and error states.
+**Goal:** Close all gaps between ARCHRON's current state and the Archron Humanizer design docs - colors, typography, icons, navigation, homepage, MDX, Academic Seals UI, and error states.
 
-**Architecture:** Gap-driven completion (Approach A) — modify existing files in-place rather than rebuilding. 5 sequential phases with dependency order: foundation (colors/fonts/icons) → navigation+homepage → MDX → seals UI → error states+a11y.
+**Architecture:** Gap-driven completion (Approach A) - modify existing files in-place rather than rebuilding. 5 sequential phases with dependency order: foundation (colors/fonts/icons) → navigation+homepage → MDX → seals UI → error states+a11y.
 
 **Tech Stack:** Next.js 16 (App Router), React 19, Tailwind v4, TypeScript, Vitest (unit tests), Playwright (e2e), Supabase, Clerk.
 
@@ -13,7 +13,7 @@
 - **Thai-first:** All UI labels in Thai. English only for proper nouns (ARCHRON, Jung, Ego, Psychological Types) and academic terms.
 - **Build/lint must pass:** `npm run build` and `npm run lint` must be green before any commit.
 - **No `any` types:** Use explicit TypeScript types throughout.
-- **Dark-only (light mode):** Single color system — light mode per `colors.md` dark column is NOT used; we keep the existing light mode palette but change primary accent from warm brown to Blue.
+- **Dark-only (light mode):** Single color system - light mode per `colors.md` dark column is NOT used; we keep the existing light mode palette but change primary accent from warm brown to Blue.
 - **Custom SVG icons only:** No Material Symbols. All icons use `currentColor`, 2px stroke, 24×24 viewBox.
 - **Routes unchanged:** Do not add, remove, or rename any routes.
 - **No DB schema changes:** Academic Seals are UI-only. Do not touch `supabase/schema.sql`.
@@ -42,7 +42,7 @@ In `app/globals.css`, replace lines 38-41:
 
 ```css
   /* ---- Academic (Accent) ---- */
-  --color-accent: #5F8DCE;        /* Links, active elements — Blue primary */
+  --color-accent: #5F8DCE;        /* Links, active elements - Blue primary */
   --color-accent-hover: #4F7DBE;  /* Hover state */
   --color-accent-subtle: #EEF2F8; /* Subtle background */
 ```
@@ -80,7 +80,7 @@ In `app/globals.css`, after line 41 (`--color-accent-subtle`), add:
 
 ```css
 
-  /* ---- Premium Gold (featured/premium only — per homepage-rule.md) ---- */
+  /* ---- Premium Gold (featured/premium only - per homepage-rule.md) ---- */
   --color-premium: #B89A63;        /* Featured badges, premium elements */
   --color-premium-hover: #A88A53;  /* Hover state */
   --color-premium-subtle: #F5EFE5; /* Subtle background */
@@ -136,13 +136,13 @@ className={`${inter.variable} ${notoSansThai.variable} ${ibmPlexSerif.variable} 
 In `app/globals.css`, replace lines 68-73:
 
 ```css
-  /* Body = สาย Serif: Lora (อังกฤษ) + Noto Serif Thai (ไทย) — อ่านยาวสบายตา */
+  /* Body = สาย Serif: Lora (อังกฤษ) + Noto Serif Thai (ไทย) - อ่านยาวสบายตา */
   --font-body: var(--font-lora), var(--font-noto-serif-thai), "Lora",
     "Noto Serif Thai", Georgia, serif;
   /* UI / Labels = สาย Sans: Inter + Noto Sans Thai */
   --font-ui: var(--font-inter), var(--font-noto-sans-thai), "Inter",
     "Noto Sans Thai", system-ui, sans-serif;
-  /* alias เดิม — ให้ utility ที่มีอยู่ทำงานต่อโดยไม่ต้องแก้รายไฟล์ */
+  /* alias เดิม - ให้ utility ที่มีอยู่ทำงานต่อโดยไม่ต้องแก้รายไฟล์ */
   --font-sans: var(--font-ui);
   --font-serif: var(--font-heading);
   --font-display: var(--font-playfair), "Playfair Display", Georgia, serif;
@@ -267,14 +267,14 @@ git commit -m "refactor: remove Material Symbols, replace with custom SVG icons"
 - Modify: `components/icons.tsx` (add two new icon exports)
 
 **Interfaces:**
-- Produces: `CollectionIcon` (4-square grid) and `NotificationIcon` (bell) — both accept `IconProps` (`{ className?: string; style?: React.CSSProperties }`), use `currentColor`, 2px stroke, 24×24 viewBox.
+- Produces: `CollectionIcon` (4-square grid) and `NotificationIcon` (bell) - both accept `IconProps` (`{ className?: string; style?: React.CSSProperties }`), use `currentColor`, 2px stroke, 24×24 viewBox.
 
 - [ ] **Step 1: Add CollectionIcon to icons.tsx**
 
 In `components/icons.tsx`, add at the end (before the final export block if any, or just at the end):
 
 ```tsx
-// CollectionIcon — 4-square grid (Collection object type)
+// CollectionIcon - 4-square grid (Collection object type)
 export function CollectionIcon({ className = "h-5 w-5" }: IconProps) {
   return (
     <svg
@@ -299,7 +299,7 @@ export function CollectionIcon({ className = "h-5 w-5" }: IconProps) {
 - [ ] **Step 2: Add NotificationIcon to icons.tsx**
 
 ```tsx
-// NotificationIcon — bell (notifications)
+// NotificationIcon - bell (notifications)
 export function NotificationIcon({ className = "h-5 w-5" }: IconProps) {
   return (
     <svg
@@ -384,7 +384,7 @@ In `app/globals.css`, add at the end of the file (or in an appropriate `@layer c
 
 ```css
 /* ============================================
-   ICON CONTAINER — per icon-system.md
+   ICON CONTAINER - per icon-system.md
    ============================================ */
 .archron-icon-box {
   display: flex;
@@ -534,7 +534,7 @@ import {
 import { IconBox } from "@/components/icon-box";
 
 export const metadata: Metadata = {
-  title: "ไอคอนทั้งหมด — ARCHRON",
+  title: "ไอคอนทั้งหมด | ARCHRON",
   description: "ชุดไอคอน SVG ทั้งหมดของ ARCHRON",
 };
 
@@ -613,7 +613,7 @@ export default function IconsPage() {
     <main className="mx-auto max-w-6xl px-6 py-16">
       <h1 className="font-heading text-3xl text-text-heading">ชุดไอคอน ARCHRON</h1>
       <p className="mt-2 text-sm text-text-secondary">
-        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว — ใช้ currentColor, 2px stroke, 24×24 viewBox
+        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว - ใช้ currentColor, 2px stroke, 24×24 viewBox
       </p>
 
       {CATEGORIES.map((cat) => (
@@ -902,7 +902,7 @@ export default function HomePage() {
 }
 ```
 
-Note: The `RecentlyViewed` component may need internal logic to only show when authenticated. If it already handles this internally, no change needed. If not, wrap it in a check — but since it's a client component using Clerk, it should handle visibility itself.
+Note: The `RecentlyViewed` component may need internal logic to only show when authenticated. If it already handles this internally, no change needed. If not, wrap it in a check - but since it's a client component using Clerk, it should handle visibility itself.
 
 - [ ] **Step 3: Run build and lint**
 
@@ -917,7 +917,7 @@ The page should show: ARCHRON hero → search bar overlapping hero → continue 
 
 ```bash
 git add app/page.tsx
-git commit -m "feat: rewrite homepage per homepage-rule — Hero, Search, Continue Reading, Featured Guide, Latest Knowledge"
+git commit -m "feat: rewrite homepage per homepage-rule - Hero, Search, Continue Reading, Featured Guide, Latest Knowledge"
 ```
 
 ---
@@ -1010,16 +1010,16 @@ Create `app/support/page.mdx`:
 
 ```mdx
 ---
-title: "สนับสนุน — ARCHRON"
-description: "ร่วมดูแลคลังความรู้ภาษาไทยด้านจิตวิทยาและปรัชญาให้คงอยู่ — สนับสนุนผ่าน ARCHRON Companion, การวิเคราะห์ Jungian Type Guide, หรือการร่วมเขียน"
+title: "สนับสนุน | ARCHRON"
+description: "ร่วมดูแลคลังความรู้ภาษาไทยด้านจิตวิทยาและปรัชญาให้คงอยู่ - สนับสนุนผ่าน ARCHRON Companion, การวิเคราะห์ Jungian Type Guide, หรือการร่วมเขียน"
 ---
 
 import { PageScaffold } from "@/components/page-scaffold"
 import Link from "next/link"
 
 export const metadata = {
-  title: "สนับสนุน — ARCHRON",
-  description: "ร่วมดูแลคลังความรู้ภาษาไทยด้านจิตวิทยาและปรัชญาให้คงอยู่ — สนับสนุนผ่าน ARCHRON Companion, การวิเคราะห์ Jungian Type Guide, หรือการร่วมเขียน",
+  title: "สนับสนุน | ARCHRON",
+  description: "ร่วมดูแลคลังความรู้ภาษาไทยด้านจิตวิทยาและปรัชญาให้คงอยู่ - สนับสนุนผ่าน ARCHRON Companion, การวิเคราะห์ Jungian Type Guide, หรือการร่วมเขียน",
 }
 
 <PageScaffold
@@ -1027,7 +1027,7 @@ export const metadata = {
   breadcrumb={[{ label: "หน้าแรก", href: "/" }, { label: "สนับสนุน" }]}
   kicker="สนับสนุน"
   title="สนับสนุนคลังความรู้นี้ให้คงอยู่"
-  lead="ARCHRON ไม่ใช่ธุรกิจ ไม่มี paywall — เป็นคลังความรู้ที่เปิดกว้างสำหรับทุกคน หากคุณเห็นว่าสิ่งนี้มีค่าที่จะคงอยู่ นี่คือหนทาง"
+  lead="ARCHRON ไม่ใช่ธุรกิจ ไม่มี paywall - เป็นคลังความรู้ที่เปิดกว้างสำหรับทุกคน หากคุณเห็นว่าสิ่งนี้มีค่าที่จะคงอยู่ นี่คือหนทาง"
   ambient
   navCurrent="/support"
 >
@@ -1036,13 +1036,13 @@ export const metadata = {
 
 ความรู้ทางจิตวิทยา ปรัชญา มานุษยวิทยา และศาสตร์ที่ว่าด้วยความเป็นมนุษย์ ไม่ใช่สินค้าที่ควรถูกขายเป็นชิ้น ๆ ภายใต้ paywall หรือรอการปลดล็อก
 
-ARCHRON ดำรงอยู่เพราะความเชื่อที่ว่าผลงานทางปัญญาเหล่านี้เป็นมรดกร่วมของมนุษย์ — ทุกคนควรสามารถเข้าถึง เข้าใจ และนำไปคิดต่อได้โดยไม่มีกำแพง
+ARCHRON ดำรงอยู่เพราะความเชื่อที่ว่าผลงานทางปัญญาเหล่านี้เป็นมรดกร่วมของมนุษย์ - ทุกคนควรสามารถเข้าถึง เข้าใจ และนำไปคิดต่อได้โดยไม่มีกำแพง
 
 เนื้อหาหลักของคลังนี้จะยังคงเปิดให้อ่านฟรีต่อไป
 
 ## การดำรงอยู่ของคลังความรู้มีค่าใช้จ่าย
 
-เซิร์ฟเวอร์ โดเมน ที่จัดเก็บข้อมูล หนังสืออ้างอิงวิชาการ เวลาที่ใช้ในการค้นคว้า เขียน แปล เรียบเรียง และจัดระบบความรู้ — ล้วนมีค่าใช้จ่าย
+เซิร์ฟเวอร์ โดเมน ที่จัดเก็บข้อมูล หนังสืออ้างอิงวิชาการ เวลาที่ใช้ในการค้นคว้า เขียน แปล เรียบเรียง และจัดระบบความรู้ - ล้วนมีค่าใช้จ่าย
 
 หากคุณเห็นว่าคลังความรู้นี้มีประโยชน์ การสนับสนุนแม้เพียงเล็กน้อยก็ช่วยให้เราคงอยู่ต่อไปได้
 
@@ -1054,7 +1054,7 @@ ARCHRON ดำรงอยู่เพราะความเชื่อที
 
 ### 2. Jungian Type Guide
 
-สนับสนุนผ่านการใช้บริการ Jungian Type Analysis — วิเคราะห์โครงสร้าง Ego ผ่านกรอบทฤษฎีจิตวิทยาเชิงลึกของคาร์ล ยุง
+สนับสนุนผ่านการใช้บริการ Jungian Type Analysis - วิเคราะห์โครงสร้าง Ego ผ่านกรอบทฤษฎีจิตวิทยาเชิงลึกของคาร์ล ยุง
 
 ### 3. การร่วมเขียน
 
@@ -1063,7 +1063,7 @@ ARCHRON ดำรงอยู่เพราะความเชื่อที
 </PageScaffold>
 ```
 
-Note: The exact prose content should match the current `app/support/page.tsx`. Read the full file and copy all text content into the MDX. The above is a template — fill in all sections from the original page.
+Note: The exact prose content should match the current `app/support/page.tsx`. Read the full file and copy all text content into the MDX. The above is a template - fill in all sections from the original page.
 
 - [ ] **Step 3: Delete the old page.tsx**
 
@@ -1077,7 +1077,7 @@ Expected: Success. `/support` route served from MDX.
 
 - [ ] **Step 5: Verify the page renders correctly**
 
-The page should look identical to before — same PageScaffold wrapper, same content.
+The page should look identical to before - same PageScaffold wrapper, same content.
 
 - [ ] **Step 6: Commit**
 
@@ -1119,31 +1119,31 @@ type PsycheFunction = "thinking" | "feeling" | "sensation" | "intuition" | "ego"
 
 const COMPASS_DETAILS: Record<PsycheFunction, { title: string; subtitle: string; desc: string; stack: string }> = {
   thinking: {
-    title: "Thinking (T) — การคิด",
+    title: "Thinking (T) - การคิด",
     subtitle: "Rational & Logical Evaluation",
     desc: "การประเมินและตัดสินใจด้วยเหตุผลเชิงระบบ การวิเคราะห์หลักการทั่วไป ความถูกต้องเป็นสากล และการแยกแยะจัดหมวดหมู่ข้อมูลอย่างเป็นวัตถุวิสัย (Objective Analysis)",
     stack: "แกนหลักในการจัดระบบโครงสร้างความคิดและการใช้ตรรกวิทยาเพื่อสร้างระบบระเบียบ",
   },
   feeling: {
-    title: "Feeling (F) — ความรู้สึก",
+    title: "Feeling (F) - ความรู้สึก",
     subtitle: "Valuation & Relation Evaluation",
     desc: "การตัดสินคุณค่า (Value) ด้วยความสำคัญต่อบุคคลหรือสังคม จิตวิญญาณแห่งความเชื่อมโยง ความสอดคล้องกลมกลืน และการวัดน้ำหนักทางจริยธรรมของทางเลือก (Ethical Evaluation)",
     stack: "ฟังก์ชันที่ทำงานตรงข้ามกับ Thinking ในการประเมินสิ่งที่คู่ควรแก่คุณค่าของมนุษย์",
   },
   sensation: {
-    title: "Sensation (S) — การรับรู้สัมผัส",
+    title: "Sensation (S) - การรับรู้สัมผัส",
     subtitle: "Reality & Detail Perception",
     desc: "การเปิดรับข้อมูลตามความจริงผ่านประสาทสัมผัสทั้งห้า ความเป็นจริงตรงหน้าในปัจจุบัน รายละเอียดที่จับต้องได้ ประสบการณ์ในอดีต และความจริงเชิงประจักษ์ (Concrete Reality)",
     stack: "ฟังก์ชันสังเกตการณ์ที่เน้นข้อมูลที่เกิดขึ้นจริง ณ ปัจจุบันขณะและการจัดเก็บรายละเอียด",
   },
   intuition: {
-    title: "Intuition (N) — การหยั่งรู้",
+    title: "Intuition (N) - การหยั่งรู้",
     subtitle: "Possibility & Pattern Perception",
     desc: "การรับรู้ผ่านการเชื่อมโยงความสัมพันธ์ที่มองไม่เห็นด้วยตา ความเป็นไปได้ในอนาคต ภาพรวมเชิงระบบ ความหมายเบื้องหลังสัญลักษณ์ และจินตนาการวิสัยทัศน์ (Hidden Patterns)",
     stack: "ฟังก์ชันสังเกตการณ์ที่มองข้ามความเป็นจริงตรงหน้าเพื่อเข้าหาศักยภาพและแนวโน้มถัดไป",
   },
   ego: {
-    title: "Ego / Self Axis — ศูนย์กลางจิตวิทยา",
+    title: "Ego / Self Axis - ศูนย์กลางจิตวิทยา",
     subtitle: "Conscious Center & Total Psyche",
     desc: "จุดสมดุลระหว่าง Ego (จิตสำนึก) และ Self (องค์รวมของจิต) ซึ่งเป็นแกนกลางของการหลอมรวมฟังก์ชันด้านต่างๆ เพื่อให้จิตใจสามารถเติบโตเป็นหนึ่งเดียว (Individuation)",
     stack: "เป้าหมายหลักของการวิเคราะห์แบบแผน Ego เพื่อนำทางไปสู่ความสมบูรณ์แบบภายในตัวตน",
@@ -1205,7 +1205,7 @@ Create `app/guide/page.mdx`. Read the full original `app/guide/page.tsx` and con
 
 ```mdx
 ---
-title: "Jungian Type Analysis — ARCHRON"
+title: "Jungian Type Analysis | ARCHRON"
 description: "วิเคราะห์โครงสร้าง Ego ผ่านกรอบทฤษฎีจิตวิทยาเชิงลึกของคาร์ล ยุง"
 ---
 
@@ -1214,7 +1214,7 @@ import Link from "next/link"
 import { ArrowRightIcon, ClockIcon, AuthorPenIcon, ConceptIcon, SynthesisIcon, GridIcon, PsychologyIcon, PersonIcon, SchoolIcon } from "@/components/icons"
 
 export const metadata = {
-  title: "Jungian Type Analysis — ARCHRON",
+  title: "Jungian Type Analysis | ARCHRON",
   description: "วิเคราะห์โครงสร้าง Ego ผ่านกรอบทฤษฎีจิตวิทยาเชิงลึกของคาร์ล ยุง",
 }
 
@@ -1312,7 +1312,7 @@ export const SEALS: AcademicSeal[] = [
     slug: "the-seeker",
     name: "The Seeker",
     nameThai: "ผู้แสวงหา",
-    description: "จุดเริ่มต้น — การเข้าสู่ห้องสมุด",
+    description: "จุดเริ่มต้น - การเข้าสู่ห้องสมุด",
     shape: "circle",
     color: "#465264",
     level: 1,
@@ -1464,7 +1464,7 @@ export const SEALS: AcademicSeal[] = [
     color: "#B89A63",
     level: 7,
     category: "progression",
-    requirement: "ถึง Level 7 — Architect",
+    requirement: "ถึง Level 7 - Architect",
   },
   {
     id: "the-companion",
@@ -1661,7 +1661,7 @@ export function SealIcon({ seal, size = 64, isLocked = false, className = "" }: 
       className={className}
       style={{ opacity, filter }}
       role="img"
-      aria-label={`${seal.nameThai} — ${seal.description}`}
+      aria-label={`${seal.nameThai} - ${seal.description}`}
     >
       <g stroke={color} strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round">
         <path d={shapePath} />
@@ -1925,7 +1925,7 @@ export function SealDetailModal({ seal, earnedAt, onClose }: SealDetailModalProp
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label={`${seal.nameThai} — รายละเอียดตรา`}
+      aria-label={`${seal.nameThai} - รายละเอียดตรา`}
     >
       <div
         className="max-w-sm rounded-xl border border-border bg-bg-card p-8 shadow-lg"
@@ -2029,7 +2029,7 @@ export function SealNotification({ seal, onClose, onView }: SealNotificationProp
             ได้รับตราประทับวิชาการ
           </span>
           <span className="font-heading text-sm font-semibold text-text-heading">
-            {seal.nameThai} — {seal.name}
+            {seal.nameThai} - {seal.name}
           </span>
           <span className="text-xs text-text-secondary">{seal.requirement}</span>
         </div>
@@ -2118,7 +2118,7 @@ And in the page component (if it's a client component, or wrap in a client compo
 // Inside the profile page component:
 const [showGallery, setShowGallery] = useState(false);
 const [selectedSeal, setSelectedSeal] = useState<AcademicSeal | null>(null);
-const earnedSealIds: string[] = []; // UI-only — no DB backing yet
+const earnedSealIds: string[] = []; // UI-only - no DB backing yet
 
 // In the JSX, add a section:
 <section className="mx-auto mt-16 max-w-[1200px] px-6">
@@ -2385,7 +2385,7 @@ git commit -m "feat: add error boundaries to all major route segments"
 
 ---
 
-### Task 22: A11y and motion audit — verify reduced-motion and focus states
+### Task 22: A11y and motion audit - verify reduced-motion and focus states
 
 **Files:**
 - Modify: `app/globals.css` (verify/augment reduced-motion and focus styles)
@@ -2469,13 +2469,13 @@ In `AGENTS.md`, section 3 (Conventions), update the design tokens description:
 Change the font description to:
 - `--font-display` = Playfair Display (English/proper nouns)
 - `--font-heading` = IBM Plex Serif + Noto Serif Thai (Thai headings)
-- `--font-body` = Lora + Noto Serif Thai (body text — serif)
-- `--font-ui` = Inter + Noto Sans Thai (UI elements — sans)
+- `--font-body` = Lora + Noto Serif Thai (body text - serif)
+- `--font-ui` = Inter + Noto Sans Thai (UI elements - sans)
 - `--font-wordmark` = Cinzel (ARCHRON wordmark)
 
 - [ ] **Step 3: Update the icon section in AGENTS.md**
 
-Change "Material Symbols" references to "Custom SVG icons (47 icons) in `components/icons.tsx` — 2px stroke, 24×24 viewBox, currentColor"
+Change "Material Symbols" references to "Custom SVG icons (47 icons) in `components/icons.tsx` - 2px stroke, 24×24 viewBox, currentColor"
 
 - [ ] **Step 4: Update the route map in AGENTS.md**
 
@@ -2507,9 +2507,9 @@ git commit -m "docs: update AGENTS.md to reflect new design system, colors, font
 
 After all 23 tasks are complete, run this final verification:
 
-- [ ] `npm run build` — green
-- [ ] `npm run lint` — green
-- [ ] `npx vitest run` — all unit tests pass
+- [ ] `npm run build` - green
+- [ ] `npm run lint` - green
+- [ ] `npx vitest run` - all unit tests pass
 - [ ] Visual check: primary color is Blue `#5F8DCE` across all pages
 - [ ] Visual check: body text is serif (Lora), UI elements are sans (Inter)
 - [ ] Visual check: no Material Symbols icons remain anywhere

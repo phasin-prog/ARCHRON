@@ -9,7 +9,7 @@ import {
   type CalibrationRecord,
 } from "@/lib/learning/calibration";
 
-// Metacognitive Calibration Mirror (Vol.04 §3) — พล็อต JOL (แกนนอน) vs ผลจริง (แกนตั้ง)
+// Metacognitive Calibration Mirror (Vol.04 §3) - พล็อต JOL (แกนนอน) vs ผลจริง (แกนตั้ง)
 // เส้นทแยง 45° = สอบเทียบตรงสมบูรณ์; จุดเหนือเส้น = มั่นใจเกิน, ใต้เส้น = ประเมินต่ำ
 export function CalibrationMirror() {
   const [records, setRecords] = useState<CalibrationRecord[]>([]);
@@ -31,7 +31,7 @@ export function CalibrationMirror() {
 
       {records.length === 0 ? (
         <p className="mt-3 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
-          ยังไม่มีข้อมูล — เล่น Prediction Lock ข้างบนก่อน กระจกจะสะท้อนท่าทีความมั่นใจของคุณจากตรงนั้น
+          ยังไม่มีข้อมูล - เล่น Prediction Lock ข้างบนก่อน กระจกจะสะท้อนท่าทีความมั่นใจของคุณจากตรงนั้น
         </p>
       ) : (
         <>
@@ -53,7 +53,7 @@ export function CalibrationMirror() {
                   fill={r.correct ? "var(--color-success)" : "var(--color-danger)"}
                   opacity="0.85"
                 >
-                  <title>{`${r.topic}: มั่นใจ ${r.confidence}% — ${r.correct ? "ถูก" : "พลาด"}`}</title>
+                  <title>{`${r.topic}: มั่นใจ ${r.confidence}% - ${r.correct ? "ถูก" : "พลาด"}`}</title>
                 </circle>
               );
             })}
@@ -79,7 +79,7 @@ export function CalibrationMirror() {
 
           <p aria-live="polite" className="mt-4 border-t border-[var(--color-line)] pt-3 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
             {calibrationVerdict(summary)}
-            {summary.bias >= 15 ? " (จุดแดงที่อยู่ขวาเยอะ = มั่นใจสูงแต่พลาด — วง Overconfidence)" : ""}
+            {summary.bias >= 15 ? " (จุดแดงที่อยู่ขวาเยอะ = มั่นใจสูงแต่พลาด - วง Overconfidence)" : ""}
           </p>
         </>
       )}

@@ -42,7 +42,7 @@ export function SealNotification({ seal, onClose, onView }: SealNotificationProp
             ได้รับตราประทับวิชาการ
           </span>
           <span className="font-heading text-sm font-semibold text-text-heading">
-            {seal.nameThai} — {seal.name}
+            {seal.nameThai} - {seal.name}
           </span>
           <span className="text-xs text-text-secondary">{seal.requirement}</span>
         </div>

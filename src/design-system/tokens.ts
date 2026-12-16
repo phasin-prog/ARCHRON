@@ -1,5 +1,5 @@
 /* ============================================================================
-   ARCHRON Design Bible & Design System v1.0 — Phase 1 TypeScript Token Contracts
+   ARCHRON Design Bible & Design System v1.0 - Phase 1 TypeScript Token Contracts
    ----------------------------------------------------------------------------
    Isolated TypeScript token registry matching `tokens.css`, `themes.css`,
    `typography.css`, and `grid.css` 1:1.
@@ -82,7 +82,7 @@ export const READING_THEMES = {
 } as const;
 
 /**
- * 9 Domain Accents (Bible Vol.06 §2.3) — OKLCH, คุมพื้นที่ใช้ ≤5% ของ viewport
+ * 9 Domain Accents (Bible Vol.06 §2.3) - OKLCH, คุมพื้นที่ใช้ ≤5% ของ viewport
  * และต้องผ่าน contrast ≥3.0 (UI/large) บนทุกธีม (gate ใน bible-suite.test.ts)
  */
 export const DOMAIN_ACCENTS_OKLCH = {
@@ -187,7 +187,7 @@ export const LINE_HEIGHTS = {
   caption: 1.5,
 } as const;
 
-/** Icon glyph sizes — Bible §02/§06, mirrors tokens.css --icon-* (icons.css). */
+/** Icon glyph sizes - Bible §02/§06, mirrors tokens.css --icon-* (icons.css). */
 export const ICON_SIZES = {
   xs: "14px",
   sm: "16px",

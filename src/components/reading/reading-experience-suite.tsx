@@ -54,7 +54,7 @@ export function ReadingExperienceSuite({
   const [notes, setNotes] = useState<NoteRecord[]>([]);
   const [resumePct, setResumePct] = useState<number | null>(null);
   const [openPanel, setOpenPanel] = useState<"settings" | "notes" | "tts" | null>(null);
-  // แถบเครื่องมือการอ่านซ่อนเป็นค่าเริ่มต้น — กดปุ่ม Aa ที่ลอยอยู่เพื่อเปิด/ปิด (ไม่บังเนื้อหา)
+  // แถบเครื่องมือการอ่านซ่อนเป็นค่าเริ่มต้น - กดปุ่ม Aa ที่ลอยอยู่เพื่อเปิด/ปิด (ไม่บังเนื้อหา)
   const [barOpen, setBarOpen] = useState(false);
   const closeBar = () => {
     setBarOpen(false);
@@ -274,7 +274,7 @@ export function ReadingExperienceSuite({
       )}
 
       {/* Editorial Reading Bar (4 Themes directly clickable + Controls, zero blur/shadow)
-          ซ่อนเป็นค่าเริ่มต้น — แสดงเฉพาะเมื่อกดปุ่ม Aa (toggle ด้านล่าง) */}
+          ซ่อนเป็นค่าเริ่มต้น - แสดงเฉพาะเมื่อกดปุ่ม Aa (toggle ด้านล่าง) */}
       {barOpen ? (
       <div className="fixed bottom-[calc(64px+env(safe-area-inset-bottom,0px))] left-1/2 z-40 flex max-w-[96vw] -translate-x-1/2 flex-wrap items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5 lg:bottom-4">
         {/* Direct 1-click 4 Reading Themes */}

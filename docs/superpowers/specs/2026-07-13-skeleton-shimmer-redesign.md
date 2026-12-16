@@ -1,4 +1,4 @@
-# Skeleton Shimmer Redesign — Design Spec
+# Skeleton Shimmer Redesign - Design Spec
 
 ## Scope
 
@@ -14,17 +14,17 @@ Overhaul the skeleton loading system to use a **shimmer animation** instead of `
 
 ## Files Changed (3 files)
 
-### 1. `src/app/globals.css` — Add surface colors to `@theme`
+### 1. `src/app/globals.css` - Add surface colors to `@theme`
 
 ```css
---color-surface-1: #EDEBE9;  /* Card skeleton bg — same as bg-elevated */
+--color-surface-1: #EDEBE9;  /* Card skeleton bg - same as bg-elevated */
 --color-surface-2: #E3DFDB;  /* Subtle hover/divider */
---color-surface-3: #D5D1CD;  /* Skeleton bar base — visible but quiet */
+--color-surface-3: #D5D1CD;  /* Skeleton bar base - visible but quiet */
 ```
 
 Warm tones matching the Sepia/Warm academic palette (`--color-bg: #F9F5F3`).
 
-### 2. `src/app/feedback.css` — Add shimmer animation
+### 2. `src/app/feedback.css` - Add shimmer animation
 
 ```css
 @keyframes shimmer {
@@ -62,7 +62,7 @@ Warm tones matching the Sepia/Warm academic palette (`--color-bg: #F9F5F3`).
 
 The shimmer highlight uses `color-mix` with the warm card white (`#FFFFFF` at 55% opacity) so it blends naturally with the warm page background.
 
-### 3. `src/components/skeleton.tsx` — Use `.skeleton-shimmer` class
+### 3. `src/components/skeleton.tsx` - Use `.skeleton-shimmer` class
 
 Replace every `animate-pulse rounded bg-surface-3` with `skeleton-shimmer`.
 
@@ -81,9 +81,9 @@ Changes:
 ### Not Changed
 
 - 31 `loading.tsx` files (already use shared components)
-- `role="status"` / `aria-label` — keep existing
-- `aria-hidden="true"` — keep on individual bars
-- Card border/shape/radius classes — keep as-is
+- `role="status"` / `aria-label` - keep existing
+- `aria-hidden="true"` - keep on individual bars
+- Card border/shape/radius classes - keep as-is
 
 ## Animation Specs
 
@@ -107,4 +107,4 @@ Changes:
 
 - Shimmer lives in `feedback.css` alongside spinner/dots/pulse-ring animation utilities
 - Surface colors in `@theme` following the same naming convention as `--color-bg-elevated`
-- `prefers-reduced-motion` guard already present in `feedback.css` (line 244+) — extend it
+- `prefers-reduced-motion` guard already present in `feedback.css` (line 244+) - extend it

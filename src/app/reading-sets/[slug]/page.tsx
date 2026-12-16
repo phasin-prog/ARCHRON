@@ -30,7 +30,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const set = await getPublicReadingSetBySlug(slug);
-  if (!set) return { title: "ไม่พบซีรีส์ — ARCHRON" };
+  if (!set) return { title: "ไม่พบซีรีส์ | ARCHRON" };
   return generatePageMetadata(set as DiscriminatedEntry);
 }
 
@@ -198,7 +198,7 @@ export default async function ReadingSetDetailPage({
       <section className="tpl-reading">
         <div className="rounded-xl border border-accent/20 bg-accent/[0.04] p-6 text-center">
           <p className="text-sm text-text-body/80">
-            เริ่มต้นเส้นทางนี้ได้เลย — เลือกขั้นตอนแรกเพื่อเริ่มเรียนรู้
+            เริ่มต้นเส้นทางนี้ได้เลย - เลือกขั้นตอนแรกเพื่อเริ่มเรียนรู้
           </p>
           {set.steps.length > 0 && (
             <Link

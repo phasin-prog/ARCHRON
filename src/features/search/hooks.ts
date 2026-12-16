@@ -17,7 +17,7 @@ export function useSearch(
   }, [query]);
 
   // Instant search (PRD §11): อัปเดตผลแบบ debounce 200ms ระหว่างพิมพ์
-  // (Enter ยังคง submit ทันทีด้านบน — ไม่ต้องรอ debounce)
+  // (Enter ยังคง submit ทันทีด้านบน - ไม่ต้องรอ debounce)
   const firstRun = useRef(true);
   useEffect(() => {
     if (firstRun.current) {

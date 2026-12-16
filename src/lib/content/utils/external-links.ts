@@ -1,5 +1,5 @@
-// lib/content/external-links.ts — คลังทรัพยากรและลิงก์ภายนอก (curated resources)
-// ข้อมูลคงที่ (static) จัดกลุ่มตามหมวดความรู้ — ใช้แสดงในหน้า /external-links
+// lib/content/external-links.ts - คลังทรัพยากรและลิงก์ภายนอก (curated resources)
+// ข้อมูลคงที่ (static) จัดกลุ่มตามหมวดความรู้ - ใช้แสดงในหน้า /external-links
 
 export type ExternalLink = {
   title: string;

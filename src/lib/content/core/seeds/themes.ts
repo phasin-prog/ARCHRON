@@ -1,5 +1,5 @@
-// ARCHRON — Themes (B1) · แก่นเรื่องข้ามศาสตร์
-// ต่อยอดบน entry.tags ที่มีอยู่ (ไม่เพิ่มคอลัมน์ DB) — theme = ชุด tag ที่คัดสรร
+// ARCHRON - Themes (B1) · แก่นเรื่องข้ามศาสตร์
+// ต่อยอดบน entry.tags ที่มีอยู่ (ไม่เพิ่มคอลัมน์ DB) - theme = ชุด tag ที่คัดสรร
 // ใช้แสดง "ชิปแก่นเรื่อง" บนหน้าอ่าน และเชื่อมเนื้อหาต่างศาสตร์ที่พูดถึงแก่นเดียวกัน
 
 import { colors } from "@/lib/content/utils/colors";
@@ -74,7 +74,7 @@ export const THEMES: Theme[] = [
 
 const norm = (s: string) => s.trim().toLowerCase();
 
-// แก่นเรื่องของ entry — เทียบ entry.tags กับ aliases ของแต่ละ theme
+// แก่นเรื่องของ entry - เทียบ entry.tags กับ aliases ของแต่ละ theme
 export function themesForEntry(entry: ContentEntry): Theme[] {
   const tags = (entry.tags ?? []).map(norm);
   if (tags.length === 0) return [];

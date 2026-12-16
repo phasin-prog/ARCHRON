@@ -10,7 +10,7 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(read("src/app/layout.tsx")).toContain("metadataBase: new URL(");
   });
 
-  it("globals clips horizontal overflow (Bible §12) — articles decorative -inset overflow fix", () => {
+  it("globals clips horizontal overflow (Bible §12) - articles decorative -inset overflow fix", () => {
     const css = read("src/app/globals.css");
     expect(css).toMatch(/html,\s*body\s*\{[^}]*overflow-x:\s*clip;/);
   });
@@ -107,11 +107,11 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(cfg).toContain("spiral-of-becoming.svg|archron-logo.jpg");
   });
 
-  it("secondary fonts are not preloaded; footer is 100% Zero-API (no Supabase telemetry)", () => {
+  it("secondary fonts are not preloaded; footer has no Supabase telemetry or engineering jargon", () => {
     const layout = read("src/app/layout.tsx");
     expect(layout.match(/preload: false/g)?.length).toBeGreaterThanOrEqual(2);
     const footer = read("src/components/site-footer.tsx");
-    expect(footer).toContain("Zero-API");
+    expect(footer).not.toContain("Zero-API");
     expect(footer).not.toContain("supabase");
   });
 
@@ -122,7 +122,7 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(page).not.toContain("สนับสนุนคลังความรู้ที่คุณกำลังอ่าน");
   });
 
-  it("404 is the playful Gestalt page (owner directive) — new copy present, old copy gone", () => {
+  it("404 is the playful Gestalt page (owner directive) - new copy present, old copy gone", () => {
     expect(fs.existsSync(path.join(ROOT, "src/app/not-found.tsx"))).toBe(true);
     const nf = read("src/app/not-found.tsx");
     expect(nf).toContain("หน้านี้ไม่มีอะไร");
@@ -130,7 +130,7 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(nf).toContain("NotFoundPlayground");
     const play = read("src/components/not-found-playground.tsx");
     expect(play).toContain("Similarity");
-    expect(play).toContain("Figure–Ground");
+    expect(play).toContain("Figure-Ground");
     expect(play).toContain("Continuity");
     expect(play).toContain("Proximity");
     const offenders: string[] = [];

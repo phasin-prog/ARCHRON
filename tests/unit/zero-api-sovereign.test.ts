@@ -7,7 +7,7 @@ import { decryptVault, encryptVault } from "@/lib/persistence/vault-crypto";
 const ROOT = process.cwd();
 const read = (rel: string) => fs.readFileSync(path.join(ROOT, rel), "utf8");
 
-describe("Bible Vol.08/Vol.09 — Zero-API Sovereign Architecture Gate", () => {
+describe("Bible Vol.08/Vol.09 - Zero-API Sovereign Architecture Gate", () => {
   it("package.json has zero cloud/external API SDKs (Supabase, Clerk, S3, Resend)", () => {
     const pkg = JSON.parse(read("package.json")) as {
       dependencies?: Record<string, string>;
@@ -73,7 +73,7 @@ describe("Bible Vol.08/Vol.09 — Zero-API Sovereign Architecture Gate", () => {
   });
 });
 
-describe("Bible Vol.06 — Pure OKLCH + APCA Lc >= 75 Gate", () => {
+describe("Bible Vol.06 - Pure OKLCH + APCA Lc >= 75 Gate", () => {
   it("all 4 reading themes achieve APCA |Lc| >= 75 for body text", () => {
     for (const [id, theme] of Object.entries(READING_THEMES)) {
       const lc = Math.abs(apcaContrast(theme.text, theme.bg));
@@ -93,7 +93,7 @@ describe("Bible Vol.06 — Pure OKLCH + APCA Lc >= 75 Gate", () => {
   });
 });
 
-describe("Bible Vol.08 Layer 3 — WebCrypto .archron-vault AES-256-GCM Gate", () => {
+describe("Bible Vol.08 Layer 3 - WebCrypto .archron-vault AES-256-GCM Gate", () => {
   it("encrypts and decrypts payload with PBKDF2-SHA256 + AES-256-GCM and rejects wrong passphrase", async () => {
     const sample = JSON.stringify({ version: 1, notes: [{ id: "1", body: "จิตไร้สำนึกร่วม" }] });
     // Use 10,000 iterations in unit test for speed while verifying exact PBKDF2+AES-GCM pipeline
@@ -109,7 +109,7 @@ describe("Bible Vol.08 Layer 3 — WebCrypto .archron-vault AES-256-GCM Gate", (
   });
 });
 
-describe("Bible Vol.03 — 50-Term Canonical Lexicon & Paradigm Collision Gate", () => {
+describe("Bible Vol.03 - 50-Term Canonical Lexicon & Paradigm Collision Gate", () => {
   it("public/data/lexicon-50.json contains all 50 canonical entries with Paradigm Collisions", () => {
     const raw = JSON.parse(read("public/data/lexicon-50.json")) as {
       total_entries: number;
@@ -130,5 +130,47 @@ describe("Bible Vol.03 — 50-Term Canonical Lexicon & Paradigm Collision Gate",
       expect(e.lemma.length).toBeGreaterThan(0);
       expect(e.definition.length).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("Editorial Hygiene Gate - No Em/En Dashes & No Internal Engineering Jargon in UI", () => {
+  it("src/ and content/ contain zero em dashes (U+2014) or en dashes (U+2013)", () => {
+    const offenders: string[] = [];
+    const walk = (dir: string) => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) walk(full);
+        else if (/\.(ts|tsx|css|json|md|mdx)$/.test(entry.name)) {
+          if (/[\u2013\u2014]/.test(fs.readFileSync(full, "utf8"))) {
+            offenders.push(path.relative(ROOT, full));
+          }
+        }
+      }
+    };
+    walk(path.join(ROOT, "src"));
+    walk(path.join(ROOT, "content"));
+    expect(offenders).toEqual([]);
+  });
+
+  it("user-facing UI in src/app and src/components contains no internal engineering slogans", () => {
+    const jargon = /Zero-API|Zero Server PII|0 External Requests|Local-First Sovereign/;
+    const offenders: string[] = [];
+    const walk = (dir: string) => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) walk(full);
+        else if (entry.name.endsWith(".tsx")) {
+          // Strip single-line and block comments before checking user-facing copy
+          const text = fs
+            .readFileSync(full, "utf8")
+            .replace(/\/\*[\s\S]*?\*\//g, "")
+            .replace(/\/\/.*$/gm, "");
+          if (jargon.test(text)) offenders.push(path.relative(ROOT, full));
+        }
+      }
+    };
+    walk(path.join(ROOT, "src", "app"));
+    walk(path.join(ROOT, "src", "components"));
+    expect(offenders).toEqual([]);
   });
 });

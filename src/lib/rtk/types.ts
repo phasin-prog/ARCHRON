@@ -1,4 +1,4 @@
-// RTK Phase 2 — shared types
+// RTK Phase 2 - shared types
 
 // Document-level metadata (mirrors public.library row, camelCase)
 export type LibraryMeta = {
@@ -35,7 +35,7 @@ export type ChunkWithContent = ChunkMeta & {
   error?: "content_unavailable";
 };
 
-// Output of chunkByHeading() — pure, before persistence
+// Output of chunkByHeading() - pure, before persistence
 export type RawChunk = {
   chunkNo: number;
   heading: string | null;

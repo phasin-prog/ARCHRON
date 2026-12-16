@@ -16,7 +16,7 @@ function slug(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
-// สารบัญลอย + scroll-spy — สแกนหัวข้อจริงจาก DOM ของบทความ (content-agnostic)
+// สารบัญลอย + scroll-spy - สแกนหัวข้อจริงจาก DOM ของบทความ (content-agnostic)
 // แสดงเมื่อมีหัวข้อ >= 3 เท่านั้น (หน้าแนวคิดสั้น/stub จะไม่ขึ้น)
 // รองรับการพับเก็บด้วยปุ่ม toggle
 export function ReadingToc({ containerId = "reading-article" }: { containerId?: string }) {

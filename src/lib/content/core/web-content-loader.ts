@@ -1,15 +1,15 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { ArticleEntry } from "@/types/content";
+import type { DiscriminatedEntry } from "@/types/content";
 
-let cachedEntries: ArticleEntry[] | null = null;
-let cachedBySlug: Map<string, ArticleEntry> | null = null;
+let cachedEntries: DiscriminatedEntry[] | null = null;
+let cachedBySlug: Map<string, DiscriminatedEntry> | null = null;
 
 /**
- * Loads all 220 pre-compiled curriculum chapters from
- * content/web-content/compiled-entries.json (cached in process memory).
+ * Loads all pre-compiled curriculum chapters (220 articles) and concept nodes (371 concepts)
+ * from content/web-content/compiled-entries.json (cached in process memory).
  */
-export function getWebContentEntries(): ArticleEntry[] {
+export function getWebContentEntries(): DiscriminatedEntry[] {
   if (cachedEntries) return cachedEntries;
   try {
     const filePath = path.join(
@@ -23,7 +23,7 @@ export function getWebContentEntries(): ArticleEntry[] {
       cachedBySlug = new Map();
       return cachedEntries;
     }
-    const raw = JSON.parse(fs.readFileSync(filePath, "utf8")) as ArticleEntry[];
+    const raw = JSON.parse(fs.readFileSync(filePath, "utf8")) as DiscriminatedEntry[];
     cachedEntries = raw;
     cachedBySlug = new Map(raw.map((e) => [e.slug, e]));
     return cachedEntries;
@@ -34,7 +34,7 @@ export function getWebContentEntries(): ArticleEntry[] {
   }
 }
 
-export function getWebContentEntryBySlug(slug: string): ArticleEntry | undefined {
+export function getWebContentEntryBySlug(slug: string): DiscriminatedEntry | undefined {
   if (!cachedBySlug) getWebContentEntries();
   return cachedBySlug?.get(slug);
 }

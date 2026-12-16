@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:31:49.605Z",
+ "generatedAt": "2026-12-16T12:57:16.126Z",
  "nodes": [
   {
    "slug": "concept",
@@ -1150,6 +1150,1836 @@
    "slug": "pom-color-ontology-synthesis",
    "title": "ปริศนาเรื่องสีในปรัชญาจิต: บทสังเคราะห์ระหว่าง Hardin, Byrne-Hilbert และ Chirimuuta",
    "contentType": "article"
+  },
+  {
+   "slug": "ability-hypothesis",
+   "title": "สมมติฐานความสามารถ (Ability Hypothesis): คำโต้แย้งสายกายภาพนิยมต่อห้องของแมรี",
+   "contentType": "concept"
+  },
+  {
+   "slug": "access-consciousness",
+   "title": "จิตสำนึกเชิงการเข้าถึง (Access Consciousness): เมื่อข้อมูลพร้อมใช้งานสำหรับการคิดและการพูด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "allostasis",
+   "title": "การปรับสมดุลเชิงรุก (Allostasis): กลไกร่างกายที่คาดการณ์ความเครียดล่วงหน้าและต้นทุนสะสม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "amor-fati",
+   "title": "ความรักในชะตากรรม (Amor Fati)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "anatta",
+   "title": "อนัตตา (Anatta): ความไม่มีตัวตนเที่ยงแท้และกระบวนการอิงอาศัย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "anima",
+   "title": "อะนิมา (Anima)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "animus",
+   "title": "อะนิมัส (Animus)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "anomie",
+   "title": "ภาวะไร้บรรทัดฐาน (Anomie)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "apophatic-theology",
+   "title": "เทววิทยาเชิงปฏิเสธ (Apophatic Theology)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "aporia",
+   "title": "อพอเรีย (Aporia)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "argument-mapping",
+   "title": "แผนภาพข้อโต้แย้ง (Argument Mapping)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "atman",
+   "title": "อาตมัน (Atman): แก่นแท้แห่งตัวตนสากลในปรัชญาอินเดีย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "atta",
+   "title": "อัตตา (Atta): ความยึดมั่นในตัวตนเที่ยงแท้และกับดักทางจิตวิญญาณ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "attention-economy",
+   "title": "เศรษฐศาสตร์ความใส่ใจ (Attention Economy)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "authenticity",
+   "title": "ความเป็นตัวของตัวเอง (Authenticity)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "axial-age",
+   "title": "ยุคแกนกลาง (Axial Age)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "axis-mundi",
+   "title": "แกนกลางโลก (Axis Mundi)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "bad-faith",
+   "title": "ความไม่ซื่อสัตย์ต่อตนเอง (Bad Faith)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "baqa",
+   "title": "บะกออ์ (Baqa)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "base-rate-neglect",
+   "title": "การละเลยอัตราพื้นฐาน: เมื่อเรื่องเล่าเฉพาะหน้าบดบังความน่าจะเป็นเชิงสถิติ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "basic-anxiety",
+   "title": "ความวิตกกังวลพื้นฐาน: รากฐานความโดดเดี่ยวที่หล่อหลอมกลยุทธ์ป้องกันตัว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "bat-subjectivity",
+   "title": "อัตวิสัยของการเป็นค้างคาว: ขีดจำกัดของวิทยาศาสตร์วัตถุวิสัยต่อประสบการณ์ภายใน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "beh-cognitive-dissonance",
+   "title": "ความไม่ลงรอยทางปัญญาในพฤติกรรมศาสตร์: เมื่อความกลัวเกินขีดจำกัดผลักดันให้หนีความจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "beh-halo-effect",
+   "title": "ปรากฏการณ์รัศมี: เมื่อความประทับใจแรกแผ่ขยายครอบคลุมการประเมินทุกมิติ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "beh-loss-aversion",
+   "title": "ความเกลียดชังความสูญเสีย: เหตุใดความเจ็บปวดจากการเสียไปจึงหนักกว่าความสุขจากการได้มา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "behavioral-genetics",
+   "title": "พันธุศาสตร์พฤติกรรม: การถอดรหัสสัดส่วนระหว่างพันธุกรรมกับสิ่งแวดล้อมในพฤติกรรมมนุษย์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "bi-logic",
+   "title": "ตรรกะทวิภาค: โครงสร้างคณิตศาสตร์ของจิตไร้สำนึกที่รวมความอสมมาตรเข้ากับความสมมาตร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "bivalence",
+   "title": "หลักความจริงสองค่า: รากฐานตรรกะคลาสสิกและรอยร้าวเมื่อเผชิญความคลุมเครือ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "bounded-rationality",
+   "title": "เหตุผลที่มีขอบเขต (Bounded Rationality): การตัดสินใจภายใต้เพดานทรัพยากร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "bystander-effect",
+   "title": "ปรากฏการณ์ผู้มุงดู: กลไกทางจิตวิทยาสังคมที่ทำให้ฝูงชนกลายเป็นอัมพาต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "calibration",
+   "title": "การปรับเทียบความมั่นใจ: มาตรวัดความซื่อสัตย์ระหว่างความเชื่อมั่นกับการรู้จริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "campbell-law",
+   "title": "กฎของแคมป์เบลล์: เมื่อตัวชี้วัดเชิงปริมาณทำลายกระบวนการทางสังคมที่มันต้องการวัด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cartesian-dualism",
+   "title": "ทวินิยมแบบคาร์ทีเซียน: การแยกขาดระหว่างสารคิดกับสสารทางกายภาพ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "causal-closure",
+   "title": "การปิดกั้นเชิงสาเหตุของโลกกายภาพ: กฎเกณฑ์ที่จำกัดพื้นที่ของสาเหตุทางจิต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "causal-exclusion",
+   "title": "การกีดกันเชิงสาเหตุ: เมื่อสาเหตุทางกายภาพเบียดขับสาเหตุทางจิตจนไร้พื้นที่",
+   "contentType": "concept"
+  },
+  {
+   "slug": "change-talk",
+   "title": "ถ้อยคำแห่งการเปลี่ยนแปลง: สัญญาณทางภาษาที่สะท้อนแรงจูงใจภายใน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "character",
+   "title": "อุปนิสัย (Character): โครงสร้างป้องกันตัวระดับลึกในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "chinese-room",
+   "title": "ห้องภาษาจีน: การทดลองทางความคิดที่ท้าทายปัญญาประดิษฐ์เชิงเข้ม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "chunking",
+   "title": "การจัดกลุ่มข้อมูล: กลยุทธ์ขยายขีดจำกัดความจำใช้งานของสมอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cogito",
+   "title": "โคจิโต เออร์โก ซุม: จุดตั้งต้นแห่งความแน่นอนทางญาณวิทยา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cognitive-appraisal",
+   "title": "การประเมินค่าทางปัญญา: ตัวกรองที่เปลี่ยนเหตุการณ์เดียวให้เกิดอารมณ์ต่างกัน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cognitive-dissonance",
+   "title": "ความไม่ลงรอยทางปัญญา: แรงเสียดทานภายในเมื่อการกระทำขัดแย้งกับความเชื่อ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cognitive-function",
+   "title": "ฟังก์ชันเชิงปัญญา: ขอบเขตของกลไกประมวลผลที่แยกจากประสบการณ์อัตวิสัย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cognitive-load",
+   "title": "ภาระทางปัญญา: ต้นทุนพลังงานสมองในการประมวลผลข้อมูลใหม่",
+   "contentType": "concept"
+  },
+  {
+   "slug": "collective-memory",
+   "title": "ความทรงจำร่วมทางสังคม: อดีตที่ถูกคัดสรรและหล่อหลอมผ่านกรอบของกลุ่ม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "color-relationalism",
+   "title": "ความสัมพันธ์นิยมเรื่องสี: สีสันในฐานะคุณสมบัติเชิงสัมพันธ์ระหว่างวัตถุ ผู้สังเกต และสภาพแสง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "combination-problem",
+   "title": "ปัญหาการประกอบรวม: จิตสำนึกขนาดเล็กในระดับอนุภาคหลอมรวมเป็นประสบการณ์หนึ่งเดียวของมนุษย์ได้อย่างไร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "communitas",
+   "title": "คอมมิวนิทัส: ความเป็นหนึ่งเดียวทางสังคมที่ก่อตัวขึ้นเมื่อโครงสร้างลำดับชั้นถูกระงับไว้ชั่วคราว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "compatibilism",
+   "title": "ความเข้ากันได้: จุดยืนที่เสนอว่าเจตจำนงเสรีสามารถดำรงอยู่ร่วมกับกฎนิยัตินิยมทางกายภาพได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "completeness",
+   "title": "ความสมบูรณ์: คุณสมบัติของระบบรูปนัยที่สามารถพิสูจน์ประพจน์จริงทุกข้อภายในระบบได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "complex",
+   "title": "ปมทางใจอิสระ: กลุ่มก้อนความคิดและอารมณ์ในจิตไร้สำนึกที่ทำงานเป็นเอกเทศเหนือการควบคุมของอีโก้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "computational-mind",
+   "title": "ทฤษฎีจิตเชิงคำนวณ: แนวคิดที่มองว่ากระบวนการคิดของจิตใจคือการประมวลผลสัญลักษณ์ตามกฎรูปนัย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "consistency",
+   "title": "ความคงเส้นคงวา: คุณสมบัติของระบบตรรกะที่ปราศจากข้อขัดแย้งระหว่างประพจน์และนิเสธ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "conspicuous-consumption",
+   "title": "การบริโภคเพื่อแสดงสถานะ: การใช้จ่ายอย่างฟุ่มเฟือยเพื่อส่งสัญญาณความมั่งคั่งและอำนาจทางสังคม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "constructed-emotion",
+   "title": "อารมณ์ที่ถูกสร้างขึ้น: ทฤษฎีที่มองว่าอารมณ์เกิดจากการคาดการณ์และการตีความของสมองตามบริบท",
+   "contentType": "concept"
+  },
+  {
+   "slug": "consubstantiality",
+   "title": "ความเป็นสาระเดียวกัน: รากฐานของการสร้างอัตลักษณ์ร่วมเพื่อโน้มน้าวใจในวาทศาสตร์ของ Kenneth Burke",
+   "contentType": "concept"
+  },
+  {
+   "slug": "contingent-truth",
+   "title": "ความจริงเชิงบังเอิญ: ประพจน์ที่เป็นจริงในโลกปัจจุบันแต่สามารถเป็นเท็จได้ในโลกที่เป็นไปได้อื่น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "conversational-implicature",
+   "title": "นัยความหมายเชิงสนทนา (Conversational Implicature)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cooperative-principle",
+   "title": "หลักความร่วมมือ (Cooperative Principle)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "costly-signaling",
+   "title": "สัญญาณราคาแพง (Costly Signaling)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "crowding-out",
+   "title": "การเบียดบังแรงจูงใจ (Crowding Out)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cultural-capital",
+   "title": "ทุนทางวัฒนธรรม (Cultural Capital)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cultural-memory",
+   "title": "ความทรงจำทางวัฒนธรรม (Cultural Memory)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "cultural-violence",
+   "title": "ความรุนแรงเชิงวัฒนธรรม (Cultural Violence)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dao",
+   "title": "เต๋า (Dao)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dark-patterns",
+   "title": "รูปแบบมืด (Dark Patterns): การออกแบบลวงตาและสถาปัตยกรรมการชักจูง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dasein",
+   "title": "ดาไซน์ (Dasein)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "deceit",
+   "title": "ความลวงตา (Deceit)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "deliberate-practice",
+   "title": "การฝึกฝนอย่างจงใจ (Deliberate Practice)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "depressive-position",
+   "title": "ภาวะซึมเศร้าเชิงบูรณาการ (Depressive Position)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "detachment",
+   "title": "การปล่อยวางเชิงญาณวิทยา: การถอดถอนมโนทัศน์เพื่อเข้าถึงความว่างในสายรหัสยนิยม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dialectic",
+   "title": "วิภาษวิธี: ศิลปะแห่งการสืบค้นความจริงผ่านแรงปะทะของเหตุผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "diffusion-responsibility",
+   "title": "การกระจายความรับผิดชอบ: เหตุใดคนจำนวนมากจึงลดโอกาสการยื่นมือช่วยเหลือ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dignity-culture",
+   "title": "วัฒนธรรมศักดิ์ศรี: ระบบคุณค่าที่ยึดคุณธรรมภายในและกฎหมายกลางเหนือเสียงวิจารณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "direction-of-fit",
+   "title": "ทิศทางความสอดคล้อง: ความต่างระหว่างความเชื่อที่ต้องตามโลกกับความปรารถนาที่ให้โลกตามใจ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "disciplinary-power",
+   "title": "อำนาจเชิงวินัย: การจัดระเบียบร่างกายและจิตใจผ่านการสอดส่องและการจัดมาตรฐาน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dissociation",
+   "title": "การแยกขาดทางจิต: กลไกตัดการเชื่อมต่อเพื่อเอาตัวรอดจากบาดแผลทางใจ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "divided-line",
+   "title": "เส้นแบ่งระดับความรู้: แผนผังไต่ระดับจากเงาความเห็นสู่ปัญญาบริสุทธิ์ของเพลโต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dramaturgy",
+   "title": "การวิเคราะห์เชิงละครวิทยา: ชีวิตประจำวันในฐานะเวทีแสดงบทบาททางสังคม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dual-process-moral",
+   "title": "การตัดสินทางศีลธรรมแบบสองกระบวนการ: เมื่อสัญชาตญาณทางอารมณ์ปะทะการคำนวณเชิงอรรถประโยชน์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "dysrationalia",
+   "title": "ภาวะบกพร่องเชิงเหตุผล: เหตุใดคนไอคิวสูงจึงยังตัดสินใจผิดพลาดและหลงเชื่อเรื่องไร้เหตุผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "easy-problems",
+   "title": "ปัญหาง่ายของจิตสำนึก: กลไกเชิงหน้าที่ที่วิทยาศาสตร์ประสาทอธิบายได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "echo-chamber",
+   "title": "ห้องเสียงสะท้อน: โครงสร้างทางสังคมที่ตัดขาดความไว้วางใจต่อเสียงจากภายนอก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "echolocation",
+   "title": "ระบบสะท้อนเสียง: ช่องทางรับรู้เฉพาะสายพันธุ์และอุปสรรคในการเข้าถึงประสบการณ์อื่น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "elenchus",
+   "title": "เอเลนคุส: วิธีการซักค้านแบบโสเครตีสเพื่อเปิดโปงความขัดแย้งในความเชื่อเดิม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "eliminative-materialism",
+   "title": "วัตถุนิยมเชิงกำจัด: ข้อเสนอว่าจิตวิทยาสามัญสำนึกอาจสูญพันธุ์เหมือนทฤษฎีแม่มด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "embodied-perception",
+   "title": "การรับรู้ที่หยั่งรากในร่างกาย: เมื่อร่างกายเป็นประธานแห่งการรู้โลก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "emergence",
+   "title": "การผุดบังเกิด: เมื่อกฎง่าย ๆ ระดับจุลภาคก่อรูประเบียบใหม่ที่คาดไม่ถึงในระดับมหภาค",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enn-holy-ideas",
+   "title": "แนวคิดศักดิ์สิทธิ์: ญาณทัศนะเชิงภววิทยาที่คลี่คลายการยึดติดทางความคิดในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enn-non-diagnostic",
+   "title": "ขอบเขตการไม่วินิจฉัยและไม่ตีตรา: จริยธรรมการใช้แบบจำลองบุคลิกภาพอย่างรับผิดชอบ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enn-psychometrics",
+   "title": "จิตมิติ: ศาสตร์แห่งการวัดทางจิตวิทยากับบททดสอบความเที่ยงตรงของนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enn-trifix",
+   "title": "ไตรฟิกซ์: รูปแบบการผสมผสานจุดยึดติดหลักจากทั้งสามศูนย์ปัญญาในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enn-virtues",
+   "title": "คุณธรรมประจำลักษณ์: สมดุลทางอารมณ์ที่ผุดบังเกิดเมื่อคลายจากกิเลสหลัก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enn-wings",
+   "title": "ปีกลักษณ์ (Enneagram Wings): อิทธิพลจากลักษณ์ข้างเคียงที่แต่งสีให้โครงสร้างหลัก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enneagram-lines",
+   "title": "เส้นทางพลวัตของความเครียดและการเติบโต (Enneagram Lines): การเคลื่อนตัวของจิตใจภายใต้แรงกดดันและพื้นที่ปลอดภัย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "enneagram",
+   "title": "นพลักษณ์ (Enneagram): แผนผังโครงสร้างแรงขับ กิเลสหลัก และกลไกป้องกันตัวเก้ารูปแบบ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "epistemic-bubble",
+   "title": "ฟองสบู่ทางปัญญา (Epistemic Bubble): โครงสร้างสังคมที่ข้อมูลเห็นต่างถูกกรองออกไปโดยไม่รู้ตัว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "epistemic-humility",
+   "title": "ความถ่อมตนทางปัญญา (Epistemic Humility): การตระหนักถึงเพดานของความรู้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "epistemic-hygiene",
+   "title": "สุขอนามัยทางปัญญา (Epistemic Hygiene): วินัยการตรวจสอบความเชื่อก่อนรับเข้ามาเป็นความจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "epistemic-injustice",
+   "title": "ความอยุติธรรมทางญาณวิทยา (Epistemic Injustice): เมื่ออคติทางสังคมทำลายความน่าเชื่อถือในฐานะผู้รู้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "epistemicism",
+   "title": "ญาณวิทยานิยมเรื่องความคลุมเครือ (Epistemicism): เมื่อเส้นแบ่งที่ชัดเจนมีอยู่จริงเพียงแต่มนุษย์ไม่อาจล่วงรู้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "equivocation",
+   "title": "เหตุผลวิบัติแบบสลับความหมายคำ (Equivocation): กลลวงทางภาษาที่ทำให้ข้ออ้างดูสมเหตุสมผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "essence",
+   "title": "แก่นแท้ (Essence): สภาวะการดำรงอยู่ที่ปลอดจากการปรุงแต่งเพื่อป้องกันตัวของบุคลิกภาพ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "eudaimonia",
+   "title": "ความเฟื่องฟูแห่งชีวิต (Eudaimonia): เป้าหมายสูงสุดของการใช้ชีวิตอย่างสมศักยภาพในจริยศาสตร์อริสโตเติล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "eudaimonic-well-being",
+   "title": "สุขภาวะเชิงความหมายและคุณธรรม (Eudaimonic Well-Being): สุขภาพจิตที่วัดจากการเติบโตมากกว่าความรู้สึกดีชั่วคราว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "explanatory-gap",
+   "title": "ช่องว่างทางการอธิบาย (Explanatory Gap): เหตุใดคำอธิบายทางสมองจึงยังไม่อาจบอกได้ว่าความรู้สึกเจ็บปวดรสชาติเป็นอย่างไร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "face-culture",
+   "title": "วัฒนธรรมหน้าตา (Face Culture): ระบบคุณค่าที่ศักดิ์ศรีของบุคคลขึ้นอยู่กับสายตาและความกลมกลืนของสังคม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "false-self",
+   "title": "ตัวตนเทียม (False Self): เกราะกำบังจากการปรับตัวเพื่อเอาใจสิ่งแวดล้อม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "falsifiability",
+   "title": "ความสามารถในการถูกพิสูจน์เท็จ (Falsifiability): เกณฑ์แบ่งวิทยาศาสตร์ออกจากความเชื่อ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "fana",
+   "title": "ฟะนาอ์ (Fana): การดับสูญของตัวตนลวงตาในวิถีซูฟี",
+   "contentType": "concept"
+  },
+  {
+   "slug": "fixation",
+   "title": "การยึดติดทางความคิด (Fixation): กรอบคิดอัตโนมัติที่คอยสร้างเหตุผลให้กิเลสหลัก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "flattery",
+   "title": "การประจบเอาใจ (Flattery): กลยุทธ์ของความหยิ่งผยองและการยึดติดลักษณ์ 2",
+   "contentType": "concept"
+  },
+  {
+   "slug": "flow-state",
+   "title": "ภาวะลื่นไหล (Flow State): จุดสมดุลระหว่างทักษะและความท้าทาย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "folk-devils",
+   "title": "ปีศาจสังคม (Folk Devils): การสร้างแพะรับบาปในความตื่นตระหนกทางศีลธรรม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "folk-psychology",
+   "title": "จิตวิทยาพื้นบ้าน (Folk Psychology): กรอบอธิบายพฤติกรรมด้วยความเชื่อและความปรารถนา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "free-will-defense",
+   "title": "ข้อโต้แย้งเจตจำนงเสรี (Free Will Defense): คำตอบต่อปัญหาความชั่วร้ายทางเทววิทยา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "functionalism",
+   "title": "ฟังก์ชันนิยม (Functionalism): จิตใจในฐานะบทบาทเชิงเหตุผลมากกว่าเนื้อสาร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "fuzzy-logic",
+   "title": "ตรรกศาสตร์คลุมเครือ (Fuzzy Logic): การคำนวณค่าความจริงแบบต่อเนื่อง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "gaslighting",
+   "title": "แก๊สไลต์ติ้ง (Gaslighting): การบิดเบือนการรับรู้ความจริงและอยุติธรรมทางปัญญา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "gene-environment-correlation",
+   "title": "สหสัมพันธ์ระหว่างยีนกับสิ่งแวดล้อม (Gene-Environment Correlation): เมื่อพันธุกรรมเลือกประสบการณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "global-workspace",
+   "title": "ทฤษฎีพื้นที่ทำงานสากล: แบบจำลองจิตสำนึกในฐานะเวทีกระจายข้อมูลกลางของสมอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "golden-mean",
+   "title": "ทางสายกลาง: ดุลยภาพแห่งคุณธรรมระหว่างความขาดแคลนและความเกินพอดีในจริยศาสตร์อริสโตเติล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "good-enough-mother",
+   "title": "แม่ที่สมบูรณ์แบบพอดี: การถอยห่างอย่างค่อยเป็นค่อยไปเพื่อสร้างพื้นที่พัฒนาตัวตนของทารก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "goodhart-law",
+   "title": "กฎของกูดฮาร์ต: เมื่อตัวชี้วัดถูกใช้เป็นเป้าหมาย ตัวชี้วัดนั้นย่อมสูญเสียความน่าเชื่อถือทันที",
+   "contentType": "concept"
+  },
+  {
+   "slug": "group-polarization",
+   "title": "กฎการแบ่งขั้วในกลุ่ม: เหตุใดการถกเถียงเฉพาะกลุ่มคนคอเดียวกันจึงยิ่งผลักให้จุดยืนสุดโต่งขึ้น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "habit-loop",
+   "title": "วงจรนิสัยอัตโนมัติ: กลไกการเรียนรู้เชิงประสาทระหว่างตัวกระตุ้น กิจวัตร และรางวัล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "habitus",
+   "title": "นิสัยเชิงโครงสร้าง: รสนิยม ท่าที และวิธีมองโลกที่ชนชั้นทางสังคมสลักลงบนร่างกายและจิตใจ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "hanlons-razor",
+   "title": "มีดโกนของฮันลอน: หลักการตีความที่ให้สันนิษฐานความผิดพลาดก่อนเจตนาร้าย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "hard-problem",
+   "title": "ปัญหายาก: เหตุใดการทำงานทางกายภาพของสมองจึงต้องมาพร้อมกับประสบการณ์ความรู้สึกภายใน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "harmonic-groups",
+   "title": "กลุ่มฮาร์มอนิก: รูปแบบการรับมือทางอารมณ์สามแบบเมื่อความต้องการพื้นฐานไม่ได้รับการตอบสนอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "heritability",
+   "title": "ความสามารถในการถ่ายทอดทางพันธุกรรม: ค่าสถิติของความแปรปรวนในประชากรที่ไม่ใช่ชะตากรรมตายตัว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "hierophany",
+   "title": "การเผยแสดงของความศักดิ์สิทธิ์: การที่สิ่งเหนือโลกปรากฏตัวผ่านวัตถุธรรมดาในโลกมนุษย์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "honor-culture",
+   "title": "วัฒนธรรมเกียรติยศ (Honor Culture)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "hornevian-groups",
+   "title": "กลุ่มท่าทีทางสังคมแบบฮอร์นีย์ (Hornevian Groups)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "horney-trends",
+   "title": "แนวโน้มเชิงประสาท (Horney Trends)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "hyperbolic-discounting",
+   "title": "การลดค่าเวลาแบบไฮเพอร์โบลิก (Hyperbolic Discounting)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "i-it",
+   "title": "ฉัน-มัน (I-It)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "i-thou",
+   "title": "ฉัน-เธอ (I-Thou)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "idealized-self",
+   "title": "ภาพลักษณ์อุดมคติ (Idealized Self)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "identification",
+   "title": "การสร้างอัตลักษณ์ร่วม (Identification)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "identity-crisis",
+   "title": "วิกฤตอัตลักษณ์ (Identity Crisis)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "idolatry",
+   "title": "การบูชารูปเคารพ (Idolatry)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "illocutionary",
+   "title": "เจตนาแห่งวัจนกรรม (Illocutionary Act)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "inattentional-blindness",
+   "title": "ความตาบอดจากความไม่ใส่ใจ (Inattentional Blindness)",
+   "contentType": "concept"
+  },
+  {
+   "slug": "incompleteness-theorem",
+   "title": "ทฤษฎีบทความไม่สมบูรณ์: ขีดจำกัดภายในของระบบสัจพจน์ทางคณิตศาสตร์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "indirect-communication",
+   "title": "การสื่อสารทางอ้อม: ศิลปะการปลุกจิตสำนึกเมื่อความจริงไม่อาจยัดเยียดให้กันได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "instinctual-drives",
+   "title": "สายธารสัญชาตญาณ: แรงขับทางชีววิทยาสามสายที่หล่อเลี้ยงกลไกบุคลิกภาพ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "intentionality",
+   "title": "ความมุ่งหมายของจิต: คุณสมบัติของการอ้างอิงถึงสิ่งอื่นที่แยกจิตออกจากวัตถุ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "internal-working-model",
+   "title": "แบบจำลองการทำงานภายใน: แผนที่ความสัมพันธ์จากวัยเยาว์ที่กำหนดความคาดหวังในผู้ใหญ่",
+   "contentType": "concept"
+  },
+  {
+   "slug": "interoception",
+   "title": "การรับรู้สภาวะภายในร่างกาย: สัญญาณเงียบจากอวัยวะที่ก่อร่างอารมณ์และตัวตน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "iron-cage",
+   "title": "กรงเหล็กแห่งเหตุผลเชิงเครื่องมือ: กับดักของระบบราชการและประสิทธิภาพสมัยใหม่",
+   "contentType": "concept"
+  },
+  {
+   "slug": "isomorphism",
+   "title": "ความคล้ายคลึงกันเชิงสถาบัน: เหตุใดองค์กรที่แข่งขันกันจึงลงเอยด้วยหน้าตาเหมือนกัน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "kilesa",
+   "title": "กิเลส: สภาวะเศร้าหมองทางจิตในปรัชญาตะวันออกและขอบเขตที่ต่างจากกิเลสหลักในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "knowledge-argument",
+   "title": "ข้อโต้แย้งจากความรู้: การทดลองทางความคิดห้องของแมรีที่ท้าทายกายภาพนิยม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "language-game",
+   "title": "เกมภาษา: ความหมายของถ้อยคำที่เกิดจากการใช้งานจริงในวิถีชีวิต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "language-games",
+   "title": "เกมภาษา: ความหมายของคำที่เกิดขึ้นจากการใช้งานในรูปแบบชีวิต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "learned-helplessness",
+   "title": "ความสิ้นหวังที่เรียนรู้ได้: เมื่อประสบการณ์ไร้ทางสู้ปิดสวิตช์ความพยายามในอนาคต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "lebenswelt",
+   "title": "โลกแห่งชีวิต: พื้นฐานประสบการณ์ก่อนการคิดเชิงนามธรรมและวิทยาศาสตร์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "left-hemisphere-interpreter",
+   "title": "นักตีความในสมองซีกซ้าย: เครื่องจักรแต่งเรื่องที่สร้างเหตุผลย้อนหลังให้การกระทำ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "lexical-hypothesis",
+   "title": "สมมติฐานทางภาษาศาสตร์: เมื่อคำศัพท์ในพจนานุกรมสะท้อนโครงสร้างบุคลิกภาพมนุษย์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "liar-paradox",
+   "title": "ปฏิทรรศน์คนโกหก: หลุมดำของการอ้างอิงตนเองที่เขย่าฐานรากตรรกศาสตร์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "liminality",
+   "title": "ภาวะก้ำกึ่ง: พื้นที่รอยต่อทางพิธีกรรมที่โครงสร้างเดิมสลายตัวและสถานะใหม่ยังไม่ก่อรูป",
+   "contentType": "concept"
+  },
+  {
+   "slug": "lit-reader-response",
+   "title": "ทฤษฎีการตอบสนองของผู้อ่าน: เมื่อความหมายของตัวบทเกิดจากการร่วมสร้างของผู้รับสาร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "lived-body",
+   "title": "ร่างกายที่มีชีวิต: จุดยึดเหนี่ยวทางประสบการณ์ที่รวมกายและจิตเป็นประธานเดียวกัน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-abduction",
+   "title": "นิรนัยย้อนกลับ: ตรรกะแห่งการเดาอย่างมีหลักการเพื่อค้นหาคำอธิบายที่ดีที่สุด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-ad-hominem",
+   "title": "การโจมตีตัวบุคคล: เหตุวิบัติทางตรรกะที่เบี่ยงประเด็นจากข้อโต้แย้งไปสู่ผู้พูด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-affirming-consequent",
+   "title": "การยืนยันผลลัพธ์: เหตุวิบัติเชิงรูปนัยจากการกลับทิศทางเงื่อนไข 'ถ้า-แล้ว'",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-begging-the-question",
+   "title": "เปติติโอ พรินซิปี (Begging the Question): การแอบซ่อนข้อสรุปไว้ในข้อตั้ง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-circular-reasoning",
+   "title": "การอ้างเหตุผลวนเป็นวงกลม (Circular Reasoning): ห่วงโซ่ตรรกะที่ย้อนกลับมารับรองตัวเอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-confounding-variable",
+   "title": "ตัวแปรแฝง (Confounding Variable): มือที่สามเบื้องหลังภาพลวงตาความสัมพันธ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-denying-antecedent",
+   "title": "การปฏิเสธเหตุ (Denying the Antecedent): กับดักสมมาตรของประโยคเงื่อนไข",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-false-dilemma",
+   "title": "ทางสองแพร่งเทียม (False Dilemma): การบีบทางเลือกให้เหลือเพียงขั้วตรงข้าม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-induction",
+   "title": "อุปนัย (Induction): การก้าวจากข้อมูลเฉพาะส่วนสู่ข้อสรุปทั่วไป",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-likelihood",
+   "title": "อัตราความสมเหตุสมผลของหลักฐาน (Likelihood): เครื่องชั่งน้ำหนักสมมติฐานแบบเบย์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-middle-term",
+   "title": "พจน์กลาง (Middle Term): สะพานเชื่อมความสมเหตุสมผลในตรรกบทอริสโตเติล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-modus-ponens",
+   "title": "โมดัส โพเนนส์ (Modus Ponens): กฎการอนุมานแบบยืนยันเหตุ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-modus-tollens",
+   "title": "โมดัส โทลเลนส์ (Modus Tollens): กฎการอนุมานแบบปฏิเสธผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-necessary-sufficient",
+   "title": "เงื่อนไขจำเป็นและเงื่อนไขเพียงพอ (Necessary & Sufficient Conditions): ฐานรากนิยามเชิงตรรกะ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-non-contradiction",
+   "title": "กฎแห่งความไม่ขัดแย้ง (Law of Non-Contradiction): เสาหลักความคงเส้นคงวาของความคิด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-post-hoc",
+   "title": "โพสต์ฮอก เออร์โก พรอปเทอร์ ฮอก (Post Hoc Ergo Propter Hoc): กับดักการสรุปเหตุผลจากลำดับเวลา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-prior-probability",
+   "title": "ความน่าจะเป็นตั้งต้น (Prior Probability): จุดเริ่มต้นของการอัปเดตความเชื่ออย่างมีเหตุผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-propositional",
+   "title": "ตรรกศาสตร์ประพจน์ (Propositional Logic): โครงสร้างพื้นฐานของการเชื่อมค่าความจริงด้วยตัวเชื่อมตรรกะ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-slippery-slope",
+   "title": "ทางลาดชันลื่นไถล (Slippery Slope): การอ้างลูกโซ่หายนะที่ขาดสะพานเชื่อมระหว่างขั้น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-soundness",
+   "title": "ความสมบูรณ์ของข้อโต้แย้ง (Soundness): มาตรฐานสูงสุดที่รวมทั้งโครงสร้างถูกต้องและความจริงของข้อตั้ง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-strawman",
+   "title": "เหตุผลวิบัติแบบหุ่นฟาง (Strawman Fallacy): การบิดเบือนจุดยืนคู่สนทนาให้อ่อนแอลงเพื่อโจมตีให้ชนะง่าย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-syllogism",
+   "title": "ตรรกบท (Syllogism): โครงสร้างการอนุมานสามประโยคอันเป็นรากฐานของตรรกศาสตร์ตะวันตก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "log-validity",
+   "title": "ความสมเหตุสมผลเชิงโครงสร้าง (Validity): รูปแบบที่บังคับให้ข้อสรุปตามมาจากข้อตั้งอย่างหลีกเลี่ยงไม่ได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "loose-culture",
+   "title": "วัฒนธรรมยืดหยุ่น (Loose Culture): สังคมที่บรรทัดฐานเปิดกว้างและยอมรับพฤติกรรมเบี่ยงเบนได้สูง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "manipulation",
+   "title": "การบงการ (Manipulation): อิทธิพลแฝงเร้นที่บ่อนทำลายการตัดสินใจอย่างอิสระของผู้อื่น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "mental-representation",
+   "title": "แบบจำลองทางจิต (Mental Representation): แผนที่ภายในที่แยกผู้เชี่ยวชาญตัวจริงออกจากมือสมัครเล่น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "metacognition",
+   "title": "อภิปัญญา (Metacognition): ความสามารถในการเฝ้าสังเกตและประเมินความคิดของตนเอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "metalanguage",
+   "title": "ภาษาวัตถุและเมตาภาษา: การแบ่งลำดับชั้นของภาษาเพื่อแก้ปฏิทรรศน์แห่งการอ้างอิงตนเอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "methodic-doubt",
+   "title": "วิธีกังขาเชิงระบบ: การรื้อถอนความเชื่อที่ไม่แน่นอนทั้งหมดเพื่อค้นหาฐานความจริงที่สั่นคลอนไม่ได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "mimetic-desire",
+   "title": "ความปรารถนาเลียนแบบ: มนุษย์ไม่ได้ปรารถนาสิ่งของด้วยตนเอง แต่ปรารถนาตามแบบอย่างของผู้อื่น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "mind-body-problem",
+   "title": "ปัญหาจิต-กาย: กระแสไฟฟ้าและเคมีในสมองสัมพันธ์กับประสบการณ์ภายในได้อย่างไร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "mindware",
+   "title": "คลังความรู้เชิงเหตุผล: ชุดกฎเกณฑ์ กลยุทธ์ และมโนทัศน์ที่ช่วยป้องกันอคติในการตัดสินใจ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "minimal-group",
+   "title": "กระบวนทัศน์กลุ่มขั้นต่ำ: เกณฑ์แบ่งแยกเพียงเล็กน้อยก็เพียงพอจะจุดชนวนอคติเข้าข้างพวกพ้อง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "misinformation-effect",
+   "title": "ผลกระทบของข้อมูลลวง: ข้อมูลเท็จหลังเหตุการณ์สามารถเขียนทับและบิดเบือนความทรงจำเดิมได้อย่างไร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "modal-logic",
+   "title": "ตรรกศาสตร์โมดัล: ระบบตรรกศาสตร์ที่วิเคราะห์ความเป็นไปได้และความจำเป็นข้ามโลกที่เป็นไปได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "moral-dumbfounding",
+   "title": "ภาวะอับจนเหตุผลทางศีลธรรม: การตัดสินว่าสิ่งใดผิดทันทีโดยไม่สามารถอธิบายเหตุผลรองรับได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "moral-panics",
+   "title": "ความตื่นตระหนกทางศีลธรรม: การปั้นแต่งภัยคุกคามเกินจริงโดยสื่อและผู้มีอำนาจเพื่อควบคุมสังคม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "motivated-reasoning",
+   "title": "การให้เหตุผลแบบมีแรงจูงใจแฝง: เมื่อสมองใช้ความฉลาดเพื่อปกป้องความเชื่อที่อยากให้เป็นจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "motivational-interviewing",
+   "title": "การสัมภาษณ์เพื่อเสริมแรงจูงใจ: ศิลปะการสนทนาที่ช่วยให้ผู้รับบริการค้นพบเหตุผลในการเปลี่ยนแปลงจากภายใน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "multiple-realizability",
+   "title": "ความสามารถในการเกิดขึ้นได้หลายรูปแบบ (Multiple Realizability): เหตุใดจิตจึงไม่จำเป็นต้องผูกติดกับสมองเพียงชนิดเดียว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "mysterium-tremendum",
+   "title": "ความลึกลับอันน่าเกรงขาม (Mysterium Tremendum): แกนกลางแห่งประสบการณ์ต่อสิ่งศักดิ์สิทธิ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "mystical-experience",
+   "title": "ประสบการณ์รหัสยนัย (Mystical Experience): สภาวะหยั่งรู้พ้นถ้อยคำของวิลเลียม เจมส์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "nafs",
+   "title": "นัฟส์ (Nafs): โครงสร้างจิตวิญญาณและการขัดเกลาตนเองในปรัชญาซูฟี",
+   "contentType": "concept"
+  },
+  {
+   "slug": "nash-equilibrium",
+   "title": "ดุลยภาพแนช (Nash Equilibrium): จุดหยุดนิ่งทางยุทธศาสตร์ที่ไม่มีใครได้เปรียบหากเปลี่ยนฝ่ายเดียว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "necessary-truth",
+   "title": "ความจริงจำเป็น (Necessary Truth): ประพจน์ที่เป็นจริงในทุกโลกที่เป็นไปได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "neural-ignition",
+   "title": "การจุดระเบิดทางประสาท (Neural Ignition): จุดเปลี่ยนสู่การรับรู้ระดับจิตสำนึก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "neuroplasticity",
+   "title": "ความยืดหยุ่นทางประสาท (Neuroplasticity): ความสามารถในการปรับโครงสร้างของสมองตลอดชีวิต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "nudge",
+   "title": "การสะกิด (Nudge): การออกแบบทางเลือกเพื่อชี้นำพฤติกรรมโดยไม่บังคับ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "numinous",
+   "title": "ภาวะนูมินัส (Numinous): ประสบการณ์ศักดิ์สิทธิ์ที่แยกขาดจากศีลธรรมและเหตุผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "object-relations",
+   "title": "ไตรภาคความสัมพันธ์กับวัตถุ (Object Relations): แผนผังปมผูกพันในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "objective-phenomenology",
+   "title": "ปรากฏการณ์วิทยาแบบวัตถุวิสัย (Objective Phenomenology): ข้อเสนอของโธมัส นาเกลต่อปัญหาจิตสำนึก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "objective-view",
+   "title": "มุมมองวัตถุวิสัย (Objective View): ทิวทัศน์จากจุดที่ไร้ตัวตนกับขีดจำกัดต่อจิตสำนึก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "occams-razor",
+   "title": "มีดโกนของอ็อกคัม (Occam's Razor): หลักความประหยัดเชิงคำอธิบายที่ไม่ใช่การตัดความจริงที่ซับซ้อนทิ้ง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "ostrom-principles",
+   "title": "หลักการออกแบบแปดประการ (Ostrom's Eight Design Principles): กติกาการจัดการทรัพยากรส่วนรวมโดยชุมชน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "panopticon",
+   "title": "พาณอปติคอน (Panopticon): สถาปัตยกรรมแห่งการสอดส่องและการกำกับตนเอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "panpsychism",
+   "title": "สรรพจิตนิยม (Panpsychism): ข้อเสนอเรื่องจิตสำนึกในฐานะคุณสมบัติพื้นฐานของจักรวาล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "paradigm-shift",
+   "title": "การเปลี่ยนผ่านกระบวนทัศน์ (Paradigm Shift): เมื่อรากฐานความรู้ทางวิทยาศาสตร์ถูกเขียนขึ้นใหม่",
+   "contentType": "concept"
+  },
+  {
+   "slug": "passion",
+   "title": "กิเลสหลัก (Passion): แรงขับทางอารมณ์มูลฐานในระบบนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "paticcasamuppada",
+   "title": "ปฏิจจสมุปบาท (Paticcasamuppada): กฎแห่งการอิงอาศัยกันของเหตุปัจจัย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-barnum-effect",
+   "title": "ปรากฏการณ์บาร์นัม (Barnum Effect): เหตุใดถ้อยคำคลุมเครือจึงฟังดูแม่นยำอย่างประหลาด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-coercive-persuasion",
+   "title": "การโน้มน้าวแบบบีบบังคับ (Coercive Persuasion): กลไกการปรับเปลี่ยนความคิดในระบบปิด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-eppm",
+   "title": "แบบจำลองกระบวนการคู่ขนานขยายผล (EPPM): เมื่อความกลัวสร้างการเปลี่ยนแปลงหรือการต่อต้าน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-fluency",
+   "title": "ความลื่นไหลในการประมวลผล (Processing Fluency): เมื่อความเข้าใจง่ายถูกตีความว่าเป็นความจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-inoculation",
+   "title": "ทฤษฎีการฉีดวัคซีนทางทัศนคติ (Attitude Inoculation): การสร้างภูมิคุ้มกันต่อการชักจูง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-liking",
+   "title": "หลักความชอบพอก (Liking Principle): เหตุใดความถูกชะตาจึงเปิดประตูสู่การคล้อยตาม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-mere-exposure",
+   "title": "ผลของความคุ้นเคย (Mere Exposure Effect): เหตุใดการพบเห็นซ้ำจึงสร้างความชอบพอ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-prebunking",
+   "title": "การสกัดกั้นความเชื่อผิดล่วงหน้า (Prebunking): ภูมิคุ้มกันทางปัญญาก่อนเผชิญข้อมูลลวง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-priming",
+   "title": "การวางสิ่งเร้าล่วงหน้า (Priming): กลไกการกระตุ้นเครือข่ายความจำนอกเหนือสำนึก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-reactance",
+   "title": "ปฏิกิริยาต่อต้านทางจิตวิทยา (Psychological Reactance): แรงต้านเมื่อเสรีภาพถูกคุกคาม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "per-scarcity",
+   "title": "หลักความขาดแคลน (Scarcity Principle): อิทธิพลของความจำกัดต่อการประเมินคุณค่า",
+   "contentType": "concept"
+  },
+  {
+   "slug": "personal-identity",
+   "title": "อัตลักษณ์บุคคล (Personal Identity): ปัญหาความต่อเนื่องของตัวตนข้ามกาลเวลา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "persuasion",
+   "title": "การชี้ชวน (Persuasion): ศิลปะและกลไกการเปลี่ยนทัศนคติโดยสมัครใจ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "phenomenal-experience",
+   "title": "ประสบการณ์เชิงปรากฏการณ์ (Phenomenal Experience): รสชาติภายในของจิตสำนึก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "phi-analytic-metaphysics",
+   "title": "อภิปรัชญาวิเคราะห์ (Analytic Metaphysics): การจัดระเบียบโครงสร้างความจริงด้วยตรรกศาสตร์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "phi-language-meaning",
+   "title": "ปรัชญาภาษาและความหมาย (Philosophy of Language and Meaning): โครงสร้างความหมายและความคลุมเครือ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "phi-perception-illusion",
+   "title": "การรับรู้และภาพลวงตาในปรัชญาวิทยาศาสตร์: เมื่อการสังเกตถูกหล่อหลอมด้วยทฤษฎี",
+   "contentType": "concept"
+  },
+  {
+   "slug": "phi-phenomenon",
+   "title": "ปรากฏการณ์ฟี (Phi Phenomenon): ภาพลวงตาแห่งการเคลื่อนไหวและรากฐานจิตวิทยาเกสตัลท์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "phi-social-ontology",
+   "title": "ภววิทยาทางสังคม (Social Ontology): ข้อเท็จจริงเชิงสถาบันที่สร้างขึ้นด้วยภาษา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "philosophical-zombie",
+   "title": "ซอมบี้เชิงปรัชญา (Philosophical Zombie): การทดลองทางความคิดเพื่อท้าทายกายภาพนิยม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "phronesis",
+   "title": "ปัญญาปฏิบัติ (Phronesis): ความฉลาดเชิงจริยธรรมในการตัดสินใจเฉพาะหน้า",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pluralistic-ignorance",
+   "title": "พหุเพิกเฉย (Pluralistic Ignorance): กับดักการตีความความเงียบของกลุ่มผิดพลาด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-4e",
+   "title": "การรู้คิด 4E (4E Cognition): กรอบคิดจิตใจที่เชื่อมโยงกาย สภาพแวดล้อม และปฏิบัติการ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-enactivism",
+   "title": "การรู้คิดเชิงปฏิบัติ (Enactivism): จิตใจในฐานะการสร้างความหมายผ่านการกระทำ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-free-energy",
+   "title": "หลักพลังงานอิสระ (Free Energy Principle): กฎคณิตศาสตร์เบื้องหลังสมองนักทำนาย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-hard-problem-qualia",
+   "title": "ปัญหายากของจิตสำนึกและควอเลีย (Hard Problem & Qualia): ช่องว่างระหว่างกลไกสมองกับความรู้สึกภายใน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-iit",
+   "title": "ทฤษฎีข้อมูลบูรณาการ (Integrated Information Theory): การวัดจิตสำนึกจากโครงสร้างเหตุและผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-illusionism",
+   "title": "ลัทธิภาพลวงตา (Illusionism): ข้อเสนอว่าควอเลียเป็นเพียงมายาเชิงการรับรู้ของสมอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-multiple-drafts",
+   "title": "แบบจำลองร่างหลายฉบับ (Multiple Drafts Model): การทลายโรงละครคาร์ทีเซียนในสมอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-parity-principle",
+   "title": "หลักความเท่าเทียม (Parity Principle): เกณฑ์ขยายขอบเขตจิตใจสู่วัตถุภายนอก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pom-phi",
+   "title": "ค่าฟี (Phi / Φ): มาตรวัดเชิงปริมาณของข้อมูลที่ถูกบูรณาการเป็นหนึ่งเดียว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "possible-worlds",
+   "title": "โลกที่เป็นไปได้ (Possible Worlds): กรอบวิเคราะห์ความจำเป็นและความเป็นไปได้เชิงตรรกะ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pragnanz",
+   "title": "หลักแพรกนันซ์ (Pragnanz): กฎการจัดระเบียบการรับรู้สู่รูปแบบที่เรียบง่ายที่สุด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pre-suasion",
+   "title": "การจัดวางบริบทความสนใจ (Pre-Suasion): การเตรียมพื้นที่จิตใจก่อนการโน้มน้าว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "predictive-processing",
+   "title": "การประมวลผลเชิงคาดการณ์ (Predictive Processing): สมองในฐานะเครื่องจักรทำนายความจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "pride",
+   "title": "ความหยิ่งผยอง (Pride): กิเลสหลักแห่งความอุดมสมบูรณ์จอมปลอมในนพลักษณ์ลักษณ์ 2",
+   "contentType": "concept"
+  },
+  {
+   "slug": "primary-process",
+   "title": "กระบวนการปฐมภูมิ (Primary Process): ตรรกะไร้กาลเวลาของจิตไร้สำนึก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "primary-qualities",
+   "title": "คุณสมบัติปฐมภูมิ (Primary Qualities): คุณลักษณะเชิงวัตถุวิสัยในปรัชญาของล็อก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "principle-of-charity",
+   "title": "หลักความกรุณาทางปัญญา (Principle of Charity): การตีความข้อโต้แย้งของคู่สนทนาในฉบับที่แข็งแรงที่สุด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "prisoners-dilemma",
+   "title": "ปริศนานักโทษ (Prisoner's Dilemma): ความขัดแย้งระหว่างเหตุผลส่วนบุคคลกับความร่วมมือ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "projection",
+   "title": "การฉายภาพภายใน (Projection): กลไกผลักไสเงามืดสู่โลกภายนอก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "projective-identification",
+   "title": "การเหนี่ยวนำตัวตนผ่านผู้อื่น (Projective Identification): กลไกโยนภาวะภายในสู่ความสัมพันธ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "psa-horney-neurotic_needs",
+   "title": "ความต้องการเชิงประสาทของฮอร์นีย์ (Horney's Neurotic Needs): กลไกรับมือความวิตกกังวลพื้นฐาน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "psy-big-five",
+   "title": "บิ๊กไฟฟ์ (Big Five): แบบจำลองลักษณะนิสัยห้าองค์ประกอบในจิตวิทยาเชิงประจักษ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "psy-confirmation-bias",
+   "title": "อคติยืนยันความเชื่อ (Confirmation Bias): กลไกการคัดกรองข้อมูลเพื่อปกป้องสมมติฐานเดิม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "psy-defense-mechanisms",
+   "title": "กลไกป้องกันตัวทางจิต (Defense Mechanisms): ยุทธวิธีไร้สำนึกเพื่อลดความวิตกกังวลของอีโก้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "psychosocial-stages",
+   "title": "ขั้นพัฒนาการทางจิตสังคม (Psychosocial Stages): วิกฤตการณ์แปดระยะของอัตลักษณ์ตลอดช่วงชีวิต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "qualia",
+   "title": "ควอเลีย (Qualia): คุณภาพเชิงอัตวิสัยของประสบการณ์ตรง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "readiness-potential",
+   "title": "ศักย์ความพร้อม (Readiness Potential): สัญญาณไฟฟ้าสมองก่อนการรับรู้เจตจำนงเสรี",
+   "contentType": "concept"
+  },
+  {
+   "slug": "reappraisal",
+   "title": "การตีความใหม่ (Reappraisal): กลยุทธ์การกำกับอารมณ์ด้วยการปรับกรอบความหมาย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rebuttal",
+   "title": "เงื่อนไขข้อโต้แย้ง (Rebuttal): ขอบเขตข้อยกเว้นที่ทำให้ข้อสรุปของการอ้างเหตุผลสิ้นผล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "reconstructive-memory",
+   "title": "ความทรงจำเชิงสร้างใหม่ (Reconstructive Memory): การประกอบสร้างอดีตผ่านสกีมาและความคาดหวัง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "reductionism",
+   "title": "การลดทอน (Reductionism): การอธิบายปรากฏการณ์ซับซ้อนด้วยหน่วยย่อยพื้นฐานที่สุด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "relationism",
+   "title": "ความสัมพันธ์นิยม (Relationism): ความรู้เชิงสังคมที่สัมพันธ์กับตำแหน่งแห่งที่ทางประวัติศาสตร์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "repetition-compulsion",
+   "title": "แรงผลักดันให้ทำซ้ำ (Repetition Compulsion): การหวนคืนสู่ความเจ็บปวดเดิมในระดับไร้สำนึก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "repression",
+   "title": "การเก็บกด (Repression): กลไกป้องกันตัวระดับไร้สำนึกที่ผลักความเจ็บปวดออกจากสายตา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "resentment",
+   "title": "ความขุ่นเคือง (Resentment): กิเลสหลักแห่งการกดข่มความโกรธในนพลักษณ์ลักษณ์ 1",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-anaphora",
+   "title": "โวหารซ้ำต้นประโยค (Anaphora): จังหวะย้ำคำเพื่อปลุกเร้าอารมณ์และความทรงจำ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-antithesis",
+   "title": "ปฏิพากย์คู่ขนาน (Antithesis): โครงสร้างประโยคคู่ต่างเพื่อขับเน้นความหมาย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-cda",
+   "title": "วาทกรรมวิเคราะห์เชิงวิพากษ์ (Critical Discourse Analysis): การถอดรหัสอำนาจที่ซ่อนในภาษา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-dialogism",
+   "title": "ภาวะเสวนา (Dialogism): พหุเสียงของความหมายและการฟังที่เปิดพื้นที่ให้อีกฝ่าย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-doublespeak",
+   "title": "ภาษาสองนัยเพื่อฟอกขาว (Doublespeak): ศิลปะการพูดเพื่อบดบังความจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-dynamic-equivalence",
+   "title": "สมมูลเชิงหน้าที่ (Dynamic Equivalence): การแปลที่มุ่งสร้างผลกระทบเทียบเท่าในใจผู้อ่าน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-euphemism",
+   "title": "คำสุภาพเลี่ยงความจริง (Euphemism): เส้นแบ่งระหว่างมารยาททางสังคมกับการบิดเบือน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-formal-equivalence",
+   "title": "สมมูลเชิงรูป (Formal Equivalence): การแปลที่รักษาโครงสร้างและร่องรอยต้นฉบับ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-multimodality",
+   "title": "การสื่อสารพหุลักษณ์ (Multimodality): การสร้างความหมายผ่านระบบสัญญะหลากช่องทาง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-nominalization",
+   "title": "การแปลงกริยาเป็นคำนาม (Nominalization): กลวิธีทางไวยากรณ์ที่ทำให้ผู้กระทำล่องหน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-pathos",
+   "title": "พาธอส (Pathos): พลังแห่งอารมณ์ในวาทศิลป์และเส้นแบ่งจากการปั่นกระแส",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-register",
+   "title": "ระดับภาษา (Register): การปรับโทนเสียงและศัพท์ตามบริบทสังคม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-thai-prosody",
+   "title": "จังหวะเสียงในภาษาไทย (Thai Prosody): ดนตรีแห่งวรรณยุกต์ คำเป็นคำตาย และจังหวะอ่าน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-topic-comment",
+   "title": "หัวเรื่องและความเห็น (Topic-Comment): โครงสร้างประโยคธรรมชาติของภาษาไทย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rhe-visual-ethos",
+   "title": "ความน่าเชื่อถือทางสายตา (Visual Ethos): การสร้างอำนาจและตัวตนผ่านการออกแบบ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rigid-designator",
+   "title": "ตัวชี้บ่งคงรูป (Rigid Designator): ชื่อเฉพาะกับการอ้างถึงข้ามโลกที่เป็นไปได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "rites-of-passage",
+   "title": "พิธีกรรมเปลี่ยนผ่าน (Rites of Passage): โครงสร้างทางสังคมของการย้ายสถานะ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "russells-paradox",
+   "title": "ปฏิทรรศน์ของรัสเซลล์ (Russell's Paradox): รอยร้าวในรากฐานทฤษฎีเซต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sati",
+   "title": "สติ (Sati): การระลึกรู้ตามความเป็นจริงเทียบกับการหลีกหนีทางจิตวิญญาณ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "satisficing",
+   "title": "การเลือกแบบพอใจ (Satisficing): เหตุใดผู้ตัดสินใจจึงหยุดเมื่อพบทางเลือกที่ดีพอ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "scapegoat",
+   "title": "กลไกแพะรับบาป (Scapegoat Mechanism): ความรุนแรงร่วมเพื่อกอบกู้ความเป็นหนึ่งเดียว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "schema",
+   "title": "กรอบความรู้เดิม (Schema): โครงสร้างความจำที่จัดระเบียบและประกอบสร้างอดีต",
+   "contentType": "concept"
+  },
+  {
+   "slug": "secondary-qualities",
+   "title": "คุณสมบัติทุติยภูมิ (Secondary Qualities): สี กลิ่น และรสในมุมมองญาณวิทยาของล็อก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "secure-base",
+   "title": "ฐานที่มั่นคง (Secure Base): จุดเริ่มต้นของความกล้าสำรวจโลกในทฤษฎีความผูกพัน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "selective-attention",
+   "title": "แบบจำลองตัวกรองความใส่ใจ (Selective Attention): สมองคัดเลือกข้อมูลท่ามกลางสิ่งเร้ามหาศาลอย่างไร",
+   "contentType": "concept"
+  },
+  {
+   "slug": "self-determination",
+   "title": "ทฤษฎีการกำหนดตนเอง (Self-Determination Theory): แรงจูงใจภายในและความต้องการพื้นฐานสามประการ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "self-preservation",
+   "title": "สัญชาตญาณการดำรงชีพ (Self-Preservation): แรงขับเคลื่อนพื้นฐานเพื่อความอยู่รอดในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "self-reference",
+   "title": "ปฏิทรรศน์แห่งการอ้างอิงตัวเอง (Self-Reference): เมื่อระบบภาษาและตรรกะหันกลับมามองตนเอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sexual-instinct",
+   "title": "สัญชาตญาณสัมพันธ์เชิงลึก (Sexual Instinct): แรงขับแห่งความเข้มข้นและแรงดึงดูดในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "silence",
+   "title": "ความเงียบงัน (Silence): พื้นที่ว่างทางวาทศิลป์และสุนทรียศาสตร์แห่งการไม่เอ่ย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sisyphus",
+   "title": "ซิซิฟัส (Sisyphus): ตำนานแห่งการกบฏและเสรีภาพท่ามกลางความไร้สาระ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "soc-stereotypes",
+   "title": "ภาพเหมารวม (Stereotypes): ภาพจำในหัวที่กำหนดการรับรู้และการสื่อสารมวลชน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "social-capital",
+   "title": "ทุนทางสังคม (Social Capital): เครือข่ายความไว้วางใจที่ขับเคลื่อนความร่วมมือ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "social-construction",
+   "title": "การสร้างความจริงทางสังคม (Social Construction): เมื่อข้อตกลงร่วมกลายเป็นธรรมชาติ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "social-identity",
+   "title": "ทฤษฎีอัตลักษณ์ทางสังคม (Social Identity): กลไกการแบ่งฝ่ายและการสร้างคุณค่าผ่านกลุ่ม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "social-instinct",
+   "title": "สัญชาตญาณทางสังคม (Social Instinct): แรงขับแห่งการอยู่รอดผ่านฝูงและลำดับชั้น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sociological-imagination",
+   "title": "จินตนาการทางสังคมวิทยา (Sociological Imagination): การเชื่อมโยงปัญหาส่วนตัวเข้ากับโครงสร้างประวัติศาสตร์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sociology-of-knowledge",
+   "title": "สังคมวิทยาแห่งความรู้ (Sociology of Knowledge): รากฐานทางสังคมและอุดมการณ์ของความคิด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "socratic-elenchus",
+   "title": "วิธีย้อนถามแบบโสเครติส (Socratic Elenchus): การทดสอบความเชื่อผ่านความขัดแย้งในตนเอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "socratic-irony",
+   "title": "ความย้อนแย้งแบบโสเครติส (Socratic Irony): ศิลปะแห่งการถ่อมตนทางปัญญาเพื่อเปิดโปงมายาคติ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "somatic-marker",
+   "title": "สมมติฐานตัวบ่งชี้ทางกาย (Somatic Marker): อารมณ์และร่างกายในฐานะเข็มทิศการตัดสินใจ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sorites-paradox",
+   "title": "ปริศนากองทราย (Sorites Paradox): ขีดจำกัดของตรรกะสองค่าต่อความคลุมเครือของภาษา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "speech-act",
+   "title": "วัจนกรรม (Speech Act): เมื่อคำพูดไม่ได้แค่บรรยายโลกแต่ลงมือกระทำ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "split-brain",
+   "title": "ภาวะสมองแยกซีก (Split-Brain): เมื่อสะพานเชื่อมสมองสองซีกถูกตัดขาด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "splitting",
+   "title": "กลไกแบ่งขั้ว (Splitting): การแยกขาดความดีและเลวในโลกภายใน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "steelmanning",
+   "title": "การปั้นหุ่นเหล็ก (Steelmanning): การตีความข้อโต้แย้งของฝ่ายตรงข้ามให้แข็งแกร่งที่สุด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "structural-violence",
+   "title": "ความรุนแรงเชิงโครงสร้าง (Structural Violence): ความอยุติธรรมที่ฝังตัวในระบบ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "subjective-character",
+   "title": "ลักษณะอัตวิสัยของประสบการณ์ (Subjective Character of Experience): มุมมองบุคคลที่หนึ่ง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sublimation",
+   "title": "การระเหิด (Sublimation): การแปรรูปแรงขับดิบสู่พลังสร้างสรรค์ทางสังคม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "substance-dualism",
+   "title": "ทวินิยมเชิงสารัตถะ (Substance Dualism): กายกับจิตในฐานะสองความจริงที่แยกขาด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "subtext",
+   "title": "ความหมายแฝงใต้บรรทัด (Subtext): สิ่งที่สื่อสารโดยไม่ต้องเอ่ยออกมา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "sunnata",
+   "title": "สุญญตา (Sunnata): ความว่างจากแก่นสารที่ดำรงอยู่ได้โดยลำพัง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "suppression",
+   "title": "การสะกดกลั้น (Suppression): ทักษะชะลออารมณ์อย่างรู้ตัวในระดับวุฒิภาวะ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "surveillance-capitalism",
+   "title": "ทุนนิยมสอดส่อง (Surveillance Capitalism): เศรษฐกิจแห่งการสกัดข้อมูลพฤติกรรม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "syntax-semantics",
+   "title": "วากยสัมพันธ์กับอรรถศาสตร์ (Syntax and Semantics): กฎรูปสัญลักษณ์กับความเข้าใจความหมาย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "tabula-rasa",
+   "title": "กระดาษขาวที่ว่างเปล่า (Tabula Rasa): รากฐานประจักษ์นิยมของจอห์น ล็อก",
+   "contentType": "concept"
+  },
+  {
+   "slug": "teleological-suspension",
+   "title": "การระงับทางจริยธรรมเชิงจุดมุ่งหมาย (Teleological Suspension of the Ethical): ความศรัทธาเหนือเหตุผลสากล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "thaumazein",
+   "title": "ธอมาเซอิน (Thaumazein): ความพิศวงในฐานะจุดเริ่มต้นของปรัชญา",
+   "contentType": "concept"
+  },
+  {
+   "slug": "the-absurd",
+   "title": "ภาวะไร้สาระ (The Absurd): แรงปะทะระหว่างความโหยหาความหมายกับความเงียบงันของจักรวาล",
+   "contentType": "concept"
+  },
+  {
+   "slug": "theodicy",
+   "title": "เทววิทยาแก้ต่าง (Theodicy): ความพยายามปกป้องความดีงามของพระเจ้าท่ามกลางความทุกข์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "theory-of-forms",
+   "title": "ทฤษฎีแบบ (Theory of Forms): โลกแห่งความจริงแท้เบื้องหลังเงาของประสาทสัมผัส",
+   "contentType": "concept"
+  },
+  {
+   "slug": "three-centers",
+   "title": "ศูนย์ปัญญาทั้งสาม (Three Centers of Intelligence): โครงสร้างการรับรู้และแรงขับในนพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "tight-culture",
+   "title": "วัฒนธรรมกฎเข้ม (Tight Culture): แรงกดดันทางนิเวศวิทยาที่สร้างบรรทัดฐานอันเคร่งครัด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "token-identity-theory",
+   "title": "ทฤษฎีเอกลักษณ์เชิงหน่วย (Token Identity Theory): ความสอดคล้องเฉพาะคราวระหว่างจิตกับสมอง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "toulmin-model",
+   "title": "ตัวแบบของทูลมิน (Toulmin Model): โครงสร้างหกส่วนของการให้เหตุผลในชีวิตจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "tragedy-of-commons",
+   "title": "โศกนาฏกรรมของทรัพยากรส่วนรวม (Tragedy of the Commons): เมื่อเหตุผลส่วนบุคคลทำลายผลประโยชน์ร่วมกัน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "trait-continuum",
+   "title": "ลักษณะนิสัยเชิงเส้นต่อเนื่อง (Trait Continuum): การวัดบุคลิกภาพแบบมิติแทนการแบ่งกล่องตายตัว",
+   "contentType": "concept"
+  },
+  {
+   "slug": "transference",
+   "title": "การถ่ายโอนความรู้สึก (Transference): การฉายภาพอดีตลงบนความสัมพันธ์ปัจจุบัน",
+   "contentType": "concept"
+  },
+  {
+   "slug": "transitional-object",
+   "title": "วัตถุเปลี่ยนผ่าน (Transitional Object): สะพานจากความพึ่งพิงแม่สู่โลกแห่งความเป็นจริง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "true-self",
+   "title": "ตัวตนแท้จริง (True Self): ชีวิตชีวาที่งอกงามจากสภาพแวดล้อมที่ปลอดภัย",
+   "contentType": "concept"
+  },
+  {
+   "slug": "type-9",
+   "title": "ลักษณ์ 9 (Type 9): ผู้ประสานไมตรีและกลไกความเฉื่อยชาทางจิตวิญญาณ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "type-identity-theory",
+   "title": "ทฤษฎีเอกลักษณ์เชิงประเภท (Type Identity Theory): เมื่อสภาวะจิตคือสภาวะสมองแบบหนึ่งต่อหนึ่ง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "type1",
+   "title": "ลักษณ์ 1 (Type 1): โครงสร้างนักปฏิรูปผู้ยึดมั่นความถูกต้องและความสมบูรณ์แบบ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "type2",
+   "title": "ลักษณ์ 2 (Type 2): โครงสร้างผู้ให้ที่แสวงหาคุณค่าผ่านความจำเป็นของผู้อื่น",
+   "contentType": "concept"
+  },
+  {
+   "slug": "type3",
+   "title": "ลักษณ์ 3 (Type 3): โครงสร้างนักแสดงผู้หลอมรวมตัวตนเข้ากับความสำเร็จและภาพลักษณ์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "tyranny-of-should",
+   "title": "ทรราชย์แห่งคำว่าควร (Tyranny of the Should): คำสั่งเผด็จการจากตัวตนในอุดมคติ",
+   "contentType": "concept"
+  },
+  {
+   "slug": "ultimate-concern",
+   "title": "ความห่วงใยสูงสุด (Ultimate Concern): แกนกลางแห่งศรัทธาและการแสวงหาความหมายของติลลิค",
+   "contentType": "concept"
+  },
+  {
+   "slug": "unconscious",
+   "title": "จิตไร้สำนึก (Unconscious): พื้นที่พลวัตเบื้องหลังการรับรู้และพฤติกรรม",
+   "contentType": "concept"
+  },
+  {
+   "slug": "vagueness",
+   "title": "ความคลุมเครือเชิงขอบเขต (Vagueness): ปฏิทรรศน์กองทรายและขีดจำกัดของตรรกะสองค่า",
+   "contentType": "concept"
+  },
+  {
+   "slug": "vanity",
+   "title": "ความหลงใหลในภาพลักษณ์ (Vanity): กิเลสหลักแห่งการลวงตนในนพลักษณ์ลักษณ์ 3",
+   "contentType": "concept"
+  },
+  {
+   "slug": "variable-reinforcement",
+   "title": "การเสริมแรงแบบอัตราส่วนแปรผัน (Variable Reinforcement): กลไกสร้างพฤติกรรมเสพติดจากรางวัลที่คาดเดาไม่ได้",
+   "contentType": "concept"
+  },
+  {
+   "slug": "veil-of-ignorance",
+   "title": "ม่านแห่งความไม่รู้ (Veil of Ignorance): การทดลองทางความคิดเพื่อออกแบบความยุติธรรมที่เป็นกลาง",
+   "contentType": "concept"
+  },
+  {
+   "slug": "warrant",
+   "title": "หลักเชื่อมโยง (Warrant): สะพานตรรกะที่รับรองการก้าวกระโดดจากหลักฐานสู่ข้อสรุป",
+   "contentType": "concept"
+  },
+  {
+   "slug": "weird",
+   "title": "WEIRD: อคติจากกลุ่มตัวอย่างตะวันตกที่ถูกเหมารวมเป็นธรรมชาติสากลของมนุษย์",
+   "contentType": "concept"
+  },
+  {
+   "slug": "working-memory",
+   "title": "ความจำใช้งาน (Working Memory): พื้นที่ทำงานชั่วคราวของสมองที่มีความจุจำกัด",
+   "contentType": "concept"
+  },
+  {
+   "slug": "wu-wei",
+   "title": "อู๋เหวย (Wu Wei): การกระทำที่สอดประสานกับกระแสธรรมชาติโดยไร้แรงฝืนของอัตตา",
+   "contentType": "concept"
   }
  ],
  "edges": [
@@ -3511,6 +5341,5601 @@
   {
    "from": "pom-color-ontology-synthesis",
    "to": "pom-panpsychism-revival",
+   "type": "related"
+  },
+  {
+   "from": "ability-hypothesis",
+   "to": "qualia",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "ability-hypothesis",
+   "to": "knowledge-argument",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "ability-hypothesis",
+   "to": "phenomenal-experience",
+   "type": "related"
+  },
+  {
+   "from": "access-consciousness",
+   "to": "global-workspace",
+   "type": "related"
+  },
+  {
+   "from": "access-consciousness",
+   "to": "phenomenal-experience",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "access-consciousness",
+   "to": "functionalism",
+   "type": "related"
+  },
+  {
+   "from": "allostasis",
+   "to": "suppression",
+   "type": "related"
+  },
+  {
+   "from": "allostasis",
+   "to": "constructed-emotion",
+   "type": "related"
+  },
+  {
+   "from": "allostasis",
+   "to": "cognitive-load",
+   "type": "related"
+  },
+  {
+   "from": "amor-fati",
+   "to": "phi-stoic-control",
+   "type": "part-of"
+  },
+  {
+   "from": "amor-fati",
+   "to": "phi-nietzsche-ressentiment",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "amor-fati",
+   "to": "eudaimonia",
+   "type": "related"
+  },
+  {
+   "from": "anatta",
+   "to": "atman",
+   "type": "contrasts"
+  },
+  {
+   "from": "anatta",
+   "to": "atta",
+   "type": "contrasts"
+  },
+  {
+   "from": "anatta",
+   "to": "paticcasamuppada",
+   "type": "related"
+  },
+  {
+   "from": "anatta",
+   "to": "ego",
+   "type": "distinguishes"
+  },
+  {
+   "from": "anima",
+   "to": "animus",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "anima",
+   "to": "psa-anima-animus",
+   "type": "part-of"
+  },
+  {
+   "from": "anima",
+   "to": "shadow",
+   "type": "related"
+  },
+  {
+   "from": "anima",
+   "to": "individuation",
+   "type": "prerequisite"
+  },
+  {
+   "from": "animus",
+   "to": "anima",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "animus",
+   "to": "psa-anima-animus",
+   "type": "part-of"
+  },
+  {
+   "from": "animus",
+   "to": "persona",
+   "type": "related"
+  },
+  {
+   "from": "animus",
+   "to": "individuation",
+   "type": "prerequisite"
+  },
+  {
+   "from": "anomie",
+   "to": "soc-anomie-suicide",
+   "type": "source-of"
+  },
+  {
+   "from": "anomie",
+   "to": "soc-iron-cage-rationalization",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "anomie",
+   "to": "soc-trust-social-capital",
+   "type": "related"
+  },
+  {
+   "from": "anomie",
+   "to": "social-construction",
+   "type": "related"
+  },
+  {
+   "from": "apophatic-theology",
+   "to": "the-apophatic-via-negativa",
+   "type": "part-of"
+  },
+  {
+   "from": "apophatic-theology",
+   "to": "the-mysterium-tremendum",
+   "type": "related"
+  },
+  {
+   "from": "apophatic-theology",
+   "to": "mystical-experience",
+   "type": "related"
+  },
+  {
+   "from": "apophatic-theology",
+   "to": "the-atman-vs-anatta",
+   "type": "related"
+  },
+  {
+   "from": "aporia",
+   "to": "phi-wonder-aporia",
+   "type": "part-of"
+  },
+  {
+   "from": "aporia",
+   "to": "socratic-elenchus",
+   "type": "source-of"
+  },
+  {
+   "from": "aporia",
+   "to": "elenchus",
+   "type": "related"
+  },
+  {
+   "from": "aporia",
+   "to": "dialectic",
+   "type": "related"
+  },
+  {
+   "from": "argument-mapping",
+   "to": "log-argument-mapping",
+   "type": "part-of"
+  },
+  {
+   "from": "argument-mapping",
+   "to": "log-validity-vs-truth",
+   "type": "related"
+  },
+  {
+   "from": "argument-mapping",
+   "to": "log-soundness",
+   "type": "related"
+  },
+  {
+   "from": "argument-mapping",
+   "to": "working-memory",
+   "type": "related"
+  },
+  {
+   "from": "atman",
+   "to": "anatta",
+   "type": "contrasts"
+  },
+  {
+   "from": "atman",
+   "to": "self",
+   "type": "related"
+  },
+  {
+   "from": "atman",
+   "to": "atta",
+   "type": "related"
+  },
+  {
+   "from": "atman",
+   "to": "the-atman-vs-anatta",
+   "type": "related"
+  },
+  {
+   "from": "atta",
+   "to": "anatta",
+   "type": "contrasts"
+  },
+  {
+   "from": "atta",
+   "to": "ego",
+   "type": "distinguishes"
+  },
+  {
+   "from": "atta",
+   "to": "idealized-self",
+   "type": "related"
+  },
+  {
+   "from": "atta",
+   "to": "atman",
+   "type": "related"
+  },
+  {
+   "from": "attention-economy",
+   "to": "soc-attention-economy",
+   "type": "part-of"
+  },
+  {
+   "from": "attention-economy",
+   "to": "surveillance-capitalism",
+   "type": "related"
+  },
+  {
+   "from": "attention-economy",
+   "to": "bounded-rationality",
+   "type": "prerequisite"
+  },
+  {
+   "from": "attention-economy",
+   "to": "selective-attention",
+   "type": "related"
+  },
+  {
+   "from": "authenticity",
+   "to": "dasein",
+   "type": "part-of"
+  },
+  {
+   "from": "authenticity",
+   "to": "phi-heidegger-dasein",
+   "type": "part-of"
+  },
+  {
+   "from": "authenticity",
+   "to": "bad-faith",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "authenticity",
+   "to": "true-self",
+   "type": "related"
+  },
+  {
+   "from": "axial-age",
+   "to": "the-axial-age-shift",
+   "type": "part-of"
+  },
+  {
+   "from": "axial-age",
+   "to": "the-sacred-profane",
+   "type": "related"
+  },
+  {
+   "from": "axial-age",
+   "to": "the-cognitive-science-religion",
+   "type": "related"
+  },
+  {
+   "from": "axial-age",
+   "to": "collective-memory",
+   "type": "related"
+  },
+  {
+   "from": "axis-mundi",
+   "to": "the-sacred-profane",
+   "type": "part-of"
+  },
+  {
+   "from": "axis-mundi",
+   "to": "the-ritual-liminality",
+   "type": "related"
+  },
+  {
+   "from": "axis-mundi",
+   "to": "liminality",
+   "type": "related"
+  },
+  {
+   "from": "axis-mundi",
+   "to": "the-mysterium-tremendum",
+   "type": "related"
+  },
+  {
+   "from": "bad-faith",
+   "to": "phi-sartre-bad-faith",
+   "type": "part-of"
+  },
+  {
+   "from": "bad-faith",
+   "to": "authenticity",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "bad-faith",
+   "to": "persona",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "bad-faith",
+   "to": "false-self",
+   "type": "related"
+  },
+  {
+   "from": "baqa",
+   "to": "fana",
+   "type": "prerequisite"
+  },
+  {
+   "from": "baqa",
+   "to": "the-sufi-ego-annihilation",
+   "type": "part-of"
+  },
+  {
+   "from": "baqa",
+   "to": "nafs",
+   "type": "related"
+  },
+  {
+   "from": "baqa",
+   "to": "mystical-experience",
+   "type": "related"
+  },
+  {
+   "from": "base-rate-neglect",
+   "to": "beh-two-systems",
+   "type": "prerequisite"
+  },
+  {
+   "from": "base-rate-neglect",
+   "to": "bounded-rationality",
+   "type": "related"
+  },
+  {
+   "from": "base-rate-neglect",
+   "to": "beh-base-rate-neglect",
+   "type": "related"
+  },
+  {
+   "from": "basic-anxiety",
+   "to": "psa-horney-neurotic-needs",
+   "type": "source-of"
+  },
+  {
+   "from": "basic-anxiety",
+   "to": "horney-trends",
+   "type": "source-of"
+  },
+  {
+   "from": "basic-anxiety",
+   "to": "secure-base",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "bat-subjectivity",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "bat-subjectivity",
+   "to": "pom-bat-subjectivity",
+   "type": "related"
+  },
+  {
+   "from": "bat-subjectivity",
+   "to": "pom-hard-problem-qualia",
+   "type": "related"
+  },
+  {
+   "from": "beh-cognitive-dissonance",
+   "to": "per-fear-appeals-eppm",
+   "type": "used-in"
+  },
+  {
+   "from": "beh-cognitive-dissonance",
+   "to": "cognitive-dissonance",
+   "type": "related"
+  },
+  {
+   "from": "beh-cognitive-dissonance",
+   "to": "psy-cognitive-dissonance",
+   "type": "related"
+  },
+  {
+   "from": "beh-halo-effect",
+   "to": "per-liking-similarity",
+   "type": "used-in"
+  },
+  {
+   "from": "beh-halo-effect",
+   "to": "per-liking",
+   "type": "related"
+  },
+  {
+   "from": "beh-halo-effect",
+   "to": "beh-two-systems",
+   "type": "prerequisite"
+  },
+  {
+   "from": "beh-loss-aversion",
+   "to": "per-scarcity-reactance",
+   "type": "used-in"
+  },
+  {
+   "from": "beh-loss-aversion",
+   "to": "beh-prospect-loss-aversion",
+   "type": "related"
+  },
+  {
+   "from": "beh-loss-aversion",
+   "to": "per-scarcity",
+   "type": "related"
+  },
+  {
+   "from": "behavioral-genetics",
+   "to": "beh-behavioral-genetics",
+   "type": "related"
+  },
+  {
+   "from": "behavioral-genetics",
+   "to": "enn-psychometrics",
+   "type": "related"
+  },
+  {
+   "from": "bi-logic",
+   "to": "psa-unconscious-logic",
+   "type": "related"
+  },
+  {
+   "from": "bi-logic",
+   "to": "unconscious",
+   "type": "part-of"
+  },
+  {
+   "from": "bivalence",
+   "to": "log-fuzzy-vagueness",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "bivalence",
+   "to": "fuzzy-logic",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "bivalence",
+   "to": "vagueness",
+   "type": "related"
+  },
+  {
+   "from": "bounded-rationality",
+   "to": "beh-two-systems",
+   "type": "related"
+  },
+  {
+   "from": "bounded-rationality",
+   "to": "cognitive-load",
+   "type": "related"
+  },
+  {
+   "from": "bounded-rationality",
+   "to": "beh-bounded-rationality",
+   "type": "related"
+  },
+  {
+   "from": "bounded-rationality",
+   "to": "nudge",
+   "type": "related"
+  },
+  {
+   "from": "bystander-effect",
+   "to": "beh-bystander-diffusion",
+   "type": "related"
+  },
+  {
+   "from": "bystander-effect",
+   "to": "beh-social-proof-conformity",
+   "type": "prerequisite"
+  },
+  {
+   "from": "bystander-effect",
+   "to": "per-social-proof-uncertainty",
+   "type": "related"
+  },
+  {
+   "from": "calibration",
+   "to": "psy-metacognition-calibration",
+   "type": "related"
+  },
+  {
+   "from": "calibration",
+   "to": "metacognition",
+   "type": "part-of"
+  },
+  {
+   "from": "campbell-law",
+   "to": "beh-goodhart-law-metrics",
+   "type": "related"
+  },
+  {
+   "from": "campbell-law",
+   "to": "goodhart-law",
+   "type": "related"
+  },
+  {
+   "from": "cartesian-dualism",
+   "to": "substance-dualism",
+   "type": "is-subtype-of"
+  },
+  {
+   "from": "cartesian-dualism",
+   "to": "cogito",
+   "type": "builds-on"
+  },
+  {
+   "from": "cartesian-dualism",
+   "to": "mind-body-problem",
+   "type": "leads-to"
+  },
+  {
+   "from": "causal-closure",
+   "to": "causal-exclusion",
+   "type": "leads-to"
+  },
+  {
+   "from": "causal-closure",
+   "to": "cartesian-dualism",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "causal-closure",
+   "to": "mind-body-problem",
+   "type": "explains"
+  },
+  {
+   "from": "causal-exclusion",
+   "to": "causal-closure",
+   "type": "depends-on"
+  },
+  {
+   "from": "causal-exclusion",
+   "to": "mind-body-problem",
+   "type": "explains"
+  },
+  {
+   "from": "causal-exclusion",
+   "to": "token-identity-theory",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "change-talk",
+   "to": "motivational-interviewing",
+   "type": "is-core-mechanism-of"
+  },
+  {
+   "from": "change-talk",
+   "to": "cognitive-dissonance",
+   "type": "builds-on"
+  },
+  {
+   "from": "change-talk",
+   "to": "per-motivational-interviewing",
+   "type": "explored-in"
+  },
+  {
+   "from": "character",
+   "to": "passion",
+   "type": "related"
+  },
+  {
+   "from": "character",
+   "to": "fixation",
+   "type": "related"
+  },
+  {
+   "from": "character",
+   "to": "enneagram",
+   "type": "part-of"
+  },
+  {
+   "from": "character",
+   "to": "horney-trends",
+   "type": "related"
+  },
+  {
+   "from": "chinese-room",
+   "to": "syntax-semantics",
+   "type": "depends-on"
+  },
+  {
+   "from": "chinese-room",
+   "to": "computational-mind",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "chinese-room",
+   "to": "intentionality",
+   "type": "explains"
+  },
+  {
+   "from": "chunking",
+   "to": "working-memory",
+   "type": "is-mechanism-of"
+  },
+  {
+   "from": "chunking",
+   "to": "cognitive-load",
+   "type": "reduces"
+  },
+  {
+   "from": "chunking",
+   "to": "schema",
+   "type": "depends-on"
+  },
+  {
+   "from": "cogito",
+   "to": "methodic-doubt",
+   "type": "results-from"
+  },
+  {
+   "from": "cogito",
+   "to": "cartesian-dualism",
+   "type": "leads-to"
+  },
+  {
+   "from": "cogito",
+   "to": "phi-descartes-doubt",
+   "type": "explored-in"
+  },
+  {
+   "from": "cognitive-appraisal",
+   "to": "reappraisal",
+   "type": "enables"
+  },
+  {
+   "from": "cognitive-appraisal",
+   "to": "constructed-emotion",
+   "type": "connects-to"
+  },
+  {
+   "from": "cognitive-appraisal",
+   "to": "psy-emotion-appraisal",
+   "type": "explored-in"
+  },
+  {
+   "from": "cognitive-dissonance",
+   "to": "motivated-reasoning",
+   "type": "drives"
+  },
+  {
+   "from": "cognitive-dissonance",
+   "to": "psy-confirmation-bias",
+   "type": "reinforces"
+  },
+  {
+   "from": "cognitive-dissonance",
+   "to": "psy-cognitive-dissonance",
+   "type": "explored-in"
+  },
+  {
+   "from": "cognitive-function",
+   "to": "easy-problems",
+   "type": "is-subject-of"
+  },
+  {
+   "from": "cognitive-function",
+   "to": "hard-problem",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "cognitive-function",
+   "to": "access-consciousness",
+   "type": "aligns-with"
+  },
+  {
+   "from": "cognitive-load",
+   "to": "working-memory",
+   "type": "constrained-by"
+  },
+  {
+   "from": "cognitive-load",
+   "to": "chunking",
+   "type": "mitigated-by"
+  },
+  {
+   "from": "cognitive-load",
+   "to": "psy-working-memory-limits",
+   "type": "explored-in"
+  },
+  {
+   "from": "collective-memory",
+   "to": "cultural-memory",
+   "type": "branches-into"
+  },
+  {
+   "from": "collective-memory",
+   "to": "social-identity",
+   "type": "constructs"
+  },
+  {
+   "from": "collective-memory",
+   "to": "soc-collective-memory",
+   "type": "explored-in"
+  },
+  {
+   "from": "color-relationalism",
+   "to": "pom-color-ontology-synthesis",
+   "type": "part-of"
+  },
+  {
+   "from": "color-relationalism",
+   "to": "qualia",
+   "type": "related-to"
+  },
+  {
+   "from": "color-relationalism",
+   "to": "subjective-character",
+   "type": "related-to"
+  },
+  {
+   "from": "combination-problem",
+   "to": "panpsychism",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "combination-problem",
+   "to": "pom-panpsychism-revival",
+   "type": "part-of"
+  },
+  {
+   "from": "combination-problem",
+   "to": "phenomenal-experience",
+   "type": "related-to"
+  },
+  {
+   "from": "communitas",
+   "to": "liminality",
+   "type": "leads-to"
+  },
+  {
+   "from": "communitas",
+   "to": "the-ritual-liminality",
+   "type": "part-of"
+  },
+  {
+   "from": "communitas",
+   "to": "the-sacred-profane",
+   "type": "related-to"
+  },
+  {
+   "from": "compatibilism",
+   "to": "pom-free-will-libet",
+   "type": "related-to"
+  },
+  {
+   "from": "compatibilism",
+   "to": "free-will-defense",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "compatibilism",
+   "to": "self-determination",
+   "type": "related-to"
+  },
+  {
+   "from": "completeness",
+   "to": "consistency",
+   "type": "related-to"
+  },
+  {
+   "from": "completeness",
+   "to": "incompleteness-theorem",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "completeness",
+   "to": "log-godel-incompleteness",
+   "type": "part-of"
+  },
+  {
+   "from": "complex",
+   "to": "psa-jung-complexes",
+   "type": "part-of"
+  },
+  {
+   "from": "complex",
+   "to": "unconscious",
+   "type": "part-of"
+  },
+  {
+   "from": "complex",
+   "to": "ego",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "complex",
+   "to": "shadow",
+   "type": "related-to"
+  },
+  {
+   "from": "computational-mind",
+   "to": "functionalism",
+   "type": "part-of"
+  },
+  {
+   "from": "computational-mind",
+   "to": "pom-functionalism-turing",
+   "type": "related-to"
+  },
+  {
+   "from": "computational-mind",
+   "to": "mind-body-problem",
+   "type": "related-to"
+  },
+  {
+   "from": "consistency",
+   "to": "completeness",
+   "type": "related-to"
+  },
+  {
+   "from": "consistency",
+   "to": "incompleteness-theorem",
+   "type": "related-to"
+  },
+  {
+   "from": "consistency",
+   "to": "log-validity-vs-truth",
+   "type": "related-to"
+  },
+  {
+   "from": "conspicuous-consumption",
+   "to": "costly-signaling",
+   "type": "part-of"
+  },
+  {
+   "from": "conspicuous-consumption",
+   "to": "beh-status-signaling",
+   "type": "part-of"
+  },
+  {
+   "from": "constructed-emotion",
+   "to": "cognitive-appraisal",
+   "type": "related-to"
+  },
+  {
+   "from": "constructed-emotion",
+   "to": "psy-emotion-appraisal",
+   "type": "related-to"
+  },
+  {
+   "from": "constructed-emotion",
+   "to": "reappraisal",
+   "type": "leads-to"
+  },
+  {
+   "from": "consubstantiality",
+   "to": "identification",
+   "type": "part-of"
+  },
+  {
+   "from": "consubstantiality",
+   "to": "rhe-burke-identification",
+   "type": "part-of"
+  },
+  {
+   "from": "consubstantiality",
+   "to": "persuasion",
+   "type": "leads-to"
+  },
+  {
+   "from": "contingent-truth",
+   "to": "necessary-truth",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "contingent-truth",
+   "to": "possible-worlds",
+   "type": "part-of"
+  },
+  {
+   "from": "contingent-truth",
+   "to": "modal-logic",
+   "type": "part-of"
+  },
+  {
+   "from": "contingent-truth",
+   "to": "log-modal-possibility",
+   "type": "related-to"
+  },
+  {
+   "from": "conversational-implicature",
+   "to": "cooperative-principle",
+   "type": "prerequisite"
+  },
+  {
+   "from": "conversational-implicature",
+   "to": "rhe-grice-implicature",
+   "type": "part-of"
+  },
+  {
+   "from": "conversational-implicature",
+   "to": "rhe-subtext-silence",
+   "type": "related"
+  },
+  {
+   "from": "conversational-implicature",
+   "to": "rhe-speech-act-theory",
+   "type": "related"
+  },
+  {
+   "from": "cooperative-principle",
+   "to": "conversational-implicature",
+   "type": "source-of"
+  },
+  {
+   "from": "cooperative-principle",
+   "to": "rhe-grice-implicature",
+   "type": "part-of"
+  },
+  {
+   "from": "cooperative-principle",
+   "to": "rhe-speech-act-theory",
+   "type": "related"
+  },
+  {
+   "from": "cooperative-principle",
+   "to": "beh-game-theory-cooperation",
+   "type": "related"
+  },
+  {
+   "from": "costly-signaling",
+   "to": "beh-status-signaling",
+   "type": "part-of"
+  },
+  {
+   "from": "costly-signaling",
+   "to": "beh-game-theory-cooperation",
+   "type": "related"
+  },
+  {
+   "from": "costly-signaling",
+   "to": "cultural-capital",
+   "type": "related"
+  },
+  {
+   "from": "costly-signaling",
+   "to": "the-cognitive-science-religion",
+   "type": "related"
+  },
+  {
+   "from": "crowding-out",
+   "to": "psy-self-determination",
+   "type": "part-of"
+  },
+  {
+   "from": "crowding-out",
+   "to": "self-determination",
+   "type": "related"
+  },
+  {
+   "from": "crowding-out",
+   "to": "beh-goodhart-law-metrics",
+   "type": "related"
+  },
+  {
+   "from": "crowding-out",
+   "to": "eudaimonic-well-being",
+   "type": "related"
+  },
+  {
+   "from": "cultural-capital",
+   "to": "soc-bourdieu-habitus",
+   "type": "part-of"
+  },
+  {
+   "from": "cultural-capital",
+   "to": "habitus",
+   "type": "related"
+  },
+  {
+   "from": "cultural-capital",
+   "to": "social-capital",
+   "type": "related"
+  },
+  {
+   "from": "cultural-capital",
+   "to": "costly-signaling",
+   "type": "related"
+  },
+  {
+   "from": "cultural-memory",
+   "to": "collective-memory",
+   "type": "part-of"
+  },
+  {
+   "from": "cultural-memory",
+   "to": "soc-collective-memory",
+   "type": "part-of"
+  },
+  {
+   "from": "cultural-memory",
+   "to": "reconstructive-memory",
+   "type": "related"
+  },
+  {
+   "from": "cultural-memory",
+   "to": "axial-age",
+   "type": "related"
+  },
+  {
+   "from": "cultural-violence",
+   "to": "structural-violence",
+   "type": "related"
+  },
+  {
+   "from": "cultural-violence",
+   "to": "soc-structural-violence",
+   "type": "part-of"
+  },
+  {
+   "from": "cultural-violence",
+   "to": "rhe-critical-discourse",
+   "type": "related"
+  },
+  {
+   "from": "cultural-violence",
+   "to": "scapegoat",
+   "type": "related"
+  },
+  {
+   "from": "dao",
+   "to": "wu-wei",
+   "type": "related"
+  },
+  {
+   "from": "dao",
+   "to": "the-tao-wu-wei",
+   "type": "part-of"
+  },
+  {
+   "from": "dao",
+   "to": "apophatic-theology",
+   "type": "related"
+  },
+  {
+   "from": "dao",
+   "to": "flow-state",
+   "type": "related"
+  },
+  {
+   "from": "dark-patterns",
+   "to": "nudge",
+   "type": "contrasts"
+  },
+  {
+   "from": "dark-patterns",
+   "to": "manipulation",
+   "type": "related"
+  },
+  {
+   "from": "dark-patterns",
+   "to": "bounded-rationality",
+   "type": "related"
+  },
+  {
+   "from": "dark-patterns",
+   "to": "beh-nudge-ethics",
+   "type": "related"
+  },
+  {
+   "from": "dark-patterns",
+   "to": "per-dark-patterns-ux",
+   "type": "related"
+  },
+  {
+   "from": "dasein",
+   "to": "phi-heidegger-dasein",
+   "type": "part-of"
+  },
+  {
+   "from": "dasein",
+   "to": "authenticity",
+   "type": "related"
+  },
+  {
+   "from": "dasein",
+   "to": "cogito",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "dasein",
+   "to": "intentionality",
+   "type": "related"
+  },
+  {
+   "from": "deceit",
+   "to": "enn-type3-deceit-image",
+   "type": "part-of"
+  },
+  {
+   "from": "deceit",
+   "to": "vanity",
+   "type": "related"
+  },
+  {
+   "from": "deceit",
+   "to": "false-self",
+   "type": "related"
+  },
+  {
+   "from": "deceit",
+   "to": "bad-faith",
+   "type": "related"
+  },
+  {
+   "from": "deliberate-practice",
+   "to": "psy-flow-deliberate-practice",
+   "type": "part-of"
+  },
+  {
+   "from": "deliberate-practice",
+   "to": "flow-state",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "deliberate-practice",
+   "to": "working-memory",
+   "type": "related"
+  },
+  {
+   "from": "deliberate-practice",
+   "to": "metacognition",
+   "type": "related"
+  },
+  {
+   "from": "depressive-position",
+   "to": "psa-splitting-good-bad",
+   "type": "part-of"
+  },
+  {
+   "from": "depressive-position",
+   "to": "splitting",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "depressive-position",
+   "to": "object-relations",
+   "type": "part-of"
+  },
+  {
+   "from": "depressive-position",
+   "to": "transitional-object",
+   "type": "related"
+  },
+  {
+   "from": "detachment",
+   "to": "apophatic-theology",
+   "type": "is-ethical-correlate-of"
+  },
+  {
+   "from": "detachment",
+   "to": "the-apophatic-via-negativa",
+   "type": "explored-in"
+  },
+  {
+   "from": "dialectic",
+   "to": "elenchus",
+   "type": "builds-on"
+  },
+  {
+   "from": "dialectic",
+   "to": "aporia",
+   "type": "passes-through"
+  },
+  {
+   "from": "dialectic",
+   "to": "phi-hegel-dialectic",
+   "type": "explored-in"
+  },
+  {
+   "from": "diffusion-responsibility",
+   "to": "bystander-effect",
+   "type": "is-core-mechanism-of"
+  },
+  {
+   "from": "diffusion-responsibility",
+   "to": "pluralistic-ignorance",
+   "type": "interacts-with"
+  },
+  {
+   "from": "diffusion-responsibility",
+   "to": "beh-bystander-diffusion",
+   "type": "explored-in"
+  },
+  {
+   "from": "dignity-culture",
+   "to": "honor-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "dignity-culture",
+   "to": "face-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "dignity-culture",
+   "to": "soc-honor-dignity-face",
+   "type": "explored-in"
+  },
+  {
+   "from": "direction-of-fit",
+   "to": "intentionality",
+   "type": "classifies"
+  },
+  {
+   "from": "direction-of-fit",
+   "to": "speech-act",
+   "type": "structures"
+  },
+  {
+   "from": "direction-of-fit",
+   "to": "pom-intentionality-aboutness",
+   "type": "explored-in"
+  },
+  {
+   "from": "disciplinary-power",
+   "to": "panopticon",
+   "type": "operates-through"
+  },
+  {
+   "from": "disciplinary-power",
+   "to": "soc-foucault-panopticon",
+   "type": "explored-in"
+  },
+  {
+   "from": "disciplinary-power",
+   "to": "surveillance-capitalism",
+   "type": "evolves-into"
+  },
+  {
+   "from": "dissociation",
+   "to": "psy-trauma-dissociation",
+   "type": "explored-in"
+  },
+  {
+   "from": "dissociation",
+   "to": "unconscious",
+   "type": "relates-to"
+  },
+  {
+   "from": "divided-line",
+   "to": "theory-of-forms",
+   "type": "maps-out"
+  },
+  {
+   "from": "divided-line",
+   "to": "phi-cave-epistemology",
+   "type": "explored-in"
+  },
+  {
+   "from": "divided-line",
+   "to": "dialectic",
+   "type": "culminates-in"
+  },
+  {
+   "from": "dramaturgy",
+   "to": "soc-goffman-dramaturgy",
+   "type": "explored-in"
+  },
+  {
+   "from": "dramaturgy",
+   "to": "social-identity",
+   "type": "performs"
+  },
+  {
+   "from": "dual-process-moral",
+   "to": "beh-trolley-dual-process",
+   "type": "explored-in"
+  },
+  {
+   "from": "dual-process-moral",
+   "to": "bounded-rationality",
+   "type": "relates-to"
+  },
+  {
+   "from": "dysrationalia",
+   "to": "mindware",
+   "type": "caused-by-lack-of"
+  },
+  {
+   "from": "dysrationalia",
+   "to": "bounded-rationality",
+   "type": "connects-to"
+  },
+  {
+   "from": "dysrationalia",
+   "to": "beh-anchoring-heuristics",
+   "type": "manifests-as"
+  },
+  {
+   "from": "easy-problems",
+   "to": "pom-easy-vs-hard-problem",
+   "type": "related"
+  },
+  {
+   "from": "easy-problems",
+   "to": "pom-hard-problem-qualia",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "easy-problems",
+   "to": "access-consciousness",
+   "type": "related"
+  },
+  {
+   "from": "echo-chamber",
+   "to": "soc-echo-chambers-polarization",
+   "type": "related"
+  },
+  {
+   "from": "echo-chamber",
+   "to": "beh-social-proof-conformity",
+   "type": "related"
+  },
+  {
+   "from": "echolocation",
+   "to": "bat-subjectivity",
+   "type": "used-in"
+  },
+  {
+   "from": "echolocation",
+   "to": "pom-bat-subjectivity",
+   "type": "related"
+  },
+  {
+   "from": "echolocation",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "elenchus",
+   "to": "socratic-elenchus",
+   "type": "related"
+  },
+  {
+   "from": "elenchus",
+   "to": "log-socratic-elenchus",
+   "type": "related"
+  },
+  {
+   "from": "elenchus",
+   "to": "aporia",
+   "type": "source-of"
+  },
+  {
+   "from": "eliminative-materialism",
+   "to": "pom-eliminative-materialism",
+   "type": "related"
+  },
+  {
+   "from": "eliminative-materialism",
+   "to": "qualia",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "eliminative-materialism",
+   "to": "computational-mind",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "embodied-perception",
+   "to": "pom-enactivism-embodied",
+   "type": "related"
+  },
+  {
+   "from": "embodied-perception",
+   "to": "cartesian-dualism",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "embodied-perception",
+   "to": "phi-perception-illusion",
+   "type": "related"
+  },
+  {
+   "from": "emergence",
+   "to": "soc-complexity-emergence",
+   "type": "related"
+  },
+  {
+   "from": "emergence",
+   "to": "bystander-effect",
+   "type": "related"
+  },
+  {
+   "from": "enn-holy-ideas",
+   "to": "enn-essence-holy-ideas",
+   "type": "related"
+  },
+  {
+   "from": "enn-holy-ideas",
+   "to": "enn-virtues",
+   "type": "related"
+  },
+  {
+   "from": "enn-holy-ideas",
+   "to": "fixation",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "enn-non-diagnostic",
+   "to": "enn-psychometrics-ethics",
+   "type": "related"
+  },
+  {
+   "from": "enn-non-diagnostic",
+   "to": "enn-psychometrics",
+   "type": "prerequisite"
+  },
+  {
+   "from": "enn-psychometrics",
+   "to": "enn-psychometrics-ethics",
+   "type": "related"
+  },
+  {
+   "from": "enn-psychometrics",
+   "to": "enn-non-diagnostic",
+   "type": "source-of"
+  },
+  {
+   "from": "enn-psychometrics",
+   "to": "behavioral-genetics",
+   "type": "related"
+  },
+  {
+   "from": "enn-trifix",
+   "to": "enn-wings-trifix",
+   "type": "related"
+  },
+  {
+   "from": "enn-trifix",
+   "to": "fixation",
+   "type": "part-of"
+  },
+  {
+   "from": "enn-trifix",
+   "to": "enneagram",
+   "type": "part-of"
+  },
+  {
+   "from": "enn-virtues",
+   "to": "enn-essence-holy-ideas",
+   "type": "related"
+  },
+  {
+   "from": "enn-virtues",
+   "to": "enn-holy-ideas",
+   "type": "related"
+  },
+  {
+   "from": "enn-virtues",
+   "to": "passion",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "enn-wings",
+   "to": "enneagram",
+   "type": "part-of"
+  },
+  {
+   "from": "enn-wings",
+   "to": "enn-trifix",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "enn-wings",
+   "to": "passion",
+   "type": "related"
+  },
+  {
+   "from": "enneagram-lines",
+   "to": "enneagram",
+   "type": "part-of"
+  },
+  {
+   "from": "enneagram-lines",
+   "to": "fixation",
+   "type": "related"
+  },
+  {
+   "from": "enneagram-lines",
+   "to": "essence",
+   "type": "related"
+  },
+  {
+   "from": "enneagram",
+   "to": "fixation",
+   "type": "contains"
+  },
+  {
+   "from": "enneagram",
+   "to": "passion",
+   "type": "contains"
+  },
+  {
+   "from": "enneagram",
+   "to": "three-centers",
+   "type": "part-of"
+  },
+  {
+   "from": "enneagram",
+   "to": "ego",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-bubble",
+   "to": "echo-chamber",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "epistemic-bubble",
+   "to": "group-polarization",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-bubble",
+   "to": "epistemic-humility",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "epistemic-humility",
+   "to": "aporia",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-humility",
+   "to": "log-steelman-charity",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-humility",
+   "to": "log-godel-incompleteness",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-humility",
+   "to": "falsifiability",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-humility",
+   "to": "epistemic-hygiene",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-hygiene",
+   "to": "socratic-elenchus",
+   "type": "builds-on"
+  },
+  {
+   "from": "epistemic-hygiene",
+   "to": "epistemic-humility",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-hygiene",
+   "to": "epistemic-bubble",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "epistemic-injustice",
+   "to": "gaslighting",
+   "type": "related"
+  },
+  {
+   "from": "epistemic-injustice",
+   "to": "epistemic-humility",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "epistemic-injustice",
+   "to": "epistemic-bubble",
+   "type": "related"
+  },
+  {
+   "from": "epistemicism",
+   "to": "vagueness",
+   "type": "related"
+  },
+  {
+   "from": "epistemicism",
+   "to": "sorites-paradox",
+   "type": "related"
+  },
+  {
+   "from": "epistemicism",
+   "to": "fuzzy-logic",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "equivocation",
+   "to": "socratic-elenchus",
+   "type": "related"
+  },
+  {
+   "from": "equivocation",
+   "to": "vagueness",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "equivocation",
+   "to": "epistemic-hygiene",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "essence",
+   "to": "enneagram",
+   "type": "part-of"
+  },
+  {
+   "from": "essence",
+   "to": "fixation",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "essence",
+   "to": "anatta",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "essence",
+   "to": "true-self",
+   "type": "related"
+  },
+  {
+   "from": "eudaimonia",
+   "to": "eudaimonic-well-being",
+   "type": "builds-on"
+  },
+  {
+   "from": "eudaimonia",
+   "to": "authenticity",
+   "type": "related"
+  },
+  {
+   "from": "eudaimonia",
+   "to": "self-determination",
+   "type": "related"
+  },
+  {
+   "from": "eudaimonic-well-being",
+   "to": "eudaimonia",
+   "type": "builds-on"
+  },
+  {
+   "from": "eudaimonic-well-being",
+   "to": "self-determination",
+   "type": "related"
+  },
+  {
+   "from": "eudaimonic-well-being",
+   "to": "authenticity",
+   "type": "related"
+  },
+  {
+   "from": "explanatory-gap",
+   "to": "hard-problem",
+   "type": "related"
+  },
+  {
+   "from": "explanatory-gap",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "explanatory-gap",
+   "to": "cartesian-dualism",
+   "type": "related"
+  },
+  {
+   "from": "face-culture",
+   "to": "dignity-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "face-culture",
+   "to": "honor-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "face-culture",
+   "to": "persona",
+   "type": "related"
+  },
+  {
+   "from": "false-self",
+   "to": "true-self",
+   "type": "contrasts"
+  },
+  {
+   "from": "false-self",
+   "to": "good-enough-mother",
+   "type": "related"
+  },
+  {
+   "from": "false-self",
+   "to": "object-relations",
+   "type": "part-of"
+  },
+  {
+   "from": "false-self",
+   "to": "persona",
+   "type": "distinguishes"
+  },
+  {
+   "from": "falsifiability",
+   "to": "log-induction",
+   "type": "contrasts"
+  },
+  {
+   "from": "falsifiability",
+   "to": "epistemic-humility",
+   "type": "related"
+  },
+  {
+   "from": "falsifiability",
+   "to": "phi-popper-falsifiability",
+   "type": "related"
+  },
+  {
+   "from": "fana",
+   "to": "baqa",
+   "type": "related"
+  },
+  {
+   "from": "fana",
+   "to": "nafs",
+   "type": "contrasts"
+  },
+  {
+   "from": "fana",
+   "to": "the-sufi-ego-annihilation",
+   "type": "related"
+  },
+  {
+   "from": "fana",
+   "to": "detachment",
+   "type": "related"
+  },
+  {
+   "from": "fixation",
+   "to": "enneagram",
+   "type": "part-of"
+  },
+  {
+   "from": "fixation",
+   "to": "passion",
+   "type": "related"
+  },
+  {
+   "from": "fixation",
+   "to": "ego",
+   "type": "related"
+  },
+  {
+   "from": "flattery",
+   "to": "enn-type2-pride-false-abundance",
+   "type": "part-of"
+  },
+  {
+   "from": "flattery",
+   "to": "passion",
+   "type": "related"
+  },
+  {
+   "from": "flattery",
+   "to": "fixation",
+   "type": "part-of"
+  },
+  {
+   "from": "flattery",
+   "to": "manipulation",
+   "type": "related"
+  },
+  {
+   "from": "flow-state",
+   "to": "deliberate-practice",
+   "type": "contrasts"
+  },
+  {
+   "from": "flow-state",
+   "to": "psy-flow-deliberate-practice",
+   "type": "related"
+  },
+  {
+   "from": "flow-state",
+   "to": "cognitive-load",
+   "type": "related"
+  },
+  {
+   "from": "folk-devils",
+   "to": "moral-panics",
+   "type": "part-of"
+  },
+  {
+   "from": "folk-devils",
+   "to": "soc-moral-panics",
+   "type": "related"
+  },
+  {
+   "from": "folk-devils",
+   "to": "projection",
+   "type": "related"
+  },
+  {
+   "from": "folk-psychology",
+   "to": "eliminative-materialism",
+   "type": "contrasts"
+  },
+  {
+   "from": "folk-psychology",
+   "to": "pom-eliminative-materialism",
+   "type": "related"
+  },
+  {
+   "from": "folk-psychology",
+   "to": "mental-representation",
+   "type": "related"
+  },
+  {
+   "from": "folk-psychology",
+   "to": "functionalism",
+   "type": "related"
+  },
+  {
+   "from": "free-will-defense",
+   "to": "the-problem-of-evil",
+   "type": "related"
+  },
+  {
+   "from": "free-will-defense",
+   "to": "compatibilism",
+   "type": "contrasts"
+  },
+  {
+   "from": "functionalism",
+   "to": "multiple-realizability",
+   "type": "related"
+  },
+  {
+   "from": "functionalism",
+   "to": "computational-mind",
+   "type": "related"
+  },
+  {
+   "from": "functionalism",
+   "to": "qualia",
+   "type": "contrasts"
+  },
+  {
+   "from": "functionalism",
+   "to": "chinese-room",
+   "type": "contrasts"
+  },
+  {
+   "from": "functionalism",
+   "to": "pom-functionalism-turing",
+   "type": "related"
+  },
+  {
+   "from": "fuzzy-logic",
+   "to": "bivalence",
+   "type": "contrasts"
+  },
+  {
+   "from": "fuzzy-logic",
+   "to": "epistemicism",
+   "type": "contrasts"
+  },
+  {
+   "from": "fuzzy-logic",
+   "to": "log-fuzzy-vagueness",
+   "type": "related"
+  },
+  {
+   "from": "gaslighting",
+   "to": "manipulation",
+   "type": "part-of"
+  },
+  {
+   "from": "gaslighting",
+   "to": "epistemic-injustice",
+   "type": "related"
+  },
+  {
+   "from": "gaslighting",
+   "to": "per-gaslighting-epistemic",
+   "type": "related"
+  },
+  {
+   "from": "gene-environment-correlation",
+   "to": "heritability",
+   "type": "related"
+  },
+  {
+   "from": "gene-environment-correlation",
+   "to": "behavioral-genetics",
+   "type": "part-of"
+  },
+  {
+   "from": "gene-environment-correlation",
+   "to": "beh-behavioral-genetics",
+   "type": "related"
+  },
+  {
+   "from": "global-workspace",
+   "to": "pom-global-workspace",
+   "type": "part-of"
+  },
+  {
+   "from": "global-workspace",
+   "to": "access-consciousness",
+   "type": "related-to"
+  },
+  {
+   "from": "golden-mean",
+   "to": "eudaimonia",
+   "type": "leads-to"
+  },
+  {
+   "from": "golden-mean",
+   "to": "phi-aristotle-eudaimonia",
+   "type": "part-of"
+  },
+  {
+   "from": "good-enough-mother",
+   "to": "transitional-object",
+   "type": "leads-to"
+  },
+  {
+   "from": "good-enough-mother",
+   "to": "psa-transitional-object",
+   "type": "part-of"
+  },
+  {
+   "from": "goodhart-law",
+   "to": "beh-goodhart-law-metrics",
+   "type": "part-of"
+  },
+  {
+   "from": "group-polarization",
+   "to": "echo-chamber",
+   "type": "related-to"
+  },
+  {
+   "from": "group-polarization",
+   "to": "soc-echo-chambers-polarization",
+   "type": "part-of"
+  },
+  {
+   "from": "habit-loop",
+   "to": "beh-habit-loops",
+   "type": "part-of"
+  },
+  {
+   "from": "habitus",
+   "to": "cultural-capital",
+   "type": "related-to"
+  },
+  {
+   "from": "habitus",
+   "to": "social-capital",
+   "type": "related-to"
+  },
+  {
+   "from": "habitus",
+   "to": "soc-bourdieu-habitus",
+   "type": "part-of"
+  },
+  {
+   "from": "hanlons-razor",
+   "to": "occams-razor",
+   "type": "related-to"
+  },
+  {
+   "from": "hanlons-razor",
+   "to": "log-occam-hanlon-razors",
+   "type": "part-of"
+  },
+  {
+   "from": "hard-problem",
+   "to": "qualia",
+   "type": "related-to"
+  },
+  {
+   "from": "hard-problem",
+   "to": "pom-easy-vs-hard-problem",
+   "type": "part-of"
+  },
+  {
+   "from": "hard-problem",
+   "to": "pom-hard-problem-qualia",
+   "type": "related-to"
+  },
+  {
+   "from": "harmonic-groups",
+   "to": "enn-harmonic-coping",
+   "type": "part-of"
+  },
+  {
+   "from": "harmonic-groups",
+   "to": "enn-hornevian-social-styles",
+   "type": "related-to"
+  },
+  {
+   "from": "harmonic-groups",
+   "to": "enn-object-relations-triads",
+   "type": "related-to"
+  },
+  {
+   "from": "heritability",
+   "to": "behavioral-genetics",
+   "type": "part-of"
+  },
+  {
+   "from": "heritability",
+   "to": "gene-environment-correlation",
+   "type": "related-to"
+  },
+  {
+   "from": "heritability",
+   "to": "beh-behavioral-genetics",
+   "type": "part-of"
+  },
+  {
+   "from": "hierophany",
+   "to": "the-sacred-profane",
+   "type": "part-of"
+  },
+  {
+   "from": "honor-culture",
+   "to": "soc-honor-dignity-face",
+   "type": "part-of"
+  },
+  {
+   "from": "honor-culture",
+   "to": "dignity-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "honor-culture",
+   "to": "face-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "honor-culture",
+   "to": "soc-tight-loose-cultures",
+   "type": "related"
+  },
+  {
+   "from": "hornevian-groups",
+   "to": "enn-hornevian-social-styles",
+   "type": "part-of"
+  },
+  {
+   "from": "hornevian-groups",
+   "to": "horney-trends",
+   "type": "source-of"
+  },
+  {
+   "from": "hornevian-groups",
+   "to": "enn-harmonic-coping",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "hornevian-groups",
+   "to": "enn-object-relations-triads",
+   "type": "related"
+  },
+  {
+   "from": "horney-trends",
+   "to": "psa-horney-neurotic-needs",
+   "type": "part-of"
+  },
+  {
+   "from": "horney-trends",
+   "to": "hornevian-groups",
+   "type": "source-of"
+  },
+  {
+   "from": "horney-trends",
+   "to": "idealized-self",
+   "type": "related"
+  },
+  {
+   "from": "horney-trends",
+   "to": "tyranny-of-should",
+   "type": "related"
+  },
+  {
+   "from": "hyperbolic-discounting",
+   "to": "beh-intertemporal-discounting",
+   "type": "part-of"
+  },
+  {
+   "from": "hyperbolic-discounting",
+   "to": "bounded-rationality",
+   "type": "related"
+  },
+  {
+   "from": "hyperbolic-discounting",
+   "to": "beh-habit-loops",
+   "type": "related"
+  },
+  {
+   "from": "hyperbolic-discounting",
+   "to": "beh-nudge-ethics",
+   "type": "related"
+  },
+  {
+   "from": "i-it",
+   "to": "i-thou",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "i-it",
+   "to": "the-buber-i-thou",
+   "type": "part-of"
+  },
+  {
+   "from": "i-it",
+   "to": "soc-iron-cage-rationalization",
+   "type": "related"
+  },
+  {
+   "from": "i-it",
+   "to": "dasein",
+   "type": "related"
+  },
+  {
+   "from": "i-thou",
+   "to": "i-it",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "i-thou",
+   "to": "the-buber-i-thou",
+   "type": "part-of"
+  },
+  {
+   "from": "i-thou",
+   "to": "authenticity",
+   "type": "related"
+  },
+  {
+   "from": "i-thou",
+   "to": "psa-transference-counter",
+   "type": "related"
+  },
+  {
+   "from": "idealized-self",
+   "to": "tyranny-of-should",
+   "type": "source-of"
+  },
+  {
+   "from": "idealized-self",
+   "to": "psa-tyranny-of-should",
+   "type": "part-of"
+  },
+  {
+   "from": "idealized-self",
+   "to": "horney-trends",
+   "type": "related"
+  },
+  {
+   "from": "idealized-self",
+   "to": "true-self",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "identification",
+   "to": "rhe-burke-identification",
+   "type": "part-of"
+  },
+  {
+   "from": "identification",
+   "to": "consubstantiality",
+   "type": "related"
+  },
+  {
+   "from": "identification",
+   "to": "rhe-ethos-pathos-logos",
+   "type": "related"
+  },
+  {
+   "from": "identification",
+   "to": "scapegoat",
+   "type": "related"
+  },
+  {
+   "from": "identity-crisis",
+   "to": "psy-developmental-crises",
+   "type": "part-of"
+  },
+  {
+   "from": "identity-crisis",
+   "to": "psychosocial-stages",
+   "type": "part-of"
+  },
+  {
+   "from": "identity-crisis",
+   "to": "liminality",
+   "type": "related"
+  },
+  {
+   "from": "identity-crisis",
+   "to": "authenticity",
+   "type": "related"
+  },
+  {
+   "from": "idolatry",
+   "to": "ultimate-concern",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "idolatry",
+   "to": "the-tillich-ultimate-concern",
+   "type": "part-of"
+  },
+  {
+   "from": "idolatry",
+   "to": "idealized-self",
+   "type": "related"
+  },
+  {
+   "from": "idolatry",
+   "to": "apophatic-theology",
+   "type": "related"
+  },
+  {
+   "from": "illocutionary",
+   "to": "speech-act",
+   "type": "part-of"
+  },
+  {
+   "from": "illocutionary",
+   "to": "rhe-speech-act-theory",
+   "type": "part-of"
+  },
+  {
+   "from": "illocutionary",
+   "to": "conversational-implicature",
+   "type": "related"
+  },
+  {
+   "from": "illocutionary",
+   "to": "phi-social-ontology",
+   "type": "related"
+  },
+  {
+   "from": "inattentional-blindness",
+   "to": "psy-attention-filter",
+   "type": "part-of"
+  },
+  {
+   "from": "inattentional-blindness",
+   "to": "selective-attention",
+   "type": "source-of"
+  },
+  {
+   "from": "inattentional-blindness",
+   "to": "attention-economy",
+   "type": "related"
+  },
+  {
+   "from": "inattentional-blindness",
+   "to": "working-memory",
+   "type": "related"
+  },
+  {
+   "from": "incompleteness-theorem",
+   "to": "self-reference",
+   "type": "uses-mechanism"
+  },
+  {
+   "from": "incompleteness-theorem",
+   "to": "liar-paradox",
+   "type": "adapts-from"
+  },
+  {
+   "from": "incompleteness-theorem",
+   "to": "log-godel-incompleteness",
+   "type": "explored-in"
+  },
+  {
+   "from": "indirect-communication",
+   "to": "socratic-irony",
+   "type": "uses-technique"
+  },
+  {
+   "from": "indirect-communication",
+   "to": "elenchus",
+   "type": "connects-to"
+  },
+  {
+   "from": "indirect-communication",
+   "to": "rhe-irony-socratic",
+   "type": "explored-in"
+  },
+  {
+   "from": "instinctual-drives",
+   "to": "self-preservation",
+   "type": "includes"
+  },
+  {
+   "from": "instinctual-drives",
+   "to": "social-instinct",
+   "type": "includes"
+  },
+  {
+   "from": "instinctual-drives",
+   "to": "sexual-instinct",
+   "type": "includes"
+  },
+  {
+   "from": "instinctual-drives",
+   "to": "enn-instinctual-drives",
+   "type": "explored-in"
+  },
+  {
+   "from": "intentionality",
+   "to": "direction-of-fit",
+   "type": "categorized-by"
+  },
+  {
+   "from": "intentionality",
+   "to": "chinese-room",
+   "type": "defended-in"
+  },
+  {
+   "from": "intentionality",
+   "to": "pom-intentionality-aboutness",
+   "type": "explored-in"
+  },
+  {
+   "from": "internal-working-model",
+   "to": "psy-attachment-roots",
+   "type": "explored-in"
+  },
+  {
+   "from": "internal-working-model",
+   "to": "schema",
+   "type": "is-subtype-of"
+  },
+  {
+   "from": "interoception",
+   "to": "constructed-emotion",
+   "type": "provides-raw-data-for"
+  },
+  {
+   "from": "interoception",
+   "to": "psy-interoception-body",
+   "type": "explored-in"
+  },
+  {
+   "from": "interoception",
+   "to": "cognitive-appraisal",
+   "type": "interacts-with"
+  },
+  {
+   "from": "iron-cage",
+   "to": "soc-iron-cage-rationalization",
+   "type": "explored-in"
+  },
+  {
+   "from": "iron-cage",
+   "to": "disciplinary-power",
+   "type": "parallels"
+  },
+  {
+   "from": "iron-cage",
+   "to": "isomorphism",
+   "type": "reinforces"
+  },
+  {
+   "from": "isomorphism",
+   "to": "iron-cage",
+   "type": "revisits"
+  },
+  {
+   "from": "isomorphism",
+   "to": "soc-institutional-isomorphism",
+   "type": "explored-in"
+  },
+  {
+   "from": "kilesa",
+   "to": "passion",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "kilesa",
+   "to": "fixation",
+   "type": "parallels"
+  },
+  {
+   "from": "kilesa",
+   "to": "enn-character-passion-fixation",
+   "type": "compared-in"
+  },
+  {
+   "from": "knowledge-argument",
+   "to": "qualia",
+   "type": "defends-existence-of"
+  },
+  {
+   "from": "knowledge-argument",
+   "to": "hard-problem",
+   "type": "supports"
+  },
+  {
+   "from": "knowledge-argument",
+   "to": "pom-marys-room-qualia",
+   "type": "explored-in"
+  },
+  {
+   "from": "language-game",
+   "to": "equivocation",
+   "type": "diagnoses"
+  },
+  {
+   "from": "language-game",
+   "to": "log-equivocation-ambiguity",
+   "type": "explored-in"
+  },
+  {
+   "from": "language-game",
+   "to": "phi-wittgenstein-language",
+   "type": "explored-in"
+  },
+  {
+   "from": "language-games",
+   "to": "phi-wittgenstein-language",
+   "type": "related"
+  },
+  {
+   "from": "language-games",
+   "to": "phi-language-meaning",
+   "type": "related"
+  },
+  {
+   "from": "language-games",
+   "to": "language-game",
+   "type": "related"
+  },
+  {
+   "from": "learned-helplessness",
+   "to": "psy-learned-helplessness",
+   "type": "related"
+  },
+  {
+   "from": "learned-helplessness",
+   "to": "cognitive-appraisal",
+   "type": "related"
+  },
+  {
+   "from": "lebenswelt",
+   "to": "phi-merleau-ponty-body",
+   "type": "related"
+  },
+  {
+   "from": "lebenswelt",
+   "to": "lived-body",
+   "type": "related"
+  },
+  {
+   "from": "lebenswelt",
+   "to": "embodied-perception",
+   "type": "related"
+  },
+  {
+   "from": "left-hemisphere-interpreter",
+   "to": "pom-split-brain-unity",
+   "type": "related"
+  },
+  {
+   "from": "left-hemisphere-interpreter",
+   "to": "beh-two-systems",
+   "type": "related"
+  },
+  {
+   "from": "left-hemisphere-interpreter",
+   "to": "cognitive-dissonance",
+   "type": "related"
+  },
+  {
+   "from": "lexical-hypothesis",
+   "to": "psy-personality-traits",
+   "type": "related"
+  },
+  {
+   "from": "lexical-hypothesis",
+   "to": "enn-psychometrics",
+   "type": "related"
+  },
+  {
+   "from": "liar-paradox",
+   "to": "log-paradoxes-self-reference",
+   "type": "related"
+  },
+  {
+   "from": "liar-paradox",
+   "to": "metalanguage",
+   "type": "related"
+  },
+  {
+   "from": "liar-paradox",
+   "to": "russells-paradox",
+   "type": "related"
+  },
+  {
+   "from": "liar-paradox",
+   "to": "bivalence",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "liminality",
+   "to": "the-ritual-liminality",
+   "type": "related"
+  },
+  {
+   "from": "liminality",
+   "to": "communitas",
+   "type": "source-of"
+  },
+  {
+   "from": "lit-reader-response",
+   "to": "rhe-subtext-silence",
+   "type": "used-in"
+  },
+  {
+   "from": "lived-body",
+   "to": "phi-merleau-ponty-body",
+   "type": "related"
+  },
+  {
+   "from": "lived-body",
+   "to": "embodied-perception",
+   "type": "source-of"
+  },
+  {
+   "from": "lived-body",
+   "to": "lebenswelt",
+   "type": "related"
+  },
+  {
+   "from": "log-abduction",
+   "to": "log-induction-abduction",
+   "type": "related"
+  },
+  {
+   "from": "log-abduction",
+   "to": "log-affirming-consequent",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "log-abduction",
+   "to": "occams-razor",
+   "type": "related"
+  },
+  {
+   "from": "log-ad-hominem",
+   "to": "log-ad-hominem-strawman",
+   "type": "related"
+  },
+  {
+   "from": "log-ad-hominem",
+   "to": "argument-mapping",
+   "type": "related"
+  },
+  {
+   "from": "log-affirming-consequent",
+   "to": "log-formal-fallacies",
+   "type": "related"
+  },
+  {
+   "from": "log-affirming-consequent",
+   "to": "log-abduction",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "log-begging-the-question",
+   "to": "log-circular-reasoning",
+   "type": "related"
+  },
+  {
+   "from": "log-begging-the-question",
+   "to": "log-circular-begging",
+   "type": "related"
+  },
+  {
+   "from": "log-begging-the-question",
+   "to": "log-validity",
+   "type": "related"
+  },
+  {
+   "from": "log-begging-the-question",
+   "to": "log-soundness",
+   "type": "related"
+  },
+  {
+   "from": "log-circular-reasoning",
+   "to": "log-begging-the-question",
+   "type": "related"
+  },
+  {
+   "from": "log-circular-reasoning",
+   "to": "log-circular-begging",
+   "type": "related"
+  },
+  {
+   "from": "log-circular-reasoning",
+   "to": "log-soundness",
+   "type": "related"
+  },
+  {
+   "from": "log-confounding-variable",
+   "to": "log-correlation-causation",
+   "type": "part-of"
+  },
+  {
+   "from": "log-confounding-variable",
+   "to": "log-post-hoc",
+   "type": "related"
+  },
+  {
+   "from": "log-denying-antecedent",
+   "to": "log-formal-fallacies",
+   "type": "part-of"
+  },
+  {
+   "from": "log-denying-antecedent",
+   "to": "log-affirming-consequent",
+   "type": "related"
+  },
+  {
+   "from": "log-denying-antecedent",
+   "to": "log-modus-tollens",
+   "type": "contrasts"
+  },
+  {
+   "from": "log-denying-antecedent",
+   "to": "log-necessary-sufficient",
+   "type": "related"
+  },
+  {
+   "from": "log-false-dilemma",
+   "to": "log-false-dilemma-slippery",
+   "type": "related"
+  },
+  {
+   "from": "log-false-dilemma",
+   "to": "log-slippery-slope",
+   "type": "related"
+  },
+  {
+   "from": "log-false-dilemma",
+   "to": "bivalence",
+   "type": "related"
+  },
+  {
+   "from": "log-induction",
+   "to": "log-abduction",
+   "type": "contrasts"
+  },
+  {
+   "from": "log-induction",
+   "to": "log-induction-abduction",
+   "type": "related"
+  },
+  {
+   "from": "log-induction",
+   "to": "falsifiability",
+   "type": "contrasts"
+  },
+  {
+   "from": "log-induction",
+   "to": "log-validity",
+   "type": "contrasts"
+  },
+  {
+   "from": "log-likelihood",
+   "to": "log-prior-probability",
+   "type": "related"
+  },
+  {
+   "from": "log-likelihood",
+   "to": "log-bayes-updating",
+   "type": "part-of"
+  },
+  {
+   "from": "log-likelihood",
+   "to": "base-rate-neglect",
+   "type": "related"
+  },
+  {
+   "from": "log-middle-term",
+   "to": "log-syllogism",
+   "type": "part-of"
+  },
+  {
+   "from": "log-middle-term",
+   "to": "log-aristotle-syllogism",
+   "type": "related"
+  },
+  {
+   "from": "log-middle-term",
+   "to": "log-validity",
+   "type": "related"
+  },
+  {
+   "from": "log-modus-ponens",
+   "to": "log-modus-tollens",
+   "type": "related"
+  },
+  {
+   "from": "log-modus-ponens",
+   "to": "log-affirming-consequent",
+   "type": "contrasts"
+  },
+  {
+   "from": "log-modus-ponens",
+   "to": "log-propositional-connectors",
+   "type": "part-of"
+  },
+  {
+   "from": "log-modus-ponens",
+   "to": "log-validity",
+   "type": "related"
+  },
+  {
+   "from": "log-modus-tollens",
+   "to": "log-modus-ponens",
+   "type": "related"
+  },
+  {
+   "from": "log-modus-tollens",
+   "to": "log-denying-antecedent",
+   "type": "contrasts"
+  },
+  {
+   "from": "log-modus-tollens",
+   "to": "falsifiability",
+   "type": "related"
+  },
+  {
+   "from": "log-modus-tollens",
+   "to": "log-propositional-connectors",
+   "type": "part-of"
+  },
+  {
+   "from": "log-necessary-sufficient",
+   "to": "log-propositional-connectors",
+   "type": "part-of"
+  },
+  {
+   "from": "log-necessary-sufficient",
+   "to": "log-denying-antecedent",
+   "type": "related"
+  },
+  {
+   "from": "log-necessary-sufficient",
+   "to": "log-affirming-consequent",
+   "type": "related"
+  },
+  {
+   "from": "log-non-contradiction",
+   "to": "bivalence",
+   "type": "related"
+  },
+  {
+   "from": "log-non-contradiction",
+   "to": "log-aristotle-syllogism",
+   "type": "related"
+  },
+  {
+   "from": "log-non-contradiction",
+   "to": "log-validity",
+   "type": "related"
+  },
+  {
+   "from": "log-post-hoc",
+   "to": "log-confounding-variable",
+   "type": "related"
+  },
+  {
+   "from": "log-post-hoc",
+   "to": "base-rate-neglect",
+   "type": "related"
+  },
+  {
+   "from": "log-post-hoc",
+   "to": "log-induction",
+   "type": "related"
+  },
+  {
+   "from": "log-prior-probability",
+   "to": "base-rate-neglect",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "log-prior-probability",
+   "to": "log-likelihood",
+   "type": "related"
+  },
+  {
+   "from": "log-prior-probability",
+   "to": "calibration",
+   "type": "related"
+  },
+  {
+   "from": "log-propositional",
+   "to": "log-modus-ponens",
+   "type": "contains"
+  },
+  {
+   "from": "log-propositional",
+   "to": "log-modus-tollens",
+   "type": "contains"
+  },
+  {
+   "from": "log-propositional",
+   "to": "log-validity",
+   "type": "related"
+  },
+  {
+   "from": "log-slippery-slope",
+   "to": "log-false-dilemma",
+   "type": "related"
+  },
+  {
+   "from": "log-slippery-slope",
+   "to": "log-post-hoc",
+   "type": "related"
+  },
+  {
+   "from": "log-slippery-slope",
+   "to": "log-strawman",
+   "type": "related"
+  },
+  {
+   "from": "log-soundness",
+   "to": "log-validity",
+   "type": "builds-on"
+  },
+  {
+   "from": "log-soundness",
+   "to": "log-syllogism",
+   "type": "related"
+  },
+  {
+   "from": "log-soundness",
+   "to": "log-propositional",
+   "type": "related"
+  },
+  {
+   "from": "log-strawman",
+   "to": "log-steelman-charity",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "log-strawman",
+   "to": "log-ad-hominem",
+   "type": "related"
+  },
+  {
+   "from": "log-strawman",
+   "to": "log-slippery-slope",
+   "type": "related"
+  },
+  {
+   "from": "log-syllogism",
+   "to": "log-middle-term",
+   "type": "contains"
+  },
+  {
+   "from": "log-syllogism",
+   "to": "log-validity",
+   "type": "related"
+  },
+  {
+   "from": "log-syllogism",
+   "to": "log-soundness",
+   "type": "related"
+  },
+  {
+   "from": "log-validity",
+   "to": "log-soundness",
+   "type": "part-of"
+  },
+  {
+   "from": "log-validity",
+   "to": "log-syllogism",
+   "type": "related"
+  },
+  {
+   "from": "log-validity",
+   "to": "log-affirming-consequent",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "loose-culture",
+   "to": "tight-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "loose-culture",
+   "to": "dignity-culture",
+   "type": "related"
+  },
+  {
+   "from": "loose-culture",
+   "to": "face-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "manipulation",
+   "to": "persuasion",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "manipulation",
+   "to": "nudge",
+   "type": "related"
+  },
+  {
+   "from": "manipulation",
+   "to": "gaslighting",
+   "type": "related"
+  },
+  {
+   "from": "manipulation",
+   "to": "dark-patterns",
+   "type": "related"
+  },
+  {
+   "from": "mental-representation",
+   "to": "deliberate-practice",
+   "type": "builds-on"
+  },
+  {
+   "from": "mental-representation",
+   "to": "chunking",
+   "type": "related"
+  },
+  {
+   "from": "mental-representation",
+   "to": "flow-state",
+   "type": "related"
+  },
+  {
+   "from": "metacognition",
+   "to": "calibration",
+   "type": "related"
+  },
+  {
+   "from": "metacognition",
+   "to": "epistemic-humility",
+   "type": "related"
+  },
+  {
+   "from": "metacognition",
+   "to": "deliberate-practice",
+   "type": "related"
+  },
+  {
+   "from": "metalanguage",
+   "to": "liar-paradox",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "metalanguage",
+   "to": "self-reference",
+   "type": "related-to"
+  },
+  {
+   "from": "metalanguage",
+   "to": "log-paradoxes-self-reference",
+   "type": "part-of"
+  },
+  {
+   "from": "methodic-doubt",
+   "to": "cogito",
+   "type": "leads-to"
+  },
+  {
+   "from": "methodic-doubt",
+   "to": "phi-descartes-doubt",
+   "type": "part-of"
+  },
+  {
+   "from": "methodic-doubt",
+   "to": "cartesian-dualism",
+   "type": "leads-to"
+  },
+  {
+   "from": "mimetic-desire",
+   "to": "scapegoat",
+   "type": "leads-to"
+  },
+  {
+   "from": "mimetic-desire",
+   "to": "the-scapegoat-mimetic",
+   "type": "part-of"
+  },
+  {
+   "from": "mind-body-problem",
+   "to": "pom-mind-body-problem",
+   "type": "part-of"
+  },
+  {
+   "from": "mind-body-problem",
+   "to": "substance-dualism",
+   "type": "related-to"
+  },
+  {
+   "from": "mind-body-problem",
+   "to": "causal-closure",
+   "type": "related-to"
+  },
+  {
+   "from": "mind-body-problem",
+   "to": "explanatory-gap",
+   "type": "related-to"
+  },
+  {
+   "from": "mindware",
+   "to": "dysrationalia",
+   "type": "related-to"
+  },
+  {
+   "from": "mindware",
+   "to": "psy-intelligence-folly",
+   "type": "part-of"
+  },
+  {
+   "from": "minimal-group",
+   "to": "social-identity",
+   "type": "leads-to"
+  },
+  {
+   "from": "minimal-group",
+   "to": "soc-ingroup-outgroup",
+   "type": "part-of"
+  },
+  {
+   "from": "misinformation-effect",
+   "to": "reconstructive-memory",
+   "type": "part-of"
+  },
+  {
+   "from": "misinformation-effect",
+   "to": "psy-memory-reconstruction",
+   "type": "part-of"
+  },
+  {
+   "from": "modal-logic",
+   "to": "possible-worlds",
+   "type": "related-to"
+  },
+  {
+   "from": "modal-logic",
+   "to": "necessary-truth",
+   "type": "related-to"
+  },
+  {
+   "from": "modal-logic",
+   "to": "contingent-truth",
+   "type": "related-to"
+  },
+  {
+   "from": "modal-logic",
+   "to": "log-modal-possibility",
+   "type": "part-of"
+  },
+  {
+   "from": "moral-dumbfounding",
+   "to": "dual-process-moral",
+   "type": "part-of"
+  },
+  {
+   "from": "moral-dumbfounding",
+   "to": "beh-moral-dumbfounding",
+   "type": "part-of"
+  },
+  {
+   "from": "moral-panics",
+   "to": "soc-moral-panics",
+   "type": "part-of"
+  },
+  {
+   "from": "moral-panics",
+   "to": "scapegoat",
+   "type": "related-to"
+  },
+  {
+   "from": "motivated-reasoning",
+   "to": "log-motivated-reasoning",
+   "type": "part-of"
+  },
+  {
+   "from": "motivated-reasoning",
+   "to": "psy-confirmation-bias",
+   "type": "related-to"
+  },
+  {
+   "from": "motivational-interviewing",
+   "to": "per-motivational-interviewing",
+   "type": "part-of"
+  },
+  {
+   "from": "motivational-interviewing",
+   "to": "persuasion",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "multiple-realizability",
+   "to": "functionalism",
+   "type": "supports"
+  },
+  {
+   "from": "multiple-realizability",
+   "to": "reductionism",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "multiple-realizability",
+   "to": "access-consciousness",
+   "type": "related"
+  },
+  {
+   "from": "mysterium-tremendum",
+   "to": "numinous",
+   "type": "part-of"
+  },
+  {
+   "from": "mysterium-tremendum",
+   "to": "mystical-experience",
+   "type": "related"
+  },
+  {
+   "from": "mysterium-tremendum",
+   "to": "hierophany",
+   "type": "related"
+  },
+  {
+   "from": "mystical-experience",
+   "to": "mysterium-tremendum",
+   "type": "related"
+  },
+  {
+   "from": "mystical-experience",
+   "to": "numinous",
+   "type": "related"
+  },
+  {
+   "from": "mystical-experience",
+   "to": "fana",
+   "type": "related"
+  },
+  {
+   "from": "nafs",
+   "to": "fana",
+   "type": "precedes"
+  },
+  {
+   "from": "nafs",
+   "to": "baqa",
+   "type": "related"
+  },
+  {
+   "from": "nafs",
+   "to": "ego",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "nash-equilibrium",
+   "to": "prisoners-dilemma",
+   "type": "exemplifies"
+  },
+  {
+   "from": "nash-equilibrium",
+   "to": "beh-game-theory-cooperation",
+   "type": "related"
+  },
+  {
+   "from": "nash-equilibrium",
+   "to": "cooperative-principle",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "necessary-truth",
+   "to": "contingent-truth",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "necessary-truth",
+   "to": "possible-worlds",
+   "type": "depends-on"
+  },
+  {
+   "from": "necessary-truth",
+   "to": "rigid-designator",
+   "type": "related"
+  },
+  {
+   "from": "neural-ignition",
+   "to": "global-workspace",
+   "type": "mechanism-of"
+  },
+  {
+   "from": "neural-ignition",
+   "to": "access-consciousness",
+   "type": "explains"
+  },
+  {
+   "from": "neural-ignition",
+   "to": "phenomenal-experience",
+   "type": "related"
+  },
+  {
+   "from": "neuroplasticity",
+   "to": "psy-neuroplasticity-change",
+   "type": "applied-in"
+  },
+  {
+   "from": "neuroplasticity",
+   "to": "allostasis",
+   "type": "related"
+  },
+  {
+   "from": "neuroplasticity",
+   "to": "unconscious",
+   "type": "related"
+  },
+  {
+   "from": "nudge",
+   "to": "beh-nudge-ethics",
+   "type": "examined-in"
+  },
+  {
+   "from": "nudge",
+   "to": "beh-anchoring-heuristics",
+   "type": "uses"
+  },
+  {
+   "from": "nudge",
+   "to": "psy-confirmation-bias",
+   "type": "related"
+  },
+  {
+   "from": "numinous",
+   "to": "mysterium-tremendum",
+   "type": "contains"
+  },
+  {
+   "from": "numinous",
+   "to": "hierophany",
+   "type": "related"
+  },
+  {
+   "from": "numinous",
+   "to": "mystical-experience",
+   "type": "related"
+  },
+  {
+   "from": "object-relations",
+   "to": "enn-object-relations-triads",
+   "type": "detailed-in"
+  },
+  {
+   "from": "object-relations",
+   "to": "horney-trends",
+   "type": "complements"
+  },
+  {
+   "from": "object-relations",
+   "to": "transitional-object",
+   "type": "related"
+  },
+  {
+   "from": "objective-phenomenology",
+   "to": "bat-subjectivity",
+   "type": "proposed-in"
+  },
+  {
+   "from": "objective-phenomenology",
+   "to": "objective-view",
+   "type": "bridges-to"
+  },
+  {
+   "from": "objective-phenomenology",
+   "to": "subjective-character",
+   "type": "attempts-to-describe"
+  },
+  {
+   "from": "objective-view",
+   "to": "subjective-character",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "objective-view",
+   "to": "objective-phenomenology",
+   "type": "relates-to"
+  },
+  {
+   "from": "objective-view",
+   "to": "bat-subjectivity",
+   "type": "exemplifies-limit-in"
+  },
+  {
+   "from": "occams-razor",
+   "to": "hanlons-razor",
+   "type": "related"
+  },
+  {
+   "from": "occams-razor",
+   "to": "reductionism",
+   "type": "related"
+  },
+  {
+   "from": "occams-razor",
+   "to": "falsifiability",
+   "type": "related"
+  },
+  {
+   "from": "ostrom-principles",
+   "to": "tragedy-of-commons",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "ostrom-principles",
+   "to": "beh-game-theory-cooperation",
+   "type": "related"
+  },
+  {
+   "from": "ostrom-principles",
+   "to": "soc-trust-social-capital",
+   "type": "supports"
+  },
+  {
+   "from": "panopticon",
+   "to": "soc-foucault-panopticon",
+   "type": "supports"
+  },
+  {
+   "from": "panopticon",
+   "to": "disciplinary-power",
+   "type": "part-of"
+  },
+  {
+   "from": "panopticon",
+   "to": "surveillance-capitalism",
+   "type": "related"
+  },
+  {
+   "from": "panpsychism",
+   "to": "hard-problem",
+   "type": "supports"
+  },
+  {
+   "from": "panpsychism",
+   "to": "pom-panpsychism-revival",
+   "type": "related"
+  },
+  {
+   "from": "panpsychism",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "paradigm-shift",
+   "to": "phi-kuhn-paradigm",
+   "type": "supports"
+  },
+  {
+   "from": "paradigm-shift",
+   "to": "falsifiability",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "paradigm-shift",
+   "to": "epistemic-humility",
+   "type": "related"
+  },
+  {
+   "from": "passion",
+   "to": "character",
+   "type": "related"
+  },
+  {
+   "from": "passion",
+   "to": "fixation",
+   "type": "related"
+  },
+  {
+   "from": "passion",
+   "to": "enneagram",
+   "type": "part-of"
+  },
+  {
+   "from": "passion",
+   "to": "kilesa",
+   "type": "distinguishes"
+  },
+  {
+   "from": "paticcasamuppada",
+   "to": "the-buddhist-dependent-origination",
+   "type": "supports"
+  },
+  {
+   "from": "paticcasamuppada",
+   "to": "anatta",
+   "type": "supports"
+  },
+  {
+   "from": "paticcasamuppada",
+   "to": "the-atman-vs-anatta",
+   "type": "related"
+  },
+  {
+   "from": "per-barnum-effect",
+   "to": "per-barnum-forer-effect",
+   "type": "supports"
+  },
+  {
+   "from": "per-barnum-effect",
+   "to": "psy-confirmation-bias",
+   "type": "related"
+  },
+  {
+   "from": "per-barnum-effect",
+   "to": "per-fluency",
+   "type": "related"
+  },
+  {
+   "from": "per-coercive-persuasion",
+   "to": "per-cult-thought-reform",
+   "type": "supports"
+  },
+  {
+   "from": "per-coercive-persuasion",
+   "to": "per-gaslighting-epistemic",
+   "type": "related"
+  },
+  {
+   "from": "per-coercive-persuasion",
+   "to": "per-authority-obedience",
+   "type": "related"
+  },
+  {
+   "from": "per-eppm",
+   "to": "per-fear-appeals-eppm",
+   "type": "supports"
+  },
+  {
+   "from": "per-eppm",
+   "to": "per-reactance",
+   "type": "related"
+  },
+  {
+   "from": "per-eppm",
+   "to": "cognitive-appraisal",
+   "type": "part-of"
+  },
+  {
+   "from": "per-fluency",
+   "to": "per-cognitive-fluency",
+   "type": "supports"
+  },
+  {
+   "from": "per-fluency",
+   "to": "beh-two-systems",
+   "type": "part-of"
+  },
+  {
+   "from": "per-fluency",
+   "to": "per-mere-exposure",
+   "type": "related"
+  },
+  {
+   "from": "per-inoculation",
+   "to": "per-inoculation-theory",
+   "type": "supports"
+  },
+  {
+   "from": "per-inoculation",
+   "to": "per-prebunking",
+   "type": "supports"
+  },
+  {
+   "from": "per-inoculation",
+   "to": "per-reactance",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "per-liking",
+   "to": "per-liking-similarity",
+   "type": "supports"
+  },
+  {
+   "from": "per-liking",
+   "to": "per-mere-exposure",
+   "type": "supports"
+  },
+  {
+   "from": "per-liking",
+   "to": "beh-halo-effect",
+   "type": "related"
+  },
+  {
+   "from": "per-mere-exposure",
+   "to": "per-liking",
+   "type": "supports"
+  },
+  {
+   "from": "per-mere-exposure",
+   "to": "per-fluency",
+   "type": "related"
+  },
+  {
+   "from": "per-mere-exposure",
+   "to": "per-priming",
+   "type": "related"
+  },
+  {
+   "from": "per-prebunking",
+   "to": "per-inoculation-theory",
+   "type": "derived-from"
+  },
+  {
+   "from": "per-prebunking",
+   "to": "per-inoculation",
+   "type": "related"
+  },
+  {
+   "from": "per-prebunking",
+   "to": "per-propaganda-bernays",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "per-priming",
+   "to": "per-implicit-priming",
+   "type": "related"
+  },
+  {
+   "from": "per-priming",
+   "to": "per-pre-suasion-framing",
+   "type": "related"
+  },
+  {
+   "from": "per-priming",
+   "to": "per-cognitive-fluency",
+   "type": "related"
+  },
+  {
+   "from": "per-reactance",
+   "to": "per-scarcity-reactance",
+   "type": "related"
+  },
+  {
+   "from": "per-reactance",
+   "to": "per-scarcity",
+   "type": "related"
+  },
+  {
+   "from": "per-reactance",
+   "to": "psy-learned-helplessness",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "per-scarcity",
+   "to": "per-reactance",
+   "type": "related"
+  },
+  {
+   "from": "per-scarcity",
+   "to": "per-scarcity-reactance",
+   "type": "related"
+  },
+  {
+   "from": "per-scarcity",
+   "to": "per-dark-patterns-ux",
+   "type": "related"
+  },
+  {
+   "from": "personal-identity",
+   "to": "pom-personal-identity-parfit",
+   "type": "related"
+  },
+  {
+   "from": "personal-identity",
+   "to": "pom-split-brain-unity",
+   "type": "related"
+  },
+  {
+   "from": "personal-identity",
+   "to": "phi-buddhist-anatta-comparison",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "persuasion",
+   "to": "per-ethics-of-persuasion",
+   "type": "related"
+  },
+  {
+   "from": "persuasion",
+   "to": "rhe-ethos-pathos-logos",
+   "type": "related"
+  },
+  {
+   "from": "persuasion",
+   "to": "per-elm-central-peripheral",
+   "type": "related"
+  },
+  {
+   "from": "phenomenal-experience",
+   "to": "pom-easy-vs-hard-problem",
+   "type": "related"
+  },
+  {
+   "from": "phenomenal-experience",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "phenomenal-experience",
+   "to": "access-consciousness",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "phi-analytic-metaphysics",
+   "to": "log-modal-possibility",
+   "type": "related"
+  },
+  {
+   "from": "phi-analytic-metaphysics",
+   "to": "modal-logic",
+   "type": "related"
+  },
+  {
+   "from": "phi-analytic-metaphysics",
+   "to": "personal-identity",
+   "type": "related"
+  },
+  {
+   "from": "phi-language-meaning",
+   "to": "log-fuzzy-vagueness",
+   "type": "related"
+  },
+  {
+   "from": "phi-language-meaning",
+   "to": "vagueness",
+   "type": "related"
+  },
+  {
+   "from": "phi-language-meaning",
+   "to": "epistemicism",
+   "type": "related"
+  },
+  {
+   "from": "phi-perception-illusion",
+   "to": "phi-kuhn-paradigm",
+   "type": "related"
+  },
+  {
+   "from": "phi-perception-illusion",
+   "to": "paradigm-shift",
+   "type": "related"
+  },
+  {
+   "from": "phi-perception-illusion",
+   "to": "phi-popper-falsifiability",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "phi-phenomenon",
+   "to": "psy-perception-illusion",
+   "type": "related"
+  },
+  {
+   "from": "phi-phenomenon",
+   "to": "phi-perception-illusion",
+   "type": "related"
+  },
+  {
+   "from": "phi-phenomenon",
+   "to": "pom-predictive-processing",
+   "type": "related"
+  },
+  {
+   "from": "phi-social-ontology",
+   "to": "rhe-speech-act-theory",
+   "type": "derived-from"
+  },
+  {
+   "from": "phi-social-ontology",
+   "to": "speech-act",
+   "type": "related"
+  },
+  {
+   "from": "phi-social-ontology",
+   "to": "social-construction",
+   "type": "related"
+  },
+  {
+   "from": "philosophical-zombie",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "philosophical-zombie",
+   "to": "pom-easy-vs-hard-problem",
+   "type": "supports"
+  },
+  {
+   "from": "philosophical-zombie",
+   "to": "phenomenal-experience",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "phronesis",
+   "to": "eudaimonia",
+   "type": "supports"
+  },
+  {
+   "from": "phronesis",
+   "to": "phi-aristotle-eudaimonia",
+   "type": "part-of"
+  },
+  {
+   "from": "pluralistic-ignorance",
+   "to": "beh-social-proof-conformity",
+   "type": "related"
+  },
+  {
+   "from": "pluralistic-ignorance",
+   "to": "bystander-effect",
+   "type": "supports"
+  },
+  {
+   "from": "pluralistic-ignorance",
+   "to": "per-social-proof-uncertainty",
+   "type": "related"
+  },
+  {
+   "from": "pom-4e",
+   "to": "pom-enactivism",
+   "type": "part-of"
+  },
+  {
+   "from": "pom-4e",
+   "to": "pom-extended-mind",
+   "type": "part-of"
+  },
+  {
+   "from": "pom-4e",
+   "to": "computational-mind",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "pom-enactivism",
+   "to": "pom-4e",
+   "type": "part-of"
+  },
+  {
+   "from": "pom-enactivism",
+   "to": "pom-enactivism-embodied",
+   "type": "related"
+  },
+  {
+   "from": "pom-enactivism",
+   "to": "phi-merleau-ponty-body",
+   "type": "related"
+  },
+  {
+   "from": "pom-free-energy",
+   "to": "pom-predictive-processing",
+   "type": "supports"
+  },
+  {
+   "from": "pom-free-energy",
+   "to": "pom-enactivism",
+   "type": "related"
+  },
+  {
+   "from": "pom-hard-problem-qualia",
+   "to": "pom-easy-vs-hard-problem",
+   "type": "related"
+  },
+  {
+   "from": "pom-hard-problem-qualia",
+   "to": "qualia",
+   "type": "part-of"
+  },
+  {
+   "from": "pom-hard-problem-qualia",
+   "to": "pom-global-workspace",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "pom-iit",
+   "to": "pom-phi",
+   "type": "part-of"
+  },
+  {
+   "from": "pom-iit",
+   "to": "pom-integrated-information",
+   "type": "related"
+  },
+  {
+   "from": "pom-iit",
+   "to": "panpsychism",
+   "type": "related"
+  },
+  {
+   "from": "pom-illusionism",
+   "to": "pom-illusionism-dennett",
+   "type": "related"
+  },
+  {
+   "from": "pom-illusionism",
+   "to": "pom-multiple-drafts",
+   "type": "supports"
+  },
+  {
+   "from": "pom-illusionism",
+   "to": "qualia",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "pom-multiple-drafts",
+   "to": "cartesian-dualism",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "pom-multiple-drafts",
+   "to": "pom-illusionism",
+   "type": "supports"
+  },
+  {
+   "from": "pom-multiple-drafts",
+   "to": "pom-global-workspace",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "pom-parity-principle",
+   "to": "pom-extended-mind",
+   "type": "part-of"
+  },
+  {
+   "from": "pom-parity-principle",
+   "to": "pom-4e",
+   "type": "supports"
+  },
+  {
+   "from": "pom-parity-principle",
+   "to": "functionalism",
+   "type": "related"
+  },
+  {
+   "from": "pom-phi",
+   "to": "pom-iit",
+   "type": "part-of"
+  },
+  {
+   "from": "pom-phi",
+   "to": "pom-integrated-information",
+   "type": "related"
+  },
+  {
+   "from": "possible-worlds",
+   "to": "modal-logic",
+   "type": "part-of"
+  },
+  {
+   "from": "possible-worlds",
+   "to": "necessary-truth",
+   "type": "supports"
+  },
+  {
+   "from": "possible-worlds",
+   "to": "log-modal-possibility",
+   "type": "related"
+  },
+  {
+   "from": "pragnanz",
+   "to": "predictive-processing",
+   "type": "supports"
+  },
+  {
+   "from": "pragnanz",
+   "to": "psy-perception-illusion",
+   "type": "related"
+  },
+  {
+   "from": "pragnanz",
+   "to": "embodied-perception",
+   "type": "related"
+  },
+  {
+   "from": "pre-suasion",
+   "to": "per-pre-suasion-framing",
+   "type": "related"
+  },
+  {
+   "from": "pre-suasion",
+   "to": "per-implicit-priming",
+   "type": "supports"
+  },
+  {
+   "from": "pre-suasion",
+   "to": "beh-anchoring-heuristics",
+   "type": "related"
+  },
+  {
+   "from": "predictive-processing",
+   "to": "pragnanz",
+   "type": "related"
+  },
+  {
+   "from": "predictive-processing",
+   "to": "pom-predictive-processing",
+   "type": "related"
+  },
+  {
+   "from": "predictive-processing",
+   "to": "log-bayes-updating",
+   "type": "supports"
+  },
+  {
+   "from": "pride",
+   "to": "enn-type2-pride-false-abundance",
+   "type": "related"
+  },
+  {
+   "from": "pride",
+   "to": "enn-character-passion-fixation",
+   "type": "part-of"
+  },
+  {
+   "from": "pride",
+   "to": "enn-virtues",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "primary-process",
+   "to": "psa-unconscious-logic",
+   "type": "related"
+  },
+  {
+   "from": "primary-process",
+   "to": "bi-logic",
+   "type": "supports"
+  },
+  {
+   "from": "primary-process",
+   "to": "unconscious",
+   "type": "part-of"
+  },
+  {
+   "from": "primary-qualities",
+   "to": "secondary-qualities",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "primary-qualities",
+   "to": "phi-locke-qualities",
+   "type": "part-of"
+  },
+  {
+   "from": "primary-qualities",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "principle-of-charity",
+   "to": "steelmanning",
+   "type": "supports"
+  },
+  {
+   "from": "principle-of-charity",
+   "to": "log-steelman-charity",
+   "type": "part-of"
+  },
+  {
+   "from": "principle-of-charity",
+   "to": "log-strawman",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "prisoners-dilemma",
+   "to": "nash-equilibrium",
+   "type": "supports"
+  },
+  {
+   "from": "prisoners-dilemma",
+   "to": "beh-game-theory-cooperation",
+   "type": "part-of"
+  },
+  {
+   "from": "prisoners-dilemma",
+   "to": "cooperative-principle",
+   "type": "related"
+  },
+  {
+   "from": "projection",
+   "to": "shadow",
+   "type": "related"
+  },
+  {
+   "from": "projection",
+   "to": "unconscious",
+   "type": "related"
+  },
+  {
+   "from": "projection",
+   "to": "projective-identification",
+   "type": "related"
+  },
+  {
+   "from": "projection",
+   "to": "anima",
+   "type": "related"
+  },
+  {
+   "from": "projective-identification",
+   "to": "psa-projection-identification",
+   "type": "related"
+  },
+  {
+   "from": "projective-identification",
+   "to": "projection",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "projective-identification",
+   "to": "splitting",
+   "type": "supports"
+  },
+  {
+   "from": "psa-horney-neurotic_needs",
+   "to": "basic-anxiety",
+   "type": "supports"
+  },
+  {
+   "from": "psa-horney-neurotic_needs",
+   "to": "horney-trends",
+   "type": "part-of"
+  },
+  {
+   "from": "psa-horney-neurotic_needs",
+   "to": "tyranny-of-should",
+   "type": "related"
+  },
+  {
+   "from": "psy-big-five",
+   "to": "trait-continuum",
+   "type": "supports"
+  },
+  {
+   "from": "psy-big-five",
+   "to": "enn-psychometrics-ethics",
+   "type": "related"
+  },
+  {
+   "from": "psy-big-five",
+   "to": "enn-non-diagnostic",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "psy-confirmation-bias",
+   "to": "log-motivated-reasoning",
+   "type": "component-of"
+  },
+  {
+   "from": "psy-confirmation-bias",
+   "to": "motivated-reasoning",
+   "type": "related"
+  },
+  {
+   "from": "psy-confirmation-bias",
+   "to": "cognitive-dissonance",
+   "type": "related"
+  },
+  {
+   "from": "psy-defense-mechanisms",
+   "to": "psa-defense-hierarchy",
+   "type": "related"
+  },
+  {
+   "from": "psy-defense-mechanisms",
+   "to": "phi-nietzsche-ressentiment",
+   "type": "related"
+  },
+  {
+   "from": "psy-defense-mechanisms",
+   "to": "ego",
+   "type": "component-of"
+  },
+  {
+   "from": "psychosocial-stages",
+   "to": "psy-developmental-crises",
+   "type": "related"
+  },
+  {
+   "from": "psychosocial-stages",
+   "to": "identity-crisis",
+   "type": "component-of"
+  },
+  {
+   "from": "psychosocial-stages",
+   "to": "ego",
+   "type": "related"
+  },
+  {
+   "from": "qualia",
+   "to": "hard-problem",
+   "type": "related"
+  },
+  {
+   "from": "qualia",
+   "to": "explanatory-gap",
+   "type": "related"
+  },
+  {
+   "from": "qualia",
+   "to": "knowledge-argument",
+   "type": "related"
+  },
+  {
+   "from": "qualia",
+   "to": "bat-subjectivity",
+   "type": "related"
+  },
+  {
+   "from": "qualia",
+   "to": "functionalism",
+   "type": "contrasts"
+  },
+  {
+   "from": "readiness-potential",
+   "to": "pom-free-will-libet",
+   "type": "related"
+  },
+  {
+   "from": "readiness-potential",
+   "to": "access-consciousness",
+   "type": "related"
+  },
+  {
+   "from": "readiness-potential",
+   "to": "unconscious",
+   "type": "related"
+  },
+  {
+   "from": "reappraisal",
+   "to": "psy-emotion-regulation",
+   "type": "component-of"
+  },
+  {
+   "from": "reappraisal",
+   "to": "suppression",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "reappraisal",
+   "to": "cognitive-appraisal",
+   "type": "related"
+  },
+  {
+   "from": "rebuttal",
+   "to": "toulmin-model",
+   "type": "component-of"
+  },
+  {
+   "from": "rebuttal",
+   "to": "log-argument-mapping",
+   "type": "related"
+  },
+  {
+   "from": "rebuttal",
+   "to": "warrant",
+   "type": "related"
+  },
+  {
+   "from": "reconstructive-memory",
+   "to": "psy-memory-reconstruction",
+   "type": "related"
+  },
+  {
+   "from": "reconstructive-memory",
+   "to": "misinformation-effect",
+   "type": "related"
+  },
+  {
+   "from": "reconstructive-memory",
+   "to": "schema",
+   "type": "supports"
+  },
+  {
+   "from": "reductionism",
+   "to": "pom-bat-subjectivity",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "reductionism",
+   "to": "pom-physicalism-reduction",
+   "type": "related"
+  },
+  {
+   "from": "reductionism",
+   "to": "emergence",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "relationism",
+   "to": "soc-sociology-of-knowledge",
+   "type": "component-of"
+  },
+  {
+   "from": "relationism",
+   "to": "sociology-of-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "relationism",
+   "to": "knowledge-argument",
+   "type": "related"
+  },
+  {
+   "from": "repetition-compulsion",
+   "to": "psa-repetition-compulsion",
+   "type": "related"
+  },
+  {
+   "from": "repetition-compulsion",
+   "to": "transference",
+   "type": "related"
+  },
+  {
+   "from": "repetition-compulsion",
+   "to": "psy-trauma-dissociation",
+   "type": "related"
+  },
+  {
+   "from": "repression",
+   "to": "suppression",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "repression",
+   "to": "unconscious",
+   "type": "related"
+  },
+  {
+   "from": "repression",
+   "to": "shadow",
+   "type": "related"
+  },
+  {
+   "from": "repression",
+   "to": "projection",
+   "type": "related"
+  },
+  {
+   "from": "resentment",
+   "to": "enn-type1-anger-perfection",
+   "type": "component-of"
+  },
+  {
+   "from": "resentment",
+   "to": "enn-character-passion-fixation",
+   "type": "related"
+  },
+  {
+   "from": "resentment",
+   "to": "psy-defense-mechanisms",
+   "type": "related"
+  },
+  {
+   "from": "rhe-anaphora",
+   "to": "rhe-anaphora-antithesis",
+   "type": "component-of"
+  },
+  {
+   "from": "rhe-anaphora",
+   "to": "rhe-antithesis",
+   "type": "related"
+  },
+  {
+   "from": "rhe-anaphora",
+   "to": "rhe-ethos-pathos-logos",
+   "type": "supports"
+  },
+  {
+   "from": "rhe-antithesis",
+   "to": "rhe-anaphora",
+   "type": "complements"
+  },
+  {
+   "from": "rhe-antithesis",
+   "to": "rhe-anaphora-antithesis",
+   "type": "detailed-in"
+  },
+  {
+   "from": "rhe-antithesis",
+   "to": "rhe-five-canons",
+   "type": "part-of"
+  },
+  {
+   "from": "rhe-cda",
+   "to": "rhe-nominalization",
+   "type": "analyzes"
+  },
+  {
+   "from": "rhe-cda",
+   "to": "rhe-critical-discourse",
+   "type": "detailed-in"
+  },
+  {
+   "from": "rhe-cda",
+   "to": "rhe-register",
+   "type": "related"
+  },
+  {
+   "from": "rhe-dialogism",
+   "to": "rhe-polemic-vs-dialogue",
+   "type": "core-of"
+  },
+  {
+   "from": "rhe-dialogism",
+   "to": "rhe-burke-identification",
+   "type": "related"
+  },
+  {
+   "from": "rhe-dialogism",
+   "to": "rhe-irony-socratic",
+   "type": "related"
+  },
+  {
+   "from": "rhe-doublespeak",
+   "to": "rhe-euphemism",
+   "type": "uses"
+  },
+  {
+   "from": "rhe-doublespeak",
+   "to": "rhe-euphemism-doublespeak",
+   "type": "detailed-in"
+  },
+  {
+   "from": "rhe-doublespeak",
+   "to": "per-propaganda-bernays",
+   "type": "related"
+  },
+  {
+   "from": "rhe-dynamic-equivalence",
+   "to": "rhe-formal-equivalence",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "rhe-dynamic-equivalence",
+   "to": "rhe-translation-equivalence",
+   "type": "part-of"
+  },
+  {
+   "from": "rhe-dynamic-equivalence",
+   "to": "rhe-conceptual-metaphor",
+   "type": "related"
+  },
+  {
+   "from": "rhe-euphemism",
+   "to": "rhe-doublespeak",
+   "type": "feeds-into"
+  },
+  {
+   "from": "rhe-euphemism",
+   "to": "rhe-euphemism-doublespeak",
+   "type": "detailed-in"
+  },
+  {
+   "from": "rhe-euphemism",
+   "to": "rhe-register",
+   "type": "related"
+  },
+  {
+   "from": "rhe-formal-equivalence",
+   "to": "rhe-dynamic-equivalence",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "rhe-formal-equivalence",
+   "to": "rhe-translation-equivalence",
+   "type": "part-of"
+  },
+  {
+   "from": "rhe-formal-equivalence",
+   "to": "rhe-dialogism",
+   "type": "related"
+  },
+  {
+   "from": "rhe-multimodality",
+   "to": "rhe-visual-ethos",
+   "type": "enables"
+  },
+  {
+   "from": "rhe-multimodality",
+   "to": "rhe-visual-rhetoric",
+   "type": "part-of"
+  },
+  {
+   "from": "rhe-multimodality",
+   "to": "rhe-register",
+   "type": "related"
+  },
+  {
+   "from": "rhe-nominalization",
+   "to": "rhe-cda",
+   "type": "tool-of"
+  },
+  {
+   "from": "rhe-nominalization",
+   "to": "rhe-critical-discourse",
+   "type": "examined-in"
+  },
+  {
+   "from": "rhe-nominalization",
+   "to": "rhe-doublespeak",
+   "type": "related"
+  },
+  {
+   "from": "rhe-pathos",
+   "to": "rhe-ethos-pathos-logos",
+   "type": "part-of"
+  },
+  {
+   "from": "rhe-pathos",
+   "to": "rhe-manufactured-pathos",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "rhe-pathos",
+   "to": "rhe-kairos-timing",
+   "type": "related"
+  },
+  {
+   "from": "rhe-register",
+   "to": "rhe-register-cline",
+   "type": "detailed-in"
+  },
+  {
+   "from": "rhe-register",
+   "to": "rhe-cda",
+   "type": "analyzed-in"
+  },
+  {
+   "from": "rhe-register",
+   "to": "language-game",
+   "type": "related"
+  },
+  {
+   "from": "rhe-thai-prosody",
+   "to": "rhe-thai-prosody-rhythm",
+   "type": "detailed-in"
+  },
+  {
+   "from": "rhe-thai-prosody",
+   "to": "rhe-topic-comment",
+   "type": "works-with"
+  },
+  {
+   "from": "rhe-thai-prosody",
+   "to": "rhe-archron-craft-synthesis",
+   "type": "applied-in"
+  },
+  {
+   "from": "rhe-topic-comment",
+   "to": "rhe-thai-prosody",
+   "type": "works-with"
+  },
+  {
+   "from": "rhe-topic-comment",
+   "to": "rhe-thai-prosody-rhythm",
+   "type": "detailed-in"
+  },
+  {
+   "from": "rhe-topic-comment",
+   "to": "rhe-dynamic-equivalence",
+   "type": "supports"
+  },
+  {
+   "from": "rhe-visual-ethos",
+   "to": "rhe-multimodality",
+   "type": "depends-on"
+  },
+  {
+   "from": "rhe-visual-ethos",
+   "to": "rhe-visual-rhetoric",
+   "type": "part-of"
+  },
+  {
+   "from": "rhe-visual-ethos",
+   "to": "rhe-ethos-pathos-logos",
+   "type": "extends"
+  },
+  {
+   "from": "rigid-designator",
+   "to": "log-modal-possibility",
+   "type": "supports"
+  },
+  {
+   "from": "rigid-designator",
+   "to": "modal-logic",
+   "type": "part-of"
+  },
+  {
+   "from": "rigid-designator",
+   "to": "phi-analytic-metaphysics",
+   "type": "related"
+  },
+  {
+   "from": "rites-of-passage",
+   "to": "the-ritual-liminality",
+   "type": "supports"
+  },
+  {
+   "from": "rites-of-passage",
+   "to": "liminality",
+   "type": "part-of"
+  },
+  {
+   "from": "rites-of-passage",
+   "to": "the-sacred-profane",
+   "type": "related"
+  },
+  {
+   "from": "russells-paradox",
+   "to": "self-reference",
+   "type": "part-of"
+  },
+  {
+   "from": "russells-paradox",
+   "to": "log-paradoxes-self-reference",
+   "type": "supports"
+  },
+  {
+   "from": "russells-paradox",
+   "to": "log-godel-incompleteness",
+   "type": "related"
+  },
+  {
+   "from": "sati",
+   "to": "the-spiritual-bypassing",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "sati",
+   "to": "paticcasamuppada",
+   "type": "related"
+  },
+  {
+   "from": "sati",
+   "to": "metacognition",
+   "type": "related"
+  },
+  {
+   "from": "satisficing",
+   "to": "beh-bounded-rationality",
+   "type": "supports"
+  },
+  {
+   "from": "satisficing",
+   "to": "bounded-rationality",
+   "type": "part-of"
+  },
+  {
+   "from": "satisficing",
+   "to": "beh-anchoring-heuristics",
+   "type": "related"
+  },
+  {
+   "from": "scapegoat",
+   "to": "the-scapegoat-mimetic",
+   "type": "supports"
+  },
+  {
+   "from": "scapegoat",
+   "to": "mimetic-desire",
+   "type": "part-of"
+  },
+  {
+   "from": "scapegoat",
+   "to": "soc-ingroup-outgroup",
+   "type": "related"
+  },
+  {
+   "from": "schema",
+   "to": "psy-memory-reconstruction",
+   "type": "supports"
+  },
+  {
+   "from": "schema",
+   "to": "reconstructive-memory",
+   "type": "part-of"
+  },
+  {
+   "from": "schema",
+   "to": "psy-confirmation-bias",
+   "type": "related"
+  },
+  {
+   "from": "secondary-qualities",
+   "to": "phi-locke-qualities",
+   "type": "supports"
+  },
+  {
+   "from": "secondary-qualities",
+   "to": "primary-qualities",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "secondary-qualities",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "secure-base",
+   "to": "psy-attachment-roots",
+   "type": "supports"
+  },
+  {
+   "from": "secure-base",
+   "to": "internal-working-model",
+   "type": "supports"
+  },
+  {
+   "from": "selective-attention",
+   "to": "psy-attention-filter",
+   "type": "supports"
+  },
+  {
+   "from": "selective-attention",
+   "to": "inattentional-blindness",
+   "type": "related"
+  },
+  {
+   "from": "selective-attention",
+   "to": "working-memory",
+   "type": "related"
+  },
+  {
+   "from": "self-determination",
+   "to": "psy-self-determination",
+   "type": "supports"
+  },
+  {
+   "from": "self-determination",
+   "to": "per-motivational-interviewing",
+   "type": "related"
+  },
+  {
+   "from": "self-preservation",
+   "to": "enn-instinctual-drives",
+   "type": "part-of"
+  },
+  {
+   "from": "self-preservation",
+   "to": "sexual-instinct",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "self-preservation",
+   "to": "social-instinct",
+   "type": "related"
+  },
+  {
+   "from": "self-reference",
+   "to": "log-paradoxes-self-reference",
+   "type": "supports"
+  },
+  {
+   "from": "self-reference",
+   "to": "russells-paradox",
+   "type": "supports"
+  },
+  {
+   "from": "self-reference",
+   "to": "liar-paradox",
+   "type": "supports"
+  },
+  {
+   "from": "self-reference",
+   "to": "log-godel-incompleteness",
+   "type": "related"
+  },
+  {
+   "from": "sexual-instinct",
+   "to": "enn-instinctual-drives",
+   "type": "part-of"
+  },
+  {
+   "from": "sexual-instinct",
+   "to": "self-preservation",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "sexual-instinct",
+   "to": "social-instinct",
+   "type": "related"
+  },
+  {
+   "from": "silence",
+   "to": "rhe-subtext-silence",
+   "type": "part-of"
+  },
+  {
+   "from": "silence",
+   "to": "subtext",
+   "type": "supports"
+  },
+  {
+   "from": "silence",
+   "to": "rhe-grice-implicature",
+   "type": "related"
+  },
+  {
+   "from": "sisyphus",
+   "to": "the-absurd",
+   "type": "supports"
+  },
+  {
+   "from": "sisyphus",
+   "to": "phi-camus-absurd",
+   "type": "part-of"
+  },
+  {
+   "from": "sisyphus",
+   "to": "phi-sartre-bad-faith",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "soc-stereotypes",
+   "to": "per-propaganda-bernays",
+   "type": "related"
+  },
+  {
+   "from": "soc-stereotypes",
+   "to": "soc-ingroup-outgroup",
+   "type": "supports"
+  },
+  {
+   "from": "soc-stereotypes",
+   "to": "social-identity",
+   "type": "related"
+  },
+  {
+   "from": "social-capital",
+   "to": "soc-trust-social-capital",
+   "type": "part-of"
+  },
+  {
+   "from": "social-capital",
+   "to": "soc-bourdieu-habitus",
+   "type": "related"
+  },
+  {
+   "from": "social-capital",
+   "to": "prisoners-dilemma",
+   "type": "related"
+  },
+  {
+   "from": "social-construction",
+   "to": "soc-social-construction",
+   "type": "part-of"
+  },
+  {
+   "from": "social-construction",
+   "to": "phi-social-ontology",
+   "type": "related"
+  },
+  {
+   "from": "social-construction",
+   "to": "soc-sociology-of-knowledge",
+   "type": "supports"
+  },
+  {
+   "from": "social-identity",
+   "to": "soc-ingroup-outgroup",
+   "type": "part-of"
+  },
+  {
+   "from": "social-identity",
+   "to": "soc-stereotypes",
+   "type": "supports"
+  },
+  {
+   "from": "social-identity",
+   "to": "soc-echo-chambers-polarization",
+   "type": "related"
+  },
+  {
+   "from": "social-instinct",
+   "to": "enn-instinctual-drives",
+   "type": "part-of"
+  },
+  {
+   "from": "social-instinct",
+   "to": "instinctual-drives",
+   "type": "part-of"
+  },
+  {
+   "from": "social-instinct",
+   "to": "sexual-instinct",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "sociological-imagination",
+   "to": "soc-sociological-imagination",
+   "type": "part-of"
+  },
+  {
+   "from": "sociological-imagination",
+   "to": "soc-anomie-suicide",
+   "type": "related"
+  },
+  {
+   "from": "sociological-imagination",
+   "to": "soc-structural-violence",
+   "type": "related"
+  },
+  {
+   "from": "sociology-of-knowledge",
+   "to": "soc-sociology-of-knowledge",
+   "type": "part-of"
+  },
+  {
+   "from": "sociology-of-knowledge",
+   "to": "social-construction",
+   "type": "related"
+  },
+  {
+   "from": "sociology-of-knowledge",
+   "to": "phi-kuhn-paradigm",
+   "type": "related"
+  },
+  {
+   "from": "socratic-elenchus",
+   "to": "log-socratic-elenchus",
+   "type": "part-of"
+  },
+  {
+   "from": "socratic-elenchus",
+   "to": "aporia",
+   "type": "supports"
+  },
+  {
+   "from": "socratic-elenchus",
+   "to": "socratic-irony",
+   "type": "related"
+  },
+  {
+   "from": "socratic-irony",
+   "to": "rhe-irony-socratic",
+   "type": "part-of"
+  },
+  {
+   "from": "socratic-irony",
+   "to": "socratic-elenchus",
+   "type": "supports"
+  },
+  {
+   "from": "socratic-irony",
+   "to": "aporia",
+   "type": "related"
+  },
+  {
+   "from": "somatic-marker",
+   "to": "interoception",
+   "type": "supports"
+  },
+  {
+   "from": "somatic-marker",
+   "to": "psy-interoception-body",
+   "type": "part-of"
+  },
+  {
+   "from": "somatic-marker",
+   "to": "dual-process-moral",
+   "type": "related"
+  },
+  {
+   "from": "sorites-paradox",
+   "to": "log-fuzzy-vagueness",
+   "type": "part-of"
+  },
+  {
+   "from": "sorites-paradox",
+   "to": "fuzzy-logic",
+   "type": "supports"
+  },
+  {
+   "from": "sorites-paradox",
+   "to": "vagueness",
+   "type": "related"
+  },
+  {
+   "from": "speech-act",
+   "to": "rhe-speech-act-theory",
+   "type": "part-of"
+  },
+  {
+   "from": "speech-act",
+   "to": "illocutionary",
+   "type": "part-of"
+  },
+  {
+   "from": "speech-act",
+   "to": "phi-wittgenstein-language",
+   "type": "related"
+  },
+  {
+   "from": "split-brain",
+   "to": "pom-split-brain-unity",
+   "type": "related"
+  },
+  {
+   "from": "split-brain",
+   "to": "personal-identity",
+   "type": "related"
+  },
+  {
+   "from": "split-brain",
+   "to": "phenomenal-experience",
+   "type": "related"
+  },
+  {
+   "from": "splitting",
+   "to": "psa-splitting-good-bad",
+   "type": "related"
+  },
+  {
+   "from": "splitting",
+   "to": "psa-defense-hierarchy",
+   "type": "related"
+  },
+  {
+   "from": "splitting",
+   "to": "psa-projection-identification",
+   "type": "related"
+  },
+  {
+   "from": "steelmanning",
+   "to": "log-steelman-charity",
+   "type": "related"
+  },
+  {
+   "from": "steelmanning",
+   "to": "principle-of-charity",
+   "type": "derived-from"
+  },
+  {
+   "from": "steelmanning",
+   "to": "log-strawman",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "structural-violence",
+   "to": "soc-structural-violence",
+   "type": "related"
+  },
+  {
+   "from": "structural-violence",
+   "to": "cultural-violence",
+   "type": "related"
+  },
+  {
+   "from": "structural-violence",
+   "to": "epistemic-injustice",
+   "type": "related"
+  },
+  {
+   "from": "subjective-character",
+   "to": "pom-bat-subjectivity",
+   "type": "related"
+  },
+  {
+   "from": "subjective-character",
+   "to": "phenomenal-experience",
+   "type": "related"
+  },
+  {
+   "from": "subjective-character",
+   "to": "qualia",
+   "type": "related"
+  },
+  {
+   "from": "sublimation",
+   "to": "psa-defense-hierarchy",
+   "type": "related"
+  },
+  {
+   "from": "sublimation",
+   "to": "psy-defense-mechanisms",
+   "type": "related"
+  },
+  {
+   "from": "sublimation",
+   "to": "psa-repression-vs-suppression",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "substance-dualism",
+   "to": "cartesian-dualism",
+   "type": "related"
+  },
+  {
+   "from": "substance-dualism",
+   "to": "pom-mind-body-problem",
+   "type": "related"
+  },
+  {
+   "from": "substance-dualism",
+   "to": "phi-descartes-doubt",
+   "type": "derived-from"
+  },
+  {
+   "from": "subtext",
+   "to": "rhe-subtext-silence",
+   "type": "related"
+  },
+  {
+   "from": "subtext",
+   "to": "silence",
+   "type": "related"
+  },
+  {
+   "from": "subtext",
+   "to": "rhe-grice-implicature",
+   "type": "related"
+  },
+  {
+   "from": "sunnata",
+   "to": "the-buddhist-dependent-origination",
+   "type": "related"
+  },
+  {
+   "from": "sunnata",
+   "to": "anatta",
+   "type": "related"
+  },
+  {
+   "from": "sunnata",
+   "to": "phi-buddhist-anatta-comparison",
+   "type": "related"
+  },
+  {
+   "from": "suppression",
+   "to": "repression",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "suppression",
+   "to": "allostasis",
+   "type": "related"
+  },
+  {
+   "from": "suppression",
+   "to": "ego",
+   "type": "related"
+  },
+  {
+   "from": "surveillance-capitalism",
+   "to": "soc-attention-economy",
+   "type": "related"
+  },
+  {
+   "from": "surveillance-capitalism",
+   "to": "attention-economy",
+   "type": "related"
+  },
+  {
+   "from": "surveillance-capitalism",
+   "to": "soc-foucault-panopticon",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "syntax-semantics",
+   "to": "pom-chinese-room",
+   "type": "related"
+  },
+  {
+   "from": "syntax-semantics",
+   "to": "chinese-room",
+   "type": "related"
+  },
+  {
+   "from": "syntax-semantics",
+   "to": "pom-intentionality-aboutness",
+   "type": "related"
+  },
+  {
+   "from": "tabula-rasa",
+   "to": "phi-locke-qualities",
+   "type": "related"
+  },
+  {
+   "from": "tabula-rasa",
+   "to": "phi-descartes-doubt",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "tabula-rasa",
+   "to": "personal-identity",
+   "type": "related"
+  },
+  {
+   "from": "teleological-suspension",
+   "to": "the-kierkegaard-faith-reason",
+   "type": "related"
+  },
+  {
+   "from": "teleological-suspension",
+   "to": "phi-kierkegaard-anxiety",
+   "type": "related"
+  },
+  {
+   "from": "teleological-suspension",
+   "to": "phi-hegel-dialectic",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "thaumazein",
+   "to": "phi-wonder-aporia",
+   "type": "related"
+  },
+  {
+   "from": "thaumazein",
+   "to": "aporia",
+   "type": "related"
+  },
+  {
+   "from": "thaumazein",
+   "to": "log-socratic-elenchus",
+   "type": "related"
+  },
+  {
+   "from": "the-absurd",
+   "to": "phi-camus-absurd",
+   "type": "part-of"
+  },
+  {
+   "from": "the-absurd",
+   "to": "phi-kierkegaard-anxiety",
+   "type": "related"
+  },
+  {
+   "from": "the-absurd",
+   "to": "phi-sartre-bad-faith",
+   "type": "related"
+  },
+  {
+   "from": "theodicy",
+   "to": "the-problem-of-evil",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "theodicy",
+   "to": "free-will-defense",
+   "type": "related"
+  },
+  {
+   "from": "theory-of-forms",
+   "to": "phi-cave-epistemology",
+   "type": "part-of"
+  },
+  {
+   "from": "theory-of-forms",
+   "to": "phi-aristotle-eudaimonia",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "three-centers",
+   "to": "enn-three-centers-intelligence",
+   "type": "part-of"
+  },
+  {
+   "from": "three-centers",
+   "to": "type-9",
+   "type": "related"
+  },
+  {
+   "from": "three-centers",
+   "to": "enn-virtues",
+   "type": "related"
+  },
+  {
+   "from": "tight-culture",
+   "to": "soc-tight-loose-cultures",
+   "type": "part-of"
+  },
+  {
+   "from": "tight-culture",
+   "to": "loose-culture",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "tight-culture",
+   "to": "beh-social-proof-conformity",
+   "type": "related"
+  },
+  {
+   "from": "token-identity-theory",
+   "to": "type-identity-theory",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "token-identity-theory",
+   "to": "multiple-realizability",
+   "type": "supports"
+  },
+  {
+   "from": "token-identity-theory",
+   "to": "pom-physicalism-reduction",
+   "type": "part-of"
+  },
+  {
+   "from": "toulmin-model",
+   "to": "log-argument-mapping",
+   "type": "part-of"
+  },
+  {
+   "from": "toulmin-model",
+   "to": "log-aristotle-syllogism",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "tragedy-of-commons",
+   "to": "beh-tragedy-of-commons",
+   "type": "part-of"
+  },
+  {
+   "from": "tragedy-of-commons",
+   "to": "prisoners-dilemma",
+   "type": "related"
+  },
+  {
+   "from": "trait-continuum",
+   "to": "psy-personality-traits",
+   "type": "part-of"
+  },
+  {
+   "from": "trait-continuum",
+   "to": "enn-psychometrics-ethics",
+   "type": "related"
+  },
+  {
+   "from": "transference",
+   "to": "psa-transference-counter",
+   "type": "part-of"
+  },
+  {
+   "from": "transference",
+   "to": "projection",
+   "type": "related"
+  },
+  {
+   "from": "transference",
+   "to": "object-relations",
+   "type": "related"
+  },
+  {
+   "from": "transitional-object",
+   "to": "psa-transitional-object",
+   "type": "part-of"
+  },
+  {
+   "from": "transitional-object",
+   "to": "object-relations",
+   "type": "part-of"
+  },
+  {
+   "from": "transitional-object",
+   "to": "true-self",
+   "type": "supports"
+  },
+  {
+   "from": "true-self",
+   "to": "psa-true-false-self",
+   "type": "part-of"
+  },
+  {
+   "from": "true-self",
+   "to": "false-self",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "true-self",
+   "to": "transitional-object",
+   "type": "related"
+  },
+  {
+   "from": "type-9",
+   "to": "enn-type9-sloth-forgetting",
+   "type": "part-of"
+  },
+  {
+   "from": "type-9",
+   "to": "three-centers",
+   "type": "part-of"
+  },
+  {
+   "from": "type-9",
+   "to": "enn-holy-ideas",
+   "type": "related"
+  },
+  {
+   "from": "type-identity-theory",
+   "to": "token-identity-theory",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "type-identity-theory",
+   "to": "multiple-realizability",
+   "type": "contrasts-with"
+  },
+  {
+   "from": "type-identity-theory",
+   "to": "pom-physicalism-reduction",
+   "type": "part-of"
+  },
+  {
+   "from": "type1",
+   "to": "enn-type1-anger-perfection",
+   "type": "related"
+  },
+  {
+   "from": "type1",
+   "to": "resentment",
+   "type": "component-of"
+  },
+  {
+   "from": "type1",
+   "to": "enn-character-passion-fixation",
+   "type": "related"
+  },
+  {
+   "from": "type2",
+   "to": "enn-type2-pride-false-abundance",
+   "type": "related"
+  },
+  {
+   "from": "type2",
+   "to": "pride",
+   "type": "component-of"
+  },
+  {
+   "from": "type2",
+   "to": "enn-hornevian-social-styles",
+   "type": "related"
+  },
+  {
+   "from": "type3",
+   "to": "enn-type3-deceit-image",
+   "type": "related"
+  },
+  {
+   "from": "type3",
+   "to": "vanity",
+   "type": "component-of"
+  },
+  {
+   "from": "type3",
+   "to": "enn-character-passion-fixation",
+   "type": "related"
+  },
+  {
+   "from": "tyranny-of-should",
+   "to": "psa-tyranny-of-should",
+   "type": "related"
+  },
+  {
+   "from": "tyranny-of-should",
+   "to": "idealized-self",
+   "type": "component-of"
+  },
+  {
+   "from": "tyranny-of-should",
+   "to": "horney-trends",
+   "type": "related"
+  },
+  {
+   "from": "ultimate-concern",
+   "to": "the-tillich-ultimate-concern",
+   "type": "related"
+  },
+  {
+   "from": "ultimate-concern",
+   "to": "phi-kierkegaard-anxiety",
+   "type": "related"
+  },
+  {
+   "from": "ultimate-concern",
+   "to": "the-kierkegaard-faith-reason",
+   "type": "related"
+  },
+  {
+   "from": "unconscious",
+   "to": "ego",
+   "type": "contrasts"
+  },
+  {
+   "from": "unconscious",
+   "to": "shadow",
+   "type": "related"
+  },
+  {
+   "from": "unconscious",
+   "to": "complex",
+   "type": "related"
+  },
+  {
+   "from": "unconscious",
+   "to": "projection",
+   "type": "related"
+  },
+  {
+   "from": "unconscious",
+   "to": "individuation",
+   "type": "related"
+  },
+  {
+   "from": "vagueness",
+   "to": "log-fuzzy-vagueness",
+   "type": "related"
+  },
+  {
+   "from": "vagueness",
+   "to": "fuzzy-logic",
+   "type": "related"
+  },
+  {
+   "from": "vagueness",
+   "to": "sorites-paradox",
+   "type": "related"
+  },
+  {
+   "from": "vanity",
+   "to": "enn-type3-deceit-image",
+   "type": "component-of"
+  },
+  {
+   "from": "vanity",
+   "to": "type3",
+   "type": "related"
+  },
+  {
+   "from": "vanity",
+   "to": "enn-character-passion-fixation",
+   "type": "related"
+  },
+  {
+   "from": "variable-reinforcement",
+   "to": "beh-variable-reinforcement",
+   "type": "related"
+  },
+  {
+   "from": "variable-reinforcement",
+   "to": "beh-habit-loops",
+   "type": "supports"
+  },
+  {
+   "from": "variable-reinforcement",
+   "to": "attention-economy",
+   "type": "related"
+  },
+  {
+   "from": "veil-of-ignorance",
+   "to": "phi-rawls-veil-ignorance",
+   "type": "related"
+  },
+  {
+   "from": "veil-of-ignorance",
+   "to": "phi-kant-copernican",
+   "type": "related"
+  },
+  {
+   "from": "veil-of-ignorance",
+   "to": "epistemic-injustice",
+   "type": "related"
+  },
+  {
+   "from": "warrant",
+   "to": "toulmin-model",
+   "type": "component-of"
+  },
+  {
+   "from": "warrant",
+   "to": "rebuttal",
+   "type": "related"
+  },
+  {
+   "from": "warrant",
+   "to": "log-argument-mapping",
+   "type": "related"
+  },
+  {
+   "from": "weird",
+   "to": "soc-weird-psychology-bias",
+   "type": "related"
+  },
+  {
+   "from": "weird",
+   "to": "dignity-culture",
+   "type": "related"
+  },
+  {
+   "from": "weird",
+   "to": "soc-tight-loose-cultures",
+   "type": "related"
+  },
+  {
+   "from": "working-memory",
+   "to": "psy-working-memory-limits",
+   "type": "related"
+  },
+  {
+   "from": "working-memory",
+   "to": "cognitive-load",
+   "type": "related"
+  },
+  {
+   "from": "working-memory",
+   "to": "chunking",
+   "type": "supports"
+  },
+  {
+   "from": "wu-wei",
+   "to": "the-tao-wu-wei",
+   "type": "related"
+  },
+  {
+   "from": "wu-wei",
+   "to": "flow-state",
+   "type": "related"
+  },
+  {
+   "from": "wu-wei",
+   "to": "psy-flow-deliberate-practice",
    "type": "related"
   }
  ]

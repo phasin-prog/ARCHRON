@@ -107,6 +107,14 @@ writeFileSync(
   JSON.stringify({ generatedAt: new Date().toISOString(), cards: FLASHCARD_SEEDS }, null, 1),
 );
 
+// --- psychometrics/test-bank-registry.json ---
+const testBankSrc = join(root, "content", "assessments", "psychometric-test-bank-registry.json");
+if (existsSync(testBankSrc)) {
+  const psychoDir = join(outDir, "psychometrics");
+  mkdirSync(psychoDir, { recursive: true });
+  writeFileSync(join(psychoDir, "test-bank-registry.json"), readFileSync(testBankSrc, "utf8"));
+}
+
 // --- curation gate (Vol.01/Vol.09) on core seed entries ---
 const curation = validateEntriesCuration(seedPublished as unknown as ContentEntry[], slugSet);
 console.log(`curation: errors=${curation.errors} warnings=${curation.warnings} byCode=${JSON.stringify(curation.byCode)}`);

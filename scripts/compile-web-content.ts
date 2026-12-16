@@ -1,7 +1,8 @@
 /**
- * Compiles all 220 Markdown chapters in content/web-content/series_*
- * into content/web-content/compiled-entries.json (Zero-API build-time step).
- * Also cleans any em/en dashes (U+2014 / U+2013) in-place to honor Editorial Hygiene.
+ * Compiles all 220 Markdown chapters (series_*) AND all 371 concept pages (concepts/)
+ * in content/web-content/ into content/web-content/compiled-entries.json (591 entries total).
+ * Also emits public/data/psychometrics/retrieval-bank.json from embedded socraticPrompt & retrievalCue
+ * and cleans any em/en dashes (U+2014 / U+2013) in-place to honor Editorial Hygiene.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -147,10 +148,73 @@ function parseFrontmatter(yaml: string): Record<string, unknown> {
   return result;
 }
 
+function normalizeEpistemic(raw: unknown): string | undefined {
+  if (!raw) return undefined;
+  const s = String(raw).trim();
+  if (s === "empirical_consensus") return "established_knowledge";
+  if (
+    s === "established_knowledge" ||
+    s === "research_interpretation" ||
+    s === "theoretical_proposition" ||
+    s === "archron_synthesis"
+  ) {
+    return s;
+  }
+  return "research_interpretation";
+}
+
+function parseMarkdownFile(
+  fullPath: string,
+  defaultType: "article" | "concept",
+  series?: string,
+  file?: string,
+): Record<string, unknown> | null {
+  const rawOrig = fs.readFileSync(fullPath, "utf8");
+  const raw = cleanDashes(rawOrig);
+  if (raw !== rawOrig) {
+    fs.writeFileSync(fullPath, raw, "utf8");
+  }
+
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+  if (!fmMatch) return null;
+
+  const meta = parseFrontmatter(fmMatch[1]);
+  const bodyMarkdown = fmMatch[2].trim();
+
+  const statusRaw = String(meta.status ?? "published");
+  const status = statusRaw === "ready-to-publish" ? "published" : statusRaw;
+  const numMatch = file ? file.match(/^(\d+)_/) : null;
+  const chapterNumber = numMatch ? Number.parseInt(numMatch[1], 10) : undefined;
+  const rawDisciplines = Array.isArray(meta.discipline)
+    ? meta.discipline.map(String)
+    : undefined;
+
+  const contentType =
+    meta.contentType === "concept" || meta.contentType === "article"
+      ? meta.contentType
+      : defaultType;
+
+  return {
+    ...meta,
+    status,
+    contentType,
+    epistemicStatus: normalizeEpistemic(meta.epistemicStatus),
+    author: meta.author ?? "ARCHRON",
+    publishedAt: meta.publishedAt ?? "2026-12-16",
+    updatedAt: meta.updatedAt ?? "2026-12-16",
+    language: meta.language ?? "th",
+    discipline: normalizeDisciplines(rawDisciplines, series),
+    ...(series ? { series } : {}),
+    ...(chapterNumber !== undefined ? { chapterNumber } : {}),
+    relatedConcepts: Array.isArray(meta.relatedConcepts) ? meta.relatedConcepts : [],
+    references: Array.isArray(meta.references) ? meta.references : [],
+    bodyMarkdown,
+  };
+}
+
 export function compileWebContent() {
   if (!fs.existsSync(WEB_CONTENT_DIR)) return [];
 
-  // Also clean dashes in root manifest/curriculum files inside content/web-content
   for (const name of ["WEB_HANDOFF_MANIFEST.json", "MASTER_CURRICULUM_11_SERIES_220_CHAPTERS.md"]) {
     const p = path.join(WEB_CONTENT_DIR, name);
     if (fs.existsSync(p)) {
@@ -160,13 +224,16 @@ export function compileWebContent() {
     }
   }
 
+  const entries: Record<string, unknown>[] = [];
+  let articleCount = 0;
+  let conceptCount = 0;
+
+  // 1. Compile 11 Series (220 articles)
   const seriesDirs = fs
     .readdirSync(WEB_CONTENT_DIR, { withFileTypes: true })
     .filter((d) => d.isDirectory() && d.name.startsWith("series_"))
     .map((d) => d.name)
     .sort();
-
-  const entries: Record<string, unknown>[] = [];
 
   for (const series of seriesDirs) {
     const dirPath = path.join(WEB_CONTENT_DIR, series);
@@ -176,48 +243,61 @@ export function compileWebContent() {
       .sort();
 
     for (const file of mdFiles) {
-      const fullPath = path.join(dirPath, file);
-      const rawOrig = fs.readFileSync(fullPath, "utf8");
-      const raw = cleanDashes(rawOrig);
-      if (raw !== rawOrig) {
-        fs.writeFileSync(fullPath, raw, "utf8");
+      const entry = parseMarkdownFile(path.join(dirPath, file), "article", series, file);
+      if (entry) {
+        entries.push(entry);
+        articleCount++;
       }
+    }
+  }
 
-      const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
-      if (!fmMatch) continue;
-
-      const meta = parseFrontmatter(fmMatch[1]);
-      const bodyMarkdown = fmMatch[2].trim();
-
-      const statusRaw = String(meta.status ?? "published");
-      const status = statusRaw === "ready-to-publish" ? "published" : statusRaw;
-      const numMatch = file.match(/^(\d+)_/);
-      const chapterNumber = numMatch ? Number.parseInt(numMatch[1], 10) : undefined;
-      const rawDisciplines = Array.isArray(meta.discipline)
-        ? meta.discipline.map(String)
-        : undefined;
-
-      const entry: Record<string, unknown> = {
-        ...meta,
-        status,
-        contentType: "article",
-        author: meta.author ?? "ARCHRON",
-        publishedAt: meta.publishedAt ?? "2026-12-16",
-        updatedAt: meta.updatedAt ?? "2026-12-16",
-        language: meta.language ?? "th",
-        discipline: normalizeDisciplines(rawDisciplines, series),
-        series,
-        chapterNumber,
-        bodyMarkdown,
-      };
-
-      entries.push(entry);
+  // 2. Compile Concepts directory (371 concepts)
+  const conceptsDir = path.join(WEB_CONTENT_DIR, "concepts");
+  if (fs.existsSync(conceptsDir)) {
+    const conceptFiles = fs
+      .readdirSync(conceptsDir)
+      .filter((f) => f.endsWith(".md"))
+      .sort();
+    for (const file of conceptFiles) {
+      const entry = parseMarkdownFile(path.join(conceptsDir, file), "concept");
+      if (entry) {
+        entries.push(entry);
+        conceptCount++;
+      }
     }
   }
 
   const outPath = path.join(WEB_CONTENT_DIR, "compiled-entries.json");
   fs.writeFileSync(outPath, JSON.stringify(entries), "utf8");
-  console.log(`Compiled ${entries.length} web-content chapters -> ${path.relative(ROOT, outPath)}`);
+
+  // 3. Emit Retrieval & Socratic Self-Assessment Item Bank (public/data/psychometrics/retrieval-bank.json)
+  const psychoDir = path.join(ROOT, "public", "data", "psychometrics");
+  fs.mkdirSync(psychoDir, { recursive: true });
+  const retrievalItems = entries
+    .filter((e) => e.socraticPrompt || e.retrievalCue)
+    .map((e) => ({
+      slug: e.slug,
+      title: e.title,
+      contentType: e.contentType,
+      series: e.series ?? null,
+      discipline: e.discipline ?? [],
+      difficulty: e.difficulty ?? "intermediate",
+      socraticPrompt: e.socraticPrompt ?? null,
+      retrievalCue: e.retrievalCue ?? null,
+    }));
+  fs.writeFileSync(
+    path.join(psychoDir, "retrieval-bank.json"),
+    JSON.stringify({
+      generatedAt: new Date().toISOString(),
+      totalItems: retrievalItems.length,
+      items: retrievalItems,
+    }),
+    "utf8",
+  );
+
+  console.log(
+    `Compiled ${entries.length} entries (${articleCount} articles + ${conceptCount} concepts) and ${retrievalItems.length} retrieval items`,
+  );
   return entries;
 }
 

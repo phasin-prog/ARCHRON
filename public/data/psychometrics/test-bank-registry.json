@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "summary": {
+    "localFullTextPsychometricDocs": 47,
+    "curatedOpenRepositories": 14,
+    "embeddedRetrievalAndSocraticItems": 591,
+    "sourceCorpusRoot": "C:/Users/Admin/Desktop/Psycho/UADP_Corpus"
+  },
+  "localCorpusIndexes": [
+    {
+      "id": "psychometrics_standards_typology",
+      "title": "Psychometrics, Test Standards & Typology Scales Index",
+      "docCount": 19,
+      "path": "C:/Users/Admin/Desktop/Psycho/UADP_Corpus/PSYCHOMETRICS_TEST_STANDARDS_TYPOLOGY_SCALES_INDEX.md",
+      "categories": [
+        "Testing Standards & Cross-Cultural Adaptation (ITC 2013/2017, COSMIN 2018, Boateng 2018)",
+        "Jungian & Typology Scale Construction (Sato 2005, Francis FPTETS 2025, MBTI Leadership Validity 2023)",
+        "Forced-Choice & Thurstonian IRT / TIRT (Bürkner 2019, TIRT Block Info 2023, TIRT Personality 2024, MVSQ 2017)",
+        "Reliability & Open Item Pools (Omega 2024, IPIP Big-Five 2015, IPIP Circumplex 2024, IRT & Construct Validity)"
+      ]
+    },
+    {
+      "id": "quantitative_psychometrics_sem",
+      "title": "Quantitative Psychometrics, CTT/IRT/Rasch, SEM & Longitudinal Measurement Index",
+      "docCount": 28,
+      "path": "C:/Users/Admin/Desktop/Psycho/UADP_Corpus/QUANTITATIVE_PSYCHOMETRICS_SEM_ASSESSMENT_INDEX.md",
+      "categories": [
+        "Philosophy of Measurement & Statistics (SEP)",
+        "Classical Test Theory (CTT) & Item Analysis",
+        "Item Response Theory (IRT) & Rasch Model",
+        "Latent Variable, Latent Class & Latent Profile Modeling",
+        "Factor Analysis (EFA/CFA) & Structural Equation Modeling (SEM/ESEM/MASEM)",
+        "Construct Validity, Criterion Validity & Reliability Theory (Alpha, Omega, G-Theory)",
+        "Measurement Invariance (DIF, Cultural Invariance) & Longitudinal Growth Modeling"
+      ]
+    },
+    {
+      "id": "whole_human_assessment_protocol",
+      "title": "Whole Human Assessment Protocol",
+      "docCount": 1,
+      "path": "C:/Users/Admin/Desktop/Psycho/UADP_Corpus/09_Analytical_Humanology_Cases/00_Whole_Human_Assessment_Protocol.md",
+      "categories": ["Non-Diagnostic Self-Inquiry & Analytical Humanology Protocol"]
+    }
+  ],
+  "openItemPoolsAndStandards": [
+    {
+      "id": "ipip",
+      "name": "IPIP (International Personality Item Pool)",
+      "maintainer": "Oregon Research Institute (Lewis R. Goldberg)",
+      "license": "Public Domain",
+      "scope": "3,300+ personality items mapped to NEO-PI-R, HEXACO, 16PF, Hogan, TCI, Circumplex",
+      "url": "https://ipip.ori.org/"
+    },
+    {
+      "id": "zpid-ota",
+      "name": "ZPID Open Test Archive",
+      "maintainer": "Leibniz Institute for Psychology (Germany)",
+      "license": "Creative Commons Open Access",
+      "scope": "Peer-reviewed full psychological tests with manuals, items, and scoring keys",
+      "url": "https://www.testarchiv.eu/"
+    },
+    {
+      "id": "open-psychometrics",
+      "name": "Open-Source Psychometrics Project",
+      "maintainer": "OpenPsychometrics",
+      "license": "Open Data / Research Use",
+      "scope": "Open personality/cognitive assessments and raw datasets for factor analysis and IRT calibration",
+      "url": "https://openpsychometrics.org/"
+    },
+    {
+      "id": "promis",
+      "name": "PROMIS / HealthMeasures",
+      "maintainer": "NIH / Northwestern University",
+      "license": "Open for Research",
+      "scope": "IRT-calibrated item banks and Computerized Adaptive Testing (CAT)",
+      "url": "https://www.healthmeasures.net/"
+    },
+    {
+      "id": "midss",
+      "name": "MIDSS (Measurement Instrument Database for the Social Sciences)",
+      "maintainer": "MIDSS",
+      "license": "Open Access Repository",
+      "scope": "Open research questionnaires and social/psychological scales",
+      "url": "https://www.midss.org/"
+    },
+    {
+      "id": "itc",
+      "name": "ITC Guidelines Hub",
+      "maintainer": "International Test Commission",
+      "license": "Open Access PDFs",
+      "scope": "Test Adaptation, Test Use, Computer-Based Testing, Test Security",
+      "url": "https://www.intestcom.org/page/5"
+    },
+    {
+      "id": "cosmin",
+      "name": "COSMIN Initiative",
+      "maintainer": "Amsterdam UMC / COSMIN",
+      "license": "Open Access Manuals",
+      "scope": "Risk of Bias, Content Validity, and Measurement Properties checklists",
+      "url": "https://www.cosmin.nl/"
+    },
+    {
+      "id": "aera-apa-ncme",
+      "name": "Standards for Educational and Psychological Testing",
+      "maintainer": "AERA, APA, NCME",
+      "license": "Official Standard",
+      "scope": "Validity, Reliability, Fairness, and Testing Governance",
+      "url": "https://www.apa.org/science/programs/testing/standards"
+    }
+  ],
+  "localArtifacts": {
+    "retrievalBank": "public/data/psychometrics/retrieval-bank.json",
+    "learningCards": "public/data/learning-cards.json",
+    "irtEngine": "src/lib/psychometrics/irt-eap.ts",
+    "fsrsEngine": "src/lib/learning/fsrs.ts",
+    "calibrationEngine": "src/lib/learning/calibration.ts"
+  }
+}

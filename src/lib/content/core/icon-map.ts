@@ -2,7 +2,7 @@ import React from "react";
 import {
   ConceptIcon, PersonIcon, BookIcon, SchoolIcon, SymbolIcon,
   TermIcon, SourceIcon, QuoteIcon, EditIcon, CheckIcon,
-  ClockIcon, ArrowLeftIcon, ArrowRightIcon, CloseIcon, LogoutIcon,
+  ClockIcon, ArrowLeftIcon, ArrowRightIcon, CloseIcon,
   EyeIcon, TrendingUpIcon, MoreIcon, ShuffleIcon, AchievementBadgeIcon,
 } from "@/components/icons";
 
@@ -21,7 +21,6 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string; style?:
   arrow_left: ArrowLeftIcon,
   arrow_right: ArrowRightIcon,
   close: CloseIcon,
-  logout: LogoutIcon,
   eye: EyeIcon,
   trending: TrendingUpIcon,
   more: MoreIcon,

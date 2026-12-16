@@ -6,41 +6,29 @@ import { usePathname } from "next/navigation";
 import {
   ArchronLogomark,
   KnowledgeHubIcon,
-  ManifestoIcon,
-  HelpIcon,
+  TermIcon,
+  SynthesisIcon,
+  MicroLabIcon,
+  SchoolIcon,
+  LocalVaultIcon,
   HeartIcon,
   SearchIcon,
   MenuIcon,
   CloseIcon,
-  ArrowRightIcon,
-  SchoolIcon,
-  ChevronDownIcon,
-  BookIcon,
-  ConceptIcon,
-  PathIcon,
-  RootIcon,
-  SynthesisIcon,
 } from "@/components/icons";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 
 type IconComponent = React.ComponentType<{ className?: string }>;
 type NavItem = { label: string; href: string; Icon: IconComponent };
 
-const NAV: NavItem[] = [
-  { label: "หน้าแรก", href: "/", Icon: ManifestoIcon },
+// 6 Primary Hubs (Archron Protokalia Bible Consolidation)
+const HUB_NAV: NavItem[] = [
   { label: "คลังความรู้", href: "/library", Icon: KnowledgeHubIcon },
-  { label: "ศาสตร์วิชา", href: "/disciplines", Icon: SchoolIcon },
-  { label: "การเรียนรู้", href: "/learning", Icon: PathIcon },
-  { label: "เกี่ยวกับ", href: "/about", Icon: HelpIcon },
-];
-
-const KNOWLEDGE_SUB = [
-  { label: "คลังความรู้รวม (Library)", href: "/library", desc: "กรองตามศาสตร์ ประเภท และระดับ", Icon: KnowledgeHubIcon },
-  { label: "อ่านงานเขียน", href: "/articles", desc: "บทความอธิบายแนวคิดสำคัญ", Icon: BookIcon },
-  { label: "คลังแนวคิด", href: "/concepts", desc: "ระบบความรู้แบบเชื่อมโยง", Icon: ConceptIcon },
-  { label: "นักปราชญ์", href: "/thinkers", desc: "ประวัติและคุณูปการ", Icon: SchoolIcon },
-  { label: "แผนที่ความสัมพันธ์", href: "/constellation", desc: "โครงข่ายความรู้", Icon: SynthesisIcon },
-  { label: "เปรียบเทียบแนวคิด", href: "/compare", desc: "ตารางวิเคราะห์ข้ามศาสตร์", Icon: RootIcon },
+  { label: "พจนานุกรม", href: "/lexicon", Icon: TermIcon },
+  { label: "แผนที่", href: "/constellation", Icon: SynthesisIcon },
+  { label: "ห้องทดลอง", href: "/labs", Icon: MicroLabIcon },
+  { label: "นักปราชญ์", href: "/thinkers", Icon: SchoolIcon },
+  { label: "ตู้นิรภัย", href: "/vault", Icon: LocalVaultIcon },
 ];
 
 export function SiteHeader() {
@@ -90,7 +78,7 @@ export function SiteHeader() {
         {/* Desktop (>lg) */}
         <div className="hidden lg:block">
           <div className="mx-auto flex h-16 max-w-[var(--container-main)] items-center justify-between gap-6 px-8 lg:px-12">
-            <div className="flex items-center gap-10">
+            <div className="flex items-center gap-8">
               <Link
                 href="/"
                 className="flex items-center gap-2.5 text-[var(--color-ink)] transition-opacity hover:opacity-80"
@@ -100,77 +88,36 @@ export function SiteHeader() {
                 <span className="font-wordmark text-[length:var(--type-body-lg)] font-semibold tracking-[0.18em]">ARCHRON</span>
               </Link>
 
-              <nav className="flex items-center gap-4 xl:gap-6" aria-label="เมนูหลัก">
-                <Link href="/" className={navLinkClass("/")} data-nav-label="หน้าแรก">
-                  หน้าแรก
-                </Link>
-                <div className="group relative">
+              <nav className="flex items-center gap-4 xl:gap-5" aria-label="เมนูหลัก 6 ศูนย์กลาง">
+                {HUB_NAV.map((item) => (
                   <Link
-                    href="/library"
-                    className={`${navLinkClass("/library")} inline-flex items-center gap-1`}
-                    data-nav-label="คลังความรู้"
+                    key={item.href}
+                    href={item.href}
+                    className={navLinkClass(item.href)}
+                    data-nav-label={item.label}
                   >
-                    คลังความรู้
-                    <ChevronDownIcon className="ds-icon ds-icon-xs transition-transform duration-150 group-hover:rotate-180" />
-                  </Link>
-                  <div className="pointer-events-none absolute left-0 top-[calc(100%+8px)] z-50 w-[440px] max-w-[calc(100vw-2rem)] rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-2 opacity-0 transition-opacity duration-150 group-hover:pointer-events-auto group-hover:opacity-100 focus-within:pointer-events-auto focus-within:opacity-100">
-                    <div className="grid grid-cols-2 gap-0.5">
-                      {KNOWLEDGE_SUB.map((sub) => {
-                        const subActive = pathname === sub.href || pathname?.startsWith(sub.href + "/");
-                        return (
-                          <Link
-                            key={sub.href}
-                            href={sub.href}
-                            className={`flex items-start gap-3 rounded-[var(--radius-md)] px-3 py-2.5 transition-colors ${
-                              subActive
-                                ? "bg-[var(--color-paper)] text-[var(--color-bronze-dark)]"
-                                : "text-[var(--color-ink)] hover:bg-[var(--color-paper)]"
-                            }`}
-                          >
-                            <sub.Icon className={`mt-0.5 h-[18px] w-[18px] shrink-0 ${subActive ? "text-[var(--color-bronze-dark)]" : "text-[var(--color-stone)]"}`} />
-                            <div>
-                              <div className="text-sm font-medium">{sub.label}</div>
-                              <div className="text-xs text-[var(--color-stone)]">{sub.desc}</div>
-                            </div>
-                          </Link>
-                        );
-                      })}
-                    </div>
-                    <div className="mx-2 my-1 h-px bg-[var(--color-line)]" />
-                    <Link
-                      href="/library"
-                      className="flex items-center gap-2 rounded-[var(--radius-md)] px-3 py-2 text-sm font-medium text-[var(--color-bronze-dark)] transition-colors hover:bg-[var(--color-paper)]"
-                    >
-                      เปิดคลังความรู้ทั้งหมด
-                      <ArrowRightIcon className="ds-icon ds-icon-xs" />
-                    </Link>
-                  </div>
-                </div>
-                {NAV.filter((item) => item.href !== "/" && item.href !== "/library").map((item) => (
-                  <Link key={item.href} href={item.href} className={navLinkClass(item.href)} data-nav-label={item.label}>
                     {item.label}
                   </Link>
                 ))}
-                <ThemeSwitcher />
               </nav>
             </div>
 
             <div className="flex items-center gap-2">
+              <ThemeSwitcher />
               <Link
                 href="/search"
                 aria-label="ค้นหา"
-                className="flex h-10 w-10 items-center justify-center rounded-[var(--radius-md)] text-[var(--color-graphite)] transition-colors hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]"
+                className="flex h-11 w-11 items-center justify-center rounded-[var(--radius-md)] text-[var(--color-graphite)] transition-colors hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]"
               >
                 <SearchIcon className="ds-icon ds-icon-sm" />
               </Link>
               <Link
-                href="/my-learning"
-                aria-label="การเรียนและบุ๊กมาร์กของฉัน"
-                title="การเรียนของฉัน (บุ๊กมาร์ก / บันทึก / แฟลชการ์ด)"
-                className="flex h-10 items-center gap-1.5 whitespace-nowrap rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 text-[length:var(--type-caption)] font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
+                href="/vault"
+                aria-label="ตู้นิรภัยความรู้ส่วนตัว"
+                className="flex h-11 items-center gap-1.5 whitespace-nowrap rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 text-[length:var(--type-caption)] font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
               >
-                <BookIcon className="ds-icon ds-icon-sm shrink-0 text-[var(--color-bronze-dark)]" />
-                <span>บันทึกของฉัน</span>
+                <LocalVaultIcon className="ds-icon ds-icon-sm shrink-0 text-[var(--color-bronze-dark)]" />
+                <span>Vault</span>
               </Link>
             </div>
           </div>
@@ -238,11 +185,11 @@ export function SiteHeader() {
               className="flex h-[44px] w-full items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3.5 text-[length:var(--type-body-sm)] text-[color:var(--color-stone)] hover:border-[var(--color-bronze)] hover:text-[color:var(--color-ink)]"
             >
               <SearchIcon className="ds-icon ds-icon-sm text-[var(--color-bronze-dark)]" />
-              <span>ค้นหาความรู้ แนวคิด หรือสำนักคิด...</span>
+              <span>ค้นหาความรู้ แนวคิด หรือศัพท์บัญญัติ...</span>
             </Link>
 
             <div className="space-y-2.5">
-              {NAV.map((item) => {
+              {HUB_NAV.map((item) => {
                 const active = isActive(item.href);
                 return (
                   <Link
@@ -256,7 +203,7 @@ export function SiteHeader() {
                         : "border-[var(--color-line)] bg-[var(--color-white)] text-[var(--color-ink)] hover:border-[var(--color-bronze)]"
                     }`}
                   >
-                    <item.Icon className="h-5 w-5 shrink-0 text-[var(--color-bronze-dark)]" />
+                    <item.Icon className="ds-icon ds-icon-md shrink-0 text-[var(--color-bronze-dark)]" />
                     <span className="text-[length:var(--type-body-sm)] font-medium">{item.label}</span>
                   </Link>
                 );
@@ -265,14 +212,6 @@ export function SiteHeader() {
           </div>
 
           <div className="mt-auto shrink-0 space-y-3 border-t border-[var(--color-line)] bg-[var(--color-paper)] px-5 py-5">
-            <Link
-              href="/my-learning"
-              onClick={() => setOpen(false)}
-              className="flex h-11 w-full items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-ink)] hover:border-[var(--color-bronze)]"
-            >
-              <BookIcon className="ds-icon ds-icon-sm text-[var(--color-bronze-dark)]" />
-              <span>การเรียนและบันทึกของฉัน</span>
-            </Link>
             <div className="text-center">
               <Link
                 href="/support"

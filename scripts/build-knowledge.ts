@@ -4,7 +4,7 @@
 //   search-index.json · graph.json · lexicon.json · learning-cards.json
 // ตรวจ: broken wikilinks [[...]] + epistemicStatus coverage (รายงานตรง ๆ ไม่แต่งข้อมูล)
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { entries } from "../src/lib/content/core/seeds/entries.ts";
@@ -75,9 +75,24 @@ const graph = {
 };
 writeFileSync(join(outDir, "graph.json"), JSON.stringify(graph, null, 1));
 
-// --- lexicon.json (6 ชั้นตาม Vol.03 ผ่าน Lexicon Store กลาง) ---
+// --- lexicon.json (6 ชั้นตาม Vol.03 ผ่าน Lexicon Store กลาง) + lexicon-50.json ---
 const lexicon = buildLexicon(published as unknown as ContentEntry[]);
 writeFileSync(join(outDir, "lexicon.json"), JSON.stringify({ generatedAt: new Date().toISOString(), entries: lexicon }, null, 1));
+
+const canonicalLexiconPath = join(root, "content", "lexicon", "lexicon_web_export.json");
+let canonicalLexiconCount = 0;
+if (existsSync(canonicalLexiconPath)) {
+  const canonicalRaw = JSON.parse(readFileSync(canonicalLexiconPath, "utf8")) as {
+    schema_version: string;
+    total_entries: number;
+    entries: unknown[];
+  };
+  canonicalLexiconCount = canonicalRaw.entries.length;
+  writeFileSync(
+    join(outDir, "lexicon-50.json"),
+    JSON.stringify({ generatedAt: new Date().toISOString(), ...canonicalRaw }),
+  );
+}
 
 // --- learning-cards.json ---
 writeFileSync(
@@ -92,7 +107,7 @@ for (const v of curation.violations.filter((x) => x.severity === "error").slice(
   console.log(`  ERROR ${v.code} ${v.slug}: ${v.message}`);
 }
 
-console.log(`published=${published.length} lexicon=${lexicon.length} flashcards=${FLASHCARD_SEEDS.length}`);
+console.log(`published=${published.length} lexicon=${lexicon.length} canonicalLexicon50=${canonicalLexiconCount} flashcards=${FLASHCARD_SEEDS.length}`);
 console.log(`broken wikilinks: ${broken.length}`);
 for (const b of broken.slice(0, 20)) console.log("  BROKEN", b);
 console.log(`epistemicStatus coverage: ${published.length - withoutEpistemic.length}/${published.length} tagged`);

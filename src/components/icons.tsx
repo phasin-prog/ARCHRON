@@ -75,6 +75,9 @@ export const VolumeIcon = define(<path d="M4 10v4h3.5L12 18.5v-13L7.5 10zM15.5 9
 export const ThemePaletteIcon = define(<>{C(12, 12, 9)}{DOT(8.2, 9.2, 1.3)}{DOT(12.4, 6.8, 1.3)}{DOT(15.8, 9.6, 1.3)}{DOT(10.2, 15.5, 1.3)}</>);
 export const NotificationIcon = define(<path d="M6 16.5v-5.2A6 6 0 0 1 18 11.3v5.2l1.8 2.5H4.2zM10 20a2.2 2.2 0 0 0 4 0" />);
 export const CheckIcon = define(<path d="m4.5 12.5 5 5L19.5 7" />);
+export const WarningIcon = define(<>{<path d="M12 3.5 21 19.5H3zM12 9.5v4.5" />}{DOT(12, 16.8, 1.1)}</>);
+export const ErrorIcon = define(<>{C(12, 12, 9.5)}{<path d="m9 9 6 6M15 9l-6 6" />}</>);
+export const InfoIcon = define(<>{C(12, 12, 9.5)}{<path d="M12 11.2v5.3" />}{DOT(12, 7.8, 1.1)}</>);
 export const HomeIcon = define(<path d="M3.5 10.5 12 3l8.5 7.5M5.5 9v11h13V9M10 20v-5.5h4V20" />);
 export const ClockIcon = define(<>{C(12, 12, 9.5)}{<path d="M12 7v5.2l3.4 2" />}</>);
 export const RewindIcon = define(<path d="M4.5 5v4.5H9M5.6 9.6A8 8 0 1 1 4.8 13M12 8v4.2l2.8 1.8" />);
@@ -156,6 +159,7 @@ export const MicroLabIcon = define(<>{<path d="M10 3h4M11 3v6.2L5.8 18a2 2 0 0 0
 export const UncertaintyBandIcon = define(<>{DOT(12, 12, 2.2)}{<path d="M4 12h16M4 9.5v5M20 9.5v5" />}</>);
 export const LocalVaultIcon = define(<>{<path d="M5.5 21h13V5.5a2 2 0 0 0-2-2h-9a2 2 0 0 0-2 2z" />}{C(12, 10.5, 2.2)}{<path d="M12 12.7V16" />}</>);
 export const OfflineReadyIcon = define(<>{<rect x="4" y="3.5" width="16" height="17" rx="2" />}{<path d="m8.5 12.5 2.4 2.4 4.6-5" />}</>);
+export const LockIcon = define(<>{<rect x="5.5" y="10.5" width="13" height="10" rx="1.5" />}{<path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" />}{DOT(12, 15.2, 1.2)}</>);
 export const ZeroApiShieldIcon = define(<>{<path d="M12 21.5S4 17.8 4 10.8V5.4L12 2.8l8 2.6v5.4c0 7-8 10.7-8 10.7Z" />}{DOT(12, 11.5, 1.8)}</>);
 
 // ── Badges ──

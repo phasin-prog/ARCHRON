@@ -10,7 +10,10 @@ import {
   ConceptIcon,
   PersonIcon,
 } from "@/components/icons";
-import type { KnowledgeRow } from "@/app/knowledge/page";
+export type KnowledgeRow =
+  | { type: "article"; slug: string; title: string; thaiTitle?: string; description?: string; framework?: string; category?: string; publishedAt?: string }
+  | { type: "concept"; slug: string; title: string; thaiTitle?: string; description?: string; framework?: string }
+  | { type: "thinker"; slug: string; title: string; thaiTitle?: string; description?: string; framework?: string };
 import { contentEntryHref, isLibraryEntry } from "@/lib/content/routing";
 
 const FILTERS = [

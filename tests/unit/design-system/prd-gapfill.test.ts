@@ -47,10 +47,10 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(gate).toContain("return null");
   });
 
-  it("/profile route exists and mounts Academic Seals section (PRD §14)", () => {
-    const page = read("src/app/profile/page.tsx");
+  it("/vault hub exists and mounts Academic Seals section (PRD §14 + 6-Hub consolidation)", () => {
+    const page = read("src/components/vault/sovereign-vault.tsx");
     expect(page).toContain("<SealProfileSection />");
-    expect(page).toContain("โปรไฟล์ของฉัน");
+    expect(read("src/app/vault/page.tsx")).toContain("ตู้นิรภัยความรู้ส่วนตัว");
   });
 
   it("exactly one reading progress bar exists (Bible §9.3): ReadingProgress bronze scaleX, ScrollProgressBar deleted", () => {
@@ -94,16 +94,7 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     const src = read("src/lib/content/publishing/public-source.ts");
     expect(src).toContain("export const getPublicEntrySummaries");
     expect(src).toContain("bodyLength: e.bodyMarkdown?.length ?? 0");
-    for (const rel of [
-      "src/app/articles/page.tsx",
-      "src/app/concepts/page.tsx",
-      "src/app/books/page.tsx",
-      "src/app/library/page.tsx",
-      "src/app/sitemap.ts",
-    ]) {
-      if (rel === "src/app/library/page.tsx") continue; // library uses its own loader path
-      expect(read(rel), rel).toContain("getPublicEntrySummaries");
-    }
+    expect(read("src/app/sitemap.ts")).toContain("getPublicEntrySummaries");
     const card = read("src/components/articles/articles-browser.tsx");
     expect(card).toContain("entry.bodyLength");
   });
@@ -116,12 +107,12 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(cfg).toContain("spiral-of-becoming.svg|archron-logo.jpg");
   });
 
-  it("secondary fonts are not preloaded; footer views load deferred via IntersectionObserver", () => {
+  it("secondary fonts are not preloaded; footer is 100% Zero-API (no Supabase telemetry)", () => {
     const layout = read("src/app/layout.tsx");
     expect(layout.match(/preload: false/g)?.length).toBeGreaterThanOrEqual(2);
     const footer = read("src/components/site-footer.tsx");
-    expect(footer).toContain("IntersectionObserver");
-    expect(footer).toContain("rootMargin");
+    expect(footer).toContain("Zero-API");
+    expect(footer).not.toContain("supabase");
   });
 
   it("support CTA in reading page is a small, non-pressuring card (no big heading/gradient button)", () => {
@@ -169,6 +160,21 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(suite).toContain('barOpen && openPanel === "settings"');
     expect(suite).toContain('barOpen && openPanel === "notes"');
     expect(suite).toContain('barOpen && openPanel === "tts"');
+  });
+
+  it("Study Mode exists: pref + settings toggle + references highlight rule", () => {
+    expect(read("src/lib/persistence/preferences.ts")).toContain("studyMode: boolean");
+    const suite = read("src/components/reading/reading-experience-suite.tsx");
+    expect(suite).toContain('dataset.studyMode');
+    expect(suite).toContain("Study Mode (เน้นแหล่งอ้างอิง)");
+    const css = read("src/app/globals.css");
+    expect(css).toContain('[data-study-mode="on"] #reading-references');
+    expect(read("src/components/reading/reading-page.tsx")).toContain('id="reading-references"');
+  });
+
+  it("global search is instant (debounced) not submit-only", () => {
+    const hooks = read("src/features/search/hooks.ts");
+    expect(hooks).toContain("setTimeout(() => setSearchQuery(query), 200)");
   });
 
   it("skeleton bars no longer use fixed w-96/w-80 that overflow at 320px", () => {

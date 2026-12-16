@@ -11,6 +11,8 @@ export type ReadingPreferences = {
   fontFamily: ReadingFontFamily;
   focusMode: boolean;
   distractionFree: boolean;
+  /** Study Mode — เน้นเชิงอรรถ/แหล่งอ้างอิง/รากศัพท์ให้เห็นพร้อมกันขณะอ่าน */
+  studyMode: boolean;
 };
 
 export type InterfacePreferences = {
@@ -26,6 +28,7 @@ export const DEFAULT_READING_PREFS: ReadingPreferences = {
   fontFamily: "serif",
   focusMode: false,
   distractionFree: false,
+  studyMode: false,
 };
 
 export const DEFAULT_INTERFACE_PREFS: InterfacePreferences = {

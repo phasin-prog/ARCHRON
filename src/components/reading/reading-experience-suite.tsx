@@ -103,6 +103,7 @@ export function ReadingExperienceSuite({
 
     const theme = THEME_STYLES[prefs.theme];
     articleEl.setAttribute("data-reading-theme", theme.attr);
+    articleEl.dataset.studyMode = prefs.studyMode ? "on" : "off";
     if (prefs.theme !== "paper") {
       articleEl.style.backgroundColor = theme.bg;
       articleEl.style.color = theme.text;
@@ -501,6 +502,25 @@ export function ReadingExperienceSuite({
                 onChange={(e) => updatePref("distractionFree", e.target.checked)}
               />
               <span>Distraction-Free Mode</span>
+            </label>
+            <label className="flex items-center gap-1.5 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={prefs.studyMode}
+                onChange={(e) => {
+                  const on = e.target.checked;
+                  updatePref("studyMode", on);
+                  if (on) {
+                    window.setTimeout(() => {
+                      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                      document
+                        .getElementById("reading-references")
+                        ?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+                    }, 60);
+                  }
+                }}
+              />
+              <span>Study Mode (เน้นแหล่งอ้างอิง)</span>
             </label>
           </div>
         </div>

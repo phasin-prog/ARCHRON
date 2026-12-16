@@ -135,6 +135,32 @@ export function meetsWcagAA(
 }
 
 /**
+ * APCA-W3 (0.0.98G-4g) perceptual lightness contrast Lc in [-108, +106].
+ * Positive = dark text on light background; negative = light text on dark background.
+ * Bible Vol.06: |Lc| >= 75 for body text across all 4 reading themes.
+ */
+export function apcaContrast(fgColor: string, bgColor: string): number {
+  const toY = (color: string): number => {
+    const { r, g, b } = parseColorToRgb(color);
+    const y =
+      0.2126729 * (r / 255) ** 2.4 +
+      0.7151522 * (g / 255) ** 2.4 +
+      0.0721750 * (b / 255) ** 2.4;
+    return y > 0.022 ? y : y + (0.022 - y) ** 1.414;
+  };
+  const yTxt = toY(fgColor);
+  const yBg = toY(bgColor);
+  if (Math.abs(yBg - yTxt) < 0.0005) return 0;
+
+  if (yBg > yTxt) {
+    const sapc = (yBg ** 0.56 - yTxt ** 0.57) * 1.14;
+    return sapc < 0.1 ? 0 : (sapc - 0.027) * 100;
+  }
+  const sapc = (yBg ** 0.65 - yTxt ** 0.62) * 1.14;
+  return sapc > -0.1 ? 0 : (sapc + 0.027) * 100;
+}
+
+/**
  * Validates primary text, muted text, and accent link contrast against the
  * background of each reading theme (`paper`, `white`, `sepia`, `dark`) under
  * WCAG 2.2 AA normal-text requirements (`>= 4.5:1`).

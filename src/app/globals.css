@@ -15,43 +15,69 @@
   --font-mono: var(--font-ibm-plex-mono), monospace;
 }
 
-/* Site-wide live reading theme support (Paper default) */
+/* Site-wide live reading theme support (Paper default — Bible Vol.06 Pure OKLCH + APCA) */
+:root {
+  /* 9 Dynamic Domain Accents in OKLCH (Vol.06 §2.3 — <=5% viewport chromatic budget) */
+  --color-domain-psychology: oklch(0.46 0.14 292);
+  --color-domain-philosophy: oklch(0.45 0.13 265);
+  --color-domain-history: oklch(0.48 0.09 72);
+  --color-domain-religion: oklch(0.46 0.15 22);
+  --color-domain-mythology: oklch(0.50 0.12 82);
+  --color-domain-anthropology: oklch(0.48 0.12 42);
+  --color-domain-linguistics: oklch(0.46 0.11 162);
+  --color-domain-neuroscience: oklch(0.46 0.11 212);
+  --color-domain-ai: oklch(0.46 0.13 245);
+
+  /* Weber-Fechner critically damped curve (Vol.06 §3.2) */
+  --ease-critically-damped: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 [data-reading-theme="paper"] {
   --color-paper: oklch(0.971 0.008 90);
   --color-white: oklch(0.992 0.003 90);
   --color-ink: oklch(0.240 0.006 95);
-  --color-graphite: #454541;
-  --color-stone: #8C8981;
+  --color-graphite: oklch(0.388 0.007 95);
+  --color-stone: oklch(0.545 0.011 88);
   --color-line: oklch(0.905 0.012 88);
+  --color-bronze: oklch(0.595 0.068 75);
+  --color-bronze-dark: oklch(0.485 0.062 72);
+  --color-input-border: oklch(0.868 0.012 88);
 }
 
 [data-reading-theme="white"] {
   --color-paper: oklch(0.995 0.000 0);
   --color-white: oklch(0.985 0.002 90);
   --color-ink: oklch(0.260 0.000 0);
-  --color-graphite: #454541;
-  --color-stone: #8C8981;
+  --color-graphite: oklch(0.390 0.004 90);
+  --color-stone: oklch(0.545 0.008 90);
   --color-line: oklch(0.908 0.008 90);
+  --color-bronze: oklch(0.595 0.068 75);
+  --color-bronze-dark: oklch(0.485 0.062 72);
+  --color-input-border: oklch(0.870 0.008 90);
 }
 
 [data-reading-theme="sepia"] {
   --color-paper: oklch(0.928 0.024 78);
   --color-white: oklch(0.952 0.020 80);
   --color-ink: oklch(0.355 0.028 65);
-  --color-graphite: #5C5042;
-  --color-stone: #7D705F;
+  --color-graphite: oklch(0.440 0.024 68);
+  --color-stone: oklch(0.530 0.024 70);
   --color-line: oklch(0.858 0.028 78);
+  --color-bronze: oklch(0.560 0.072 72);
+  --color-bronze-dark: oklch(0.455 0.065 68);
+  --color-input-border: oklch(0.820 0.026 76);
 }
 
 [data-reading-theme="dark"] {
   --color-paper: oklch(0.215 0.006 260);
   --color-white: oklch(0.255 0.007 260);
   --color-ink: oklch(0.920 0.008 85);
-  --color-graphite: #C2BFB7;
-  --color-stone: #8C8981;
+  --color-graphite: oklch(0.798 0.010 85);
+  --color-stone: oklch(0.625 0.010 85);
   --color-line: oklch(0.315 0.009 260);
-  --color-bronze-dark: #B79C71;
-  --color-input-border: #383B40;
+  --color-bronze: oklch(0.720 0.075 78);
+  --color-bronze-dark: oklch(0.715 0.072 78);
+  --color-input-border: oklch(0.355 0.010 260);
 }
 
 @layer base {
@@ -261,6 +287,19 @@ body {
     --duration-slow: 150ms;
     --duration-slower: 200ms;
   }
+}
+
+/* Study Mode (Vol.04/07): เน้นแหล่งอ้างอิงเชิงอรรถให้เห็นพร้อมเนื้อความ */
+[data-study-mode="on"] #reading-references {
+  outline: 2px solid var(--color-bronze);
+  outline-offset: 12px;
+  border-radius: var(--radius-lg);
+}
+[data-study-mode="on"] .md-body sup a,
+[data-study-mode="on"] a[data-footnote-ref] {
+  background-color: color-mix(in srgb, var(--color-bronze) 22%, transparent);
+  border-radius: var(--radius-sm);
+  padding-inline: 0.15em;
 }
 
 /* Intentional reduced-motion guard: disable spatial motion, preserve subtle opacity/color feedback */

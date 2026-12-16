@@ -9,6 +9,7 @@ import {
   SourceIcon,
 } from "@/components/icons";
 import { buildStaticIndex } from "@/features/search/index";
+import { buildBM25Index, bm25Search } from "@/lib/search/thai-tokenize";
 import type { SearchItem } from "@/features/search/types";
 
 type Item = SearchItem;
@@ -83,13 +84,27 @@ export function QuickOpen() {
     return deferredQuery.trim().toLowerCase().split(/\s+/).filter(Boolean);
   }, [deferredQuery]);
 
+  // BM25 + Thai segmenter (Bible Vol.03) — จัดอันดับตามความเกี่ยว ไม่ใช่แค่คำตรงตัว
+  const bm25Index = useMemo(() => {
+    if (!searchIndex) return null;
+    return buildBM25Index(
+      searchIndex.map((it) => ({
+        id: it.id,
+        title: it.thaiTitle || it.title,
+        text: `${it.title} ${it.thaiTitle ?? ""} ${it.description ?? ""} ${it.keywords}`,
+      })),
+    );
+  }, [searchIndex]);
+
   const matched = useMemo(() => {
     const INDEX = searchIndex ?? [];
     if (terms.length === 0) return INDEX.slice(0, 8);
-    return INDEX
-      .filter((it) => terms.every((t) => it.keywords.includes(t)))
-      .slice(0, 12);
-  }, [terms, searchIndex]);
+    if (!bm25Index) return [];
+    const byId = new Map(INDEX.map((it) => [it.id, it]));
+    return bm25Search(bm25Index, deferredQuery, 12)
+      .map((hit) => byId.get(hit.id))
+      .filter((it): it is Item => Boolean(it));
+  }, [terms, searchIndex, bm25Index, deferredQuery]);
 
   // Reset selection when results change
   useEffect(() => {

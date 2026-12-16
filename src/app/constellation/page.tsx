@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CONCEPT_FAMILIES } from "@/lib/content/core/seeds/concept-roots";
 import { ConceptRootsTree } from "@/components/constellation/concept-roots-tree";
+import { BridgeFinder } from "@/components/constellation/bridge-finder";
 import { PageScaffold } from "@/components/page-scaffold";
 
 export const metadata: Metadata = {
@@ -32,6 +33,7 @@ export default async function ConstellationPage({
     >
       <section className="tpl-content">
         <ConceptRootsTree initialFocus={focus} />
+        <BridgeFinder />
 
         {/* Fallback (no-JS / a11y) */}
         <noscript>

@@ -39,6 +39,7 @@ export type {
 } from "./tokens";
 
 export {
+  apcaContrast,
   contrastRatio,
   hexToRgb,
   meetsWcagAA,

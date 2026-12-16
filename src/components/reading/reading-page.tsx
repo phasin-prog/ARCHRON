@@ -21,6 +21,7 @@ import { Tooltip } from "@/components/tooltip";
 import { ContentCardList } from "@/components/content-card";
 import { ReadingDock } from "@/components/reading/reading-dock";
 import { ReadingMobileBar } from "@/components/reading/reading-mobile-bar";
+import { SocraticGate } from "@/components/reading/socratic-gate";
 import { CommentSectionGate } from "@/components/reading/comment-section-gate";
 import { ReadingExperienceSuite } from "@/components/reading/reading-experience-suite";
 import { ReadingProgress } from "@/components/reading/reading-progress";
@@ -310,6 +311,13 @@ export async function ReadingPage({
 
         <ReadingDocumentContent entry={entry} />
 
+        {/* Socratic Gate (Vol.04 ขั้น Think) — หยุดคิด/เขียนคำอธิบายเองก่อนอ่านต่อ */}
+        <SocraticGate
+          slug={entry.slug}
+          title={entry.mainTerm ?? entry.title}
+          term={entry.mainTerm ?? entry.title}
+        />
+
         {/* ความเข้าใจผิดที่พบบ่อย (Caution) */}
         {entry.roots?.caution ? (
           <section className="mt-12 rounded-[var(--radius-md)] border border-[var(--color-warning)]/40 bg-[var(--color-white)] p-5">
@@ -350,7 +358,7 @@ export async function ReadingPage({
 
         {/* นำมาจากตำราไหน — เอกสารอ้างอิง */}
         {entry.references.length > 0 ? (
-          <section className="mt-12">
+          <section id="reading-references" className="mt-12 scroll-mt-24">
             <SectionH3 icon={SourceRefIcon}>นำมาจากตำราไหน</SectionH3>
             <ol className="mt-5 space-y-3">
               {entry.references.map((s: SourceItem, i) => (

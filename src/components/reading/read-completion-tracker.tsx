@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { recordReadCompletion } from "@/lib/content/reading/reading-actions";
+import { putRecord } from "@/lib/persistence/indexed-db";
 
 // ตัวติดตาม "อ่านจบ" อัตโนมัติ (ไม่มีปุ่มกด — Decisions ข้อ 2)
 // เงื่อนไข: เลื่อนถึง sentinel ท้ายเนื้อหา (IntersectionObserver) และ
@@ -46,8 +46,13 @@ export function ReadCompletionTracker({
       } catch {
         // ไม่เป็นไร
       }
-      // fire-and-forget — ไม่ให้ error ล้มหน้าอ่าน
-      void recordReadCompletion(slug, contentType).catch(() => {});
+      // บันทึกประวัติอ่านจบลง IndexedDB ในเครื่องโดยตรง (Zero-API)
+      void putRecord("readingPositions", {
+        slug,
+        scrollPercent: 100,
+        headingId: contentType,
+        updatedAt: new Date().toISOString(),
+      }).catch(() => {});
     };
 
     // 1) dwell timer

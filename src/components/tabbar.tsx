@@ -5,9 +5,9 @@ import { usePathname } from "next/navigation";
 import {
   ArchronMark,
   KnowledgeHubIcon,
-  PathIcon,
-  SearchIcon,
-  SchoolIcon,
+  TermIcon,
+  MicroLabIcon,
+  LocalVaultIcon,
 } from "@/components/icons";
 import { haptic } from "@/lib/mobile/feedback";
 
@@ -18,11 +18,11 @@ type Item = { href: string; label: string; Icon: React.ComponentType<{ className
 // reading detail pages, where ReadingMobileBar takes the bottom slot instead
 // (one bottom bar at a time — Gestalt Prägnanz / single focal region).
 const ITEMS: Item[] = [
-  { href: "/knowledge", label: "คลัง", Icon: KnowledgeHubIcon },
-  { href: "/constellation", label: "แผนที่", Icon: PathIcon },
+  { href: "/library", label: "คลัง", Icon: KnowledgeHubIcon },
+  { href: "/lexicon", label: "ศัพท์", Icon: TermIcon },
   { href: "/", label: "หน้าแรก", Icon: ArchronMark },
-  { href: "/search", label: "ค้นหา", Icon: SearchIcon },
-  { href: "/thinkers", label: "นักปราชญ์", Icon: SchoolIcon },
+  { href: "/labs", label: "ทดลอง", Icon: MicroLabIcon },
+  { href: "/vault", label: "ตู้นิรภัย", Icon: LocalVaultIcon },
 ];
 
 const READING_DETAIL_RE = /^\/(articles|concepts|books)\/[^/]+$/;

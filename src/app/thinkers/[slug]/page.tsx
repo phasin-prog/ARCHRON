@@ -7,7 +7,6 @@ import remarkGfm from "remark-gfm";
 import type { Thinker, School } from "@/lib/content/core/seeds/schools";
 import { SCHOOLS } from "@/lib/content/core/seeds/schools";
 import { getPublicEntries, getPublicSchools } from "@/lib/content/publishing/public-source";
-import { readFromR2 } from "@/lib/storage";
 import { disciplineMeta } from "@/components/discipline-meta";
 import { InternalConceptLink } from "@/components/reading/internal-concept-link";
 import { breadcrumbLd, organizationLd } from "@/lib/content/seo/structured-data";
@@ -94,15 +93,8 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
   const { thinker: t, school: s } = res;
   const meta = disciplineMeta(s.field);
 
-  let bioContent = t.bio;
-  let bioIsMarkdown = false;
-  if (t.r2ContentKey) {
-    const r2Content = await readFromR2(t.r2ContentKey);
-    if (r2Content) {
-      bioContent = r2Content;
-      bioIsMarkdown = true;
-    }
-  }
+  const bioContent = t.bio;
+  const bioIsMarkdown = false;
 
   const ldJson = {
     "@context": "https://schema.org",

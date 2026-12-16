@@ -48,9 +48,32 @@ const nextConfig = {
     },
   },
 
-  // Cache-Control headers for static assets
+  // Cache-Control & Zero-API Sovereign CSP headers (Bible Vol.08 Layer 4)
   async headers() {
+    const isDev = process.env.NODE_ENV !== "production";
+    const csp = [
+      "default-src 'self'",
+      `connect-src 'self'${isDev ? " ws: wss:" : ""}`,
+      "font-src 'self' data:",
+      "img-src 'self' data: blob:",
+      "style-src 'self' 'unsafe-inline'",
+      `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
+      "worker-src 'self' blob:",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "frame-ancestors 'none'",
+    ].join("; ");
+
     return [
+      {
+        source: "/(.*)",
+        headers: [
+          {
+            key: "Content-Security-Policy",
+            value: csp,
+          },
+        ],
+      },
       {
         source: "/icons/:path*",
         headers: [

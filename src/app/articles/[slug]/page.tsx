@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ReadingPage } from "@/components/reading/reading-page";
 import { ReadingErrorBoundary } from "@/components/reading/reading-error-boundary";
 import { entries } from "@/lib/content/core/seeds/entries";
+import { getWebContentEntries } from "@/lib/content/core/web-content-loader";
 import { getPublicEntryBySlug } from "@/lib/content/publishing/public-source";
 import { isArticleRouteEntry } from "@/lib/content/routing";
 import { generatePageMetadata } from "@/lib/content/seo/metadata";
@@ -13,7 +14,12 @@ export const dynamicParams = true;
 export const revalidate = 300;
 
 export function generateStaticParams() {
-  return entries
+  const seedSlugs = new Set(entries.map((e) => e.slug));
+  const all = [
+    ...entries,
+    ...getWebContentEntries().filter((e) => !seedSlugs.has(e.slug)),
+  ];
+  return all
     .filter((entry) => entry.status === "published" && isArticleRouteEntry(entry))
     .map((entry) => ({ slug: entry.slug }));
 }

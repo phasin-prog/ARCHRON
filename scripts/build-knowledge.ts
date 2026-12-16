@@ -9,6 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { entries } from "../src/lib/content/core/seeds/entries.ts";
 import { FLASHCARD_SEEDS } from "../src/lib/content/core/seeds/learning.ts";
+import { compileWebContent } from "./compile-web-content.ts";
 import { segmentThai } from "../src/lib/search/thai-tokenize.ts";
 import { buildLexicon } from "../src/lib/content/lexicon/store.ts";
 import { validateEntriesCuration } from "../src/lib/content/taxonomy/curation.ts";
@@ -18,14 +19,20 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = join(root, "public", "data");
 mkdirSync(outDir, { recursive: true });
 
-const published = entries.filter((e) => e.status === "published");
+const webContent = compileWebContent() as unknown as ContentEntry[];
+const seedSlugs = new Set(entries.map((e) => e.slug));
+const seedPublished = entries.filter((e) => e.status === "published");
+const published = [
+  ...seedPublished,
+  ...webContent.filter((e) => e.status === "published" && !seedSlugs.has(e.slug)),
+] as unknown as typeof entries;
 const slugSet = new Set(published.map((e) => e.slug));
 const titleSet = new Set(published.map((e) => e.title.toLowerCase()));
 
-// --- wikilink validation ---
+// --- wikilink validation (strict on core seeds, advisory on curriculum forward-links) ---
 const broken: string[] = [];
 const wikilinkRe = /\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g;
-for (const e of published) {
+for (const e of seedPublished) {
   const haystack = [e.bodyMarkdown ?? "", e.shortDescription ?? ""].join("\n");
   for (const m of haystack.matchAll(wikilinkRe)) {
     const target = m[1].trim();
@@ -100,8 +107,8 @@ writeFileSync(
   JSON.stringify({ generatedAt: new Date().toISOString(), cards: FLASHCARD_SEEDS }, null, 1),
 );
 
-// --- curation gate (Vol.01/Vol.09) ---
-const curation = validateEntriesCuration(published as unknown as ContentEntry[], slugSet);
+// --- curation gate (Vol.01/Vol.09) on core seed entries ---
+const curation = validateEntriesCuration(seedPublished as unknown as ContentEntry[], slugSet);
 console.log(`curation: errors=${curation.errors} warnings=${curation.warnings} byCode=${JSON.stringify(curation.byCode)}`);
 for (const v of curation.violations.filter((x) => x.severity === "error").slice(0, 20)) {
   console.log(`  ERROR ${v.code} ${v.slug}: ${v.message}`);

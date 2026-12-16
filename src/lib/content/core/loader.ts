@@ -1,6 +1,7 @@
 import type { ContentEntry } from "@/types/content";
 import { entrySchema, learningPathSchema, courseSchema } from "@/types/content-schemas";
 import { entries as SEED_ENTRIES } from "@/lib/content/core/seeds/entries";
+import { getWebContentEntries } from "@/lib/content/core/web-content-loader";
 import { READING_SETS } from "@/lib/content/core/seeds/reading-sets";
 import { PRD_DISCIPLINES, getPrdDisciplineBySlug, type PrdDiscipline } from "@/lib/content/core/seeds/prd-disciplines";
 import {
@@ -108,11 +109,15 @@ export function validateStaticContent(): ValidationReport {
  * Works 100% static-first without requiring any backend API.
  */
 export function getPublishedLibraryEntries(): ContentEntry[] {
-  const combined: ContentEntry[] = [...SEED_ENTRIES, ...READING_SETS];
+  const seedSlugs = new Set(SEED_ENTRIES.map((e) => e.slug));
+  const webEntries = getWebContentEntries().filter((e) => !seedSlugs.has(e.slug));
+  const combined: ContentEntry[] = [...SEED_ENTRIES, ...webEntries, ...READING_SETS];
   return combined
     .filter((e) => e.status === "published")
     .map((e) => ({
       ...e,
+      // Strip heavy markdown body from library list payload so RSC stays lightweight
+      bodyMarkdown: undefined,
       discipline: inferDisciplines(e),
       topics: e.topics && e.topics.length > 0 ? e.topics : (e.tags ?? []).slice(0, 3),
       readingTime: estimateReadingTime(e),

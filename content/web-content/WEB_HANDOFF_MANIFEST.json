@@ -1,0 +1,2000 @@
+{
+  "total_chapters": 220,
+  "passed": 220,
+  "failed": 0,
+  "series_counts": {
+    "series_01_psychology": 20,
+    "series_02_behavioral_science": 20,
+    "series_03_philosophy": 20,
+    "series_04_psychoanalysis": 20,
+    "series_05_theology": 20,
+    "series_06_social_sciences": 20,
+    "series_07_logic": 20,
+    "series_08_persuasion": 20,
+    "series_09_rhetoric": 20,
+    "series_10_enneagram": 20,
+    "series_11_philosophy_of_mind": 20
+  },
+  "chapters": [
+    {
+      "file": "series_01_psychology\\01_perception_illusion.md",
+      "series": "series_01_psychology",
+      "slug": "psy-perception-illusion",
+      "title": "โลกที่เราเห็นไม่ใช่โลกที่เป็นอยู่: สถาปัตยกรรมของการรับรู้และภาพลวงตา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3804,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\02_attention_filter.md",
+      "series": "series_01_psychology",
+      "slug": "psy-attention-filter",
+      "title": "คอขวดแห่งความใส่ใจ: เหตุใดสมองจึงตาบอดต่อสิ่งที่อยู่ตรงหน้า",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 4302,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\03_working_memory_limits.md",
+      "series": "series_01_psychology",
+      "slug": "psy-working-memory-limits",
+      "title": "พื้นที่ทำงานที่คับแคบ: ขีดจำกัดของความจำระยะสั้นและภาระทางปัญญา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3424,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\04_memory_reconstruction.md",
+      "series": "series_01_psychology",
+      "slug": "psy-memory-reconstruction",
+      "title": "ความทรงจำไม่ใช่เทปบันทึกภาพ: การแต่งเติมอดีตทุกครั้งที่ระลึกถึง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3386,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\05_emotion_appraisal.md",
+      "series": "series_01_psychology",
+      "slug": "psy-emotion-appraisal",
+      "title": "อารมณ์ไม่ได้เกิดจากเหตุการณ์ แต่เกิดจากการประเมินความหมาย",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3356,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\06_interoception_body.md",
+      "series": "series_01_psychology",
+      "slug": "psy-interoception-body",
+      "title": "เสียงกระซิบจากอวัยวะภายใน: Interoception กับรากฐานของความรู้สึก",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3369,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\07_emotion_regulation.md",
+      "series": "series_01_psychology",
+      "slug": "psy-emotion-regulation",
+      "title": "ระหว่างการสะกดกลั้นกับการตีความใหม่: กลยุทธ์จัดการอารมณ์ที่ต่างผลลัพธ์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 4249,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\08_stress_allostasis.md",
+      "series": "series_01_psychology",
+      "slug": "psy-stress-allostasis",
+      "title": "เมื่อสัญญาณเตือนภัยไม่ยอมดับ: ภาระความเครียดเรื้อรังและสมองส่วนหน้า",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3746,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\09_attachment_roots.md",
+      "series": "series_01_psychology",
+      "slug": "psy-attachment-roots",
+      "title": "แผนที่ความไว้วางใจชิ้นแรก: ทฤษฎีความผูกพันในวัยเยาว์ถึงวัยผู้ใหญ่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3877,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\10_developmental_crises.md",
+      "series": "series_01_psychology",
+      "slug": "psy-developmental-crises",
+      "title": "วิกฤตพัฒนาการแปดช่วงวัย: งานทางใจที่ไม่จบในอดีตและผลพวงปัจจุบัน",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3724,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\11_personality_traits.md",
+      "series": "series_01_psychology",
+      "slug": "psy-personality-traits",
+      "title": "โครงสร้างบุคลิกภาพเชิงสถิติ: Big Five, HEXACO และขอบเขตของแบบวัด",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3745,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\12_intelligence_folly.md",
+      "series": "series_01_psychology",
+      "slug": "psy-intelligence-folly",
+      "title": "เหตุใดคนไอคิวสูงจึงตัดสินใจโง่เขลา: ความต่างระหว่างเชาวน์ปัญญากับเหตุผล",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 4489,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\13_metacognition_calibration.md",
+      "series": "series_01_psychology",
+      "slug": "psy-metacognition-calibration",
+      "title": "ศิลปะการรู้ว่าตนเองไม่รู้อะไร: ความคลาดเคลื่อนของการประเมินตนเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 4361,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\14_self_determination.md",
+      "series": "series_01_psychology",
+      "slug": "psy-self-determination",
+      "title": "แรงจูงใจที่ยั่งยืนกับกับดักของรางวัล: ทฤษฎีการกำหนดตนเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 4085,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\15_flow_deliberate_practice.md",
+      "series": "series_01_psychology",
+      "slug": "psy-flow-deliberate-practice",
+      "title": "เส้นบาง ๆ ระหว่างความเพลินกับการฝึกจงใจ: กลไกการสร้างความเชี่ยวชาญ",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3909,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\16_cognitive_dissonance.md",
+      "series": "series_01_psychology",
+      "slug": "psy-cognitive-dissonance",
+      "title": "เมื่อความจริงขัดแย้งกับภาพลักษณ์: เหตุใดสมองจึงบิดเบือนความจริงเพื่อรักษาหน้า",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3894,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\17_learned_helplessness.md",
+      "series": "series_01_psychology",
+      "slug": "psy-learned-helplessness",
+      "title": "ความสิ้นหวังที่เรียนรู้ได้: เมื่อสมองเชื่อว่าความพยายามไร้ความหมาย",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3755,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\18_trauma_dissociation.md",
+      "series": "series_01_psychology",
+      "slug": "psy-trauma-dissociation",
+      "title": "เมื่อความเจ็บปวดเกินรับไหว: การแยกขาดของสติสัมปชัญญะและความทรงจำ",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3275,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\19_neuroplasticity_change.md",
+      "series": "series_01_psychology",
+      "slug": "psy-neuroplasticity-change",
+      "title": "สมองเปลี่ยนรูปได้จริงแค่ไหน: เงื่อนไขและขีดจำกัดของความยืดหยุ่นทางประสาท",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3473,
+      "errors": []
+    },
+    {
+      "file": "series_01_psychology\\20_eudaimonia_meaning.md",
+      "series": "series_01_psychology",
+      "slug": "psy-eudaimonia-meaning",
+      "title": "ความหมายไม่ใช่ความสุขชั่วคราว: จากจิตวิทยาเชิงบวกสู่จิตวิทยาอัตถิภาวนิยม",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3435,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\01_two_systems.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-two-systems",
+      "title": "ระบบคิดเร็วและระบบคิดช้า: สถาปัตยกรรมของการตัดสินใจประหยัดพลังงาน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3524,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\02_prospect_loss_aversion.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-prospect-loss-aversion",
+      "title": "ความสูญเสียเจ็บกว่าความได้เปรียบสองเท่า: ทฤษฎีความคาดหวัง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 4886,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\03_anchoring_heuristics.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-anchoring-heuristics",
+      "title": "สมอความคิดที่มองไม่เห็น: ตัวเลขแรกตรึงวิจารณญาณได้อย่างไร",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 4086,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\04_base_rate_neglect.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-base-rate-neglect",
+      "title": "เรื่องเล่าหนึ่งเรื่องชนะสถิติพันหน้า: การละเลยอัตราฐานและความน่าจะเป็น",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3971,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\05_sunk_cost_escalation.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-sunk-cost-escalation",
+      "title": "ยิ่งลงทุนผิดยิ่งถอนตัวไม่ขึ้น: กับดักต้นทุนจมและการรักษาศักดิ์ศรี",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3833,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\06_framing_architecture.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-framing-architecture",
+      "title": "ข้อเท็จจริงเดียวกันแต่คำถามต่างกัน: พลังของการจัดกรอบทางเลือก",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3736,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\07_intertemporal_discounting.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-intertemporal-discounting",
+      "title": "ตัวตนในวันนี้ทรยศตัวตนในวันหน้า: การลดค่าเวลาและอคติปัจจุบัน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3334,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\08_habit_loops.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-habit-loops",
+      "title": "วงจรนิสัยอัตโนมัติ: สิ่งเร้า ความเคยชิน และรางวัลในปมประสาทฐาน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3596,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\09_variable_reinforcement.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-variable-reinforcement",
+      "title": "รางวัลที่ไม่สม่ำเสมอคือเชือกมัดใจที่แน่นที่สุด: ตารางการเสริมแรงแปรผัน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3384,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\10_moral_dumbfounding.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-moral-dumbfounding",
+      "title": "รู้สึกว่าผิดก่อนจะหาเหตุผลมาอ้างได้: แบบจำลองสัญชาตญาณทางศีลธรรม",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3310,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\11_trolley_dual_process.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-trolley-dual-process",
+      "title": "จริยธรรมระหว่างการคำนวณผลลัพธ์กับกฎห้ามละเมิด",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3342,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\12_game_theory_cooperation.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-game-theory-cooperation",
+      "title": "เมื่อความเห็นแก่ตัวทำลายทุกคน: ปริศนานักโทษและวิวัฒนาการความร่วมมือ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3374,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\13_tragedy_of_commons.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-tragedy-of-commons",
+      "title": "โศกนาฏกรรมของทรัพยากรส่วนรวมและสถาบันจัดการตนเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3564,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\14_social_proof_conformity.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-social-proof-conformity",
+      "title": "เมื่อสายตากลุ่มคนบิดเบือนสิ่งที่ตาเห็น: การคล้อยตามและพหุเพิกเฉย",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3353,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\15_bystander_diffusion.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-bystander-diffusion",
+      "title": "ยิ่งคนมุงมากยิ่งไม่มีใครช่วย: การกระจายความรับผิดชอบในฝูงชน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3307,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\16_status_signaling.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-status-signaling",
+      "title": "การบริโภคเพื่อส่งสัญญาณ: ทฤษฎีสัญญาณราคาแพงในพฤติกรรมมนุษย์",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3421,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\17_goodhart_law_metrics.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-goodhart-law-metrics",
+      "title": "เมื่อตัวชี้วัดกลายเป็นเป้าหมาย ระบบทั้งระบบก็เริ่มโกงตัวเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3379,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\18_behavioral_genetics.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-behavioral-genetics",
+      "title": "พันธุกรรมไม่ได้กำหนดชะตา แต่กำหนดความไวต่อสิ่งแวดล้อม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3249,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\19_nudge_ethics.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-nudge-ethics",
+      "title": "เส้นแบ่งระหว่างการสะกิดเพื่อประโยชน์กับการบงการเชิงพฤติกรรม",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3312,
+      "errors": []
+    },
+    {
+      "file": "series_02_behavioral_science\\20_bounded_rationality.md",
+      "series": "series_02_behavioral_science",
+      "slug": "beh-bounded-rationality",
+      "title": "เหตุผลที่มีขอบเขตและการเลือกแบบพอใจ: วิพากษ์มนุษย์เศรษฐกิจสมบูรณ์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3404,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\01_wonder_aporia.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-wonder-aporia",
+      "title": "จุดเริ่มต้นของปรัชญาคือภาวะอับจนทางปัญญา: จากความพิศวงสู่การซักค้านแบบโสเครติส",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3459,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\02_cave_epistemology.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-cave-epistemology",
+      "title": "เงาบนผนังถ้ำ: ลำดับขั้นของการรู้จากความเชื่อสู่ปัญญา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3748,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\03_aristotle_eudaimonia.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-aristotle-eudaimonia",
+      "title": "คุณธรรมคือความเคยชินที่สมดุล: ทางสายกลางและจุดหมายของชีวิต",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3358,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\04_stoic_control.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-stoic-control",
+      "title": "แยกสิ่งที่ควบคุมได้ออกจากสิ่งที่ควบคุมไม่ได้: ศิลปะแห่งใจสงบแบบสโตอิก",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3332,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\05_descartes_doubt.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-descartes-doubt",
+      "title": "สงสัยทุกสิ่งเพื่อหาฐานที่มั่นคง: มรดกและปัญหาของทวินิยม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3384,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\06_locke_qualities.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-locke-qualities",
+      "title": "สีอยู่ในวัตถุหรืออยู่ในจิตผู้เห็น: คุณสมบัติปฐมภูมิกับทุติยภูมิ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3576,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\07_hume_causation_self.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-hume-causation-self",
+      "title": "ความเป็นเหตุเป็นผลและตัวตนที่หาไม่เจอ: วิกฤตแห่งประจักษ์นิยม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3634,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\08_kant_copernican.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-kant-copernican",
+      "title": "การปฏิวัติแบบโคเปอร์นิคัสของจิต: กรอบเวลา อวกาศ และสิ่งที่รู้ไม่ได้",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3555,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\09_hegel_dialectic.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-hegel-dialectic",
+      "title": "ความขัดแย้งเป็นพลังขับเคลื่อน: วิภาษวิธีและการรับรองซึ่งกันและกัน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3760,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\10_kierkegaard_anxiety.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-kierkegaard-anxiety",
+      "title": "ความวิตกกังวลคืออาการเวียนหัวของเสรีภาพ: สามขั้นการดำรงอยู่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3320,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\11_nietzsche_ressentiment.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-nietzsche-ressentiment",
+      "title": "ศีลธรรมของทาสและความแค้นใจที่ถูกแปลงเป็นความดี",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3528,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\12_heidegger_dasein.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-heidegger-dasein",
+      "title": "มนุษย์ไม่ได้ยืนอยู่นอกโลก แต่ถูกโยนเข้ามาอยู่ในโลกแล้ว",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3284,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\13_sartre_bad_faith.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-sartre-bad-faith",
+      "title": "ความไม่ซื่อสัตย์ต่อตนเอง: เมื่อเราแสร้งทำว่าไม่มีทางเลือก",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3276,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\14_camus_absurd.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-camus-absurd",
+      "title": "ความไร้สาระของจักรวาลกับการกบฏอย่างมีศักดิ์ศรี",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3491,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\15_merleau_ponty_body.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-merleau-ponty-body",
+      "title": "ร่างกายคือศูนย์กลางการรับรู้: วิพากษ์สมองลอยในโหล",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3236,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\16_wittgenstein_language.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-wittgenstein-language",
+      "title": "ขีดจำกัดของภาษาคือขีดจำกัดของโลก: เกมภาษาและกฎการใช้คำ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3204,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\17_popper_falsifiability.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-popper-falsifiability",
+      "title": "วิทยาศาสตร์ไม่ได้พิสูจน์ว่าจริง แต่เปิดช่องให้ถูกหักล้างได้",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3443,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\18_kuhn_paradigm.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-kuhn-paradigm",
+      "title": "ความรู้ไม่ได้ก้าวหน้าเป็นเส้นตรง แต่เปลี่ยนผ่านด้วยการปฏิวัติกระบวนทัศน์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3296,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\19_rawls_veil_ignorance.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-rawls-veil-ignorance",
+      "title": "ม่านแห่งความไม่รู้: จะออกแบบสังคมที่เป็นธรรมอย่างไรหากไม่รู้ว่าตนจะเกิดเป็นใคร",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3471,
+      "errors": []
+    },
+    {
+      "file": "series_03_philosophy\\20_buddhist_anatta_comparison.md",
+      "series": "series_03_philosophy",
+      "slug": "phi-buddhist-anatta-comparison",
+      "title": "เมื่อปรัชญาตะวันตกปะทะอนัตตา: เปรียบเทียบ Hume, Parfit และพุทธปรัชญา",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3860,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\01_ego_persona_shadow.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-ego-persona-shadow",
+      "title": "อีโก้ หน้ากากทางสังคม และเงามืด: เหตุใดจิตสำนึกจึงต้องสร้างขอบเขตแต่กลับขังตัวเองไว้ในกรง",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 4052,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\02_unconscious_logic.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-unconscious-logic",
+      "title": "ไวยากรณ์ของจิตไร้สำนึก: เหตุใดความฝันจึงไม่เดินตามตรรกะเวลา",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3734,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\03_repression_vs_suppression.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-repression-vs-suppression",
+      "title": "ความต่างระหว่างการเก็บกดโดยไม่รู้ตัวกับการสะกดกลั้นอย่างมีวุฒิภาวะ",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3530,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\04_defense_hierarchy.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-defense-hierarchy",
+      "title": "ลำดับชั้นกลไกป้องกันทางจิต: จากการบิดเบือนความเป็นจริงสู่อารมณ์ขัน",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3249,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\05_projection_identification.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-projection-identification",
+      "title": "การฉายภาพภายในและการระบุตัวตนผ่านผู้อื่นในความสัมพันธ์",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3217,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\06_splitting_good_bad.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-splitting-good-bad",
+      "title": "เมื่อโลกเหลือเพียงดีบริสุทธิ์กับเลวบริสุทธิ์: กลไกแบ่งขั้วแบบ Klein",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3478,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\07_transitional_object.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-transitional-object",
+      "title": "พื้นที่กึ่งกลางระหว่างโลกในใจกับโลกจริง: แม่ที่สมบูรณ์แบบพอดี",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3206,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\08_true_false_self.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-true-false-self",
+      "title": "ตัวตนที่ยอมจำนนเพื่อความอยู่รอด: False Self ของ Winnicott",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3893,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\09_horney_neurotic_needs.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-horney-neurotic-needs",
+      "title": "สามทิศทางการหนีความโดดเดี่ยว: เข้าหา ต่อต้าน หรือปลีกตัว",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3518,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\10_tyranny_of_should.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-tyranny-of-should",
+      "title": "ทรราชย์แห่งคำว่า \\",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3218,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\11_jung_complexes.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-jung-complexes",
+      "title": "ปมทางใจไม่ได้เป็นแค่คำเปรียบเปรย แต่คือบุคลิกภาพย่อยที่มีอำนาจเข้าสิง",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3250,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\12_anima_animus.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-anima-animus",
+      "title": "ภาพลักษณ์ภายในของเพศตรงข้ามและแรงดึงดูดในความรัก: อะนิมาและอะนิมัส",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3612,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\13_individuation_self.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-individuation-self",
+      "title": "กระบวนการพัฒนาความเป็นปัจเจก: จากการรับใช้สังคมสู่การสนทนากับเซลฟ์",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3234,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\14_lacan_mirror_stage.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-lacan-mirror-stage",
+      "title": "ภาพลวงตาของความเป็นองค์รวมในกระจก: ขั้นกระจกและระเบียบจินตนาการ",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3412,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\15_lacan_desire_lack.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-lacan-desire-lack",
+      "title": "ความปรารถนาคือการปรารถนาที่จะถูกปรารถนา: ความขาดพร่องและออบเจต์ อา",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3266,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\16_bion_alpha_function.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-bion-alpha-function",
+      "title": "การย่อยความเจ็บปวดทางใจให้กลายเป็นความคิด: ฟังก์ชันอัลฟาของไบออน",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3399,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\17_kohut_narcissism.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-kohut-narcissism",
+      "title": "ความหลงตัวเองไม่ใช่แค่ความเย่อหยิ่ง แต่คือความขาดพร่องของการสะท้อนกลับ",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3450,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\18_transference_counter.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-transference-counter",
+      "title": "อดีตที่ยังมีลมหายใจ: การถ่ายโอนความรู้สึกในห้องบำบัดและในชีวิตจริง",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3325,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\19_repetition_compulsion.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-repetition-compulsion",
+      "title": "เหตุใดเราจึงเดินกลับไปหาบาดแผลเดิมซ้ำแล้วซ้ำเล่า",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3298,
+      "errors": []
+    },
+    {
+      "file": "series_04_psychoanalysis\\20_critique_scientific_status.md",
+      "series": "series_04_psychoanalysis",
+      "slug": "psa-critique-scientific-status",
+      "title": "จิตวิเคราะห์เป็นวิทยาศาสตร์หรือไม่: ข้อถกเถียงของ Popper, Grünbaum และประสาทจิตวิเคราะห์",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3556,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\01_sacred_profane.md",
+      "series": "series_05_theology",
+      "slug": "the-sacred-profane",
+      "title": "พื้นที่ศักดิ์สิทธิ์กับพื้นที่สามัญ: มนุษย์สร้างศูนย์กลางของโลกอย่างไร",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3278,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\02_mysterium_tremendum.md",
+      "series": "series_05_theology",
+      "slug": "the-mysterium-tremendum",
+      "title": "ความน่าเกรงขามและแรงดึงดูดอันลึกลับ: ปรากฏการณ์วิทยาของความศักดิ์สิทธิ์",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3209,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\03_apophatic_via_negativa.md",
+      "series": "series_05_theology",
+      "slug": "the-apophatic-via-negativa",
+      "title": "เทววิทยาเชิงปฏิเสธ: เหตุใดความสูงสุดจึงกล่าวได้เพียงว่า 'ไม่ใช่สิ่งนี้'",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3304,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\04_problem_of_evil.md",
+      "series": "series_05_theology",
+      "slug": "the-problem-of-evil",
+      "title": "ปัญหาความชั่วร้าย: หากพระเจ้าทรงเปี่ยมเมตตาและฤทธานุภาพ เหตุใดโลกจึงมีความทุกข์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3362,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\05_axial_age_shift.md",
+      "series": "series_05_theology",
+      "slug": "the-axial-age-shift",
+      "title": "ยุคแกนกลางของมนุษยชาติ: จุดเปลี่ยนจากพิธีกรรมบูชายัญสู่จริยธรรมภายใน",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3366,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\06_tillich_ultimate_concern.md",
+      "series": "series_05_theology",
+      "slug": "the-tillich-ultimate-concern",
+      "title": "ศรัทธาไม่ใช่การเชื่อเรื่องมหัศจรรย์ แต่คือความห่วงใยสูงสุดของชีวิต",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3321,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\07_buber_i_thou.md",
+      "series": "series_05_theology",
+      "slug": "the-buber-i-thou",
+      "title": "ความสัมพันธ์แบบ \\",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3371,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\08_buddhist_dependent_origination.md",
+      "series": "series_05_theology",
+      "slug": "the-buddhist-dependent-origination",
+      "title": "ปฏิจจสมุปบาท: โลกที่ไม่มีผู้สร้างแต่เชื่อมโยงด้วยสายโซ่เหตุปัจจัย",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3295,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\09_atman_vs_anatta.md",
+      "series": "series_05_theology",
+      "slug": "the-atman-vs-anatta",
+      "title": "อาตมันในอุปนิษัทกับอนัตตาในพุทธศาสนา: รอยแยกทางอภิปรัชญา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3412,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\10_tao_wu_wei.md",
+      "series": "series_05_theology",
+      "slug": "the-tao-wu-wei",
+      "title": "ความไร้เจตนาที่ลงตัว: หลักการไม่ฝืนธรรมชาติในลัทธิเต๋า",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3524,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\11_sufi_ego_annihilation.md",
+      "series": "series_05_theology",
+      "slug": "the-sufi-ego-annihilation",
+      "title": "การสลายตัวตนในรหัสยนัยอิสลาม: จากนัฟส์สู่ฟะนาอ์",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3409,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\12_mystical_experience_james.md",
+      "series": "series_05_theology",
+      "slug": "the-mystical-experience-james",
+      "title": "4 ลักษณะของประสบการณ์รหัสยนัยในสายตานักจิตวิทยาศาสนา",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3432,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\13_ritual_liminality.md",
+      "series": "series_05_theology",
+      "slug": "the-ritual-liminality",
+      "title": "พิธีกรรมเปลี่ยนผ่านและภาวะก้ำกึ่ง: เหตุใดมนุษย์ต้องการพื้นที่ Liminal",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3208,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\14_scapegoat_mimetic.md",
+      "series": "series_05_theology",
+      "slug": "the-scapegoat-mimetic",
+      "title": "ความปรารถนาเลียนแบบและแพะรับบาป: กลไกสร้างสันติภาพจอมปลอมในศาสนา",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3563,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\15_kierkegaard_faith_reason.md",
+      "series": "series_05_theology",
+      "slug": "the-kierkegaard-faith-reason",
+      "title": "ความต่างระหว่างเหตุผลทางจริยธรรมกับความกล้ากระโดดแห่งศรัทธา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3237,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\16_jung_answer_to_job.md",
+      "series": "series_05_theology",
+      "slug": "the-jung-answer-to-job",
+      "title": "พระเจ้าและเงามืด: การอ่านคัมภีร์ศาสนาด้วยสายตาจิตวิทยาวิเคราะห์",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3463,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\17_secular_enchantment.md",
+      "series": "series_05_theology",
+      "slug": "the-secular-enchantment",
+      "title": "โลกที่คลายมนต์ขลังกับความโหยหาความหมายในยุคสมัยใหม่",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3392,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\18_cognitive_science_religion.md",
+      "series": "series_05_theology",
+      "slug": "the-cognitive-science-religion",
+      "title": "เหตุใดสมองมนุษย์จึงมีแนวโน้มเชื่อเรื่องผู้กระทำที่มองไม่เห็น",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3590,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\19_spiritual_bypassing.md",
+      "series": "series_05_theology",
+      "slug": "the-spiritual-bypassing",
+      "title": "การใช้ธรรมะเป็นเกราะหนีบาดแผล: กับดักของการหลบเลี่ยงทางจิตวิญญาณ",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3268,
+      "errors": []
+    },
+    {
+      "file": "series_05_theology\\20_interfaith_epistemology.md",
+      "series": "series_05_theology",
+      "slug": "the-interfaith-epistemology",
+      "title": "ปฏิสัมพันธ์ข้ามศาสนาโดยไม่ลดทอนความต่างให้เหลือเหมือนกันหมด",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3252,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\01_sociological_imagination.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-sociological-imagination",
+      "title": "ปัญหาส่วนตัวคืออาการของโครงสร้างสังคม: จินตนาการทางสังคมวิทยา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3392,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\02_social_construction.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-social-construction",
+      "title": "ความจริงที่ถูกสร้างขึ้นจนดูเหมือนธรรมชาติ: การสร้างความจริงทางสังคม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3345,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\03_anomie_suicide.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-anomie-suicide",
+      "title": "เมื่อกฎเกณฑ์พังทลาย: ภาวะไร้บรรทัดฐานและความแปลกแยกในสังคมสมัยใหม่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3301,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\04_iron_cage_rationalization.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-iron-cage-rationalization",
+      "title": "กรงเหล็กแห่งเหตุผลเชิงเครื่องมือ: โลกที่มีประสิทธิภาพแต่ไร้หัวใจ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3237,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\05_goffman_dramaturgy.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-goffman-dramaturgy",
+      "title": "ชีวิตประจำวันคือเวทีละคร: หลังฉาก หน้าฉาก และการรักษาหน้า",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3285,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\06_bourdieu_habitus.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-bourdieu-habitus",
+      "title": "รสนิยมไม่ได้เกิดลอย ๆ: ทุนทางวัฒนธรรมและนิสัยเชิงโครงสร้าง (Habitus)",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3202,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\07_foucault_panopticon.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-foucault-panopticon",
+      "title": "อำนาจไม่ได้กดทับจากข้างบนอย่างเดียว แต่ซึมอยู่ในสายตาและการกำกับตัวเอง",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3216,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\08_collective_memory.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-collective-memory",
+      "title": "อดีตที่เราจำร่วมกันถูกคัดสรรโดยปัจจุบัน: ความทรงจำร่วมของสังคม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3209,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\09_ingroup_outgroup.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-ingroup-outgroup",
+      "title": "แค่โยนเหรียญแบ่งทีมก็เกลียดกันได้แล้ว: ทฤษฎีอัตลักษณ์ทางสังคม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3317,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\10_moral_panics.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-moral-panics",
+      "title": "วิธีที่สื่อและสังคมสร้างปีศาจร่วมกันในช่วงวิกฤต",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3220,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\11_echo_chambers_polarization.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-echo-chambers-polarization",
+      "title": "เหตุใดกลุ่มคนที่มีความเห็นเดียวกันเมื่อคุยกันเองจึงสุดโต่งขึ้น",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3430,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\12_institutional_isomorphism.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-institutional-isomorphism",
+      "title": "เหตุใดองค์กรทั่วโลกจึงเริ่มหน้าตาเหมือนกันหมดแม้แข่งกันอยู่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3303,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\13_weird_psychology_bias.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-weird-psychology-bias",
+      "title": "อคติของศาสตร์จิตวิทยาที่ศึกษาเฉพาะคนตะวันตกมีการศึกษาสูง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3218,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\14_tight_loose_cultures.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-tight-loose-cultures",
+      "title": "วัฒนธรรมกฎเข้มกับวัฒนธรรมยืดหยุ่น: การปรับตัวต่อภัยคุกคามทางประวัติศาสตร์",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3340,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\15_honor_dignity_face.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-honor-dignity-face",
+      "title": "สามวัฒนธรรมแห่งคุณค่ามนุษย์: เกียรติยศ ศักดิ์ศรี และหน้าตา",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3529,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\16_structural_violence.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-structural-violence",
+      "title": "ความรุนแรงที่ไม่มีคนลั่นไก: โครงสร้างที่กีดกันโอกาสชีวิต",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3290,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\17_trust_social_capital.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-trust-social-capital",
+      "title": "ทุนทางสังคมที่มองไม่เห็น: ความไว้วางใจแบบแคบกับแบบเปิดกว้าง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3208,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\18_attention_economy.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-attention-economy",
+      "title": "เมื่อสมาธิของมนุษย์กลายเป็นแร่ธาตุที่มีราคาแพงที่สุดในระบบทุนนิยม",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3220,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\19_sociology_of_knowledge.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-sociology-of-knowledge",
+      "title": "ใครเป็นผู้ตัดสินว่าสิ่งใดคือความรู้: สังคมวิทยาแห่งความรู้",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3227,
+      "errors": []
+    },
+    {
+      "file": "series_06_social_sciences\\20_complexity_emergence.md",
+      "series": "series_06_social_sciences",
+      "slug": "soc-complexity-emergence",
+      "title": "จากปฏิสัมพันธ์เล็ก ๆ สู่ระเบียบระดับมหภาค: ความซับซ้อนทางสังคม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3322,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\01_validity_vs_truth.md",
+      "series": "series_07_logic",
+      "slug": "log-validity-vs-truth",
+      "title": "เหตุผลที่สมเหตุสมผลแต่ข้อสรุปผิด: ความต่างระหว่าง Validity กับ Soundness",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3827,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\02_aristotle_syllogism.md",
+      "series": "series_07_logic",
+      "slug": "log-aristotle-syllogism",
+      "title": "ตรรกศาสตร์ปรัมปราและกฎแห่งความไม่ขัดแย้ง: รากฐานการคิดแบบนิรนัย",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3284,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\03_propositional_connectors.md",
+      "series": "series_07_logic",
+      "slug": "log-propositional-connectors",
+      "title": "ตรรกศาสตร์ประพจน์: กับดักของคำว่า \\",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3645,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\04_formal_fallacies.md",
+      "series": "series_07_logic",
+      "slug": "log-formal-fallacies",
+      "title": "เหตุผลวิบัติเชิงรูปนัย: การยืนยันผลลัพธ์และการปฏิเสธเหตุ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3384,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\05_induction_abduction.md",
+      "series": "series_07_logic",
+      "slug": "log-induction-abduction",
+      "title": "จากข้อเท็จจริงสู่กฎทั่วไปและคำอธิบายที่ดีที่สุด: อุปนัยและนิรนัยย้อนกลับ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3352,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\06_bayes_updating.md",
+      "series": "series_07_logic",
+      "slug": "log-bayes-updating",
+      "title": "คณิตศาสตร์ของการเปลี่ยนใจเมื่อพบหลักฐานใหม่: ตรรกะแบบเบย์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3612,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\07_ad_hominem_strawman.md",
+      "series": "series_07_logic",
+      "slug": "log-ad-hominem-strawman",
+      "title": "โจมตีคนพูดกับสร้างหุ่นฟาง: เหตุผลวิบัติที่พบบ่อยที่สุดในวงสนทนา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3921,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\08_false_dilemma_slippery.md",
+      "series": "series_07_logic",
+      "slug": "log-false-dilemma-slippery",
+      "title": "บังคับเลือกสองทางและทางลาดชันลื่นไถล: การปิดกั้นพื้นที่ทางเลือก",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3346,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\09_correlation_causation.md",
+      "series": "series_07_logic",
+      "slug": "log-correlation-causation",
+      "title": "เหตุเกิดก่อนไม่ได้แปลว่าทำให้เกิด: อคติ Post Hoc และตัวแปรแฝง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3506,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\10_circular_begging.md",
+      "series": "series_07_logic",
+      "slug": "log-circular-begging",
+      "title": "การอ้างเหตุผลวนเป็นวงกลม: เอาข้อสรุปมาซ่อนไว้ในข้อตั้ง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3281,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\11_equivocation_ambiguity.md",
+      "series": "series_07_logic",
+      "slug": "log-equivocation-ambiguity",
+      "title": "สลับความหมายคำกลางประโยค: ศิลปะการจับผิดความกำกวมของศัพท์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3614,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\12_steelman_charity.md",
+      "series": "series_07_logic",
+      "slug": "log-steelman-charity",
+      "title": "หลักความกรุณาทางปัญญา: การโต้แย้งจุดยืนคู่สนทนาในฉบับที่แข็งแกร่งที่สุด",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3569,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\13_occam_hanlon_razors.md",
+      "series": "series_07_logic",
+      "slug": "log-occam-hanlon-razors",
+      "title": "มีดโกนของอ็อกคัมและฮันลอน: หลักประหยัดสมมติฐานในการอธิบายโลก",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3378,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\14_paradoxes_self_reference.md",
+      "series": "series_07_logic",
+      "slug": "log-paradoxes-self-reference",
+      "title": "ปฏิทรรศน์คนโกหกและชุดเซต: เมื่อตรรกศาสตร์ชนเพดานการอ้างอิงตัวเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3227,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\15_godel_incompleteness.md",
+      "series": "series_07_logic",
+      "slug": "log-godel-incompleteness",
+      "title": "ทฤษฎีบทความไม่สมบูรณ์ของ Gödel: ระบบสัจพจน์ทุกชุดมีขีดจำกัดในตัวเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3208,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\16_modal_possibility.md",
+      "series": "series_07_logic",
+      "slug": "log-modal-possibility",
+      "title": "ความจำเป็นกับความเป็นไปได้: ตรรกศาสตร์โมดัลและโลกที่เป็นไปได้",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3619,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\17_fuzzy_vagueness.md",
+      "series": "series_07_logic",
+      "slug": "log-fuzzy-vagueness",
+      "title": "ปริศนากองทราย: เมื่อความจริงในโลกไม่ได้มีแค่จริงหรือเท็จแบบขาว-ดำ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3424,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\18_argument_mapping.md",
+      "series": "series_07_logic",
+      "slug": "log-argument-mapping",
+      "title": "แผนภาพโครงสร้างข้อโต้แย้ง: วิธีแยกข้อตั้ง ข้อแย้ง และหลักฐานรองรับ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3289,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\19_motivated_reasoning.md",
+      "series": "series_07_logic",
+      "slug": "log-motivated-reasoning",
+      "title": "เหตุใดคนฉลาดจึงใช้ตรรกะเก่งขึ้นเพื่อปกป้องความเชื่อผิด ๆ ของตัวเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3239,
+      "errors": []
+    },
+    {
+      "file": "series_07_logic\\20_socratic_elenchus.md",
+      "series": "series_07_logic",
+      "slug": "log-socratic-elenchus",
+      "title": "วิธีย้อนถามแบบโสเครติส: การใช้ตรรกศาสตร์เพื่อเปิดโปงความไม่รู้ด้วยความถ่อมตน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3214,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\01_elm_central_peripheral.md",
+      "series": "series_08_persuasion",
+      "slug": "per-elm-central-peripheral",
+      "title": "เส้นทางสายตรงกับเส้นทางอ้อม: แบบจำลองความละเอียดในการโน้มน้าวใจ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 4015,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\02_cialdini_reciprocation.md",
+      "series": "series_08_persuasion",
+      "slug": "per-cialdini-reciprocation",
+      "title": "กฎการตอบแทนบุญคุณ: ของฟรีที่ไม่เคยฟรีในจิตวิทยาการต่อรอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3858,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\03_commitment_consistency.md",
+      "series": "series_08_persuasion",
+      "slug": "per-commitment-consistency",
+      "title": "ขอสิ่งเล็กก่อนขอสิ่งใหญ่: กับดักความสม่ำเสมอกับคำสัญญาของตนเอง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3452,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\04_social_proof_uncertainty.md",
+      "series": "series_08_persuasion",
+      "slug": "per-social-proof-uncertainty",
+      "title": "ยิ่งไม่มั่นใจยิ่งมองคนข้าง ๆ: พลังการพิสูจน์ทางสังคมในยามวิกฤต",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3493,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\05_authority_obedience.md",
+      "series": "series_08_persuasion",
+      "slug": "per-authority-obedience",
+      "title": "เสื้อกาวน์และตำแหน่ง: เหตุใดสมองจึงปิดระบบตรวจสอบเมื่อเจอผู้มีอำนาจ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3508,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\06_scarcity_reactance.md",
+      "series": "series_08_persuasion",
+      "slug": "per-scarcity-reactance",
+      "title": "ของใกล้หมดกับอิสรภาพที่ถูกคุกคาม: จิตวิทยาความขาดแคลน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3268,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\07_liking_similarity.md",
+      "series": "series_08_persuasion",
+      "slug": "per-liking-similarity",
+      "title": "ความคล้ายคลึงและความคุ้นเคย: เหตุใดเราจึงคล้อยตามคนที่สะท้อนภาพเรา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3211,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\08_inoculation_theory.md",
+      "series": "series_08_persuasion",
+      "slug": "per-inoculation-theory",
+      "title": "วัคซีนทางความคิด: วิธีสร้างภูมิคุ้มกันต่อการโฆษณาชวนเชื่อ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3352,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\09_fear_appeals_eppm.md",
+      "series": "series_08_persuasion",
+      "slug": "per-fear-appeals-eppm",
+      "title": "การขู่ให้กลัวได้ผลเมื่อไร: เส้นแบ่งระหว่างการตื่นตัวกับการหนีความจริง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3200,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\10_narrative_transportation.md",
+      "series": "series_08_persuasion",
+      "slug": "per-narrative-transportation",
+      "title": "เมื่อเรื่องเล่าพาเราหลุดเข้าไปในโลกอื่น: เหตุใดนิทานจึงลดการโต้แย้งได้ดีกว่าสถิติ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3206,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\11_implicit_priming.md",
+      "series": "series_08_persuasion",
+      "slug": "per-implicit-priming",
+      "title": "การวางสิ่งเร้าล่วงหน้ากับขอบเขตที่แท้จริงของ Priming",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3347,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\12_cognitive_fluency.md",
+      "series": "series_08_persuasion",
+      "slug": "per-cognitive-fluency",
+      "title": "ยิ่งอ่านง่ายยิ่งเชื่อว่าง่ายและจริง: ภาพลวงตาของความลื่นไหลทางปัญญา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3349,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\13_barnum_forer_effect.md",
+      "series": "series_08_persuasion",
+      "slug": "per-barnum-forer-effect",
+      "title": "คำทำนายที่ตรงกับทุกคน: กลไกทางภาษาของ Barnum Effect",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3558,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\14_propaganda_bernays.md",
+      "series": "series_08_persuasion",
+      "slug": "per-propaganda-bernays",
+      "title": "วิศวกรรมความยินยอม: ประวัติศาสตร์การโฆษณาชวนเชื่อและการจัดการมวลชน",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3250,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\15_cult_thought_reform.md",
+      "series": "series_08_persuasion",
+      "slug": "per-cult-thought-reform",
+      "title": "การปิดล้อมข้อมูลและอัตลักษณ์ใหม่: กลไกการล้างสมองในลัทธิปิด",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3300,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\16_gaslighting_epistemic.md",
+      "series": "series_08_persuasion",
+      "slug": "per-gaslighting-epistemic",
+      "title": "การทำให้เหยื่อสงสัยสติตัวเอง: แก๊สไลต์ติ้งในระดับความสัมพันธ์และสถาบัน",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3451,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\17_dark_patterns_ux.md",
+      "series": "series_08_persuasion",
+      "slug": "per-dark-patterns-ux",
+      "title": "กลลวงในหน้าจอ: จิตวิทยาการโน้มน้าวใจที่ถูกบิดเบือนเป็น Dark Patterns",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3295,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\18_motivational_interviewing.md",
+      "series": "series_08_persuasion",
+      "slug": "per-motivational-interviewing",
+      "title": "การชวนเปลี่ยนโดยไม่สั่งสอน: หลักการสัมภาษณ์เพื่อเสริมแรงจูงใจ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3317,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\19_pre_suasion_framing.md",
+      "series": "series_08_persuasion",
+      "slug": "per-pre-suasion-framing",
+      "title": "สิ่งที่เกิดขึ้นก่อนคำขอ: การจัดวางบริบทความสนใจ (Pre-Suasion)",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3412,
+      "errors": []
+    },
+    {
+      "file": "series_08_persuasion\\20_ethics_of_persuasion.md",
+      "series": "series_08_persuasion",
+      "slug": "per-ethics-of-persuasion",
+      "title": "จริยธรรมแห่งการโน้มน้าว: เส้นแบ่งระหว่างการชี้ชวนกับการบงการ",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3349,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\01_ethos_pathos_logos.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-ethos-pathos-logos",
+      "title": "สามเสาหลักแห่งการสื่อสาร: ความน่าเชื่อถือ อารมณ์ และเหตุผล",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3566,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\02_kairos_timing.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-kairos-timing",
+      "title": "พูดถูกเรื่องแต่ผิดเวลา: ศิลปะแห่งจังหวะโอกาส (Kairos)",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3440,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\03_five_canons.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-five-canons",
+      "title": "ห้าขั้นตอนของวาทศิลป์คลาสสิก: จากการคิดประเด็นสู่การส่งเสียง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3392,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\04_sophists_vs_plato.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-sophists-vs-plato",
+      "title": "วาทศิลป์เพื่อชัยชนะกับปรัชญาเพื่อความจริง: การปะทะระหว่างโซฟิสต์กับ Plato",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3346,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\05_conceptual_metaphor.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-conceptual-metaphor",
+      "title": "อุปมาไม่ได้เป็นแค่ดอกไม้ทางภาษา แต่คือกรอบคิดที่เรามองโลก",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3489,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\06_burke_identification.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-burke-identification",
+      "title": "การโน้มน้าวใจเกิดขึ้นเมื่อผู้พูดสร้างความรู้สึกเป็นพวกเดียวกัน",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3249,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\07_speech_act_theory.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-speech-act-theory",
+      "title": "คำพูดไม่ใช่แค่บรรยายโลก แต่คือการกระทำที่เปลี่ยนสถานะความจริง",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3253,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\08_grice_implicature.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-grice-implicature",
+      "title": "ความหมายที่ไม่ได้พูดตรง ๆ: หลักความร่วมมือในการสนทนา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3570,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\09_subtext_silence.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-subtext-silence",
+      "title": "พลังของความเงียบและช่องว่างระหว่างบรรทัด (Subtext & Aesthetic Emptiness)",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3570,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\10_irony_socratic.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-irony-socratic",
+      "title": "ความย้อนแย้งเชิงวาทศิลป์: พูดน้อยกว่าความจริงเพื่อเปิดโปงภาพลวงตา",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3617,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\11_register_cline.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-register-cline",
+      "title": "ระดับภาษาและระยะห่างทางสังคม: จากภาษาปากสู่วรรณศิลป์และวิชาการ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3226,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\12_thai_prosody_rhythm.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-thai-prosody-rhythm",
+      "title": "จังหวะ ลีลา และรสคำในภาษาไทย: เสียงที่พยุงความหมาย",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3339,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\13_critical_discourse.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-critical-discourse",
+      "title": "วาทกรรมวิเคราะห์เชิงวิพากษ์: ภาษาซ่อนอำนาจและอคติไว้อย่างไร",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3250,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\14_manufactured_pathos.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-manufactured-pathos",
+      "title": "จับผิดพาธอสเทียม: โครงสร้างภาษาปลุกเร้าอารมณ์ในงานเขียน AI และสื่อตลาด",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3362,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\15_euphemism_doublespeak.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-euphemism-doublespeak",
+      "title": "ภาษาที่ฟอกขาวความรุนแรง: ศิลปะการตั้งชื่อเพื่อซ่อนความรับผิดชอบ",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3283,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\16_anaphora_antithesis.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-anaphora-antithesis",
+      "title": "วาทกรรมคู่ขนานและการย้ำต้นประโยค: โครงสร้างประโยคที่ติดหูมนุษย์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3285,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\17_visual_rhetoric.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-visual-rhetoric",
+      "title": "วาทศิลป์ทางภาพและเรขาคณิต: เมื่อการจัดหน้าเว็บกำลังโน้มน้าวผู้อ่านอยู่เงียบ ๆ",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3304,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\18_polemic_vs_dialogue.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-polemic-vs-dialogue",
+      "title": "ระหว่างวาทศิลป์ปะทะหักล้างกับวาทศิลป์เพื่อการเสวนาข้ามศาสตร์",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3331,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\19_translation_equivalence.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-translation-equivalence",
+      "title": "การแปลข้ามวัฒนธรรมโดยไม่สูญเสียวิญญาณ: สมมูลเชิงรูปกับสมมูลเชิงหน้าที่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3344,
+      "errors": []
+    },
+    {
+      "file": "series_09_rhetoric\\20_archron_craft_synthesis.md",
+      "series": "series_09_rhetoric",
+      "slug": "rhe-archron-craft-synthesis",
+      "title": "สังเคราะห์ศิลปะการเขียนเชิงลึก: เมื่อความแม่นยำทางวิชาการพบความงามทางภาษา",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3255,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\01_character_passion_fixation.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-character-passion-fixation",
+      "title": "อุปนิสัย กิเลสหลัก และการยึดติดทางความคิด: โครงสร้างเกราะอีโก้ในนพลักษณ์คลาสสิก",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3737,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\02_three_centers_intelligence.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-three-centers-intelligence",
+      "title": "ศูนย์ปัญญาทั้งสาม: กาย ใจ และหัว กับรูปแบบการขาดสมดุล",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3450,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\03_instinctual_drives.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-instinctual-drives",
+      "title": "สามสายธารสัญชาตญาณ: การดำรงชีพ สังคม และสัมพันธ์เชิงลึก",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3304,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\04_type1_anger_perfection.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type1-anger-perfection",
+      "title": "ลักษณ์ 1: ความโกรธที่ถูกดัดแปลงเป็นความถูกต้องและความสมบูรณ์แบบ",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3339,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\05_type2_pride_false_abundance.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type2-pride-false-abundance",
+      "title": "ลักษณ์ 2: ความหยิ่งผยองที่ซ่อนใต้ภาพลักษณ์ของผู้ให้ที่ไม่ต้องการอะไร",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3450,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\06_type3_deceit_image.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type3-deceit-image",
+      "title": "ลักษณ์ 3: การหลอกตัวเองผ่านความสำเร็จและภาพลักษณ์ที่โลกปรบมือ",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3214,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\07_type4_envy_lack.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type4-envy-lack",
+      "title": "ลักษณ์ 4: ความอิจฉาและการสร้างอัตลักษณ์จากสิ่งที่ขาดหาย",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3452,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\08_type5_avarice_detachment.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type5-avarice-detachment",
+      "title": "ลักษณ์ 5: ความตระหนี่พลังงานและการถอนตัวไปสังเกตการณ์จากหอคอย",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3473,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\09_type6_fear_projection.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type6-fear-projection",
+      "title": "ลักษณ์ 6: ความกลัวพื้นฐานและความสงสัยที่สร้างทั้งผู้ซื่อสัตย์และผู้ต่อต้าน",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3351,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\10_type7_gluttony_escape.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type7-gluttony-escape",
+      "title": "ลักษณ์ 7: ความตะกละประสบการณ์และการวางแผนอนาคตเพื่อหนีความเจ็บปวด",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3293,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\11_type8_lust_armor.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type8-lust-armor",
+      "title": "ลักษณ์ 8: ตัณหาความเข้มข้นและเกราะเหล็กที่ปกป้องความเปราะบางภายใน",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3347,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\12_type9_sloth_forgetting.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-type9-sloth-forgetting",
+      "title": "ลักษณ์ 9: ความเกียจคร้านทางจิตวิญญาณและการลืมความปรารถนาของตัวเอง",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3403,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\13_object_relations_triads.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-object-relations-triads",
+      "title": "ทฤษฎีความสัมพันธ์กับวัตถุในนพลักษณ์: Rejection, Frustration, Attachment",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3389,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\14_hornevian_social_styles.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-hornevian-social-styles",
+      "title": "สามท่าทีทางสังคมของ Horney ในแผนผังนพลักษณ์",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3228,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\15_harmonic_coping.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-harmonic-coping",
+      "title": "สามกลไกรับมือความผิดหวัง: Positive Outlook, Competency, Reactive",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3359,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\16_lines_stress_growth.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-lines-stress-growth",
+      "title": "เส้นเชื่อมโยงในแผนผัง: พลวัตของการแตกสลายและการบูรณาการ",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3220,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\17_wings_trifix.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-wings-trifix",
+      "title": "ปีกลักษณ์และไตรฟิกซ์: เหตุใดคนลักษณ์เดียวกันจึงแสดงออกต่างกัน",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3298,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\18_defense_mechanisms_map.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-defense-mechanisms-map",
+      "title": "แผนที่กลไกป้องกันทางจิตเฉพาะแต่ละลักษณ์ตามสาย Naranjo",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3216,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\19_essence_holy_ideas.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-essence-holy-ideas",
+      "title": "จากกับดักทางจิตสู่แนวคิดศักดิ์สิทธิ์และคุณธรรมประจำลักษณ์",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3224,
+      "errors": []
+    },
+    {
+      "file": "series_10_enneagram\\20_psychometrics_ethics.md",
+      "series": "series_10_enneagram",
+      "slug": "enn-psychometrics-ethics",
+      "title": "นพลักษณ์ไม่ใช่ Big Five และไม่ใช่เครื่องมือคัดกรองคน: ขอบเขตทางจริยธรรม",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3314,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\01_mind_body_problem.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-mind-body-problem",
+      "title": "ปัญหาจิต-กาย: กระแสไฟฟ้าในสมองกลายเป็นความรู้สึกของความเจ็บปวดได้อย่างไร",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3966,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\02_easy_vs_hard_problem.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-easy-vs-hard-problem",
+      "title": "ปัญหาง่ายกับปัญหายากของจิตสำนึก: การประมวลผลข้อมูลไม่เท่ากับการมีประสบการณ์",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3600,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\03_marys_room_qualia.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-marys-room-qualia",
+      "title": "ห้องของ Mary: แม้รู้ฟิสิกส์ของสีแดงทั้งหมด แต่เมื่อเห็นสีแดงจริงจะได้รู้อะไรใหม่ไหม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3378,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\04_bat_subjectivity.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-bat-subjectivity",
+      "title": "การเป็นค้างคาวมีความรู้สึกอย่างไร: ขีดจำกัดของมุมมองบุคคลที่สาม",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3449,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\05_physicalism_reduction.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-physicalism-reduction",
+      "title": "กายภาพนิยมและทฤษฎีเอกลักษณ์: จิตคือสภาพสมองใช่หรือไม่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3572,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\06_functionalism_turing.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-functionalism-turing",
+      "title": "ฟังก์ชันนิยม: จิตใจไม่ได้ขึ้นกับเนื้อสมอง แต่อยู่ที่บทบาทเชิงหน้าที่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3281,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\07_chinese_room.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-chinese-room",
+      "title": "ห้องภาษาจีนของ Searle: การจัดเรียงสัญลักษณ์อย่างแม่นยำก่อให้เกิดความเข้าใจหรือไม่",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3311,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\08_eliminative_materialism.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-eliminative-materialism",
+      "title": "จิตวิทยาพื้นบ้านกำลังจะตายหรือยัง: ข้อเสนอวัตถุนิยมเชิงกำจัดของ Churchland",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3333,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\09_intentionality_aboutness.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-intentionality-aboutness",
+      "title": "ความมุ่งหมายของจิต (Intentionality): เหตุใดความคิดจึง \\",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3216,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\10_global_workspace.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-global-workspace",
+      "title": "โรงละครแห่งจิตสำนึก: ทฤษฎีพื้นที่ทำงานสากลในสมอง",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3272,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\11_integrated_information.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-integrated-information",
+      "title": "ทฤษฎีข้อมูลบูรณาการ (IIT): จิตสำนึกวัดจากระดับความเชื่อมโยงภายใน (Φ)",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3470,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\12_predictive_processing.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-predictive-processing",
+      "title": "สมองนักคาดการณ์: การรับรู้คือภาพหลอนที่ถูกความจริงภายนอกคอยแก้คำผิด",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3240,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\13_enactivism_embodied.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-enactivism-embodied",
+      "title": "จิตใจไม่ได้ถูกขังในกะโหลก แต่เกิดจากการปฏิสัมพันธ์ระหว่างกายกับสิ่งแวดล้อม",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3255,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\14_extended_mind.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-extended-mind",
+      "title": "เมื่อสมุดบันทึกและแอปกลายเป็นส่วนหนึ่งของจิต: ทฤษฎีจิตใจขยายขอบเขต",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3221,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\15_illusionism_dennett.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-illusionism-dennett",
+      "title": "จิตสำนึกเป็นภาพลวงตาของผู้ใช้หรือไม่: ข้อโต้แย้งของ Dennett และ Frankish",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3256,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\16_panpsychism_revival.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-panpsychism-revival",
+      "title": "หรือจิตสำนึกจะเป็นคุณสมบัติพื้นฐานของจักรวาล: การกลับมาของสรรพจิตนิยม",
+      "epistemicStatus": "theoretical_proposition",
+      "thai_chars": 3359,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\17_free_will_libet.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-free-will-libet",
+      "title": "เจตจำนงอิสระมีจริงหรือไม่: จากการทดลองของ Libet สู่ความรับผิดชอบทางศีลธรรม",
+      "epistemicStatus": "research_interpretation",
+      "thai_chars": 3266,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\18_personal_identity_parfit.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-personal-identity-parfit",
+      "title": "เราเป็นคนเดียวกับเมื่อสิบปีก่อนหรือไม่: ปัญหาอัตลักษณ์บุคคลข้ามกาลเวลา",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3272,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\19_split_brain_unity.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-split-brain-unity",
+      "title": "เมื่อสมองสองซีกไม่คุยกัน: ปริศนาความเป็นเอกภาพของจิตสำนึก",
+      "epistemicStatus": "established_knowledge",
+      "thai_chars": 3214,
+      "errors": []
+    },
+    {
+      "file": "series_11_philosophy_of_mind\\20_color_ontology_synthesis.md",
+      "series": "series_11_philosophy_of_mind",
+      "slug": "pom-color-ontology-synthesis",
+      "title": "ปริศนาเรื่องสีในปรัชญาจิต: บทสังเคราะห์ระหว่าง Hardin, Byrne-Hilbert และ Chirimuuta",
+      "epistemicStatus": "archron_synthesis",
+      "thai_chars": 3308,
+      "errors": []
+    }
+  ]
+}

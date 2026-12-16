@@ -3,6 +3,10 @@ import {
   entries as staticEntries,
   getEntryBySlug as getStaticEntryBySlug,
 } from "@/lib/content/core/seeds/entries";
+import {
+  getWebContentEntries,
+  getWebContentEntryBySlug,
+} from "@/lib/content/core/web-content-loader";
 import { cache } from "react";
 import { SCHOOLS as staticSchools, type School } from "@/lib/content/core/seeds/schools";
 import {
@@ -15,13 +19,17 @@ import {
 // อ่านจาก static seeds / build-time compiled corpus โดยตรง ไม่พึ่งพาฐานข้อมูลภายนอก
 
 function staticPublished(): DiscriminatedEntry[] {
-  return (staticEntries.filter((e) => e.status === "published") as DiscriminatedEntry[]).sort(
-    (a, b) => {
-      const da = a.updatedAt ?? a.publishedAt ?? "";
-      const db = b.updatedAt ?? b.publishedAt ?? "";
-      return db.localeCompare(da);
-    },
-  );
+  const webEntries = getWebContentEntries() as DiscriminatedEntry[];
+  const seedSlugs = new Set(staticEntries.map((e) => e.slug));
+  const combined: DiscriminatedEntry[] = [
+    ...(staticEntries.filter((e) => e.status === "published") as DiscriminatedEntry[]),
+    ...webEntries.filter((e) => e.status === "published" && !seedSlugs.has(e.slug)),
+  ];
+  return combined.sort((a, b) => {
+    const da = a.updatedAt ?? a.publishedAt ?? "";
+    const db = b.updatedAt ?? b.publishedAt ?? "";
+    return db.localeCompare(da);
+  });
 }
 
 export const getPublicEntries = cache(
@@ -54,7 +62,11 @@ export const getPublicEntrySummaries = cache(
 
 export const getPublicEntryBySlug = cache(
   async (slug: string): Promise<DiscriminatedEntry | null> => {
-    return (getStaticEntryBySlug(slug) as DiscriminatedEntry | undefined) ?? null;
+    return (
+      (getStaticEntryBySlug(slug) as DiscriminatedEntry | undefined) ??
+      (getWebContentEntryBySlug(slug) as DiscriminatedEntry | undefined) ??
+      null
+    );
   },
 );
 

@@ -24,7 +24,6 @@ const nextConfig = {
     },
     // Bundle optimization: dedupe common packages (barrel-file tree-shaking)
     optimizePackageImports: [
-      "@phosphor-icons/react",
       "three",
       "rehype-autolink-headings",
     ],

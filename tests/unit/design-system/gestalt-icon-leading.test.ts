@@ -105,8 +105,7 @@ describe("ARCHRON Design Bible §05/§06 — Leading, Gestalt & Icon contract", 
     expect(tsx).not.toContain('"h-5 w-5"');
     expect(tsx).not.toContain('"h-6 w-6"');
     expect(tsx).toContain('"ds-icon ds-icon-md"');
-    expect(tsx).toContain('"ds-icon ds-icon-lg"');
-    expect(tsx).toContain("export function PrinterIcon");
+    expect(tsx).toContain("export const PrinterIcon = define(");
   });
 
   it("reading dock + mobile bar use SVG icons, not emoji glyphs", () => {
@@ -145,10 +144,10 @@ describe("ARCHRON Design Bible §05/§06 — Leading, Gestalt & Icon contract", 
       "utf8",
     );
     const signatureOf = (name: string): string => {
-      const start = tsx.indexOf(`export function ${name}(`);
+      const start = tsx.indexOf(`export const ${name} = define(`);
       expect(start, name).toBeGreaterThanOrEqual(0);
       const rest = tsx.slice(start);
-      const next = rest.indexOf("\nexport function", 10);
+      const next = rest.indexOf("\nexport const", 10);
       const block = next > 0 ? rest.slice(0, next) : rest;
       const shapes = [
         ...block.matchAll(/d="([^"]+)"/g),
@@ -223,6 +222,41 @@ describe("ARCHRON Design Bible §05/§06 — Leading, Gestalt & Icon contract", 
     };
     walk(path.join(ROOT, "src"));
     expect(offenders).toEqual([]);
+  });
+
+  it("Vol.10 icon contract: canonical 1.5 stroke via define(), viewBox/currentColor, no hard-coded hex in glyphs, new registry icons exist", () => {
+    const tsx = fs.readFileSync(
+      path.join(ROOT, "src", "components", "icons.tsx"),
+      "utf8",
+    );
+    expect(tsx).toContain('viewBox="0 0 24 24"');
+    expect(tsx).toContain('stroke="currentColor"');
+    expect(tsx).toContain("strokeWidth={1.5}");
+    // no hard-coded hex colors inside the icon file (currentColor only)
+    expect(tsx).not.toMatch(/#[0-9a-fA-F]{6}\b/);
+    for (const name of [
+      "PropositionOrbitIcon",
+      "EtymologyRootIcon",
+      "PolysemySplitIcon",
+      "ParadigmCollisionIcon",
+      "AvoidRenderingIcon",
+      "DialecticalOppositeIcon",
+      "SocraticGateIcon",
+      "FsrsLoopIcon",
+      "CalibrationCurveIcon",
+      "MicroLabIcon",
+      "UncertaintyBandIcon",
+      "LocalVaultIcon",
+      "OfflineReadyIcon",
+      "ZeroApiShieldIcon",
+      "NeuroscienceIcon",
+    ]) {
+      expect(tsx, name).toContain(`export const ${name} = define(`);
+    }
+    // optical stroke compensation per display size (Vol.10 §2.2)
+    const css = fs.readFileSync(path.join(ROOT, "src/design-system/icons.css"), "utf8");
+    expect(css).toContain("stroke-width: 2.2");
+    expect(css).toContain("stroke-width: 1.5");
   });
 
   it("dead parallel phosphor-map icon system is removed", () => {

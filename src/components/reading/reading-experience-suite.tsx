@@ -54,6 +54,12 @@ export function ReadingExperienceSuite({
   const [notes, setNotes] = useState<NoteRecord[]>([]);
   const [resumePct, setResumePct] = useState<number | null>(null);
   const [openPanel, setOpenPanel] = useState<"settings" | "notes" | "tts" | null>(null);
+  // แถบเครื่องมือการอ่านซ่อนเป็นค่าเริ่มต้น — กดปุ่ม Aa ที่ลอยอยู่เพื่อเปิด/ปิด (ไม่บังเนื้อหา)
+  const [barOpen, setBarOpen] = useState(false);
+  const closeBar = () => {
+    setBarOpen(false);
+    setOpenPanel(null);
+  };
 
   // Notes form
   const [noteTitle, setNoteTitle] = useState("");
@@ -266,7 +272,9 @@ export function ReadingExperienceSuite({
         </div>
       )}
 
-      {/* Editorial Reading Bar (4 Themes directly clickable + Controls, zero blur/shadow) */}
+      {/* Editorial Reading Bar (4 Themes directly clickable + Controls, zero blur/shadow)
+          ซ่อนเป็นค่าเริ่มต้น — แสดงเฉพาะเมื่อกดปุ่ม Aa (toggle ด้านล่าง) */}
+      {barOpen ? (
       <div className="fixed bottom-[calc(64px+env(safe-area-inset-bottom,0px))] left-1/2 z-40 flex max-w-[96vw] -translate-x-1/2 flex-wrap items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5 lg:bottom-4">
         {/* Direct 1-click 4 Reading Themes */}
         <div className="flex items-center gap-1 pr-1.5 border-r border-[var(--color-line)]" role="group" aria-label="เลือกธีมการอ่าน">
@@ -353,10 +361,34 @@ export function ReadingExperienceSuite({
             <span>{ttsPlaying ? "กำลังอ่าน" : "ฟังเสียง"}</span>
           </button>
         )}
+        <button
+          type="button"
+          onClick={closeBar}
+          aria-label="ซ่อนแถบเครื่องมือการอ่าน"
+          title="ซ่อนแถบเครื่องมือ"
+          className="inline-flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center rounded-[var(--radius-sm)] text-[color:var(--color-stone)] transition-colors duration-[var(--duration-fast)] hover:text-[color:var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]"
+        >
+          <CloseIcon className="ds-icon ds-icon-sm" />
+        </button>
       </div>
+      ) : (
+        <button
+          type="button"
+          onClick={() => {
+            haptic(8);
+            setBarOpen(true);
+          }}
+          aria-expanded={barOpen}
+          aria-label="แสดงแถบเครื่องมือการอ่าน"
+          title="เครื่องมือการอ่าน (ธีม / บุ๊กมาร์ก / ตั้งค่า)"
+          className="fixed bottom-[calc(64px+env(safe-area-inset-bottom,0px))] left-1/2 z-40 flex min-h-[44px] min-w-[44px] -translate-x-1/2 cursor-pointer items-center justify-center rounded-full border border-[var(--color-line)] bg-[var(--color-white)] font-serif text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-bronze-dark)] transition-transform duration-[var(--duration-fast)] ease-[var(--ease-standard)] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)] lg:bottom-4 print:hidden"
+        >
+          Aa
+        </button>
+      )}
 
       {/* Settings Drawer */}
-      {openPanel === "settings" && (
+      {barOpen && openPanel === "settings" && (
         <div
           role="dialog"
           aria-label="ตั้งค่าการอ่าน"
@@ -475,7 +507,7 @@ export function ReadingExperienceSuite({
       )}
 
       {/* Notes Drawer */}
-      {openPanel === "notes" && (
+      {barOpen && openPanel === "notes" && (
         <div
           role="dialog"
           aria-label="บันทึกส่วนตัวสำหรับหน้านี้"
@@ -539,7 +571,7 @@ export function ReadingExperienceSuite({
       )}
 
       {/* TTS Panel */}
-      {openPanel === "tts" && ttsSupported && (
+      {barOpen && openPanel === "tts" && ttsSupported && (
         <div
           role="dialog"
           aria-label="อ่านออกเสียง"

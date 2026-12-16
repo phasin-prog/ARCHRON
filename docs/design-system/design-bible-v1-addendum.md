@@ -116,3 +116,16 @@ Guard: `tests/unit/design-system/gestalt-icon-leading.test.ts` สแกนห�
 | 3 Pedagogy & Labs | ✅ engine + บางส่วน UI | FSRS core (`src/lib/learning/fsrs.ts`) ผูก scheduler เดิมของ flashcards แล้ว (interval รอบแรกเปลี่ยนตาม FSRS); Labs: Gestalt playground ที่ 404 + flashcards เดิม — **ค้าง:** Socratic Gate UI, JOL calibration UI, Labs อีก 4 ชุดตามแคตตาล็อก Vol.04 |
 | 4 IRT/TIRT | ✅ engine | `src/lib/psychometrics/irt-eap.ts` (EAP grid 41 จุด, SE(θ) บังคับแสดง, CAT เลือกข้อด้วย Fisher Info) + gate test — **ค้าง:** item bank ที่ calibrate จริง + Report UI (ห้ามแต่งพารามิเตอร์เอง) |
 | 5 Retire Supabase | 🔶 บางส่วน | เพิ่ม `public/sw.js` + register แบบ production-only แล้ว; **ยังไม่ถอด** Supabase/Clerk/S3/Resend และยังไม่เปิด Static Export/CSP — ต้องย้าย comments/views/profile/studio ไป Local-First (IndexedDB vault) ก่อนถอด ไม่งั้นฟีเจอร์ที่ใช้งานอยู่จะพังทันที เป็นงานเฟสถัดไปที่ต้องวางแผนย้ายข้อมูลผู้ใช้เดิม
+
+## J. ระบบจัดหมวดหมู่เนื้อหา + Lexicon + กฎคัดเลือก (Taxonomy System)
+
+**แหล่งกลางเดียว:** `src/lib/content/taxonomy/registry.ts` — เพิ่มหมวดใหม่แก้ที่นี่เท่านั้น
+- **ประเภทเนื้อหา 17 ชนิด** (`CONTENT_TYPE_REGISTRY`) จัด 4 กลุ่ม: knowledge / learning / reference / media พร้อมป้ายไทย+ไอคอนประจำชนิด
+- **10 Strata** (Vol.02) พร้อมคำถามแกนกลาง และแม็ปสาขา 12 สาขาเดิม → Stratum หลัก/รอง (`DISCIPLINE_STRATUM`) — หน้า `/lexicon` แสดงครบ 10 ชั้น
+- **สถานะความรู้ 4 ระดับ** (Vol.01 §3) ใน registry + ฟิลด์ `epistemicStatus` บน ContentEntry (optional — curator เป็นผู้ตัดสิน ไม่ default แทน)
+
+**Lexicon Store:** `src/lib/content/lexicon/store.ts` แปลง concept/term เป็น 6 ชั้น (ศัพท์บัญญัติ/รากศัพท์/Polysemy/Collocations/สถานะ+แหล่งอ้างอิง/ลิงก์) — ชั้นที่ข้อมูลยังไม่มี = `null` อย่างซื่อตรงทั้งใน JSON และหน้าเว็บ (`/lexicon` แสดง "รอการเรียบเรียง…") ห้ามแต่งเนื้อหาเติม
+
+**กฎคัดเลือกเนื้อหา (Curation):** `src/lib/content/taxonomy/curation.ts` — รหัส GOV-EP01 (สถานะ), GOV-SRC02 (แหล่งอ้างอิง), GOV-DOM03 (บริบทศาสตร์), GOV-LINK04 (ลิงก์เสีย = error), GOV-DIFF05 (ระดับ), GOV-TAG06 (ป้ายกำกับ), GOV-DARK07 (ภาษา dark pattern = error) — `scripts/build-knowledge.ts` รันทุกครั้งที่คอมไพล์และล้มเมื่อมี error; ผล seed ปัจจุบัน: **0 errors, 14 warnings** (epistemic 11 รอ curator + อย่างละ 1 ใน SRC/DOM/DIFF)
+
+**ลำดับเติมเนื้อหาถัดไป:** curator ตัดสิน `epistemicStatus` 11 รายการแรก → เติม Polysemy/Collocations ของศัพท์หลัก → ขยาย seed เนื้อหาเมื่อพร้อม (ระบบรองรับประเภทใหม่ผ่าน registry โดยไม่ต้องแก้โครง)

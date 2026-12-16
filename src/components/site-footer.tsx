@@ -23,6 +23,7 @@ const EXPLORE = [
   { label: "รากแนวคิด (ตระกูลแนวคิด)", href: "/constellation" },
   { label: "เปรียบเทียบแนวคิด", href: "/compare" },
   { label: "เส้นเวลาประวัติศาสตร์", href: "/timeline" },
+  { label: "พจนานุกรม (Lexicon)", href: "/lexicon" },
 ];
 
 const ABOUT = [

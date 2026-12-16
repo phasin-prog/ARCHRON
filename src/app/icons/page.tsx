@@ -47,6 +47,23 @@ import {
   GridIcon,
   CollectionIcon,
   NotificationIcon,
+  PropositionOrbitIcon,
+  EtymologyRootIcon,
+  PolysemySplitIcon,
+  ParadigmCollisionIcon,
+  AvoidRenderingIcon,
+  DialecticalOppositeIcon,
+  SocraticGateIcon,
+  FsrsLoopIcon,
+  CalibrationCurveIcon,
+  MicroLabIcon,
+  UncertaintyBandIcon,
+  LocalVaultIcon,
+  OfflineReadyIcon,
+  ZeroApiShieldIcon,
+  NeuroscienceIcon,
+  PrimarySourceIcon,
+  RewindIcon,
 } from "@/components/icons";
 import { IconBox } from "@/components/icon-box";
 
@@ -103,6 +120,24 @@ const ALL_ICONS: { name: string; component: React.ComponentType<{ className?: st
   { name: "GridIcon", component: GridIcon },
   { name: "CollectionIcon", component: CollectionIcon },
   { name: "NotificationIcon", component: NotificationIcon },
+  { name: "PropositionOrbitIcon", component: PropositionOrbitIcon },
+  { name: "EtymologyRootIcon", component: EtymologyRootIcon },
+  { name: "PolysemySplitIcon", component: PolysemySplitIcon },
+  { name: "ParadigmCollisionIcon", component: ParadigmCollisionIcon },
+  { name: "AvoidRenderingIcon", component: AvoidRenderingIcon },
+  { name: "DialecticalOppositeIcon", component: DialecticalOppositeIcon },
+  { name: "SocraticGateIcon", component: SocraticGateIcon },
+  { name: "FsrsLoopIcon", component: FsrsLoopIcon },
+  { name: "CalibrationCurveIcon", component: CalibrationCurveIcon },
+  { name: "MicroLabIcon", component: MicroLabIcon },
+  { name: "UncertaintyBandIcon", component: UncertaintyBandIcon },
+  { name: "LocalVaultIcon", component: LocalVaultIcon },
+  { name: "OfflineReadyIcon", component: OfflineReadyIcon },
+  { name: "ZeroApiShieldIcon", component: ZeroApiShieldIcon },
+  { name: "NeuroscienceIcon", component: NeuroscienceIcon },
+  { name: "PrimarySourceIcon", component: PrimarySourceIcon },
+  { name: "HistoryIcon", component: HistoryIcon },
+  { name: "RewindIcon", component: RewindIcon },
 ];
 
 const CATEGORIES: { label: string; names: string[] }[] = [
@@ -122,6 +157,10 @@ const CATEGORIES: { label: string; names: string[] }[] = [
     label: "Brand & Meta",
     names: ["ArchronMark", "ArchronLogomark", "KnowledgeHubIcon", "ManifestoIcon", "QuoteIcon", "SourceIcon", "SourceRefIcon", "ScholarIcon", "RealExampleIcon", "RootIcon", "AuthorPenIcon", "VisualMeaningIcon", "CalendarIcon", "ClockIcon"],
   },
+  {
+    label: "Vol.10 Academy, Psychometrics & Vault",
+    names: ["PropositionOrbitIcon", "PrimarySourceIcon", "EtymologyRootIcon", "PolysemySplitIcon", "ParadigmCollisionIcon", "AvoidRenderingIcon", "DialecticalOppositeIcon", "SocraticGateIcon", "FsrsLoopIcon", "CalibrationCurveIcon", "MicroLabIcon", "UncertaintyBandIcon", "LocalVaultIcon", "OfflineReadyIcon", "ZeroApiShieldIcon", "NeuroscienceIcon", "HistoryIcon"],
+  },
 ];
 
 export default function IconsPage() {
@@ -129,7 +168,7 @@ export default function IconsPage() {
     <main className="tpl-reference py-16">
       <h1 className="font-heading text-3xl text-text-heading">ชุดไอคอน ARCHRON</h1>
       <p className="mt-2 text-sm text-text-secondary">
-        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว — ใช้ currentColor, 2px stroke, 24×24 viewBox
+        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว — Archival Engraving Stroke-First ตาม Volume 10: currentColor, stroke หลัก 1.5 (ชดเชยตามขนาดแสดงผล), 24×24 viewBox, keyline 20×20
       </p>
 
       {CATEGORIES.map((cat) => (

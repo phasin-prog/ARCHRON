@@ -20,3 +20,4 @@
 - **เล่มที่ 07 — ทฤษฎีระบบ ไซเบอร์เนติกส์อันดับสอง และ UX ที่ปรับตัวตามภาระปัญญา:** [bible/07_CYBERNETICS_AND_ADAPTIVE_SYSTEMS.md](bible/07_CYBERNETICS_AND_ADAPTIVE_SYSTEMS.md)
 - **เล่มที่ 08 — สถาปัตยกรรม Zero-API Sovereign (ถอด Supabase ถาวร, `$0/เดือน`):** [bible/08_ZERO_API_SOVEREIGN_ARCHITECTURE_NO_SUPABASE.md](bible/08_ZERO_API_SOVEREIGN_ARCHITECTURE_NO_SUPABASE.md)
 - **เล่มที่ 09 — เกณฑ์ทดสอบอัตโนมัติ (Vitest/Playwright), Checklist 15 ข้อ และ Roadmap 5 ระยะ:** [bible/09_QUALITY_GATES_AND_IMPLEMENTATION_ROADMAP.md](bible/09_QUALITY_GATES_AND_IMPLEMENTATION_ROADMAP.md)
+- **เล่มที่ 10 — มหาคัมภีร์สัญวิทยา เรขาคณิตทางสายตา และระบบไอคอน (Icon & Semiotic Bible):** [bible/10_ICON_AND_SEMIOTIC_BIBLE.md](bible/10_ICON_AND_SEMIOTIC_BIBLE.md)

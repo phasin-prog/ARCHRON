@@ -159,6 +159,18 @@ describe("PRD gap-fills (SEO/UX/mobile/performance contracts)", () => {
     expect(offenders).toEqual([]);
   });
 
+  it("reading toolbar bar is hidden by default and toggled by the Aa button (owner directive)", () => {
+    const suite = read("src/components/reading/reading-experience-suite.tsx");
+    expect(suite).toContain("const [barOpen, setBarOpen] = useState(false)");
+    expect(suite).toContain('aria-label="แสดงแถบเครื่องมือการอ่าน"');
+    expect(suite).toContain('aria-label="ซ่อนแถบเครื่องมือการอ่าน"');
+    expect(suite).toContain('aria-expanded={barOpen}');
+    // panels only render while the bar is open
+    expect(suite).toContain('barOpen && openPanel === "settings"');
+    expect(suite).toContain('barOpen && openPanel === "notes"');
+    expect(suite).toContain('barOpen && openPanel === "tts"');
+  });
+
   it("skeleton bars no longer use fixed w-96/w-80 that overflow at 320px", () => {
     const skel = read("src/components/skeleton.tsx");
     expect(skel).not.toMatch(/(?:^|[\s"'])w-96(?:[\s"']|$)/m);

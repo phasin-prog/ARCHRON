@@ -10,6 +10,9 @@ import { fileURLToPath } from "node:url";
 import { entries } from "../src/lib/content/core/seeds/entries.ts";
 import { FLASHCARD_SEEDS } from "../src/lib/content/core/seeds/learning.ts";
 import { segmentThai } from "../src/lib/search/thai-tokenize.ts";
+import { buildLexicon } from "../src/lib/content/lexicon/store.ts";
+import { validateEntriesCuration } from "../src/lib/content/taxonomy/curation.ts";
+import type { ContentEntry } from "../src/types/content.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = join(root, "public", "data");
@@ -72,32 +75,8 @@ const graph = {
 };
 writeFileSync(join(outDir, "graph.json"), JSON.stringify(graph, null, 1));
 
-// --- lexicon.json (6 ชั้นตาม Vol.03 — ชั้นที่ seed ยังไม่มีข้อมูลใส่ null อย่างซื่อตรง) ---
-const lexicon = published
-  .filter((e) => e.contentType === "concept")
-  .map((e) => ({
-    slug: e.slug,
-    layer1Canonical: {
-      term: e.title,
-      thai: "thaiName" in e ? (e.thaiName ?? null) : null,
-      mainTerm: "mainTerm" in e ? (e.mainTerm ?? null) : null,
-    },
-    layer2Etymology: {
-      originalTerm: "originalTerm" in e ? (e.originalTerm ?? null) : null,
-      languageRoot: "languageRoot" in e ? (e.languageRoot ?? null) : null,
-      roots: "roots" in e ? (e.roots ?? null) : null,
-    },
-    layer3Polysemy: null,
-    layer4Collocations: null,
-    layer5Epistemic: {
-      epistemicStatus: epistemicOf(e),
-      sources: (e.references ?? []).map((r) => r.title),
-    },
-    layer6Links: {
-      related: (e.relatedConcepts ?? []).map((r) => r.conceptSlug),
-      retrievalPrompt: null,
-    },
-  }));
+// --- lexicon.json (6 ชั้นตาม Vol.03 ผ่าน Lexicon Store กลาง) ---
+const lexicon = buildLexicon(published as unknown as ContentEntry[]);
 writeFileSync(join(outDir, "lexicon.json"), JSON.stringify({ generatedAt: new Date().toISOString(), entries: lexicon }, null, 1));
 
 // --- learning-cards.json ---
@@ -105,6 +84,13 @@ writeFileSync(
   join(outDir, "learning-cards.json"),
   JSON.stringify({ generatedAt: new Date().toISOString(), cards: FLASHCARD_SEEDS }, null, 1),
 );
+
+// --- curation gate (Vol.01/Vol.09) ---
+const curation = validateEntriesCuration(published as unknown as ContentEntry[], slugSet);
+console.log(`curation: errors=${curation.errors} warnings=${curation.warnings} byCode=${JSON.stringify(curation.byCode)}`);
+for (const v of curation.violations.filter((x) => x.severity === "error").slice(0, 20)) {
+  console.log(`  ERROR ${v.code} ${v.slug}: ${v.message}`);
+}
 
 console.log(`published=${published.length} lexicon=${lexicon.length} flashcards=${FLASHCARD_SEEDS.length}`);
 console.log(`broken wikilinks: ${broken.length}`);
@@ -114,4 +100,4 @@ if (withoutEpistemic.length > 0) {
   console.log("  untagged (ต้องให้ curator ตัดสิน ไม่แต่งค่าแทน):");
   for (const s of withoutEpistemic.slice(0, 20)) console.log("   ?", s);
 }
-if (broken.length > 0) process.exit(1);
+if (broken.length > 0 || curation.errors > 0) process.exit(1);

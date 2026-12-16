@@ -7,7 +7,7 @@
 
 ---
 
-## สารบัญเล่มทั้งหมดในชุดคัมภีร์ (The 9 Volumes + Master Index)
+## สารบัญเล่มทั้งหมดในชุดคัมภีร์ (The 10 Volumes + Master Index)
 
 | เล่ม | ชื่อไฟล์ | ขอบเขตเนื้อหาหลัก | ผู้อ่านเป้าหมาย |
 | :-: | :--- | :--- | :--- |
@@ -21,6 +21,7 @@
 | **07** | [07_CYBERNETICS_AND_ADAPTIVE_SYSTEMS.md](07_CYBERNETICS_AND_ADAPTIVE_SYSTEMS.md) | General Systems Theory, Second-Order Cybernetics, วงจรป้อนกลับแบบลบ/บวกแบบ Local-Only, Adaptive Density 3 ระดับ, Bounded Sessions + *เหตุผลที่เลือก* | Systems Architect, UX Engineer |
 | **08** | [08_ZERO_API_SOVEREIGN_ARCHITECTURE_NO_SUPABASE.md](08_ZERO_API_SOVEREIGN_ARCHITECTURE_NO_SUPABASE.md) | เหตุผลการถอด **Supabase** และ External API ทั้งหมด, สถาปัตยกรรม Next.js Static Export + Build-Time Compiler + WebWorkers + IndexedDB/OPFS + WebCrypto `.archron-vault` + PWA | Systems & Platform Engineer |
 | **09** | [09_QUALITY_GATES_AND_IMPLEMENTATION_ROADMAP.md](09_QUALITY_GATES_AND_IMPLEMENTATION_ROADMAP.md) | Vitest Mathematical Gates, Playwright Zero-External-Network E2E Gate, Performance Budgets, Pre-Launch Checklist 15 ข้อ, และ Roadmap 5 ระยะ | QA Engineer, Tech Lead |
+| **10** | [10_ICON_AND_SEMIOTIC_BIBLE.md](10_ICON_AND_SEMIOTIC_BIBLE.md) | สัญวิทยา Peirce/Wittgenstein, เรขาคณิต 24×24px & Keylines, Optical Stroke Scaling, จับคู่อักษรไทย 4 ชั้น, ทะเบียนไอคอน 6 หมวด (รวม Lexicon/Micro-Labs/Vault), APCA & Fitts's Law `44×44px` | Designer, Frontend Engineer |
 
 ---
 

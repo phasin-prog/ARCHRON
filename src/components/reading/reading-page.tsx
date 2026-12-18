@@ -16,6 +16,7 @@ import {
   ArrowRightIcon,
   CloseIcon,
   BookmarkIcon,
+  TermIcon,
 } from "@/components/icons";
 import { Tooltip } from "@/components/tooltip";
 import { ContentCardList } from "@/components/content-card";
@@ -28,9 +29,11 @@ import { ReadingProgress } from "@/components/reading/reading-progress";
 import { ViewCounter } from "@/components/reading/view-counter";
 import { ReadCompletionTracker } from "@/components/reading/read-completion-tracker";
 import { FontSizeControl } from "@/components/reading/font-size-control";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 import { themesForEntry } from "@/lib/content/core/seeds/themes";
 import { getPublicEntries } from "@/lib/content/publishing/public-source";
 import { getBacklinksForConcept } from "@/lib/content/reading/related";
+import { getPublicLexiconTermsByIds } from "@/lib/content/lexicon/public-lexicon";
 
 type Section = "articles" | "concepts" | "books";
 
@@ -211,6 +214,7 @@ export async function ReadingPage({
 
   const subtitleParts = [entry.thaiName, entry.originalTerm, entry.partOfSpeech].filter(Boolean);
   const themes = themesForEntry(entry);
+  const linkedLexiconTerms = getPublicLexiconTermsByIds(entry.publicLexiconIds);
 
   // ดึงข้อมูล backlinks สำหรับแสดงในหน้านี้โดยตรง
   const allEntries = await getPublicEntries();
@@ -356,6 +360,40 @@ export async function ReadingPage({
           </section>
         ) : null}
 
+        {/* ศัพท์บัญญัติที่เกี่ยวข้อง - ลิงก์ไปยังพจนานุกรมศัพท์บัญญัติ 50 คำ */}
+        {linkedLexiconTerms.length > 0 ? (
+          <section className="mt-12">
+            <SectionH3 icon={TermIcon}>ศัพท์บัญญัติที่เกี่ยวข้อง</SectionH3>
+            <ul className="mt-5 space-y-3">
+              {linkedLexiconTerms.map((term) => (
+                <li
+                  key={term.id}
+                  className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] p-4"
+                >
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <Link
+                      href={`/lexicon#term-${term.id}`}
+                      className="font-serif text-[length:var(--type-body)] font-semibold text-[var(--color-ink)] transition-colors hover:text-[var(--color-bronze-dark)]"
+                    >
+                      {term.lemma}
+                    </Link>
+                    {Object.keys(term.sourceTerms).length > 0 ? (
+                      <span className="font-mono text-[length:var(--type-caption)] text-[color:var(--color-stone)]">
+                        {Object.entries(term.sourceTerms)
+                          .map(([lang, value]) => `${lang.toUpperCase()}: ${value}`)
+                          .join(" · ")}
+                      </span>
+                    ) : null}
+                  </div>
+                  <p className="mt-1.5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
+                    {term.definition}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
         {/* นำมาจากตำราไหน - เอกสารอ้างอิง */}
         {entry.references.length > 0 ? (
           <section id="reading-references" className="mt-12 scroll-mt-24">
@@ -493,6 +531,7 @@ export async function ReadingPage({
         contentType={entry.contentType}
         href={`/${section}/${entry.slug}`}
       />
+      <OpticalFocusEngine containerSelector="#reading-article" />
     </div>
   );
 }

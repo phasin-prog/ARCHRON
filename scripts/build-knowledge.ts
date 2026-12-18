@@ -13,6 +13,7 @@ import { compileWebContent } from "./compile-web-content.ts";
 import { segmentThai } from "../src/lib/search/thai-tokenize.ts";
 import { buildLexicon } from "../src/lib/content/lexicon/store.ts";
 import { validateEntriesCuration } from "../src/lib/content/taxonomy/curation.ts";
+import { auditContentHealth, type AuditableEntry } from "../src/lib/content/taxonomy/health.ts";
 import type { ContentEntry } from "../src/types/content.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -28,6 +29,30 @@ const published = [
 ] as unknown as typeof entries;
 const slugSet = new Set(published.map((e) => e.slug));
 const titleSet = new Set(published.map((e) => e.title.toLowerCase()));
+
+// --- content health gate (taxonomy / relations / fields) BEFORE emitting artifacts ---
+const lexiconExportPath = join(root, "content", "lexicon", "lexicon_web_export.json");
+const lexiconExportIds = existsSync(lexiconExportPath)
+  ? new Set(
+      (
+        JSON.parse(readFileSync(lexiconExportPath, "utf8")) as {
+          entries?: Array<{ id: string }>;
+        }
+      ).entries?.map((entry) => entry.id) ?? [],
+    )
+  : undefined;
+const contentHealth = auditContentHealth(webContent as unknown as AuditableEntry[], {
+  knownSlugs: slugSet,
+  publicLexiconIds: lexiconExportIds,
+  requirePublished: true,
+});
+console.log(
+  `content health: errors=${contentHealth.errors} warnings=${contentHealth.warnings} byCode=${JSON.stringify(contentHealth.byCode)}`,
+);
+for (const issue of contentHealth.issues.filter((i) => i.severity === "error").slice(0, 20)) {
+  console.log(`  HEALTH ERROR ${issue.code} [${issue.slug ?? "-"}]: ${issue.message}`);
+}
+if (!contentHealth.ok) process.exit(1);
 
 // --- wikilink validation (strict on core seeds, advisory on curriculum forward-links) ---
 const broken: string[] = [];
@@ -130,4 +155,4 @@ if (withoutEpistemic.length > 0) {
   console.log("  untagged (ต้องให้ curator ตัดสิน ไม่แต่งค่าแทน):");
   for (const s of withoutEpistemic.slice(0, 20)) console.log("   ?", s);
 }
-if (broken.length > 0 || curation.errors > 0) process.exit(1);
+if (broken.length > 0 || curation.errors > 0 || !contentHealth.ok) process.exit(1);

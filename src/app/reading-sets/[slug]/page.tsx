@@ -11,6 +11,7 @@ import { articleLd, breadcrumbLd, organizationLd } from "@/lib/content/seo/struc
 import { contentEntryHref } from "@/lib/content/routing";
 import type { DiscriminatedEntry } from "@/types/content";
 import { ArrowRightIcon, ClockIcon } from "@/components/icons";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
 export const dynamicParams = true;
 export const revalidate = 300;
@@ -215,6 +216,7 @@ export default async function ReadingSetDetailPage({
         </div>
       </section>
     </main>
+    <OpticalFocusEngine containerSelector="main" />
     </>
   );
 }

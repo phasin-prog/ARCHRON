@@ -312,3 +312,119 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================================================
+   1 Par 1 Focus - Optical Depth-of-Field Reading Engine
+   ========================================================================== */
+:root {
+  --optical-max-blur: 5px;
+}
+
+body.optical-focus-active [data-optical-block] {
+  position: relative;
+  transform-origin: left center;
+  transition:
+    filter 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.optical-focus-active [data-optical-block][data-optical-depth="active"] {
+  filter: blur(0px);
+  opacity: 1;
+  transform: scale(1);
+  will-change: filter, opacity, transform;
+}
+
+body.optical-focus-active [data-optical-block][data-optical-depth="active"]::before {
+  content: "";
+  position: absolute;
+  left: -0.9rem;
+  top: 0.35em;
+  bottom: 0.35em;
+  width: 2.5px;
+  border-radius: 2px;
+  background-color: var(--color-accent, #5F8DCE);
+  opacity: 0.9;
+}
+
+body.optical-focus-active [data-optical-block][data-optical-depth="adjacent"] {
+  filter: blur(calc(var(--optical-max-blur, 5px) * 0.5));
+  opacity: 0.55;
+  transform: scale(0.992);
+  will-change: filter, opacity, transform;
+  cursor: pointer;
+}
+
+body.optical-focus-active [data-optical-block][data-optical-depth="peripheral"] {
+  filter: blur(var(--optical-max-blur, 5px));
+  opacity: 0.25;
+  transform: scale(0.985);
+  will-change: filter, opacity, transform;
+  cursor: pointer;
+}
+
+body.optical-focus-active [data-optical-block][data-optical-depth="outside"] {
+  filter: none;
+  will-change: auto;
+  opacity: 0.2;
+  transform: scale(0.985);
+  cursor: pointer;
+}
+
+body.optical-focus-active.optical-velocity-lift [data-optical-block] {
+  filter: blur(0.4px) !important;
+  opacity: 0.85 !important;
+  transform: scale(1) !important;
+  transition:
+    filter 140ms ease-out,
+    opacity 140ms ease-out,
+    transform 140ms ease-out !important;
+}
+
+/* Chrome Suppression + 150ms Intent-Based Escape Hatch */
+body.optical-focus-active.optical-chrome-suppressed header.sticky,
+body.optical-focus-active.optical-chrome-suppressed [data-optical-chrome] {
+  filter: blur(calc(var(--optical-max-blur, 5px) * 1.4));
+  opacity: 0.2;
+  transition:
+    filter 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.optical-focus-active.optical-chrome-suppressed header.sticky:hover,
+body.optical-focus-active.optical-chrome-suppressed header.sticky:focus-within,
+body.optical-focus-active.optical-chrome-suppressed [data-optical-chrome]:hover,
+body.optical-focus-active.optical-chrome-suppressed [data-optical-chrome]:focus-within {
+  filter: blur(0px) !important;
+  opacity: 1 !important;
+  transition:
+    filter 150ms ease-out,
+    opacity 150ms ease-out !important;
+}
+
+/* Sentence Laser Sub-Focus */
+body.optical-focus-active.optical-laser-active
+  [data-optical-block][data-optical-depth="active"]
+  .optical-sentence {
+  opacity: 0.35;
+  transition: opacity 200ms cubic-bezier(0.22, 1, 0.36, 1), background-color 200ms ease;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+body.optical-focus-active.optical-laser-active
+  [data-optical-block][data-optical-depth="active"]
+  .optical-sentence.is-active-sentence {
+  opacity: 1;
+  background-color: color-mix(in srgb, var(--color-accent, #5F8DCE) 14%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.optical-focus-active [data-optical-block],
+  body.optical-focus-active.optical-chrome-suppressed header.sticky,
+  body.optical-focus-active.optical-chrome-suppressed [data-optical-chrome] {
+    filter: none !important;
+    transform: none !important;
+  }
+}

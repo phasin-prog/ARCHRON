@@ -11,6 +11,7 @@ import { disciplineMeta } from "@/components/discipline-meta";
 import { InternalConceptLink } from "@/components/reading/internal-concept-link";
 import { breadcrumbLd, organizationLd } from "@/lib/content/seo/structured-data";
 import { ArrowRightIcon } from "@/components/icons";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
 const mdComponents: Components = {
   a({ href, children }) {
@@ -340,6 +341,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
         </section>
       </div>
     </main>
+    <OpticalFocusEngine containerSelector="main" />
     </>
   );
 }

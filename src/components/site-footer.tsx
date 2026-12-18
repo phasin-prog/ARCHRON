@@ -8,23 +8,7 @@ import {
   ArrowUpIcon,
   ExplorerIcon,
 } from "@/components/icons";
-
-const HUBS = [
-  { label: "คลังความรู้ (Library)", href: "/library" },
-  { label: "พจนานุกรมศัพท์ (Lexicon)", href: "/lexicon" },
-  { label: "แผนที่ความสัมพันธ์ (Constellation)", href: "/constellation" },
-  { label: "ห้องทดลองจิตใจ (Labs)", href: "/labs" },
-  { label: "สำนักคิด (Schools)", href: "/schools" },
-  { label: "นักปราชญ์และสำนักคิด (Thinkers)", href: "/thinkers" },
-  { label: "ตู้นิรภัยส่วนตัว (Vault)", href: "/vault" },
-];
-
-const ABOUT = [
-  { label: "เกี่ยวกับ ARCHRON", href: "/about" },
-  { label: "ปฏิญญา (Manifesto)", href: "/manifesto" },
-  { label: "คำถามที่พบบ่อย", href: "/faq" },
-  { label: "สนับสนุนโครงการ", href: "/support" },
-];
+import { EXPLORE_LINKS, PRIMARY_HUBS, PROJECT_LINKS } from "@/lib/navigation/site-map";
 
 export function SiteFooter() {
   const linkClass =
@@ -56,9 +40,21 @@ export function SiteFooter() {
             6 ศูนย์กลางความรู้
           </h6>
           <ul className="space-y-2">
-            {HUBS.map((item) => (
+            {PRIMARY_HUBS.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className={linkClass}>
+                <Link href={item.href} className={linkClass} title={item.description}>
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <h6 className="mt-5 mb-3 text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+            สำรวจเพิ่มเติม
+          </h6>
+          <ul className="space-y-2">
+            {EXPLORE_LINKS.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className={linkClass} title={item.description}>
                   {item.label}
                 </Link>
               </li>
@@ -73,9 +69,9 @@ export function SiteFooter() {
             ธรรมาภิบาลและโครงการ
           </h6>
           <ul className="space-y-2">
-            {ABOUT.map((item) => (
+            {PROJECT_LINKS.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className={linkClass}>
+                <Link href={item.href} className={linkClass} title={item.description}>
                   {item.label}
                 </Link>
               </li>

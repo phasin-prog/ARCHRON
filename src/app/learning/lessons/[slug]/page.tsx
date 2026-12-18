@@ -6,6 +6,7 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { MarkdownRenderer } from "@/components/reading/markdown-renderer";
 import { LessonInteractive } from "@/components/learning/lesson-interactive";
 import { ArrowRightIcon } from "@/components/icons";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
 export function generateStaticParams() {
   const params: { slug: string }[] = [];
@@ -122,6 +123,7 @@ export default async function LessonDetailPage({
           </Link>
         )}
       </nav>
+      <OpticalFocusEngine containerSelector=".prose-archron" />
     </main>
   );
 }

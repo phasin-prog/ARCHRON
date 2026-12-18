@@ -7,6 +7,7 @@ import { contentTypeMeta } from "@/lib/content/core/cosmology";
 import { breadcrumbLd, organizationLd } from "@/lib/content/seo/structured-data";
 import { EmptyState } from "@/components/empty-state";
 import { ArrowRightIcon } from "@/components/icons";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
 export const dynamicParams = true;
 export const revalidate = 300;
@@ -129,6 +130,7 @@ export default async function ThemePage({
           </Link>
         </div>
     </main>
+    <OpticalFocusEngine containerSelector="main" />
     </>
   );
 }

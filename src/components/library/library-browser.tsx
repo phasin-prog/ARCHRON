@@ -12,6 +12,7 @@ import {
 import { contentEntryHref } from "@/lib/content/routing";
 import { contentTypeMeta } from "@/lib/content/core/cosmology";
 import { resolveIconElement } from "@/lib/content/core/icon-map";
+import { FRAMEWORK_FAMILIES } from "@/lib/content/taxonomy/canonical";
 import { ArrowRightIcon, SearchIcon } from "@/components/icons";
 
 const PAGE_SIZE = 20;
@@ -50,6 +51,7 @@ export function LibraryBrowser({
   const [contentType, setContentType] = useState(searchParams.get("type") ?? "all");
   const [difficulty, setDifficulty] = useState(searchParams.get("difficulty") ?? "all");
   const [topic, setTopic] = useState(searchParams.get("topic") ?? "all");
+  const [family, setFamily] = useState(searchParams.get("family") ?? "all");
   const [sort, setSort] = useState(searchParams.get("sort") ?? "curriculum");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
@@ -85,6 +87,7 @@ export function LibraryBrowser({
       type: contentType,
       difficulty,
       topic,
+      family,
       sort,
       ...next,
     };
@@ -94,6 +97,7 @@ export function LibraryBrowser({
     if (merged.type !== "all") params.set("type", merged.type);
     if (merged.difficulty !== "all") params.set("difficulty", merged.difficulty);
     if (merged.topic !== "all") params.set("topic", merged.topic);
+    if (merged.family !== "all") params.set("family", merged.family);
     if (merged.sort !== "curriculum") params.set("sort", merged.sort);
     const qs = params.toString();
     router.replace(qs ? `/library?${qs}` : "/library", { scroll: false });
@@ -109,6 +113,7 @@ export function LibraryBrowser({
       if (contentType !== "all" && e.contentType !== contentType) return false;
       if (difficulty !== "all" && e.difficulty !== difficulty) return false;
       if (topic !== "all" && !(e.topics ?? []).includes(topic)) return false;
+      if (family !== "all" && e.frameworkFamily !== family) return false;
       if (q) {
         const hay = [
           e.title,
@@ -145,7 +150,7 @@ export function LibraryBrowser({
       if (ca !== cb) return ca - cb;
       return a.title.localeCompare(b.title, "th");
     });
-  }, [entries, query, series, discipline, contentType, difficulty, topic, sort]);
+  }, [entries, query, series, discipline, contentType, difficulty, topic, family, sort]);
 
   const visible = filtered.slice(0, visibleCount);
   const hasMore = visibleCount < filtered.length;
@@ -158,6 +163,7 @@ export function LibraryBrowser({
     setContentType("all");
     setDifficulty("all");
     setTopic("all");
+    setFamily("all");
     setSort("curriculum");
     setVisibleCount(PAGE_SIZE);
     router.replace("/library", { scroll: false });
@@ -256,7 +262,7 @@ export function LibraryBrowser({
           />
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <select
             aria-label="กรองตามศาสตร์"
             value={discipline}
@@ -288,6 +294,24 @@ export function LibraryBrowser({
             {Object.entries(TYPE_LABEL).map(([k, v]) => (
               <option key={k} value={k}>
                 {v}
+              </option>
+            ))}
+          </select>
+
+          <select
+            aria-label="กรองตามตระกูลกรอบทฤษฎี"
+            value={family}
+            onChange={(e) => {
+              setFamily(e.target.value);
+              setVisibleCount(PAGE_SIZE);
+              syncUrl({ family: e.target.value });
+            }}
+            className="h-[44px] rounded-[var(--radius-md)] border border-[var(--color-input-border)] bg-[var(--color-white)] px-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
+          >
+            <option value="all">ทุกตระกูลทฤษฎี ({FRAMEWORK_FAMILIES.length} ตระกูล)</option>
+            {FRAMEWORK_FAMILIES.map((f) => (
+              <option key={f.id} value={f.id}>
+                {f.labelTh}
               </option>
             ))}
           </select>
@@ -349,7 +373,8 @@ export function LibraryBrowser({
             discipline !== "all" ||
             contentType !== "all" ||
             difficulty !== "all" ||
-            topic !== "all") && (
+            topic !== "all" ||
+            family !== "all") && (
             <button
               type="button"
               onClick={resetFilters}

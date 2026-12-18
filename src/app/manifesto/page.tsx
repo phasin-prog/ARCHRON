@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageNav } from "@/components/page-nav";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 import { getPublicEntryBySlug } from "@/lib/content/publishing/public-source";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -241,6 +242,7 @@ export default async function ManifestoPage() {
       </div>
 
       <PageNav current="/manifesto" />
+      <OpticalFocusEngine containerSelector="main" />
     </main>
   );
 }

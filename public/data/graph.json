@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:57:16.126Z",
+ "generatedAt": "2026-12-18T18:10:30.998Z",
  "nodes": [
   {
    "slug": "concept",
@@ -1019,6 +1019,11 @@
   {
    "slug": "enn-object-relations-triads",
    "title": "ทฤษฎีความสัมพันธ์กับวัตถุในนพลักษณ์: Rejection, Frustration, Attachment",
+   "contentType": "article"
+  },
+  {
+   "slug": "enn-hornevian-social-styles",
+   "title": "สามท่าทีทางสังคมของ Horney ในแผนผังนพลักษณ์",
    "contentType": "article"
   },
   {
@@ -3311,7 +3316,7 @@
   {
    "from": "psy-learned-helplessness",
    "to": "psy-self-determination",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "psy-trauma-dissociation",
@@ -3336,7 +3341,7 @@
   {
    "from": "psy-eudaimonia-meaning",
    "to": "phi-aristotle-eudaimonia",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "psy-eudaimonia-meaning",
@@ -3436,7 +3441,7 @@
   {
    "from": "beh-moral-dumbfounding",
    "to": "beh-two-systems",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "beh-moral-dumbfounding",
@@ -3586,7 +3591,7 @@
   {
    "from": "phi-descartes-doubt",
    "to": "phi-merleau-ponty-body",
-   "type": "critique-of"
+   "type": "contrasts-with"
   },
   {
    "from": "phi-descartes-doubt",
@@ -3711,12 +3716,12 @@
   {
    "from": "phi-popper-falsifiability",
    "to": "phi-kuhn-paradigm",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "phi-kuhn-paradigm",
    "to": "phi-popper-falsifiability",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "phi-kuhn-paradigm",
@@ -3731,7 +3736,7 @@
   {
    "from": "phi-rawls-veil-ignorance",
    "to": "beh-trolley-dual-process",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "phi-buddhist-anatta-comparison",
@@ -3741,7 +3746,7 @@
   {
    "from": "phi-buddhist-anatta-comparison",
    "to": "psa-ego-persona-shadow",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "psa-ego-persona-shadow",
@@ -4171,7 +4176,7 @@
   {
    "from": "soc-anomie-suicide",
    "to": "soc-sociological-imagination",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "soc-anomie-suicide",
@@ -4456,12 +4461,12 @@
   {
    "from": "log-equivocation-ambiguity",
    "to": "log-steelman-charity",
-   "type": "complementary"
+   "type": "related"
   },
   {
    "from": "log-steelman-charity",
    "to": "log-equivocation-ambiguity",
-   "type": "complementary"
+   "type": "related"
   },
   {
    "from": "log-steelman-charity",
@@ -4476,7 +4481,7 @@
   {
    "from": "log-occam-hanlon-razors",
    "to": "log-steelman-charity",
-   "type": "complementary"
+   "type": "related"
   },
   {
    "from": "log-paradoxes-self-reference",
@@ -4501,7 +4506,7 @@
   {
    "from": "log-modal-possibility",
    "to": "log-validity-vs-truth",
-   "type": "extends"
+   "type": "related"
   },
   {
    "from": "log-modal-possibility",
@@ -4511,7 +4516,7 @@
   {
    "from": "log-fuzzy-vagueness",
    "to": "log-validity-vs-truth",
-   "type": "challenges"
+   "type": "contrasts-with"
   },
   {
    "from": "log-fuzzy-vagueness",
@@ -4521,7 +4526,7 @@
   {
    "from": "log-argument-mapping",
    "to": "log-validity-vs-truth",
-   "type": "applies"
+   "type": "used-in"
   },
   {
    "from": "log-argument-mapping",
@@ -4531,7 +4536,7 @@
   {
    "from": "log-motivated-reasoning",
    "to": "log-socratic-elenchus",
-   "type": "remediated-by"
+   "type": "related"
   },
   {
    "from": "log-motivated-reasoning",
@@ -4546,7 +4551,7 @@
   {
    "from": "log-socratic-elenchus",
    "to": "log-motivated-reasoning",
-   "type": "counters"
+   "type": "contrasts-with"
   },
   {
    "from": "per-elm-central-peripheral",
@@ -4726,7 +4731,7 @@
   {
    "from": "per-motivational-interviewing",
    "to": "per-ethics-of-persuasion",
-   "type": "complementary"
+   "type": "related"
   },
   {
    "from": "per-pre-suasion-framing",
@@ -4801,7 +4806,7 @@
   {
    "from": "rhe-burke-identification",
    "to": "rhe-ethos-pathos-logos",
-   "type": "extends"
+   "type": "related"
   },
   {
    "from": "rhe-burke-identification",
@@ -4811,27 +4816,27 @@
   {
    "from": "rhe-speech-act-theory",
    "to": "rhe-grice-implicature",
-   "type": "complements"
+   "type": "related"
   },
   {
    "from": "rhe-speech-act-theory",
    "to": "phi-social-ontology",
-   "type": "foundation-for"
+   "type": "source-of"
   },
   {
    "from": "rhe-grice-implicature",
    "to": "rhe-speech-act-theory",
-   "type": "complements"
+   "type": "related"
   },
   {
    "from": "rhe-grice-implicature",
    "to": "rhe-subtext-silence",
-   "type": "foundation-for"
+   "type": "source-of"
   },
   {
    "from": "rhe-subtext-silence",
    "to": "rhe-grice-implicature",
-   "type": "extends"
+   "type": "related"
   },
   {
    "from": "rhe-subtext-silence",
@@ -4841,7 +4846,7 @@
   {
    "from": "rhe-irony-socratic",
    "to": "log-socratic-elenchus",
-   "type": "enables"
+   "type": "related"
   },
   {
    "from": "rhe-irony-socratic",
@@ -4971,22 +4976,22 @@
   {
    "from": "enn-three-centers-intelligence",
    "to": "enn-instinctual-drives",
-   "type": "complements"
+   "type": "related"
   },
   {
    "from": "enn-instinctual-drives",
    "to": "enn-character-passion-fixation",
-   "type": "extends"
+   "type": "related"
   },
   {
    "from": "enn-instinctual-drives",
    "to": "enn-three-centers-intelligence",
-   "type": "complements"
+   "type": "related"
   },
   {
    "from": "enn-type1-anger-perfection",
    "to": "enn-character-passion-fixation",
-   "type": "instance-of"
+   "type": "related"
   },
   {
    "from": "enn-type1-anger-perfection",
@@ -5001,7 +5006,7 @@
   {
    "from": "enn-type2-pride-false-abundance",
    "to": "enn-character-passion-fixation",
-   "type": "instance-of"
+   "type": "related"
   },
   {
    "from": "enn-type3-deceit-image",
@@ -5011,7 +5016,7 @@
   {
    "from": "enn-type3-deceit-image",
    "to": "enn-character-passion-fixation",
-   "type": "instance-of"
+   "type": "related"
   },
   {
    "from": "enn-type4-envy-lack",
@@ -5084,9 +5089,19 @@
    "type": "related"
   },
   {
+   "from": "enn-hornevian-social-styles",
+   "to": "enn-object-relations-triads",
+   "type": "related"
+  },
+  {
+   "from": "enn-hornevian-social-styles",
+   "to": "enn-type9-sloth-forgetting",
+   "type": "related"
+  },
+  {
    "from": "enn-harmonic-coping",
    "to": "enn-hornevian-social-styles",
-   "type": "complementary"
+   "type": "related"
   },
   {
    "from": "enn-harmonic-coping",
@@ -5146,7 +5161,7 @@
   {
    "from": "pom-mind-body-problem",
    "to": "pom-easy-vs-hard-problem",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "pom-mind-body-problem",
@@ -5156,7 +5171,7 @@
   {
    "from": "pom-easy-vs-hard-problem",
    "to": "pom-mind-body-problem",
-   "type": "extends"
+   "type": "related"
   },
   {
    "from": "pom-easy-vs-hard-problem",
@@ -5166,7 +5181,7 @@
   {
    "from": "pom-marys-room-qualia",
    "to": "pom-easy-vs-hard-problem",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pom-marys-room-qualia",
@@ -5181,17 +5196,17 @@
   {
    "from": "pom-bat-subjectivity",
    "to": "pom-physicalism-reduction",
-   "type": "challenges"
+   "type": "contrasts-with"
   },
   {
    "from": "pom-physicalism-reduction",
    "to": "pom-mind-body-problem",
-   "type": "responds-to"
+   "type": "related"
   },
   {
    "from": "pom-physicalism-reduction",
    "to": "pom-functionalism-turing",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "pom-functionalism-turing",
@@ -5201,17 +5216,17 @@
   {
    "from": "pom-functionalism-turing",
    "to": "pom-chinese-room",
-   "type": "challenged-by"
+   "type": "contrasts-with"
   },
   {
    "from": "pom-chinese-room",
    "to": "pom-functionalism-turing",
-   "type": "challenges"
+   "type": "contrasts-with"
   },
   {
    "from": "pom-chinese-room",
    "to": "pom-intentionality-aboutness",
-   "type": "depends-on"
+   "type": "related"
   },
   {
    "from": "pom-eliminative-materialism",
@@ -5221,12 +5236,12 @@
   {
    "from": "pom-eliminative-materialism",
    "to": "pom-intentionality-aboutness",
-   "type": "challenges"
+   "type": "contrasts-with"
   },
   {
    "from": "pom-intentionality-aboutness",
    "to": "pom-chinese-room",
-   "type": "foundation-for"
+   "type": "source-of"
   },
   {
    "from": "pom-intentionality-aboutness",
@@ -5241,7 +5256,7 @@
   {
    "from": "pom-global-workspace",
    "to": "pom-functionalism-turing",
-   "type": "applies"
+   "type": "used-in"
   },
   {
    "from": "pom-integrated-information",
@@ -5406,12 +5421,12 @@
   {
    "from": "anatta",
    "to": "atman",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "anatta",
    "to": "atta",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "anatta",
@@ -5421,7 +5436,7 @@
   {
    "from": "anatta",
    "to": "ego",
-   "type": "distinguishes"
+   "type": "contrasts-with"
   },
   {
    "from": "anima",
@@ -5546,7 +5561,7 @@
   {
    "from": "atman",
    "to": "anatta",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "atman",
@@ -5566,12 +5581,12 @@
   {
    "from": "atta",
    "to": "anatta",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "atta",
    "to": "ego",
-   "type": "distinguishes"
+   "type": "contrasts-with"
   },
   {
    "from": "atta",
@@ -5886,22 +5901,22 @@
   {
    "from": "cartesian-dualism",
    "to": "substance-dualism",
-   "type": "is-subtype-of"
+   "type": "part-of"
   },
   {
    "from": "cartesian-dualism",
    "to": "cogito",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "cartesian-dualism",
    "to": "mind-body-problem",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "causal-closure",
    "to": "causal-exclusion",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "causal-closure",
@@ -5911,17 +5926,17 @@
   {
    "from": "causal-closure",
    "to": "mind-body-problem",
-   "type": "explains"
+   "type": "related"
   },
   {
    "from": "causal-exclusion",
    "to": "causal-closure",
-   "type": "depends-on"
+   "type": "related"
   },
   {
    "from": "causal-exclusion",
    "to": "mind-body-problem",
-   "type": "explains"
+   "type": "related"
   },
   {
    "from": "causal-exclusion",
@@ -5931,17 +5946,17 @@
   {
    "from": "change-talk",
    "to": "motivational-interviewing",
-   "type": "is-core-mechanism-of"
+   "type": "part-of"
   },
   {
    "from": "change-talk",
    "to": "cognitive-dissonance",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "change-talk",
    "to": "per-motivational-interviewing",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "character",
@@ -5966,7 +5981,7 @@
   {
    "from": "chinese-room",
    "to": "syntax-semantics",
-   "type": "depends-on"
+   "type": "related"
   },
   {
    "from": "chinese-room",
@@ -5976,72 +5991,72 @@
   {
    "from": "chinese-room",
    "to": "intentionality",
-   "type": "explains"
+   "type": "related"
   },
   {
    "from": "chunking",
    "to": "working-memory",
-   "type": "is-mechanism-of"
+   "type": "part-of"
   },
   {
    "from": "chunking",
    "to": "cognitive-load",
-   "type": "reduces"
+   "type": "related"
   },
   {
    "from": "chunking",
    "to": "schema",
-   "type": "depends-on"
+   "type": "related"
   },
   {
    "from": "cogito",
    "to": "methodic-doubt",
-   "type": "results-from"
+   "type": "related"
   },
   {
    "from": "cogito",
    "to": "cartesian-dualism",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "cogito",
    "to": "phi-descartes-doubt",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "cognitive-appraisal",
    "to": "reappraisal",
-   "type": "enables"
+   "type": "related"
   },
   {
    "from": "cognitive-appraisal",
    "to": "constructed-emotion",
-   "type": "connects-to"
+   "type": "related"
   },
   {
    "from": "cognitive-appraisal",
    "to": "psy-emotion-appraisal",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "cognitive-dissonance",
    "to": "motivated-reasoning",
-   "type": "drives"
+   "type": "related"
   },
   {
    "from": "cognitive-dissonance",
    "to": "psy-confirmation-bias",
-   "type": "reinforces"
+   "type": "related"
   },
   {
    "from": "cognitive-dissonance",
    "to": "psy-cognitive-dissonance",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "cognitive-function",
    "to": "easy-problems",
-   "type": "is-subject-of"
+   "type": "used-in"
   },
   {
    "from": "cognitive-function",
@@ -6051,37 +6066,37 @@
   {
    "from": "cognitive-function",
    "to": "access-consciousness",
-   "type": "aligns-with"
+   "type": "related"
   },
   {
    "from": "cognitive-load",
    "to": "working-memory",
-   "type": "constrained-by"
+   "type": "related"
   },
   {
    "from": "cognitive-load",
    "to": "chunking",
-   "type": "mitigated-by"
+   "type": "related"
   },
   {
    "from": "cognitive-load",
    "to": "psy-working-memory-limits",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "collective-memory",
    "to": "cultural-memory",
-   "type": "branches-into"
+   "type": "related"
   },
   {
    "from": "collective-memory",
    "to": "social-identity",
-   "type": "constructs"
+   "type": "related"
   },
   {
    "from": "collective-memory",
    "to": "soc-collective-memory",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "color-relationalism",
@@ -6091,12 +6106,12 @@
   {
    "from": "color-relationalism",
    "to": "qualia",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "color-relationalism",
    "to": "subjective-character",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "combination-problem",
@@ -6111,12 +6126,12 @@
   {
    "from": "combination-problem",
    "to": "phenomenal-experience",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "communitas",
    "to": "liminality",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "communitas",
@@ -6126,12 +6141,12 @@
   {
    "from": "communitas",
    "to": "the-sacred-profane",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "compatibilism",
    "to": "pom-free-will-libet",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "compatibilism",
@@ -6141,12 +6156,12 @@
   {
    "from": "compatibilism",
    "to": "self-determination",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "completeness",
    "to": "consistency",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "completeness",
@@ -6176,7 +6191,7 @@
   {
    "from": "complex",
    "to": "shadow",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "computational-mind",
@@ -6186,27 +6201,27 @@
   {
    "from": "computational-mind",
    "to": "pom-functionalism-turing",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "computational-mind",
    "to": "mind-body-problem",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "consistency",
    "to": "completeness",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "consistency",
    "to": "incompleteness-theorem",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "consistency",
    "to": "log-validity-vs-truth",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "conspicuous-consumption",
@@ -6221,17 +6236,17 @@
   {
    "from": "constructed-emotion",
    "to": "cognitive-appraisal",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "constructed-emotion",
    "to": "psy-emotion-appraisal",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "constructed-emotion",
    "to": "reappraisal",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "consubstantiality",
@@ -6246,7 +6261,7 @@
   {
    "from": "consubstantiality",
    "to": "persuasion",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "contingent-truth",
@@ -6266,7 +6281,7 @@
   {
    "from": "contingent-truth",
    "to": "log-modal-possibility",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "conversational-implicature",
@@ -6431,7 +6446,7 @@
   {
    "from": "dark-patterns",
    "to": "nudge",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "dark-patterns",
@@ -6536,42 +6551,42 @@
   {
    "from": "detachment",
    "to": "apophatic-theology",
-   "type": "is-ethical-correlate-of"
+   "type": "related"
   },
   {
    "from": "detachment",
    "to": "the-apophatic-via-negativa",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "dialectic",
    "to": "elenchus",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "dialectic",
    "to": "aporia",
-   "type": "passes-through"
+   "type": "related"
   },
   {
    "from": "dialectic",
    "to": "phi-hegel-dialectic",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "diffusion-responsibility",
    "to": "bystander-effect",
-   "type": "is-core-mechanism-of"
+   "type": "part-of"
   },
   {
    "from": "diffusion-responsibility",
    "to": "pluralistic-ignorance",
-   "type": "interacts-with"
+   "type": "related"
   },
   {
    "from": "diffusion-responsibility",
    "to": "beh-bystander-diffusion",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "dignity-culture",
@@ -6586,97 +6601,97 @@
   {
    "from": "dignity-culture",
    "to": "soc-honor-dignity-face",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "direction-of-fit",
    "to": "intentionality",
-   "type": "classifies"
+   "type": "related"
   },
   {
    "from": "direction-of-fit",
    "to": "speech-act",
-   "type": "structures"
+   "type": "related"
   },
   {
    "from": "direction-of-fit",
    "to": "pom-intentionality-aboutness",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "disciplinary-power",
    "to": "panopticon",
-   "type": "operates-through"
+   "type": "related"
   },
   {
    "from": "disciplinary-power",
    "to": "soc-foucault-panopticon",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "disciplinary-power",
    "to": "surveillance-capitalism",
-   "type": "evolves-into"
+   "type": "related"
   },
   {
    "from": "dissociation",
    "to": "psy-trauma-dissociation",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "dissociation",
    "to": "unconscious",
-   "type": "relates-to"
+   "type": "related"
   },
   {
    "from": "divided-line",
    "to": "theory-of-forms",
-   "type": "maps-out"
+   "type": "related"
   },
   {
    "from": "divided-line",
    "to": "phi-cave-epistemology",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "divided-line",
    "to": "dialectic",
-   "type": "culminates-in"
+   "type": "related"
   },
   {
    "from": "dramaturgy",
    "to": "soc-goffman-dramaturgy",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "dramaturgy",
    "to": "social-identity",
-   "type": "performs"
+   "type": "related"
   },
   {
    "from": "dual-process-moral",
    "to": "beh-trolley-dual-process",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "dual-process-moral",
    "to": "bounded-rationality",
-   "type": "relates-to"
+   "type": "related"
   },
   {
    "from": "dysrationalia",
    "to": "mindware",
-   "type": "caused-by-lack-of"
+   "type": "related"
   },
   {
    "from": "dysrationalia",
    "to": "bounded-rationality",
-   "type": "connects-to"
+   "type": "related"
   },
   {
    "from": "dysrationalia",
    "to": "beh-anchoring-heuristics",
-   "type": "manifests-as"
+   "type": "related"
   },
   {
    "from": "easy-problems",
@@ -6876,12 +6891,12 @@
   {
    "from": "enneagram",
    "to": "fixation",
-   "type": "contains"
+   "type": "related"
   },
   {
    "from": "enneagram",
    "to": "passion",
-   "type": "contains"
+   "type": "related"
   },
   {
    "from": "enneagram",
@@ -6936,7 +6951,7 @@
   {
    "from": "epistemic-hygiene",
    "to": "socratic-elenchus",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "epistemic-hygiene",
@@ -7016,7 +7031,7 @@
   {
    "from": "eudaimonia",
    "to": "eudaimonic-well-being",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "eudaimonia",
@@ -7031,7 +7046,7 @@
   {
    "from": "eudaimonic-well-being",
    "to": "eudaimonia",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "eudaimonic-well-being",
@@ -7076,7 +7091,7 @@
   {
    "from": "false-self",
    "to": "true-self",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "false-self",
@@ -7091,12 +7106,12 @@
   {
    "from": "false-self",
    "to": "persona",
-   "type": "distinguishes"
+   "type": "contrasts-with"
   },
   {
    "from": "falsifiability",
    "to": "log-induction",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "falsifiability",
@@ -7116,7 +7131,7 @@
   {
    "from": "fana",
    "to": "nafs",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "fana",
@@ -7166,7 +7181,7 @@
   {
    "from": "flow-state",
    "to": "deliberate-practice",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "flow-state",
@@ -7196,7 +7211,7 @@
   {
    "from": "folk-psychology",
    "to": "eliminative-materialism",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "folk-psychology",
@@ -7221,7 +7236,7 @@
   {
    "from": "free-will-defense",
    "to": "compatibilism",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "functionalism",
@@ -7236,12 +7251,12 @@
   {
    "from": "functionalism",
    "to": "qualia",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "functionalism",
    "to": "chinese-room",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "functionalism",
@@ -7251,12 +7266,12 @@
   {
    "from": "fuzzy-logic",
    "to": "bivalence",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "fuzzy-logic",
    "to": "epistemicism",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "fuzzy-logic",
@@ -7301,12 +7316,12 @@
   {
    "from": "global-workspace",
    "to": "access-consciousness",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "golden-mean",
    "to": "eudaimonia",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "golden-mean",
@@ -7316,7 +7331,7 @@
   {
    "from": "good-enough-mother",
    "to": "transitional-object",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "good-enough-mother",
@@ -7331,7 +7346,7 @@
   {
    "from": "group-polarization",
    "to": "echo-chamber",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "group-polarization",
@@ -7346,12 +7361,12 @@
   {
    "from": "habitus",
    "to": "cultural-capital",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "habitus",
    "to": "social-capital",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "habitus",
@@ -7361,7 +7376,7 @@
   {
    "from": "hanlons-razor",
    "to": "occams-razor",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "hanlons-razor",
@@ -7371,7 +7386,7 @@
   {
    "from": "hard-problem",
    "to": "qualia",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "hard-problem",
@@ -7381,7 +7396,7 @@
   {
    "from": "hard-problem",
    "to": "pom-hard-problem-qualia",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "harmonic-groups",
@@ -7391,12 +7406,12 @@
   {
    "from": "harmonic-groups",
    "to": "enn-hornevian-social-styles",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "harmonic-groups",
    "to": "enn-object-relations-triads",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "heritability",
@@ -7406,7 +7421,7 @@
   {
    "from": "heritability",
    "to": "gene-environment-correlation",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "heritability",
@@ -7661,117 +7676,117 @@
   {
    "from": "incompleteness-theorem",
    "to": "self-reference",
-   "type": "uses-mechanism"
+   "type": "related"
   },
   {
    "from": "incompleteness-theorem",
    "to": "liar-paradox",
-   "type": "adapts-from"
+   "type": "influenced-by"
   },
   {
    "from": "incompleteness-theorem",
    "to": "log-godel-incompleteness",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "indirect-communication",
    "to": "socratic-irony",
-   "type": "uses-technique"
+   "type": "related"
   },
   {
    "from": "indirect-communication",
    "to": "elenchus",
-   "type": "connects-to"
+   "type": "related"
   },
   {
    "from": "indirect-communication",
    "to": "rhe-irony-socratic",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "instinctual-drives",
    "to": "self-preservation",
-   "type": "includes"
+   "type": "related"
   },
   {
    "from": "instinctual-drives",
    "to": "social-instinct",
-   "type": "includes"
+   "type": "related"
   },
   {
    "from": "instinctual-drives",
    "to": "sexual-instinct",
-   "type": "includes"
+   "type": "related"
   },
   {
    "from": "instinctual-drives",
    "to": "enn-instinctual-drives",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "intentionality",
    "to": "direction-of-fit",
-   "type": "categorized-by"
+   "type": "used-in"
   },
   {
    "from": "intentionality",
    "to": "chinese-room",
-   "type": "defended-in"
+   "type": "used-in"
   },
   {
    "from": "intentionality",
    "to": "pom-intentionality-aboutness",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "internal-working-model",
    "to": "psy-attachment-roots",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "internal-working-model",
    "to": "schema",
-   "type": "is-subtype-of"
+   "type": "part-of"
   },
   {
    "from": "interoception",
    "to": "constructed-emotion",
-   "type": "provides-raw-data-for"
+   "type": "source-of"
   },
   {
    "from": "interoception",
    "to": "psy-interoception-body",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "interoception",
    "to": "cognitive-appraisal",
-   "type": "interacts-with"
+   "type": "related"
   },
   {
    "from": "iron-cage",
    "to": "soc-iron-cage-rationalization",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "iron-cage",
    "to": "disciplinary-power",
-   "type": "parallels"
+   "type": "related"
   },
   {
    "from": "iron-cage",
    "to": "isomorphism",
-   "type": "reinforces"
+   "type": "related"
   },
   {
    "from": "isomorphism",
    "to": "iron-cage",
-   "type": "revisits"
+   "type": "related"
   },
   {
    "from": "isomorphism",
    "to": "soc-institutional-isomorphism",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "kilesa",
@@ -7781,42 +7796,42 @@
   {
    "from": "kilesa",
    "to": "fixation",
-   "type": "parallels"
+   "type": "related"
   },
   {
    "from": "kilesa",
    "to": "enn-character-passion-fixation",
-   "type": "compared-in"
+   "type": "used-in"
   },
   {
    "from": "knowledge-argument",
    "to": "qualia",
-   "type": "defends-existence-of"
+   "type": "related"
   },
   {
    "from": "knowledge-argument",
    "to": "hard-problem",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "knowledge-argument",
    "to": "pom-marys-room-qualia",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "language-game",
    "to": "equivocation",
-   "type": "diagnoses"
+   "type": "related"
   },
   {
    "from": "language-game",
    "to": "log-equivocation-ambiguity",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "language-game",
    "to": "phi-wittgenstein-language",
-   "type": "explored-in"
+   "type": "used-in"
   },
   {
    "from": "language-games",
@@ -8026,7 +8041,7 @@
   {
    "from": "log-denying-antecedent",
    "to": "log-modus-tollens",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "log-denying-antecedent",
@@ -8051,7 +8066,7 @@
   {
    "from": "log-induction",
    "to": "log-abduction",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "log-induction",
@@ -8061,12 +8076,12 @@
   {
    "from": "log-induction",
    "to": "falsifiability",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "log-induction",
    "to": "log-validity",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "log-likelihood",
@@ -8106,7 +8121,7 @@
   {
    "from": "log-modus-ponens",
    "to": "log-affirming-consequent",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "log-modus-ponens",
@@ -8126,7 +8141,7 @@
   {
    "from": "log-modus-tollens",
    "to": "log-denying-antecedent",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "log-modus-tollens",
@@ -8201,12 +8216,12 @@
   {
    "from": "log-propositional",
    "to": "log-modus-ponens",
-   "type": "contains"
+   "type": "related"
   },
   {
    "from": "log-propositional",
    "to": "log-modus-tollens",
-   "type": "contains"
+   "type": "related"
   },
   {
    "from": "log-propositional",
@@ -8231,7 +8246,7 @@
   {
    "from": "log-soundness",
    "to": "log-validity",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "log-soundness",
@@ -8261,7 +8276,7 @@
   {
    "from": "log-syllogism",
    "to": "log-middle-term",
-   "type": "contains"
+   "type": "related"
   },
   {
    "from": "log-syllogism",
@@ -8326,7 +8341,7 @@
   {
    "from": "mental-representation",
    "to": "deliberate-practice",
-   "type": "builds-on"
+   "type": "influenced-by"
   },
   {
    "from": "mental-representation",
@@ -8361,7 +8376,7 @@
   {
    "from": "metalanguage",
    "to": "self-reference",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "metalanguage",
@@ -8371,7 +8386,7 @@
   {
    "from": "methodic-doubt",
    "to": "cogito",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "methodic-doubt",
@@ -8381,12 +8396,12 @@
   {
    "from": "methodic-doubt",
    "to": "cartesian-dualism",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "mimetic-desire",
    "to": "scapegoat",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "mimetic-desire",
@@ -8401,22 +8416,22 @@
   {
    "from": "mind-body-problem",
    "to": "substance-dualism",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "mind-body-problem",
    "to": "causal-closure",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "mind-body-problem",
    "to": "explanatory-gap",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "mindware",
    "to": "dysrationalia",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "mindware",
@@ -8426,7 +8441,7 @@
   {
    "from": "minimal-group",
    "to": "social-identity",
-   "type": "leads-to"
+   "type": "related"
   },
   {
    "from": "minimal-group",
@@ -8446,17 +8461,17 @@
   {
    "from": "modal-logic",
    "to": "possible-worlds",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "modal-logic",
    "to": "necessary-truth",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "modal-logic",
    "to": "contingent-truth",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "modal-logic",
@@ -8481,7 +8496,7 @@
   {
    "from": "moral-panics",
    "to": "scapegoat",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "motivated-reasoning",
@@ -8491,7 +8506,7 @@
   {
    "from": "motivated-reasoning",
    "to": "psy-confirmation-bias",
-   "type": "related-to"
+   "type": "related"
   },
   {
    "from": "motivational-interviewing",
@@ -8506,7 +8521,7 @@
   {
    "from": "multiple-realizability",
    "to": "functionalism",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "multiple-realizability",
@@ -8551,7 +8566,7 @@
   {
    "from": "nafs",
    "to": "fana",
-   "type": "precedes"
+   "type": "related"
   },
   {
    "from": "nafs",
@@ -8566,7 +8581,7 @@
   {
    "from": "nash-equilibrium",
    "to": "prisoners-dilemma",
-   "type": "exemplifies"
+   "type": "related"
   },
   {
    "from": "nash-equilibrium",
@@ -8586,7 +8601,7 @@
   {
    "from": "necessary-truth",
    "to": "possible-worlds",
-   "type": "depends-on"
+   "type": "related"
   },
   {
    "from": "necessary-truth",
@@ -8596,12 +8611,12 @@
   {
    "from": "neural-ignition",
    "to": "global-workspace",
-   "type": "mechanism-of"
+   "type": "part-of"
   },
   {
    "from": "neural-ignition",
    "to": "access-consciousness",
-   "type": "explains"
+   "type": "related"
   },
   {
    "from": "neural-ignition",
@@ -8611,7 +8626,7 @@
   {
    "from": "neuroplasticity",
    "to": "psy-neuroplasticity-change",
-   "type": "applied-in"
+   "type": "used-in"
   },
   {
    "from": "neuroplasticity",
@@ -8626,12 +8641,12 @@
   {
    "from": "nudge",
    "to": "beh-nudge-ethics",
-   "type": "examined-in"
+   "type": "used-in"
   },
   {
    "from": "nudge",
    "to": "beh-anchoring-heuristics",
-   "type": "uses"
+   "type": "related"
   },
   {
    "from": "nudge",
@@ -8641,7 +8656,7 @@
   {
    "from": "numinous",
    "to": "mysterium-tremendum",
-   "type": "contains"
+   "type": "related"
   },
   {
    "from": "numinous",
@@ -8656,12 +8671,12 @@
   {
    "from": "object-relations",
    "to": "enn-object-relations-triads",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "object-relations",
    "to": "horney-trends",
-   "type": "complements"
+   "type": "related"
   },
   {
    "from": "object-relations",
@@ -8671,17 +8686,17 @@
   {
    "from": "objective-phenomenology",
    "to": "bat-subjectivity",
-   "type": "proposed-in"
+   "type": "used-in"
   },
   {
    "from": "objective-phenomenology",
    "to": "objective-view",
-   "type": "bridges-to"
+   "type": "related"
   },
   {
    "from": "objective-phenomenology",
    "to": "subjective-character",
-   "type": "attempts-to-describe"
+   "type": "related"
   },
   {
    "from": "objective-view",
@@ -8691,12 +8706,12 @@
   {
    "from": "objective-view",
    "to": "objective-phenomenology",
-   "type": "relates-to"
+   "type": "related"
   },
   {
    "from": "objective-view",
    "to": "bat-subjectivity",
-   "type": "exemplifies-limit-in"
+   "type": "related"
   },
   {
    "from": "occams-razor",
@@ -8726,12 +8741,12 @@
   {
    "from": "ostrom-principles",
    "to": "soc-trust-social-capital",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "panopticon",
    "to": "soc-foucault-panopticon",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "panopticon",
@@ -8746,7 +8761,7 @@
   {
    "from": "panpsychism",
    "to": "hard-problem",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "panpsychism",
@@ -8761,7 +8776,7 @@
   {
    "from": "paradigm-shift",
    "to": "phi-kuhn-paradigm",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "paradigm-shift",
@@ -8791,17 +8806,17 @@
   {
    "from": "passion",
    "to": "kilesa",
-   "type": "distinguishes"
+   "type": "contrasts-with"
   },
   {
    "from": "paticcasamuppada",
    "to": "the-buddhist-dependent-origination",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "paticcasamuppada",
    "to": "anatta",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "paticcasamuppada",
@@ -8811,7 +8826,7 @@
   {
    "from": "per-barnum-effect",
    "to": "per-barnum-forer-effect",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-barnum-effect",
@@ -8826,7 +8841,7 @@
   {
    "from": "per-coercive-persuasion",
    "to": "per-cult-thought-reform",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-coercive-persuasion",
@@ -8841,7 +8856,7 @@
   {
    "from": "per-eppm",
    "to": "per-fear-appeals-eppm",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-eppm",
@@ -8856,7 +8871,7 @@
   {
    "from": "per-fluency",
    "to": "per-cognitive-fluency",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-fluency",
@@ -8871,12 +8886,12 @@
   {
    "from": "per-inoculation",
    "to": "per-inoculation-theory",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-inoculation",
    "to": "per-prebunking",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-inoculation",
@@ -8886,12 +8901,12 @@
   {
    "from": "per-liking",
    "to": "per-liking-similarity",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-liking",
    "to": "per-mere-exposure",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-liking",
@@ -8901,7 +8916,7 @@
   {
    "from": "per-mere-exposure",
    "to": "per-liking",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "per-mere-exposure",
@@ -8916,7 +8931,7 @@
   {
    "from": "per-prebunking",
    "to": "per-inoculation-theory",
-   "type": "derived-from"
+   "type": "influenced-by"
   },
   {
    "from": "per-prebunking",
@@ -9081,7 +9096,7 @@
   {
    "from": "phi-social-ontology",
    "to": "rhe-speech-act-theory",
-   "type": "derived-from"
+   "type": "influenced-by"
   },
   {
    "from": "phi-social-ontology",
@@ -9101,7 +9116,7 @@
   {
    "from": "philosophical-zombie",
    "to": "pom-easy-vs-hard-problem",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "philosophical-zombie",
@@ -9111,7 +9126,7 @@
   {
    "from": "phronesis",
    "to": "eudaimonia",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "phronesis",
@@ -9126,7 +9141,7 @@
   {
    "from": "pluralistic-ignorance",
    "to": "bystander-effect",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pluralistic-ignorance",
@@ -9166,7 +9181,7 @@
   {
    "from": "pom-free-energy",
    "to": "pom-predictive-processing",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pom-free-energy",
@@ -9211,7 +9226,7 @@
   {
    "from": "pom-illusionism",
    "to": "pom-multiple-drafts",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pom-illusionism",
@@ -9226,7 +9241,7 @@
   {
    "from": "pom-multiple-drafts",
    "to": "pom-illusionism",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pom-multiple-drafts",
@@ -9241,7 +9256,7 @@
   {
    "from": "pom-parity-principle",
    "to": "pom-4e",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pom-parity-principle",
@@ -9266,7 +9281,7 @@
   {
    "from": "possible-worlds",
    "to": "necessary-truth",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "possible-worlds",
@@ -9276,7 +9291,7 @@
   {
    "from": "pragnanz",
    "to": "predictive-processing",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pragnanz",
@@ -9296,7 +9311,7 @@
   {
    "from": "pre-suasion",
    "to": "per-implicit-priming",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pre-suasion",
@@ -9316,7 +9331,7 @@
   {
    "from": "predictive-processing",
    "to": "log-bayes-updating",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "pride",
@@ -9341,7 +9356,7 @@
   {
    "from": "primary-process",
    "to": "bi-logic",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "primary-process",
@@ -9366,7 +9381,7 @@
   {
    "from": "principle-of-charity",
    "to": "steelmanning",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "principle-of-charity",
@@ -9381,7 +9396,7 @@
   {
    "from": "prisoners-dilemma",
    "to": "nash-equilibrium",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "prisoners-dilemma",
@@ -9426,12 +9441,12 @@
   {
    "from": "projective-identification",
    "to": "splitting",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "psa-horney-neurotic_needs",
    "to": "basic-anxiety",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "psa-horney-neurotic_needs",
@@ -9446,7 +9461,7 @@
   {
    "from": "psy-big-five",
    "to": "trait-continuum",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "psy-big-five",
@@ -9461,7 +9476,7 @@
   {
    "from": "psy-confirmation-bias",
    "to": "log-motivated-reasoning",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "psy-confirmation-bias",
@@ -9486,7 +9501,7 @@
   {
    "from": "psy-defense-mechanisms",
    "to": "ego",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "psychosocial-stages",
@@ -9496,7 +9511,7 @@
   {
    "from": "psychosocial-stages",
    "to": "identity-crisis",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "psychosocial-stages",
@@ -9526,7 +9541,7 @@
   {
    "from": "qualia",
    "to": "functionalism",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "readiness-potential",
@@ -9546,7 +9561,7 @@
   {
    "from": "reappraisal",
    "to": "psy-emotion-regulation",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "reappraisal",
@@ -9561,7 +9576,7 @@
   {
    "from": "rebuttal",
    "to": "toulmin-model",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "rebuttal",
@@ -9586,7 +9601,7 @@
   {
    "from": "reconstructive-memory",
    "to": "schema",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "reductionism",
@@ -9606,7 +9621,7 @@
   {
    "from": "relationism",
    "to": "soc-sociology-of-knowledge",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "relationism",
@@ -9656,7 +9671,7 @@
   {
    "from": "resentment",
    "to": "enn-type1-anger-perfection",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "resentment",
@@ -9671,7 +9686,7 @@
   {
    "from": "rhe-anaphora",
    "to": "rhe-anaphora-antithesis",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "rhe-anaphora",
@@ -9681,17 +9696,17 @@
   {
    "from": "rhe-anaphora",
    "to": "rhe-ethos-pathos-logos",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "rhe-antithesis",
    "to": "rhe-anaphora",
-   "type": "complements"
+   "type": "related"
   },
   {
    "from": "rhe-antithesis",
    "to": "rhe-anaphora-antithesis",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-antithesis",
@@ -9701,12 +9716,12 @@
   {
    "from": "rhe-cda",
    "to": "rhe-nominalization",
-   "type": "analyzes"
+   "type": "related"
   },
   {
    "from": "rhe-cda",
    "to": "rhe-critical-discourse",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-cda",
@@ -9716,7 +9731,7 @@
   {
    "from": "rhe-dialogism",
    "to": "rhe-polemic-vs-dialogue",
-   "type": "core-of"
+   "type": "part-of"
   },
   {
    "from": "rhe-dialogism",
@@ -9731,12 +9746,12 @@
   {
    "from": "rhe-doublespeak",
    "to": "rhe-euphemism",
-   "type": "uses"
+   "type": "related"
   },
   {
    "from": "rhe-doublespeak",
    "to": "rhe-euphemism-doublespeak",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-doublespeak",
@@ -9761,12 +9776,12 @@
   {
    "from": "rhe-euphemism",
    "to": "rhe-doublespeak",
-   "type": "feeds-into"
+   "type": "influenced-by"
   },
   {
    "from": "rhe-euphemism",
    "to": "rhe-euphemism-doublespeak",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-euphemism",
@@ -9791,7 +9806,7 @@
   {
    "from": "rhe-multimodality",
    "to": "rhe-visual-ethos",
-   "type": "enables"
+   "type": "related"
   },
   {
    "from": "rhe-multimodality",
@@ -9806,12 +9821,12 @@
   {
    "from": "rhe-nominalization",
    "to": "rhe-cda",
-   "type": "tool-of"
+   "type": "part-of"
   },
   {
    "from": "rhe-nominalization",
    "to": "rhe-critical-discourse",
-   "type": "examined-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-nominalization",
@@ -9836,12 +9851,12 @@
   {
    "from": "rhe-register",
    "to": "rhe-register-cline",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-register",
    "to": "rhe-cda",
-   "type": "analyzed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-register",
@@ -9851,37 +9866,37 @@
   {
    "from": "rhe-thai-prosody",
    "to": "rhe-thai-prosody-rhythm",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-thai-prosody",
    "to": "rhe-topic-comment",
-   "type": "works-with"
+   "type": "related"
   },
   {
    "from": "rhe-thai-prosody",
    "to": "rhe-archron-craft-synthesis",
-   "type": "applied-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-topic-comment",
    "to": "rhe-thai-prosody",
-   "type": "works-with"
+   "type": "related"
   },
   {
    "from": "rhe-topic-comment",
    "to": "rhe-thai-prosody-rhythm",
-   "type": "detailed-in"
+   "type": "used-in"
   },
   {
    "from": "rhe-topic-comment",
    "to": "rhe-dynamic-equivalence",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "rhe-visual-ethos",
    "to": "rhe-multimodality",
-   "type": "depends-on"
+   "type": "related"
   },
   {
    "from": "rhe-visual-ethos",
@@ -9891,12 +9906,12 @@
   {
    "from": "rhe-visual-ethos",
    "to": "rhe-ethos-pathos-logos",
-   "type": "extends"
+   "type": "related"
   },
   {
    "from": "rigid-designator",
    "to": "log-modal-possibility",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "rigid-designator",
@@ -9911,7 +9926,7 @@
   {
    "from": "rites-of-passage",
    "to": "the-ritual-liminality",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "rites-of-passage",
@@ -9931,7 +9946,7 @@
   {
    "from": "russells-paradox",
    "to": "log-paradoxes-self-reference",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "russells-paradox",
@@ -9956,7 +9971,7 @@
   {
    "from": "satisficing",
    "to": "beh-bounded-rationality",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "satisficing",
@@ -9971,7 +9986,7 @@
   {
    "from": "scapegoat",
    "to": "the-scapegoat-mimetic",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "scapegoat",
@@ -9986,7 +10001,7 @@
   {
    "from": "schema",
    "to": "psy-memory-reconstruction",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "schema",
@@ -10001,7 +10016,7 @@
   {
    "from": "secondary-qualities",
    "to": "phi-locke-qualities",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "secondary-qualities",
@@ -10016,17 +10031,17 @@
   {
    "from": "secure-base",
    "to": "psy-attachment-roots",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "secure-base",
    "to": "internal-working-model",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "selective-attention",
    "to": "psy-attention-filter",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "selective-attention",
@@ -10041,7 +10056,7 @@
   {
    "from": "self-determination",
    "to": "psy-self-determination",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "self-determination",
@@ -10066,17 +10081,17 @@
   {
    "from": "self-reference",
    "to": "log-paradoxes-self-reference",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "self-reference",
    "to": "russells-paradox",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "self-reference",
    "to": "liar-paradox",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "self-reference",
@@ -10106,7 +10121,7 @@
   {
    "from": "silence",
    "to": "subtext",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "silence",
@@ -10116,7 +10131,7 @@
   {
    "from": "sisyphus",
    "to": "the-absurd",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "sisyphus",
@@ -10136,7 +10151,7 @@
   {
    "from": "soc-stereotypes",
    "to": "soc-ingroup-outgroup",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "soc-stereotypes",
@@ -10171,7 +10186,7 @@
   {
    "from": "social-construction",
    "to": "soc-sociology-of-knowledge",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "social-identity",
@@ -10181,7 +10196,7 @@
   {
    "from": "social-identity",
    "to": "soc-stereotypes",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "social-identity",
@@ -10241,7 +10256,7 @@
   {
    "from": "socratic-elenchus",
    "to": "aporia",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "socratic-elenchus",
@@ -10256,7 +10271,7 @@
   {
    "from": "socratic-irony",
    "to": "socratic-elenchus",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "socratic-irony",
@@ -10266,7 +10281,7 @@
   {
    "from": "somatic-marker",
    "to": "interoception",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "somatic-marker",
@@ -10286,7 +10301,7 @@
   {
    "from": "sorites-paradox",
    "to": "fuzzy-logic",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "sorites-paradox",
@@ -10346,7 +10361,7 @@
   {
    "from": "steelmanning",
    "to": "principle-of-charity",
-   "type": "derived-from"
+   "type": "influenced-by"
   },
   {
    "from": "steelmanning",
@@ -10411,7 +10426,7 @@
   {
    "from": "substance-dualism",
    "to": "phi-descartes-doubt",
-   "type": "derived-from"
+   "type": "influenced-by"
   },
   {
    "from": "subtext",
@@ -10606,7 +10621,7 @@
   {
    "from": "token-identity-theory",
    "to": "multiple-realizability",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "token-identity-theory",
@@ -10671,7 +10686,7 @@
   {
    "from": "transitional-object",
    "to": "true-self",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "true-self",
@@ -10726,7 +10741,7 @@
   {
    "from": "type1",
    "to": "resentment",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "type1",
@@ -10741,7 +10756,7 @@
   {
    "from": "type2",
    "to": "pride",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "type2",
@@ -10756,7 +10771,7 @@
   {
    "from": "type3",
    "to": "vanity",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "type3",
@@ -10771,7 +10786,7 @@
   {
    "from": "tyranny-of-should",
    "to": "idealized-self",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "tyranny-of-should",
@@ -10796,7 +10811,7 @@
   {
    "from": "unconscious",
    "to": "ego",
-   "type": "contrasts"
+   "type": "contrasts-with"
   },
   {
    "from": "unconscious",
@@ -10836,7 +10851,7 @@
   {
    "from": "vanity",
    "to": "enn-type3-deceit-image",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "vanity",
@@ -10856,7 +10871,7 @@
   {
    "from": "variable-reinforcement",
    "to": "beh-habit-loops",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "variable-reinforcement",
@@ -10881,7 +10896,7 @@
   {
    "from": "warrant",
    "to": "toulmin-model",
-   "type": "component-of"
+   "type": "part-of"
   },
   {
    "from": "warrant",
@@ -10921,7 +10936,7 @@
   {
    "from": "working-memory",
    "to": "chunking",
-   "type": "supports"
+   "type": "related"
   },
   {
    "from": "wu-wei",

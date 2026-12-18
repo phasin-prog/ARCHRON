@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getPublicSchools } from "@/lib/content/publishing/public-source";
 import { disciplineMeta } from "@/components/discipline-meta";
 import { SchoolIcon, PersonIcon } from "@/components/icons";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
 export const revalidate = 300;
 
@@ -125,6 +126,7 @@ export default async function SchoolDetailPage({
           ))}
         </div>
       </section>
+      <OpticalFocusEngine containerSelector="main" />
     </main>
   );
 }

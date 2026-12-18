@@ -7,10 +7,32 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { normalizeDisciplines } from "../src/lib/content/core/curriculum-series.ts";
+import { normalizeDisciplines, getCurriculumSeriesMeta } from "../src/lib/content/core/curriculum-series.ts";
+import {
+  frameworkFamilyOf,
+  normalizeDifficulty,
+  normalizeRelationType,
+  normalizeStatus,
+  normalizeTags,
+  sortDisciplines,
+} from "../src/lib/content/taxonomy/canonical.ts";
+import {
+  buildLexiconIndex,
+  findLexiconIds,
+  type LexiconTermLike,
+} from "../src/lib/content/taxonomy/lexicon-links.ts";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const WEB_CONTENT_DIR = path.join(ROOT, "content", "web-content");
+
+function loadLexiconIndex() {
+  const lexiconPath = path.join(ROOT, "content", "lexicon", "lexicon_web_export.json");
+  if (!fs.existsSync(lexiconPath)) return buildLexiconIndex([]);
+  const raw = JSON.parse(fs.readFileSync(lexiconPath, "utf8")) as { entries?: LexiconTermLike[] };
+  return buildLexiconIndex(raw.entries ?? []);
+}
+
+const LEXICON_INDEX = loadLexiconIndex();
 
 function cleanDashes(text: string): string {
   return text
@@ -181,8 +203,7 @@ function parseMarkdownFile(
   const meta = parseFrontmatter(fmMatch[1]);
   const bodyMarkdown = fmMatch[2].trim();
 
-  const statusRaw = String(meta.status ?? "published");
-  const status = statusRaw === "ready-to-publish" ? "published" : statusRaw;
+  const status = normalizeStatus(String(meta.status ?? "published"));
   const numMatch = file ? file.match(/^(\d+)_/) : null;
   const chapterNumber = numMatch ? Number.parseInt(numMatch[1], 10) : undefined;
   const rawDisciplines = Array.isArray(meta.discipline)
@@ -194,6 +215,36 @@ function parseMarkdownFile(
       ? meta.contentType
       : defaultType;
 
+  const normalizedDisciplines = normalizeDisciplines(rawDisciplines, series);
+  const seriesMeta = getCurriculumSeriesMeta(series);
+  const discipline = sortDisciplines(normalizedDisciplines);
+  const primaryDiscipline = seriesMeta?.primaryDiscipline ?? normalizedDisciplines[0];
+  const difficulty = normalizeDifficulty(meta.difficulty ? String(meta.difficulty) : undefined);
+  const tags = normalizeTags(Array.isArray(meta.tags) ? meta.tags.map(String) : []);
+  const frameworkFamily = frameworkFamilyOf(meta.framework ? String(meta.framework) : undefined);
+  // หมายเหตุ: ฟิลด์ lexiconIds เดิมใน frontmatter อ้างถึงคลังศัพท์ภายในขนาดใหญ่
+  // ส่วน publicLexiconIds คือลิงก์ที่ตรวจสอบได้กับพจนานุกรมศัพท์บัญญัติ 50 คำ (lexicon_web_export.json)
+  const publicLexiconIds = findLexiconIds(
+    {
+      mainTerm: meta.mainTerm ? String(meta.mainTerm) : undefined,
+      thaiName: meta.thaiName ? String(meta.thaiName) : undefined,
+      originalTerm: meta.originalTerm ? String(meta.originalTerm) : undefined,
+      title: meta.title ? String(meta.title) : undefined,
+      aliases: Array.isArray(meta.aliases) ? meta.aliases.map(String) : [],
+    },
+    LEXICON_INDEX,
+  );
+
+  const rawRelated = Array.isArray(meta.relatedConcepts) ? meta.relatedConcepts : [];
+  const relatedConcepts = rawRelated.map((item) => {
+    if (!item || typeof item !== "object") return item;
+    const rel = item as Record<string, unknown>;
+    return {
+      ...rel,
+      relationType: normalizeRelationType(rel.relationType ? String(rel.relationType) : undefined),
+    };
+  });
+
   return {
     ...meta,
     status,
@@ -203,10 +254,15 @@ function parseMarkdownFile(
     publishedAt: meta.publishedAt ?? "2026-12-16",
     updatedAt: meta.updatedAt ?? "2026-12-16",
     language: meta.language ?? "th",
-    discipline: normalizeDisciplines(rawDisciplines, series),
+    discipline,
+    primaryDiscipline,
+    ...(frameworkFamily ? { frameworkFamily } : {}),
+    ...(difficulty ? { difficulty } : { difficulty: undefined }),
+    tags,
+    publicLexiconIds,
     ...(series ? { series } : {}),
     ...(chapterNumber !== undefined ? { chapterNumber } : {}),
-    relatedConcepts: Array.isArray(meta.relatedConcepts) ? meta.relatedConcepts : [],
+    relatedConcepts,
     references: Array.isArray(meta.references) ? meta.references : [],
     bodyMarkdown,
   };

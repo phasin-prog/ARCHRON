@@ -1,8 +1,11 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { getAllDisciplines, getPublishedLibraryEntries } from "@/lib/content/core/loader";
 import { LibraryBrowser } from "@/components/library/library-browser";
 import { Breadcrumb } from "@/components/breadcrumb";
+import { ArrowRightIcon } from "@/components/icons";
+import { EXPLORE_LINKS } from "@/lib/navigation/site-map";
 
 export const metadata: Metadata = {
   title: "คลังความรู้ (Library) | ARCHRON",
@@ -30,6 +33,26 @@ export default function LibraryPage() {
           สามารถกรองตามศาสตร์ ประเภทเนื้อหา หัวข้อ และระดับความซับซ้อนได้ทันที
         </p>
       </header>
+
+      <nav aria-label="สำรวจคลังความรู้เพิ่มเติม" className="mb-8">
+        <h2 className="text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+          สำรวจคลังความรู้
+        </h2>
+        <ul className="mt-3 flex flex-wrap gap-2">
+          {EXPLORE_LINKS.map((item) => (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                title={item.description}
+                className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[var(--color-line)] bg-[var(--color-white)] px-3.5 py-1.5 text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)] transition-colors hover:border-[var(--color-bronze)] hover:text-[color:var(--color-ink)]"
+              >
+                {item.label}
+                <ArrowRightIcon className="ds-icon ds-icon-xs" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       <Suspense fallback={<div className="h-64 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)]" />}>
         <LibraryBrowser entries={entries} disciplines={disciplines} />

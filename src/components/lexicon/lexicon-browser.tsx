@@ -148,7 +148,8 @@ export function LexiconBrowser({ terms }: { terms: CanonicalLexiconTerm[] }) {
         {filtered.map((t) => (
           <article
             key={t.id}
-            className="flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5"
+            id={`term-${t.id}`}
+            className="flex scroll-mt-24 flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5"
           >
             <div>
               <div className="flex flex-wrap items-start justify-between gap-2">

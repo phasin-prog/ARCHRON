@@ -9,6 +9,7 @@ import {
 import { contentEntryHref } from "@/lib/content/routing";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { ArrowRightIcon } from "@/components/icons";
+import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
 export function generateStaticParams() {
   return getAllDisciplines().map((d) => ({ slug: d.slug }));
@@ -233,6 +234,7 @@ export default async function DisciplineDetailPage({
           </div>
         </section>
       )}
+      <OpticalFocusEngine containerSelector="main" />
     </main>
   );
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:57:16.141Z",
+ "generatedAt": "2026-12-18T18:10:31.013Z",
  "entries": [
   {
    "slug": "ability-hypothesis",
@@ -212,11 +212,11 @@
     "related": [
      {
       "slug": "atman",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "atta",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "paticcasamuppada",
@@ -224,7 +224,7 @@
      },
      {
       "slug": "ego",
-      "relation": "distinguishes"
+      "relation": "contrasts-with"
      }
     ],
     "retrievalPrompt": null
@@ -590,7 +590,7 @@
     "related": [
      {
       "slug": "anatta",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "self",
@@ -639,11 +639,11 @@
     "related": [
      {
       "slug": "anatta",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "ego",
-      "relation": "distinguishes"
+      "relation": "contrasts-with"
      },
      {
       "slug": "idealized-self",
@@ -1539,15 +1539,15 @@
     "related": [
      {
       "slug": "substance-dualism",
-      "relation": "is-subtype-of"
+      "relation": "part-of"
      },
      {
       "slug": "cogito",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "mind-body-problem",
-      "relation": "leads-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -1583,7 +1583,7 @@
     "related": [
      {
       "slug": "causal-exclusion",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "cartesian-dualism",
@@ -1591,7 +1591,7 @@
      },
      {
       "slug": "mind-body-problem",
-      "relation": "explains"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -1627,11 +1627,11 @@
     "related": [
      {
       "slug": "causal-closure",
-      "relation": "depends-on"
+      "relation": "related"
      },
      {
       "slug": "mind-body-problem",
-      "relation": "explains"
+      "relation": "related"
      },
      {
       "slug": "token-identity-theory",
@@ -1671,15 +1671,15 @@
     "related": [
      {
       "slug": "motivational-interviewing",
-      "relation": "is-core-mechanism-of"
+      "relation": "part-of"
      },
      {
       "slug": "cognitive-dissonance",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "per-motivational-interviewing",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -1764,7 +1764,7 @@
     "related": [
      {
       "slug": "syntax-semantics",
-      "relation": "depends-on"
+      "relation": "related"
      },
      {
       "slug": "computational-mind",
@@ -1772,7 +1772,7 @@
      },
      {
       "slug": "intentionality",
-      "relation": "explains"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -1808,15 +1808,15 @@
     "related": [
      {
       "slug": "working-memory",
-      "relation": "is-mechanism-of"
+      "relation": "part-of"
      },
      {
       "slug": "cognitive-load",
-      "relation": "reduces"
+      "relation": "related"
      },
      {
       "slug": "schema",
-      "relation": "depends-on"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -1852,15 +1852,15 @@
     "related": [
      {
       "slug": "methodic-doubt",
-      "relation": "results-from"
+      "relation": "related"
      },
      {
       "slug": "cartesian-dualism",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "phi-descartes-doubt",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -1896,15 +1896,15 @@
     "related": [
      {
       "slug": "reappraisal",
-      "relation": "enables"
+      "relation": "related"
      },
      {
       "slug": "constructed-emotion",
-      "relation": "connects-to"
+      "relation": "related"
      },
      {
       "slug": "psy-emotion-appraisal",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -1940,15 +1940,15 @@
     "related": [
      {
       "slug": "motivated-reasoning",
-      "relation": "drives"
+      "relation": "related"
      },
      {
       "slug": "psy-confirmation-bias",
-      "relation": "reinforces"
+      "relation": "related"
      },
      {
       "slug": "psy-cognitive-dissonance",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -1984,7 +1984,7 @@
     "related": [
      {
       "slug": "easy-problems",
-      "relation": "is-subject-of"
+      "relation": "used-in"
      },
      {
       "slug": "hard-problem",
@@ -1992,7 +1992,7 @@
      },
      {
       "slug": "access-consciousness",
-      "relation": "aligns-with"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2028,15 +2028,15 @@
     "related": [
      {
       "slug": "working-memory",
-      "relation": "constrained-by"
+      "relation": "related"
      },
      {
       "slug": "chunking",
-      "relation": "mitigated-by"
+      "relation": "related"
      },
      {
       "slug": "psy-working-memory-limits",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -2072,15 +2072,15 @@
     "related": [
      {
       "slug": "cultural-memory",
-      "relation": "branches-into"
+      "relation": "related"
      },
      {
       "slug": "social-identity",
-      "relation": "constructs"
+      "relation": "related"
      },
      {
       "slug": "soc-collective-memory",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -2121,11 +2121,11 @@
      },
      {
       "slug": "qualia",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "subjective-character",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2170,7 +2170,7 @@
      },
      {
       "slug": "phenomenal-experience",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2206,7 +2206,7 @@
     "related": [
      {
       "slug": "liminality",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "the-ritual-liminality",
@@ -2214,7 +2214,7 @@
      },
      {
       "slug": "the-sacred-profane",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2251,7 +2251,7 @@
     "related": [
      {
       "slug": "pom-free-will-libet",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "free-will-defense",
@@ -2259,7 +2259,7 @@
      },
      {
       "slug": "self-determination",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2296,7 +2296,7 @@
     "related": [
      {
       "slug": "consistency",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "incompleteness-theorem",
@@ -2352,7 +2352,7 @@
      },
      {
       "slug": "shadow",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2393,11 +2393,11 @@
      },
      {
       "slug": "pom-functionalism-turing",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "mind-body-problem",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2477,15 +2477,15 @@
     "related": [
      {
       "slug": "completeness",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "incompleteness-theorem",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "log-validity-vs-truth",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2562,15 +2562,15 @@
     "related": [
      {
       "slug": "cognitive-appraisal",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "psy-emotion-appraisal",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "reappraisal",
-      "relation": "leads-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2614,7 +2614,7 @@
      },
      {
       "slug": "persuasion",
-      "relation": "leads-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -2663,7 +2663,7 @@
      },
      {
       "slug": "log-modal-possibility",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -3084,7 +3084,7 @@
     "related": [
      {
       "slug": "nudge",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "manipulation",
@@ -3328,11 +3328,11 @@
     "related": [
      {
       "slug": "apophatic-theology",
-      "relation": "is-ethical-correlate-of"
+      "relation": "related"
      },
      {
       "slug": "the-apophatic-via-negativa",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -3368,15 +3368,15 @@
     "related": [
      {
       "slug": "elenchus",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "aporia",
-      "relation": "passes-through"
+      "relation": "related"
      },
      {
       "slug": "phi-hegel-dialectic",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -3412,15 +3412,15 @@
     "related": [
      {
       "slug": "bystander-effect",
-      "relation": "is-core-mechanism-of"
+      "relation": "part-of"
      },
      {
       "slug": "pluralistic-ignorance",
-      "relation": "interacts-with"
+      "relation": "related"
      },
      {
       "slug": "beh-bystander-diffusion",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -3464,7 +3464,7 @@
      },
      {
       "slug": "soc-honor-dignity-face",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -3500,15 +3500,15 @@
     "related": [
      {
       "slug": "intentionality",
-      "relation": "classifies"
+      "relation": "related"
      },
      {
       "slug": "speech-act",
-      "relation": "structures"
+      "relation": "related"
      },
      {
       "slug": "pom-intentionality-aboutness",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -3544,15 +3544,15 @@
     "related": [
      {
       "slug": "panopticon",
-      "relation": "operates-through"
+      "relation": "related"
      },
      {
       "slug": "soc-foucault-panopticon",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "surveillance-capitalism",
-      "relation": "evolves-into"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -3589,11 +3589,11 @@
     "related": [
      {
       "slug": "psy-trauma-dissociation",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "unconscious",
-      "relation": "relates-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -3629,15 +3629,15 @@
     "related": [
      {
       "slug": "theory-of-forms",
-      "relation": "maps-out"
+      "relation": "related"
      },
      {
       "slug": "phi-cave-epistemology",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "dialectic",
-      "relation": "culminates-in"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -3673,11 +3673,11 @@
     "related": [
      {
       "slug": "soc-goffman-dramaturgy",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "social-identity",
-      "relation": "performs"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -3714,11 +3714,11 @@
     "related": [
      {
       "slug": "beh-trolley-dual-process",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "bounded-rationality",
-      "relation": "relates-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -3755,15 +3755,15 @@
     "related": [
      {
       "slug": "mindware",
-      "relation": "caused-by-lack-of"
+      "relation": "related"
      },
      {
       "slug": "bounded-rationality",
-      "relation": "connects-to"
+      "relation": "related"
      },
      {
       "slug": "beh-anchoring-heuristics",
-      "relation": "manifests-as"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -4146,11 +4146,11 @@
     "related": [
      {
       "slug": "fixation",
-      "relation": "contains"
+      "relation": "related"
      },
      {
       "slug": "passion",
-      "relation": "contains"
+      "relation": "related"
      },
      {
       "slug": "three-centers",
@@ -4598,7 +4598,7 @@
     "related": [
      {
       "slug": "socratic-elenchus",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "epistemic-humility",
@@ -4823,7 +4823,7 @@
     "related": [
      {
       "slug": "eudaimonic-well-being",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "authenticity",
@@ -4868,7 +4868,7 @@
     "related": [
      {
       "slug": "eudaimonia",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "self-determination",
@@ -5001,7 +5001,7 @@
     "related": [
      {
       "slug": "true-self",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "good-enough-mother",
@@ -5013,7 +5013,7 @@
      },
      {
       "slug": "persona",
-      "relation": "distinguishes"
+      "relation": "contrasts-with"
      }
     ],
     "retrievalPrompt": null
@@ -5050,7 +5050,7 @@
     "related": [
      {
       "slug": "log-induction",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "epistemic-humility",
@@ -5099,7 +5099,7 @@
      },
      {
       "slug": "nafs",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "the-sufi-ego-annihilation",
@@ -5236,7 +5236,7 @@
     "related": [
      {
       "slug": "deliberate-practice",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "psy-flow-deliberate-practice",
@@ -5325,7 +5325,7 @@
     "related": [
      {
       "slug": "eliminative-materialism",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "pom-eliminative-materialism",
@@ -5378,7 +5378,7 @@
      },
      {
       "slug": "compatibilism",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      }
     ],
     "retrievalPrompt": null
@@ -5423,11 +5423,11 @@
      },
      {
       "slug": "qualia",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "chinese-room",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "pom-functionalism-turing",
@@ -5468,11 +5468,11 @@
     "related": [
      {
       "slug": "bivalence",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "epistemicism",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "log-fuzzy-vagueness",
@@ -5605,7 +5605,7 @@
      },
      {
       "slug": "access-consciousness",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -5640,7 +5640,7 @@
     "related": [
      {
       "slug": "eudaimonia",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "phi-aristotle-eudaimonia",
@@ -5680,7 +5680,7 @@
     "related": [
      {
       "slug": "transitional-object",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "psa-transitional-object",
@@ -5756,7 +5756,7 @@
     "related": [
      {
       "slug": "echo-chamber",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "soc-echo-chambers-polarization",
@@ -5833,11 +5833,11 @@
     "related": [
      {
       "slug": "cultural-capital",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "social-capital",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "soc-bourdieu-habitus",
@@ -5877,7 +5877,7 @@
     "related": [
      {
       "slug": "occams-razor",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "log-occam-hanlon-razors",
@@ -5917,7 +5917,7 @@
     "related": [
      {
       "slug": "qualia",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "pom-easy-vs-hard-problem",
@@ -5925,7 +5925,7 @@
      },
      {
       "slug": "pom-hard-problem-qualia",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -5964,11 +5964,11 @@
      },
      {
       "slug": "enn-hornevian-social-styles",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "enn-object-relations-triads",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -6008,7 +6008,7 @@
      },
      {
       "slug": "gene-environment-correlation",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "beh-behavioral-genetics",
@@ -6612,15 +6612,15 @@
     "related": [
      {
       "slug": "self-reference",
-      "relation": "uses-mechanism"
+      "relation": "related"
      },
      {
       "slug": "liar-paradox",
-      "relation": "adapts-from"
+      "relation": "influenced-by"
      },
      {
       "slug": "log-godel-incompleteness",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -6656,15 +6656,15 @@
     "related": [
      {
       "slug": "socratic-irony",
-      "relation": "uses-technique"
+      "relation": "related"
      },
      {
       "slug": "elenchus",
-      "relation": "connects-to"
+      "relation": "related"
      },
      {
       "slug": "rhe-irony-socratic",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -6739,19 +6739,19 @@
     "related": [
      {
       "slug": "self-preservation",
-      "relation": "includes"
+      "relation": "related"
      },
      {
       "slug": "social-instinct",
-      "relation": "includes"
+      "relation": "related"
      },
      {
       "slug": "sexual-instinct",
-      "relation": "includes"
+      "relation": "related"
      },
      {
       "slug": "enn-instinctual-drives",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -6787,15 +6787,15 @@
     "related": [
      {
       "slug": "direction-of-fit",
-      "relation": "categorized-by"
+      "relation": "used-in"
      },
      {
       "slug": "chinese-room",
-      "relation": "defended-in"
+      "relation": "used-in"
      },
      {
       "slug": "pom-intentionality-aboutness",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -6831,11 +6831,11 @@
     "related": [
      {
       "slug": "psy-attachment-roots",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "schema",
-      "relation": "is-subtype-of"
+      "relation": "part-of"
      }
     ],
     "retrievalPrompt": null
@@ -6871,15 +6871,15 @@
     "related": [
      {
       "slug": "constructed-emotion",
-      "relation": "provides-raw-data-for"
+      "relation": "source-of"
      },
      {
       "slug": "psy-interoception-body",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "cognitive-appraisal",
-      "relation": "interacts-with"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -6915,15 +6915,15 @@
     "related": [
      {
       "slug": "soc-iron-cage-rationalization",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "disciplinary-power",
-      "relation": "parallels"
+      "relation": "related"
      },
      {
       "slug": "isomorphism",
-      "relation": "reinforces"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -6959,11 +6959,11 @@
     "related": [
      {
       "slug": "iron-cage",
-      "relation": "revisits"
+      "relation": "related"
      },
      {
       "slug": "soc-institutional-isomorphism",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -7051,11 +7051,11 @@
      },
      {
       "slug": "fixation",
-      "relation": "parallels"
+      "relation": "related"
      },
      {
       "slug": "enn-character-passion-fixation",
-      "relation": "compared-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -7091,15 +7091,15 @@
     "related": [
      {
       "slug": "qualia",
-      "relation": "defends-existence-of"
+      "relation": "related"
      },
      {
       "slug": "hard-problem",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "pom-marys-room-qualia",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -7135,15 +7135,15 @@
     "related": [
      {
       "slug": "equivocation",
-      "relation": "diagnoses"
+      "relation": "related"
      },
      {
       "slug": "log-equivocation-ambiguity",
-      "relation": "explored-in"
+      "relation": "used-in"
      },
      {
       "slug": "phi-wittgenstein-language",
-      "relation": "explored-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -7824,7 +7824,7 @@
      },
      {
       "slug": "log-modus-tollens",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "log-necessary-sufficient",
@@ -7908,7 +7908,7 @@
     "related": [
      {
       "slug": "log-abduction",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "log-induction-abduction",
@@ -7916,11 +7916,11 @@
      },
      {
       "slug": "falsifiability",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "log-validity",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      }
     ],
     "retrievalPrompt": null
@@ -8047,7 +8047,7 @@
      },
      {
       "slug": "log-affirming-consequent",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "log-propositional-connectors",
@@ -8095,7 +8095,7 @@
      },
      {
       "slug": "log-denying-antecedent",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "falsifiability",
@@ -8315,11 +8315,11 @@
     "related": [
      {
       "slug": "log-modus-ponens",
-      "relation": "contains"
+      "relation": "related"
      },
      {
       "slug": "log-modus-tollens",
-      "relation": "contains"
+      "relation": "related"
      },
      {
       "slug": "log-validity",
@@ -8403,7 +8403,7 @@
     "related": [
      {
       "slug": "log-validity",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "log-syllogism",
@@ -8491,7 +8491,7 @@
     "related": [
      {
       "slug": "log-middle-term",
-      "relation": "contains"
+      "relation": "related"
      },
      {
       "slug": "log-validity",
@@ -8671,7 +8671,7 @@
     "related": [
      {
       "slug": "deliberate-practice",
-      "relation": "builds-on"
+      "relation": "influenced-by"
      },
      {
       "slug": "chunking",
@@ -8763,7 +8763,7 @@
      },
      {
       "slug": "self-reference",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "log-paradoxes-self-reference",
@@ -8803,7 +8803,7 @@
     "related": [
      {
       "slug": "cogito",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "phi-descartes-doubt",
@@ -8811,7 +8811,7 @@
      },
      {
       "slug": "cartesian-dualism",
-      "relation": "leads-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -8847,7 +8847,7 @@
     "related": [
      {
       "slug": "scapegoat",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "the-scapegoat-mimetic",
@@ -8892,15 +8892,15 @@
      },
      {
       "slug": "substance-dualism",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "causal-closure",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "explanatory-gap",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -8936,7 +8936,7 @@
     "related": [
      {
       "slug": "dysrationalia",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "psy-intelligence-folly",
@@ -8976,7 +8976,7 @@
     "related": [
      {
       "slug": "social-identity",
-      "relation": "leads-to"
+      "relation": "related"
      },
      {
       "slug": "soc-ingroup-outgroup",
@@ -9056,15 +9056,15 @@
     "related": [
      {
       "slug": "possible-worlds",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "necessary-truth",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "contingent-truth",
-      "relation": "related-to"
+      "relation": "related"
      },
      {
       "slug": "log-modal-possibility",
@@ -9147,7 +9147,7 @@
      },
      {
       "slug": "scapegoat",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -9187,7 +9187,7 @@
      },
      {
       "slug": "psy-confirmation-bias",
-      "relation": "related-to"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -9264,7 +9264,7 @@
     "related": [
      {
       "slug": "functionalism",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "reductionism",
@@ -9396,7 +9396,7 @@
     "related": [
      {
       "slug": "fana",
-      "relation": "precedes"
+      "relation": "related"
      },
      {
       "slug": "baqa",
@@ -9440,7 +9440,7 @@
     "related": [
      {
       "slug": "prisoners-dilemma",
-      "relation": "exemplifies"
+      "relation": "related"
      },
      {
       "slug": "beh-game-theory-cooperation",
@@ -9488,7 +9488,7 @@
      },
      {
       "slug": "possible-worlds",
-      "relation": "depends-on"
+      "relation": "related"
      },
      {
       "slug": "rigid-designator",
@@ -9528,11 +9528,11 @@
     "related": [
      {
       "slug": "global-workspace",
-      "relation": "mechanism-of"
+      "relation": "part-of"
      },
      {
       "slug": "access-consciousness",
-      "relation": "explains"
+      "relation": "related"
      },
      {
       "slug": "phenomenal-experience",
@@ -9572,7 +9572,7 @@
     "related": [
      {
       "slug": "psy-neuroplasticity-change",
-      "relation": "applied-in"
+      "relation": "used-in"
      },
      {
       "slug": "allostasis",
@@ -9616,11 +9616,11 @@
     "related": [
      {
       "slug": "beh-nudge-ethics",
-      "relation": "examined-in"
+      "relation": "used-in"
      },
      {
       "slug": "beh-anchoring-heuristics",
-      "relation": "uses"
+      "relation": "related"
      },
      {
       "slug": "psy-confirmation-bias",
@@ -9660,7 +9660,7 @@
     "related": [
      {
       "slug": "mysterium-tremendum",
-      "relation": "contains"
+      "relation": "related"
      },
      {
       "slug": "hierophany",
@@ -9704,15 +9704,15 @@
     "related": [
      {
       "slug": "bat-subjectivity",
-      "relation": "proposed-in"
+      "relation": "used-in"
      },
      {
       "slug": "objective-view",
-      "relation": "bridges-to"
+      "relation": "related"
      },
      {
       "slug": "subjective-character",
-      "relation": "attempts-to-describe"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -9752,11 +9752,11 @@
      },
      {
       "slug": "objective-phenomenology",
-      "relation": "relates-to"
+      "relation": "related"
      },
      {
       "slug": "bat-subjectivity",
-      "relation": "exemplifies-limit-in"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -9792,11 +9792,11 @@
     "related": [
      {
       "slug": "enn-object-relations-triads",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "horney-trends",
-      "relation": "complements"
+      "relation": "related"
      },
      {
       "slug": "transitional-object",
@@ -9889,7 +9889,7 @@
      },
      {
       "slug": "soc-trust-social-capital",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -9925,7 +9925,7 @@
     "related": [
      {
       "slug": "soc-foucault-panopticon",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "disciplinary-power",
@@ -9969,7 +9969,7 @@
     "related": [
      {
       "slug": "hard-problem",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "pom-panpsychism-revival",
@@ -10013,7 +10013,7 @@
     "related": [
      {
       "slug": "phi-kuhn-paradigm",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "falsifiability",
@@ -10070,7 +10070,7 @@
      },
      {
       "slug": "kilesa",
-      "relation": "distinguishes"
+      "relation": "contrasts-with"
      }
     ],
     "retrievalPrompt": null
@@ -10106,11 +10106,11 @@
     "related": [
      {
       "slug": "the-buddhist-dependent-origination",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "anatta",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "the-atman-vs-anatta",
@@ -10150,7 +10150,7 @@
     "related": [
      {
       "slug": "per-barnum-forer-effect",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "psy-confirmation-bias",
@@ -10194,7 +10194,7 @@
     "related": [
      {
       "slug": "per-cult-thought-reform",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-gaslighting-epistemic",
@@ -10238,7 +10238,7 @@
     "related": [
      {
       "slug": "per-fear-appeals-eppm",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-reactance",
@@ -10282,7 +10282,7 @@
     "related": [
      {
       "slug": "per-cognitive-fluency",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "beh-two-systems",
@@ -10326,11 +10326,11 @@
     "related": [
      {
       "slug": "per-inoculation-theory",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-prebunking",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-reactance",
@@ -10370,11 +10370,11 @@
     "related": [
      {
       "slug": "per-liking-similarity",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-mere-exposure",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "beh-halo-effect",
@@ -10414,7 +10414,7 @@
     "related": [
      {
       "slug": "per-liking",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-fluency",
@@ -10459,7 +10459,7 @@
     "related": [
      {
       "slug": "per-inoculation-theory",
-      "relation": "derived-from"
+      "relation": "influenced-by"
      },
      {
       "slug": "per-inoculation",
@@ -10908,7 +10908,7 @@
      },
      {
       "slug": "pom-easy-vs-hard-problem",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "phenomenal-experience",
@@ -11039,7 +11039,7 @@
     "related": [
      {
       "slug": "rhe-speech-act-theory",
-      "relation": "derived-from"
+      "relation": "influenced-by"
      },
      {
       "slug": "speech-act",
@@ -11083,7 +11083,7 @@
     "related": [
      {
       "slug": "eudaimonia",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "phi-aristotle-eudaimonia",
@@ -11128,7 +11128,7 @@
      },
      {
       "slug": "bystander-effect",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-social-proof-uncertainty",
@@ -11256,7 +11256,7 @@
     "related": [
      {
       "slug": "pom-predictive-processing",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "pom-enactivism",
@@ -11389,7 +11389,7 @@
      },
      {
       "slug": "pom-multiple-drafts",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "qualia",
@@ -11433,7 +11433,7 @@
      },
      {
       "slug": "pom-illusionism",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "pom-global-workspace",
@@ -11477,7 +11477,7 @@
      },
      {
       "slug": "pom-4e",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "functionalism",
@@ -11562,7 +11562,7 @@
      },
      {
       "slug": "necessary-truth",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "log-modal-possibility",
@@ -11603,7 +11603,7 @@
     "related": [
      {
       "slug": "predictive-processing",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "psy-perception-illusion",
@@ -11656,7 +11656,7 @@
      },
      {
       "slug": "log-bayes-updating",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -11696,7 +11696,7 @@
      },
      {
       "slug": "per-implicit-priming",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "beh-anchoring-heuristics",
@@ -11784,7 +11784,7 @@
      },
      {
       "slug": "bi-logic",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "unconscious",
@@ -11868,7 +11868,7 @@
     "related": [
      {
       "slug": "steelmanning",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "log-steelman-charity",
@@ -11912,7 +11912,7 @@
     "related": [
      {
       "slug": "nash-equilibrium",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "beh-game-theory-cooperation",
@@ -12013,7 +12013,7 @@
      },
      {
       "slug": "splitting",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -12049,7 +12049,7 @@
     "related": [
      {
       "slug": "basic-anxiety",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "horney-trends",
@@ -12094,7 +12094,7 @@
     "related": [
      {
       "slug": "trait-continuum",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "enn-psychometrics-ethics",
@@ -12143,7 +12143,7 @@
      },
      {
       "slug": "identity-crisis",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "ego",
@@ -12184,7 +12184,7 @@
     "related": [
      {
       "slug": "log-motivated-reasoning",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "motivated-reasoning",
@@ -12237,7 +12237,7 @@
      },
      {
       "slug": "ego",
-      "relation": "component-of"
+      "relation": "part-of"
      }
     ],
     "retrievalPrompt": null
@@ -12290,7 +12290,7 @@
      },
      {
       "slug": "functionalism",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      }
     ],
     "retrievalPrompt": null
@@ -12372,7 +12372,7 @@
     "related": [
      {
       "slug": "psy-emotion-regulation",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "suppression",
@@ -12416,7 +12416,7 @@
     "related": [
      {
       "slug": "toulmin-model",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "log-argument-mapping",
@@ -12468,7 +12468,7 @@
      },
      {
       "slug": "schema",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -12548,7 +12548,7 @@
     "related": [
      {
       "slug": "soc-sociology-of-knowledge",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "sociology-of-knowledge",
@@ -12686,7 +12686,7 @@
     "related": [
      {
       "slug": "enn-type1-anger-perfection",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "enn-character-passion-fixation",
@@ -12730,7 +12730,7 @@
     "related": [
      {
       "slug": "rhe-anaphora-antithesis",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "rhe-antithesis",
@@ -12738,7 +12738,7 @@
      },
      {
       "slug": "rhe-ethos-pathos-logos",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -12774,11 +12774,11 @@
     "related": [
      {
       "slug": "rhe-anaphora",
-      "relation": "complements"
+      "relation": "related"
      },
      {
       "slug": "rhe-anaphora-antithesis",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "rhe-five-canons",
@@ -12818,11 +12818,11 @@
     "related": [
      {
       "slug": "rhe-nominalization",
-      "relation": "analyzes"
+      "relation": "related"
      },
      {
       "slug": "rhe-critical-discourse",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "rhe-register",
@@ -12862,7 +12862,7 @@
     "related": [
      {
       "slug": "rhe-polemic-vs-dialogue",
-      "relation": "core-of"
+      "relation": "part-of"
      },
      {
       "slug": "rhe-burke-identification",
@@ -12906,11 +12906,11 @@
     "related": [
      {
       "slug": "rhe-euphemism",
-      "relation": "uses"
+      "relation": "related"
      },
      {
       "slug": "rhe-euphemism-doublespeak",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "per-propaganda-bernays",
@@ -12994,11 +12994,11 @@
     "related": [
      {
       "slug": "rhe-doublespeak",
-      "relation": "feeds-into"
+      "relation": "influenced-by"
      },
      {
       "slug": "rhe-euphemism-doublespeak",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "rhe-register",
@@ -13082,7 +13082,7 @@
     "related": [
      {
       "slug": "rhe-visual-ethos",
-      "relation": "enables"
+      "relation": "related"
      },
      {
       "slug": "rhe-visual-rhetoric",
@@ -13126,11 +13126,11 @@
     "related": [
      {
       "slug": "rhe-cda",
-      "relation": "tool-of"
+      "relation": "part-of"
      },
      {
       "slug": "rhe-critical-discourse",
-      "relation": "examined-in"
+      "relation": "used-in"
      },
      {
       "slug": "rhe-doublespeak",
@@ -13214,11 +13214,11 @@
     "related": [
      {
       "slug": "rhe-register-cline",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "rhe-cda",
-      "relation": "analyzed-in"
+      "relation": "used-in"
      },
      {
       "slug": "language-game",
@@ -13258,15 +13258,15 @@
     "related": [
      {
       "slug": "rhe-thai-prosody-rhythm",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "rhe-topic-comment",
-      "relation": "works-with"
+      "relation": "related"
      },
      {
       "slug": "rhe-archron-craft-synthesis",
-      "relation": "applied-in"
+      "relation": "used-in"
      }
     ],
     "retrievalPrompt": null
@@ -13302,15 +13302,15 @@
     "related": [
      {
       "slug": "rhe-thai-prosody",
-      "relation": "works-with"
+      "relation": "related"
      },
      {
       "slug": "rhe-thai-prosody-rhythm",
-      "relation": "detailed-in"
+      "relation": "used-in"
      },
      {
       "slug": "rhe-dynamic-equivalence",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -13346,7 +13346,7 @@
     "related": [
      {
       "slug": "rhe-multimodality",
-      "relation": "depends-on"
+      "relation": "related"
      },
      {
       "slug": "rhe-visual-rhetoric",
@@ -13354,7 +13354,7 @@
      },
      {
       "slug": "rhe-ethos-pathos-logos",
-      "relation": "extends"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -13390,7 +13390,7 @@
     "related": [
      {
       "slug": "log-modal-possibility",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "modal-logic",
@@ -13434,7 +13434,7 @@
     "related": [
      {
       "slug": "the-ritual-liminality",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "liminality",
@@ -13482,7 +13482,7 @@
      },
      {
       "slug": "log-paradoxes-self-reference",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "log-godel-incompleteness",
@@ -13566,7 +13566,7 @@
     "related": [
      {
       "slug": "beh-bounded-rationality",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "bounded-rationality",
@@ -13610,7 +13610,7 @@
     "related": [
      {
       "slug": "the-scapegoat-mimetic",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "mimetic-desire",
@@ -13654,7 +13654,7 @@
     "related": [
      {
       "slug": "psy-memory-reconstruction",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "reconstructive-memory",
@@ -13698,7 +13698,7 @@
     "related": [
      {
       "slug": "phi-locke-qualities",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "primary-qualities",
@@ -13742,11 +13742,11 @@
     "related": [
      {
       "slug": "psy-attachment-roots",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "internal-working-model",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -13782,7 +13782,7 @@
     "related": [
      {
       "slug": "psy-attention-filter",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "inattentional-blindness",
@@ -13868,7 +13868,7 @@
     "related": [
      {
       "slug": "psy-self-determination",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "per-motivational-interviewing",
@@ -13952,15 +13952,15 @@
     "related": [
      {
       "slug": "log-paradoxes-self-reference",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "russells-paradox",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "liar-paradox",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "log-godel-incompleteness",
@@ -14092,7 +14092,7 @@
      },
      {
       "slug": "subtext",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "rhe-grice-implicature",
@@ -14132,7 +14132,7 @@
     "related": [
      {
       "slug": "the-absurd",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "phi-camus-absurd",
@@ -14228,7 +14228,7 @@
      },
      {
       "slug": "soc-sociology-of-knowledge",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -14268,7 +14268,7 @@
      },
      {
       "slug": "soc-stereotypes",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "soc-echo-chambers-polarization",
@@ -14444,7 +14444,7 @@
      },
      {
       "slug": "aporia",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "socratic-irony",
@@ -14488,7 +14488,7 @@
      },
      {
       "slug": "socratic-elenchus",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "aporia",
@@ -14533,7 +14533,7 @@
      },
      {
       "slug": "soc-ingroup-outgroup",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "social-identity",
@@ -14574,7 +14574,7 @@
     "related": [
      {
       "slug": "interoception",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "psy-interoception-body",
@@ -14622,7 +14622,7 @@
      },
      {
       "slug": "fuzzy-logic",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "vagueness",
@@ -14801,7 +14801,7 @@
      },
      {
       "slug": "principle-of-charity",
-      "relation": "derived-from"
+      "relation": "influenced-by"
      },
      {
       "slug": "log-strawman",
@@ -14985,7 +14985,7 @@
      },
      {
       "slug": "phi-descartes-doubt",
-      "relation": "derived-from"
+      "relation": "influenced-by"
      }
     ],
     "retrievalPrompt": null
@@ -15597,7 +15597,7 @@
      },
      {
       "slug": "multiple-realizability",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "pom-physicalism-reduction",
@@ -15809,7 +15809,7 @@
      },
      {
       "slug": "true-self",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null
@@ -15893,7 +15893,7 @@
      },
      {
       "slug": "resentment",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "enn-character-passion-fixation",
@@ -15937,7 +15937,7 @@
      },
      {
       "slug": "pride",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "enn-hornevian-social-styles",
@@ -15981,7 +15981,7 @@
      },
      {
       "slug": "vanity",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "enn-character-passion-fixation",
@@ -16114,7 +16114,7 @@
      },
      {
       "slug": "idealized-self",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "horney-trends",
@@ -16199,7 +16199,7 @@
     "related": [
      {
       "slug": "ego",
-      "relation": "contrasts"
+      "relation": "contrasts-with"
      },
      {
       "slug": "shadow",
@@ -16295,7 +16295,7 @@
     "related": [
      {
       "slug": "enn-type3-deceit-image",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "type3",
@@ -16343,7 +16343,7 @@
      },
      {
       "slug": "beh-habit-loops",
-      "relation": "supports"
+      "relation": "related"
      },
      {
       "slug": "attention-economy",
@@ -16427,7 +16427,7 @@
     "related": [
      {
       "slug": "toulmin-model",
-      "relation": "component-of"
+      "relation": "part-of"
      },
      {
       "slug": "rebuttal",
@@ -16524,7 +16524,7 @@
      },
      {
       "slug": "chunking",
-      "relation": "supports"
+      "relation": "related"
      }
     ],
     "retrievalPrompt": null

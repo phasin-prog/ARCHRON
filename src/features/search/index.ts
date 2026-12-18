@@ -7,18 +7,19 @@ import type { ContentEntry } from "@/types/content";
 import type { SearchItem, SearchType } from "./types";
 import { normalizeText } from "./tokenizer";
 
+// ทางลัดไปยังหน้าจริงเท่านั้น (canonical routes - ไม่ชี้ไปเส้นทาง redirect เดิม)
 const SECTIONS: { title: string; href: string; description: string }[] = [
   { title: "คลังความรู้รวม (Library)", href: "/library", description: "กรองตามศาสตร์ ประเภทเนื้อหา หัวข้อ และระดับ" },
+  { title: "บทความ", href: "/library?type=article", description: "บทความที่อธิบายและตีความแนวคิด" },
+  { title: "คลังแนวคิด", href: "/library?type=concept", description: "คำศัพท์และแนวคิดที่เชื่อมโยงกัน" },
+  { title: "พจนานุกรมศัพท์บัญญัติ", href: "/lexicon", description: "ศัพท์บัญญัติ 50 คำ พร้อมเส้นแบ่งกระบวนทัศน์" },
+  { title: "แผนที่ความสัมพันธ์", href: "/constellation", description: "แผนที่แนวคิดและสายความสัมพันธ์" },
   { title: "ศาสตร์วิชา (Disciplines)", href: "/disciplines", description: "สำรวจ 9 แขนงศาสตร์ว่าด้วยมนุษย์" },
-  { title: "ระบบการเรียนรู้ (Learning)", href: "/learning", description: "เส้นทางการเรียนรู้ คอร์ส แบบฝึกหัด และแฟลชการ์ด" },
-  { title: "การเรียนของฉัน (My Learning)", href: "/my-learning", description: "บุ๊กมาร์ก บันทึกส่วนตัว และความก้าวหน้า" },
-  { title: "บทความ", href: "/articles", description: "บทความที่อธิบายและตีความแนวคิด" },
-  { title: "คลังแนวคิด", href: "/concepts", description: "คำศัพท์และแนวคิดที่เชื่อมโยงกัน" },
-  { title: "รากแนวคิด (ตระกูลแนวคิด)", href: "/constellation", description: "สายตระกูลและการสืบทอดแนวคิดจากรากต้นทาง" },
+  { title: "สำนักคิด (Schools)", href: "/schools", description: "ไดเรกทอรีสำนักคิดและนักปราชญ์ผู้ก่อตั้ง" },
+  { title: "ระบบการเรียนรู้ (Learning)", href: "/learning", description: "เส้นทางการเรียนรู้ หลักสูตร และบทเรียน" },
+  { title: "ห้องทดลองจิตใจ (Labs)", href: "/labs", description: "แบบทดสอบปฏิสัมพันธ์เพื่อสังเกตกลไกจิตใจ" },
   { title: "นักคิด", href: "/thinkers", description: "รายชื่อนักคิดและสำนักคิดที่เกี่ยวข้อง" },
-  { title: "เส้นทางการอ่าน / ซีรีส์", href: "/reading-sets", description: "ชุดเนื้อหาที่จัดลำดับการอ่านไว้" },
-  { title: "แหล่งอ้างอิง", href: "/sources", description: "รายการแหล่งอ้างอิงภายในคลัง" },
-  { title: "ทรัพยากรและลิงก์ภายนอก", href: "/external-links", description: "ลิงก์ งานวิจัย และคลังข้อมูลภายนอก" },
+  { title: "ตู้นิรภัยส่วนตัว (Vault)", href: "/vault", description: "บุ๊กมาร์ก บันทึกส่วนตัว และความก้าวหน้าในเครื่อง" },
   { title: "Manifesto", href: "/manifesto", description: "จุดยืนและแนวทางของโครงการ" },
   { title: "คำถามที่พบบ่อย", href: "/faq", description: "คำถามที่พบบ่อยเกี่ยวกับโครงการ วิธีอ่าน ระดับเนื้อหา และการอ้างอิง" },
   { title: "สนับสนุนโครงการ", href: "/support", description: "ช่องทางสนับสนุน ARCHRON" },

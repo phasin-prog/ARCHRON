@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRightIcon } from "@/components/icons";
-import { contentTypeMeta } from "@/lib/content/core/cosmology";
 
 type PageOrderEntry = {
   href: string;
@@ -8,42 +7,21 @@ type PageOrderEntry = {
   icon: string | null;
 };
 
-const COSMOLOGY_ROUTES: Record<string, string> = {
-  "/articles": "article",
-  "/concepts": "concept",
-  "/thinkers": "person",
-  "/reading-sets": "reading-set",
-};
-
-function buildPageOrder(): PageOrderEntry[] {
-  const raw: { href: string; label: string; icon?: string | null }[] = [
-    { href: "/knowledge", label: "คลังความรู้" },
-    { href: "/explore", label: "สำรวจ" },
-    { href: "/discover", label: "ค้นพบ" },
-    { href: "/compare", label: "เปรียบเทียบ" },
-    { href: "/timeline", label: "เส้นเวลา" },
-    { href: "/concepts", label: "คลังแนวคิด" },
-    { href: "/thinkers", label: "นักปราชญ์" },
-    { href: "/articles", label: "บทความ" },
-    { href: "/reading-sets", label: "ซีรีส์" },
-    { href: "/sources", label: "แหล่งอ้างอิง" },
-    { href: "/external-links", label: "ลิงก์ภายนอก" },
-    { href: "/constellation", label: "แผนที่ความรู้" },
-    { href: "/manifesto", label: "ปฏิญญา" },
-    { href: "/support", label: "สนับสนุน" },
-  ];
-
-  return raw.map((entry) => {
-    const ct = COSMOLOGY_ROUTES[entry.href];
-    if (ct) {
-      const meta = contentTypeMeta(ct);
-      return { href: entry.href, label: meta.label, icon: meta.icon };
-    }
-    return { href: entry.href, label: entry.label, icon: entry.icon ?? null };
-  });
-}
-
-export const PAGE_ORDER: PageOrderEntry[] = buildPageOrder();
+// ลำดับหน้าหลักสำหรับ prev/next - เฉพาะเส้นทางจริง (canonical) เรียงตาม 6 hubs และหน้าสำรวจ
+const PAGE_ORDER: PageOrderEntry[] = [
+  { href: "/library", label: "คลังความรู้", icon: null },
+  { href: "/lexicon", label: "พจนานุกรม", icon: null },
+  { href: "/constellation", label: "แผนที่ความรู้", icon: null },
+  { href: "/labs", label: "ห้องทดลอง", icon: null },
+  { href: "/thinkers", label: "นักปราชญ์", icon: null },
+  { href: "/vault", label: "ตู้นิรภัย", icon: null },
+  { href: "/disciplines", label: "แขนงวิชา", icon: null },
+  { href: "/schools", label: "สำนักคิด", icon: null },
+  { href: "/learning", label: "การเรียนรู้", icon: null },
+  { href: "/search", label: "ค้นหา", icon: null },
+  { href: "/manifesto", label: "ปฏิญญา", icon: null },
+  { href: "/support", label: "สนับสนุน", icon: null },
+];
 
 export function PageNav({ current }: { current: string }) {
   const i = PAGE_ORDER.findIndex((p) => p.href === current);

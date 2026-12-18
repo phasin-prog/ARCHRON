@@ -17,19 +17,25 @@ import {
   CloseIcon,
 } from "@/components/icons";
 import { ThemeSwitcher } from "@/components/theme-switcher";
+import { PRIMARY_HUBS } from "@/lib/navigation/site-map";
 
 type IconComponent = React.ComponentType<{ className?: string }>;
-type NavItem = { label: string; href: string; Icon: IconComponent };
+type HubHref = (typeof PRIMARY_HUBS)[number]["href"];
 
-// 6 Primary Hubs (Archron Protokalia Bible Consolidation)
-const HUB_NAV: NavItem[] = [
-  { label: "คลังความรู้", href: "/library", Icon: KnowledgeHubIcon },
-  { label: "พจนานุกรม", href: "/lexicon", Icon: TermIcon },
-  { label: "แผนที่", href: "/constellation", Icon: SynthesisIcon },
-  { label: "ห้องทดลอง", href: "/labs", Icon: MicroLabIcon },
-  { label: "นักปราชญ์", href: "/thinkers", Icon: SchoolIcon },
-  { label: "ตู้นิรภัย", href: "/vault", Icon: LocalVaultIcon },
-];
+const HUB_ICON_BY_HREF: Record<HubHref, IconComponent> = {
+  "/library": KnowledgeHubIcon,
+  "/lexicon": TermIcon,
+  "/constellation": SynthesisIcon,
+  "/labs": MicroLabIcon,
+  "/thinkers": SchoolIcon,
+  "/vault": LocalVaultIcon,
+};
+
+// 6 Primary Hubs - ป้ายและลำดับมาจากแหล่งกลาง src/lib/navigation/site-map.ts
+const HUB_NAV = PRIMARY_HUBS.map((hub) => ({
+  ...hub,
+  Icon: HUB_ICON_BY_HREF[hub.href],
+}));
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);

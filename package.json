@@ -13,7 +13,8 @@
     "test": "playwright test",
     "test:unit": "vitest run",
     "test:unit:watch": "vitest",
-    "build:knowledge": "node scripts/build-knowledge.ts"
+    "build:knowledge": "node scripts/build-knowledge.ts",
+    "audit:content": "node scripts/audit-content.ts"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",

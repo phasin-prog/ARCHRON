@@ -3,6 +3,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { apcaContrast, READING_THEMES } from "@/design-system";
 import { decryptVault, encryptVault } from "@/lib/persistence/vault-crypto";
+import { PRIMARY_HUBS } from "@/lib/navigation/site-map";
 
 const ROOT = process.cwd();
 const read = (rel: string) => fs.readFileSync(path.join(ROOT, rel), "utf8");
@@ -60,15 +61,18 @@ describe("Bible Vol.08/Vol.09 - Zero-API Sovereign Architecture Gate", () => {
     expect(sw).toContain("event.waitUntil(revalidate)");
   });
 
-  it("6 primary Hubs exist and SiteHeader links directly to all 6 Hubs", () => {
+  it("6 primary Hubs exist and SiteHeader/Footer consume the central site map", () => {
     const hubs = ["/library", "/lexicon", "/constellation", "/labs", "/thinkers", "/vault"];
+    expect(PRIMARY_HUBS.map((h) => h.href)).toEqual(hubs);
     for (const hub of hubs) {
       const pagePath = path.join(ROOT, "src", "app", hub.slice(1), "page.tsx");
       expect(fs.existsSync(pagePath), `${hub}/page.tsx`).toBe(true);
     }
     const header = read("src/components/site-header.tsx");
-    for (const hub of hubs) {
-      expect(header, hub).toContain(`href: "${hub}"`);
+    const footer = read("src/components/site-footer.tsx");
+    for (const file of [header, footer]) {
+      expect(file).toContain('from "@/lib/navigation/site-map"');
+      expect(file).toContain("PRIMARY_HUBS.map");
     }
   });
 });

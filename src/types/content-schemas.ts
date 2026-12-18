@@ -60,6 +60,21 @@ export const baseEntryFields = z.object({
   summary: z.string().optional(),
   language: z.enum(["th", "en"]).optional(),
   discipline: z.array(z.string()).optional(),
+  primaryDiscipline: z
+    .enum([
+      "psychology",
+      "philosophy",
+      "psychiatry",
+      "anthropology",
+      "sociology",
+      "behavioral-science",
+      "neuroscience",
+      "logic",
+      "theology",
+    ])
+    .optional(),
+  frameworkFamily: z.string().optional(),
+  publicLexiconIds: z.array(z.string()).optional(),
   topics: z.array(z.string()).optional(),
   readingTime: z.number().optional(),
   featured: z.boolean().optional(),

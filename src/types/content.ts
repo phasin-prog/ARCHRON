@@ -147,10 +147,16 @@ export type ContentEntry = {
 
   // Framework / Theory
   framework?: string;
+  /** ตระกูลกรอบทฤษฎีมาตรฐาน (derive ที่ compile จาก framework) */
+  frameworkFamily?: string;
   mainThinkers?: string[];
   school?: string;
   difficulty?: Difficulty;
   tags?: string[];
+  /** ศาสตร์หลัก (ตัวแรกของ discipline หลังจัดเรียง หรือศาสตร์ประจำซีรีส์) */
+  primaryDiscipline?: PrdDisciplineSlug;
+  /** ลิงก์ไปยังพจนานุกรมศัพท์บัญญัติ 50 คำ (lexicon_web_export.json) */
+  publicLexiconIds?: string[];
 
   // Reading sections
   visualExplanation?: string;

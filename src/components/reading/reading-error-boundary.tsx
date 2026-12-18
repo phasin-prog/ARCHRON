@@ -32,25 +32,25 @@ export class ReadingErrorBoundary extends Component<Props, State> {
       return (
         <div className="mx-auto flex min-h-[50vh] max-w-lg flex-col items-center justify-center px-6 text-center">
           <div className="flex h-14 w-14 items-center justify-center rounded-full border border-warning/30 bg-warning/10">
-            <span className="text-2xl text-warning">!</span>
+            <span className="text-[length:var(--type-h3)] text-warning">!</span>
           </div>
-          <h1 className="mt-6 font-serif text-2xl text-text-heading">
+          <h1 className="mt-6 font-serif text-[length:var(--type-h3)] text-[color:var(--color-ink)]">
             {this.props.fallbackTitle || "เกิดข้อผิดพลาดในการโหลดเนื้อหา"}
           </h1>
-          <p className="mt-3 text-sm leading-ds-body text-text-secondary/70">
+          <p className="mt-3 text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-graphite)]/70">
             ไม่สามารถแสดงเนื้อหาได้ในขณะนี้ อาจเกิดจากปัญหาการเชื่อมต่อ กรุณาลองใหม่ในภายหลัง
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <Link
               href="/"
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 bg-accent px-6 py-2.5 text-sm font-semibold text-text-inverse transition-all hover:brightness-110"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 bg-[var(--color-bronze-dark)] px-6 py-2.5 text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-paper)] transition-all hover:brightness-110"
             >
               กลับหน้าแรก
             </Link>
             <button
               type="button"
               onClick={() => this.setState({ hasError: false, error: null })}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 border border-accent/40 px-6 py-2.5 text-sm text-accent hover:bg-accent/10"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 border border-[var(--color-bronze-dark)]/40 px-6 py-2.5 text-[length:var(--type-body-sm)] text-[color:var(--color-bronze-dark)] hover:bg-[var(--color-bronze-dark)]/10"
             >
               ลองใหม่
             </button>

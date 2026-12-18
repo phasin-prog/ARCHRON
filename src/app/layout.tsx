@@ -108,7 +108,7 @@ export default function RootLayout({
           <style>{`.scroll-reveal{opacity:1!important;transform:none!important}`}</style>
         </noscript>
       </head>
-      <body className="min-h-screen bg-[var(--color-paper)] text-[var(--color-ink)] antialiased">
+      <body className="min-h-screen bg-[var(--color-paper)] text-[color:var(--color-ink)] antialiased">
         <SkipToContent />
         <SiteHeader />
         {children}

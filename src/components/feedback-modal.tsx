@@ -55,7 +55,7 @@ const SEVERITY_CONFIG: Record<
     defaultPrimaryText: "ตกลง",
     bgRingClass: "bg-success/15 border border-success/30",
     textClass: "text-success",
-    btnClass: "bg-success text-text-inverse hover:brightness-110 focus-visible:ring-success",
+    btnClass: "bg-success text-[color:var(--color-paper)] hover:brightness-110 focus-visible:ring-success",
   },
   warning: {
     icon: WarningIcon,
@@ -63,7 +63,7 @@ const SEVERITY_CONFIG: Record<
     defaultPrimaryText: "รับทราบและปิด",
     bgRingClass: "bg-warning/15 border border-warning/30",
     textClass: "text-warning",
-    btnClass: "bg-warning text-text-heading font-bold hover:brightness-110 focus-visible:ring-warning",
+    btnClass: "bg-warning text-[color:var(--color-ink)] font-semibold hover:brightness-110 focus-visible:ring-warning",
   },
   error: {
     icon: ErrorIcon,
@@ -71,15 +71,15 @@ const SEVERITY_CONFIG: Record<
     defaultPrimaryText: "ปิด",
     bgRingClass: "bg-error/15 border border-error/30",
     textClass: "text-error",
-    btnClass: "bg-error text-text-inverse hover:brightness-110 focus-visible:ring-error",
+    btnClass: "bg-error text-[color:var(--color-paper)] hover:brightness-110 focus-visible:ring-error",
   },
   info: {
     icon: InfoIcon,
     defaultTitle: "ข้อมูลและการดำเนินการ",
     defaultPrimaryText: "ตกลง",
-    bgRingClass: "bg-accent/12 border border-accent/25",
-    textClass: "text-accent",
-    btnClass: "bg-accent text-text-inverse hover:brightness-110 focus-visible:ring-accent",
+    bgRingClass: "bg-[var(--color-bronze-dark)]/12 border border-[var(--color-bronze-dark)]/25",
+    textClass: "text-[color:var(--color-bronze-dark)]",
+    btnClass: "bg-[var(--color-bronze-dark)] text-[color:var(--color-paper)] hover:brightness-110 focus-visible:ring-[var(--color-bronze-dark)]",
   },
 };
 
@@ -192,7 +192,7 @@ export function FeedbackModal({
     >
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-black/45 backdrop-blur-[2px] transition-opacity duration-200"
+        className="fixed inset-0 bg-[var(--color-ink)]/45  transition-opacity duration-200"
         onClick={() => {
           if (canClickOutside) onClose();
         }}
@@ -213,7 +213,7 @@ export function FeedbackModal({
           aria-labelledby={titleId}
           aria-describedby={messageId}
           tabIndex={-1}
-          className={`relative z-10 flex max-h-[calc(100vh-3rem)] w-full max-w-[440px] flex-col overflow-hidden rounded-[1.25rem] bg-bg-card shadow-[0_25px_70px_rgba(0,0,0,0.22)] border border-border/80 transition-all duration-200 focus-visible:outline-none ${
+          className={`relative z-10 flex max-h-[calc(100vh-3rem)] w-full max-w-[440px] flex-col overflow-hidden rounded-[var(--radius-lg)] bg-[var(--color-white)]  border border-[var(--color-line)]/80 transition-all duration-200 focus-visible:outline-none ${
             open ? "translate-y-0 scale-100 opacity-100" : "translate-y-4 scale-[0.96] opacity-0"
           } ${className}`}
           onClick={(e) => e.stopPropagation()}
@@ -223,7 +223,7 @@ export function FeedbackModal({
             <button
               type="button"
               onClick={onClose}
-              className="flex size-9 items-center justify-center rounded-xl border-none bg-transparent text-text-secondary transition-colors hover:bg-bg-elevated hover:text-text-heading focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
+              className="flex size-9 items-center justify-center rounded-[var(--radius-lg)] border-none bg-transparent text-[color:var(--color-graphite)] transition-colors hover:bg-[var(--color-paper)] hover:text-[color:var(--color-ink)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/50"
               aria-label="ปิดหน้าต่าง"
             >
               <CloseIcon className="ds-icon" />
@@ -232,22 +232,22 @@ export function FeedbackModal({
 
           {/* Scrollable Content Section */}
           <div className="flex-1 overflow-y-auto overscroll-contain pt-8 pb-6 px-7 sm:px-8 text-center flex flex-col items-center gap-4">
-            <div className={`flex size-14 shrink-0 items-center justify-center rounded-full shadow-sm ${config.bgRingClass}`}>
+            <div className={`flex size-14 shrink-0 items-center justify-center rounded-full  ${config.bgRingClass}`}>
               <IconComponent className={`size-7 ${config.textClass}`} />
             </div>
 
             <div className="space-y-2 max-w-full">
-              <h2 id={titleId} className="font-heading text-xl font-bold text-text-heading leading-ds-heading">
+              <h2 id={titleId} className="font-serif text-[length:var(--type-h4)] font-semibold text-[color:var(--color-ink)] leading-ds-heading">
                 {displayTitle}
               </h2>
-              <div id={messageId} className="font-body text-sm text-text-secondary leading-ds-body-sm">
+              <div id={messageId} className="font-serif text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)] leading-ds-body-sm">
                 {message}
               </div>
             </div>
           </div>
 
           {/* Actions Section */}
-          <div className="shrink-0 px-7 pb-7 pt-2 flex flex-col sm:flex-row-reverse items-center justify-center gap-3 bg-bg-card border-t border-border/40">
+          <div className="shrink-0 px-7 pb-7 pt-2 flex flex-col sm:flex-row-reverse items-center justify-center gap-3 bg-[var(--color-white)] border-t border-[var(--color-line)]/40">
             <button
               ref={primaryBtnRef}
               type="button"
@@ -255,7 +255,7 @@ export function FeedbackModal({
                 if (onPrimaryAction) onPrimaryAction();
                 else onClose();
               }}
-              className={`w-full sm:w-auto min-w-[120px] inline-flex items-center justify-center rounded-xl px-6 py-2.5 font-ui text-sm font-semibold shadow-sm transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${config.btnClass}`}
+              className={`w-full sm:w-auto min-w-[120px] inline-flex items-center justify-center rounded-[var(--radius-lg)] px-6 py-2.5 font-sans text-[length:var(--type-body-sm)] font-semibold  transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${config.btnClass}`}
             >
               {primaryText}
             </button>
@@ -267,7 +267,7 @@ export function FeedbackModal({
                   if (onSecondaryAction) onSecondaryAction();
                   else onClose();
                 }}
-                className="w-full sm:w-auto min-w-[100px] inline-flex items-center justify-center rounded-xl border border-border px-5 py-2.5 font-ui text-sm font-medium text-text-secondary transition-colors hover:bg-bg-elevated hover:text-text-heading active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-border"
+                className="w-full sm:w-auto min-w-[100px] inline-flex items-center justify-center rounded-[var(--radius-lg)] border border-[var(--color-line)] px-5 py-2.5 font-sans text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)] transition-colors hover:bg-[var(--color-paper)] hover:text-[color:var(--color-ink)] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-line)]"
               >
                 {secondaryActionText || "ยกเลิก"}
               </button>
@@ -276,7 +276,7 @@ export function FeedbackModal({
 
           {/* Custom Footer Option */}
           {footer && (
-            <div className="shrink-0 w-full px-7 pb-6 pt-3 border-t border-border/60 text-left text-sm text-text-secondary bg-bg-card">
+            <div className="shrink-0 w-full px-7 pb-6 pt-3 border-t border-[var(--color-line)]/60 text-left text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)] bg-[var(--color-white)]">
               {footer}
             </div>
           )}

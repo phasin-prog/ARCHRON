@@ -40,19 +40,19 @@ export function SealDetailModal({ seal, earnedAt, onClose }: SealDetailModalProp
     <Modal open={!!seal} onClose={onClose} title={seal.nameThai}>
       <div className="flex flex-col items-center text-center">
         <SealIcon seal={seal} size={120} />
-        <p className="mt-2 text-sm text-text-secondary">{seal.name}</p>
-        <div className="mt-4 w-full border-t border-border" />
-        <p className="mt-4 text-sm text-text-secondary">
+        <p className="mt-2 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">{seal.name}</p>
+        <div className="mt-4 w-full border-t border-[var(--color-line)]" />
+        <p className="mt-4 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">
           {colorName} · Level {seal.level} {levelLabel && `· ${levelLabel}`}
         </p>
-        <p className="mt-4 font-serif text-sm leading-ds-body text-text-body">
+        <p className="mt-4 font-serif text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]">
           {seal.description}
         </p>
-        <p className="mt-2 text-xs text-text-secondary">
+        <p className="mt-2 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
           เงื่อนไข: {seal.requirement}
         </p>
         {earnedAt && (
-          <p className="mt-4 text-xs text-text-secondary">
+          <p className="mt-4 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
             ได้รับเมื่อ {earnedAt.toLocaleDateString("th-TH")}
           </p>
         )}
@@ -61,7 +61,7 @@ export function SealDetailModal({ seal, earnedAt, onClose }: SealDetailModalProp
         <button
           type="button"
           onClick={onClose}
-          className="rounded-lg border border-border bg-bg px-6 py-2.5 text-sm text-text-heading transition-colors hover:border-accent hover:text-accent"
+          className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] px-6 py-2.5 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)]"
         >
           ปิด
         </button>

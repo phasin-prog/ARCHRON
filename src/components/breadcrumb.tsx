@@ -42,23 +42,23 @@ export function Breadcrumb({ items, className = "" }: BreadcrumbProps) {
       {/* Visual breadcrumb */}
       <nav
         aria-label="เส้นทางนำทาง"
-        className={`flex flex-wrap items-center gap-x-1 gap-y-0.5 text-xs text-text-secondary ${className}`}
+        className={`flex flex-wrap items-center gap-x-1 gap-y-0.5 text-[length:var(--type-caption)] text-[color:var(--color-graphite)] ${className}`}
       >
         {items.map((item, i) => (
           <span key={i} className="flex min-w-0 items-center gap-1">
             {i > 0 ? (
-              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-text-secondary/50" />
+              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-[color:var(--color-graphite)]/50" />
             ) : null}
             {item.href ? (
               <Link
                 href={item.href}
-                className="rounded px-1.5 py-1 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:text-accent focus-visible:outline-none"
+                className="rounded px-1.5 py-1 transition-colors hover:text-[color:var(--color-bronze-dark)] focus-visible:ring-1 focus-visible:ring-[var(--color-bronze-dark)]/60 focus-visible:text-[color:var(--color-bronze-dark)] focus-visible:outline-none"
               >
                 {item.label}
               </Link>
             ) : (
               <span
-                className={`rounded px-1.5 py-1 text-text-body ${i === items.length - 1 ? "max-w-[14rem] truncate sm:max-w-[24rem]" : ""}`}
+                className={`rounded px-1.5 py-1 text-[color:var(--color-ink)] ${i === items.length - 1 ? "max-w-[14rem] truncate sm:max-w-[24rem]" : ""}`}
               >
                 {item.label}
               </span>

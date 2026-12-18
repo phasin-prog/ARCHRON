@@ -88,7 +88,7 @@ function HomeSearch({ publishedSlugs }: { publishedSlugs: string[] }) {
 
   return (
     <form action="/search" method="get" className="relative" role="combobox" aria-expanded={showDropdown} aria-haspopup="listbox" aria-controls="home-search-listbox">
-      <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-[var(--color-stone)]" />
+      <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-[color:var(--color-stone)]" />
       <input
         ref={inputRef}
         type="search"
@@ -161,18 +161,18 @@ const SearchSuggestions = memo(function SearchSuggestions({
                       {it.thaiTitle || it.title}
                     </span>
                     {it.badge ? (
-                      <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/50">
+                      <span className="shrink-0 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/50">
                         {it.badge}
                       </span>
                     ) : null}
                   </div>
                   {it.description ? (
-                    <p className="mt-0.5 truncate text-xs text-text-secondary/60">
+                    <p className="mt-0.5 truncate text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60">
                       {it.description}
                     </p>
                   ) : null}
                 </div>
-                <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/40">
+                <span className="shrink-0 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/40">
                   {it.external ? "ภายนอก" : "→"}
                 </span>
               </button>
@@ -180,20 +180,20 @@ const SearchSuggestions = memo(function SearchSuggestions({
           ))}
         </ul>
       ) : (
-        <div className="px-4 py-6 text-center text-sm text-text-secondary/60">
+        <div className="px-4 py-6 text-center text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
           ไม่พบผลลัพธ์สำหรับ &ldquo;{query}&rdquo;
         </div>
       )}
-      <div className="flex items-center justify-between border-t border-accent/10 px-4 py-1.5 text-[length:var(--type-micro)] text-text-secondary/45">
+      <div className="flex items-center justify-between border-t border-[var(--color-bronze-dark)]/10 px-4 py-1.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/45">
         <span>
-          <kbd className="mr-1 rounded border border-border/40 px-1 py-0.5">↑↓</kbd>
+          <kbd className="mr-1 rounded border border-[var(--color-line)]/40 px-1 py-0.5">↑↓</kbd>
           นำทาง{" "}
-          <kbd className="ml-1 rounded border border-border/40 px-1 py-0.5">↵</kbd>
+          <kbd className="ml-1 rounded border border-[var(--color-line)]/40 px-1 py-0.5">↵</kbd>
           เปิด
         </span>
         <button
           type="submit"
-          className="text-accent hover:underline focus-visible:outline-none"
+          className="text-[color:var(--color-bronze-dark)] hover:underline focus-visible:outline-none"
         >
           ค้นหาทั้งหมด →
         </button>

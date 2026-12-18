@@ -145,6 +145,13 @@
   --focus-ring-color: var(--color-bronze-dark);
   --focus-ring-width: 2px;
   --focus-ring-offset: 2px;
+
+  /* ---- Layering (Z-index) Scale ---- */
+  --z-base: 0;
+  --z-sticky: 40;
+  --z-overlay: 60;
+  --z-popup: 70;
+  --z-toast: 80;
 }
 
 /* ---- Tablet Breakpoint (640px-1023px) ---- */

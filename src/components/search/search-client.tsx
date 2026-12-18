@@ -24,15 +24,15 @@ const SearchBar = memo(function SearchBar({
 }) {
   return (
     <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-3">
-      <div className="flex flex-1 items-center gap-3 rounded-xl border border-border bg-bg-card px-5 py-3.5 shadow-sm transition-all duration-300 focus-within:border-accent/30 focus-within:shadow-md focus-within:ring-1 focus-within:ring-accent/20">
-        <SearchIcon className="ds-icon text-accent" />
+      <div className="flex flex-1 items-center gap-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] px-5 py-3.5  transition-all duration-300 focus-within:border-[var(--color-bronze-dark)]/30  focus-within:ring-1 focus-within:ring-[var(--color-bronze-dark)]/20">
+        <SearchIcon className="ds-icon text-[color:var(--color-bronze-dark)]" />
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           onKeyDown={(e) => { if (e.key === "Enter") onSubmit(); }}
           placeholder="ค้นหาแนวคิด บทความ ทรัพยากร หรือหน้า..."
           aria-label="ค้นหา"
-          className="w-full bg-transparent text-lg font-ui text-text-heading placeholder:text-text-secondary/50 focus-visible:outline-none"
+          className="w-full bg-transparent text-[length:var(--type-body-lg)] font-sans text-[color:var(--color-ink)] placeholder:text-[color:var(--color-graphite)]/50 focus-visible:outline-none"
         />
         {query ? (
           <div className="animate-in fade-in zoom-in-90 duration-200">
@@ -40,7 +40,7 @@ const SearchBar = memo(function SearchBar({
               type="button"
               onClick={clear}
               aria-label="ล้างคำค้น"
-              className="rounded-md p-1 text-text-secondary/60 transition-colors hover:text-text-heading hover:bg-bg-card focus-visible:ring-2 focus-visible:ring-accent/40 focus-visible:outline-none"
+              className="rounded-[var(--radius-md)] p-1 text-[color:var(--color-graphite)]/60 transition-colors hover:text-[color:var(--color-ink)] hover:bg-[var(--color-white)] focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/40 focus-visible:outline-none"
             >
               <CloseIcon className="ds-icon" />
             </button>
@@ -50,7 +50,7 @@ const SearchBar = memo(function SearchBar({
       <button
         type="button"
         onClick={onSubmit}
-        className="shrink-0 rounded-xl bg-accent px-6 py-3.5 text-sm font-semibold text-text-inverse shadow-sm transition-all duration-200 hover:bg-accent/90 hover:shadow-md active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-accent/40 focus-visible:outline-none"
+        className="shrink-0 rounded-[var(--radius-lg)] bg-[var(--color-bronze-dark)] px-6 py-3.5 text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-paper)]  transition-all duration-200 hover:bg-[var(--color-bronze-dark)]/90  active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/40 focus-visible:outline-none"
       >
         ค้นหา
       </button>
@@ -66,10 +66,10 @@ const TypeFilters = memo(function TypeFilters({
   setActiveType: (v: string) => void;
 }) {
   const chip = (on: boolean) =>
-    `rounded-full border px-3.5 py-1.5 text-xs font-ui transition-all duration-200 ${
+    `rounded-full border px-3.5 py-1.5 text-[length:var(--type-caption)] font-sans transition-all duration-200 ${
       on
-        ? "border-accent/40 bg-accent-subtle text-accent shadow-sm"
-        : "border-border/60 bg-transparent text-text-secondary hover:border-text-heading/20 hover:bg-bg-elevated hover:text-text-heading"
+        ? "border-[var(--color-bronze-dark)]/40 bg-[var(--color-bronze)]/15 text-[color:var(--color-bronze-dark)] "
+        : "border-[var(--color-line)]/60 bg-transparent text-[color:var(--color-graphite)] hover:border-[var(--color-ink)]/20 hover:bg-[var(--color-paper)] hover:text-[color:var(--color-ink)]"
     } active:scale-[0.97]`;
 
   return (
@@ -108,7 +108,7 @@ const SearchResults = memo(function SearchResults({
     <div className="mt-8">
       {!searchQuery ? (
         <div className="py-8 text-center">
-          <p className="text-sm text-text-secondary/50 mb-4">
+          <p className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/50 mb-4">
             พิมพ์คำค้นด้านบนเพื่อค้นทั่วทั้งคลังความรู้
           </p>
           <div className="flex flex-wrap gap-2 justify-center">
@@ -117,7 +117,7 @@ const SearchResults = memo(function SearchResults({
                 key={s}
                 type="button"
                 onClick={() => setQuery(s)}
-                className="rounded-full border border-border/40 px-3 py-1 text-xs text-text-secondary/60 transition-colors duration-200 hover:bg-accent/8 hover:text-accent hover:border-accent/20"
+                className="rounded-full border border-[var(--color-line)]/40 px-3 py-1 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60 transition-colors duration-200 hover:bg-[var(--color-bronze-dark)]/8 hover:text-[color:var(--color-bronze-dark)] hover:border-[var(--color-bronze-dark)]/20"
               >
                 {s}
               </button>
@@ -126,50 +126,50 @@ const SearchResults = memo(function SearchResults({
         </div>
       ) : result.total === 0 ? (
         <div className="py-8 text-center">
-          <p className="text-sm text-text-secondary/60 mb-4">ไม่พบผลลัพธ์สำหรับ &ldquo;{searchQuery.trim()}&rdquo;</p>
-          <p className="text-xs text-text-secondary/45">ลองใช้คำค้นอื่น หรือตรวจสอบการสะกด</p>
+          <p className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60 mb-4">ไม่พบผลลัพธ์สำหรับ &ldquo;{searchQuery.trim()}&rdquo;</p>
+          <p className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/45">ลองใช้คำค้นอื่น หรือตรวจสอบการสะกด</p>
         </div>
       ) : (
         <>
-          <p className="mb-6 text-xs text-text-secondary/50">พบ {result.total} รายการ</p>
+          <p className="mb-6 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/50">พบ {result.total} รายการ</p>
           <div className="space-y-9">
             {result.groups.map((g) => (
               <section key={g.type}>
                 <div className="mb-4 flex items-center gap-3">
-                  <h2 className="text-xs font-semibold tracking-[0.05em] text-accent/70 whitespace-nowrap">
+                  <h2 className="text-[length:var(--type-caption)] font-semibold tracking-[0.05em] text-[color:var(--color-bronze-dark)]/70 whitespace-nowrap">
                     {g.label} · {g.items.length}
                   </h2>
-                  <span className="h-px flex-1 bg-accent/10" />
+                  <span className="h-px flex-1 bg-[var(--color-bronze-dark)]/10" />
                 </div>
                 <div className="space-y-3">
                   {g.items.map(({ item: it }) => {
                     const inner = (
                       <>
                         <div className="flex items-center gap-2">
-                          <span className="font-heading text-[length:var(--type-body)] text-text-heading group-hover:text-accent">
+                          <span className="font-serif text-[length:var(--type-body)] text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
                             {it.thaiTitle || it.title}
                           </span>
                           {it.thaiTitle && it.thaiTitle !== it.title ? (
-                            <span className="ml-2 text-xs text-text-secondary/45">{it.title}</span>
+                            <span className="ml-2 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/45">{it.title}</span>
                           ) : null}
                           {it.external ? (
-                            <ExternalLinkIcon className="ds-icon ds-icon-xs text-text-secondary/55" />
+                            <ExternalLinkIcon className="ds-icon ds-icon-xs text-[color:var(--color-graphite)]/55" />
                           ) : null}
                         </div>
                         {it.description ? (
-                          <p className="mt-1.5 line-clamp-2 text-sm leading-ds-body text-text-body/70">
+                          <p className="mt-1.5 line-clamp-2 text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]/70">
                             {it.description}
                           </p>
                         ) : null}
                         {it.badge ? (
-                          <span className="mt-2.5 inline-flex text-[length:var(--type-micro)] px-1.5 py-0.5 rounded-md bg-accent/5 text-accent/70">
+                          <span className="mt-2.5 inline-flex text-[length:var(--type-micro)] px-1.5 py-0.5 rounded-[var(--radius-md)] bg-[var(--color-bronze-dark)]/5 text-[color:var(--color-bronze-dark)]/70">
                             {it.badge}
                           </span>
                         ) : null}
                       </>
                     );
                     const cls =
-                      "group block rounded-lg border border-border/50 bg-bg-card/60 px-5 py-4 transition-all duration-200 hover:border-accent/20 hover:shadow-sm hover:-translate-y-0.5 hover:bg-accent/[0.03]";
+                      "group block rounded-[var(--radius-md)] border border-[var(--color-line)]/50 bg-[var(--color-white)]/60 px-5 py-4 transition-all duration-200 hover:border-[var(--color-bronze-dark)]/20  hover:-translate-y-0.5 hover:bg-[var(--color-bronze-dark)]/[0.03]";
                     return (
                       <div key={it.id}>
                         {it.external ? (

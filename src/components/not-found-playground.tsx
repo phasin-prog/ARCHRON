@@ -14,8 +14,8 @@ const SHAPES: Shape[] = ["circle", "square", "diamond"];
 
 function ShapeGlyph({ shape, filled }: { shape: Shape; filled: boolean }) {
   const cls = filled ? "bg-[var(--color-ink)]" : "border-2 border-[var(--color-ink)] bg-transparent";
-  if (shape === "square") return <span aria-hidden="true" className={`block h-5 w-5 rounded-[3px] ${cls}`} />;
-  if (shape === "diamond") return <span aria-hidden="true" className={`block h-5 w-5 rotate-45 rounded-[3px] ${cls}`} />;
+  if (shape === "square") return <span aria-hidden="true" className={`block h-5 w-5 rounded-[var(--radius-md)] ${cls}`} />;
+  if (shape === "diamond") return <span aria-hidden="true" className={`block h-5 w-5 rotate-45 rounded-[var(--radius-md)] ${cls}`} />;
   return <span aria-hidden="true" className={`block h-5 w-5 rounded-full ${cls}`} />;
 }
 

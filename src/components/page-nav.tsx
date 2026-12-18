@@ -30,23 +30,23 @@ export function PageNav({ current }: { current: string }) {
 
   return (
     <nav className="tpl-reference mt-20" aria-label="นำทางระหว่างหน้า">
-      <div className="grid grid-cols-1 items-center gap-4 border-t border-text-heading/10 pt-8 text-sm sm:grid-cols-3">
+      <div className="grid grid-cols-1 items-center gap-4 border-t border-[var(--color-ink)]/10 pt-8 text-[length:var(--type-body-sm)] sm:grid-cols-3">
         <div>
           {prev ? (
-            <Link href={prev.href} className="inline-flex items-center gap-2 text-text-body transition-colors hover:text-accent">
+            <Link href={prev.href} className="inline-flex items-center gap-2 text-[color:var(--color-ink)] transition-colors hover:text-[color:var(--color-bronze-dark)]">
               <ArrowRightIcon className="ds-icon ds-icon-sm rotate-180" />
               {prev.label}
             </Link>
           ) : null}
         </div>
         <div className="text-center">
-          <Link href="/" className="text-text-secondary transition-colors hover:text-accent">
+          <Link href="/" className="text-[color:var(--color-graphite)] transition-colors hover:text-[color:var(--color-bronze-dark)]">
             กลับหน้าแรก
           </Link>
         </div>
         <div className="flex justify-end">
           {next ? (
-            <Link href={next.href} className="inline-flex items-center gap-2 text-text-body transition-colors hover:text-accent">
+            <Link href={next.href} className="inline-flex items-center gap-2 text-[color:var(--color-ink)] transition-colors hover:text-[color:var(--color-bronze-dark)]">
               {next.label}
               <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </Link>

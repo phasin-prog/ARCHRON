@@ -38,27 +38,27 @@ export default async function ConstellationPage({
         {/* Fallback (no-JS / a11y) */}
         <noscript>
           <div className="mt-10 space-y-6">
-            <p className="text-sm text-text-secondary">
+            <p className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">
               ตระกูลแนวคิดในคลัง (โหมดไม่มี JavaScript):
             </p>
             {CONCEPT_FAMILIES.map((fam) => (
               <div key={fam.id} className="space-y-2">
-                <h2 className="font-serif text-xl text-text-heading">{fam.name}</h2>
-                <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+                <h2 className="font-serif text-[length:var(--type-h4)] text-[color:var(--color-ink)]">{fam.name}</h2>
+                <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[length:var(--type-body-sm)]">
                   <li>
-                    <Link href={fam.root.href} className="font-semibold text-accent">
+                    <Link href={fam.root.href} className="font-semibold text-[color:var(--color-bronze-dark)]">
                       {fam.root.title} ({fam.root.thai})
                     </Link>
                   </li>
                   {fam.branches.flatMap((br) => [
                     <li key={br.slug}>
-                      <Link href={br.href} className="text-text-body hover:text-accent">
+                      <Link href={br.href} className="text-[color:var(--color-ink)] hover:text-[color:var(--color-bronze-dark)]">
                         {br.title}
                       </Link>
                     </li>,
                     ...br.children.map((ch) => (
                       <li key={ch.slug}>
-                        <Link href={ch.href} className="text-text-secondary hover:text-accent">
+                        <Link href={ch.href} className="text-[color:var(--color-graphite)] hover:text-[color:var(--color-bronze-dark)]">
                           {ch.title}
                         </Link>
                       </li>

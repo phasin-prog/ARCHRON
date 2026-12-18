@@ -21,22 +21,22 @@ const ThinkerCard = memo(function ThinkerCard({ t }: { t: ThinkerWithSchool }) {
   return (
     <Link
       href={`/thinkers/${thinkerSlug}`}
-      className="thinker-card archron-card group relative flex flex-col justify-between overflow-hidden p-6 transition duration-300 ease-out hover:-translate-y-0.5 hover:border-accent/45 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
+      className="thinker-card archron-card group relative flex flex-col justify-between overflow-hidden p-6 transition duration-300 ease-out hover:-translate-y-0.5 hover:border-[var(--color-bronze-dark)]/45 focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)] focus-visible:outline-none"
       style={{ "--thinker-accent": meta.accent } as React.CSSProperties}
     >
       <div>
-        <h2 className="font-serif text-2xl font-bold leading-ds-heading text-text-heading transition-colors group-hover:text-accent">
+        <h2 className="font-serif text-[length:var(--type-h3)] font-semibold leading-ds-heading text-[color:var(--color-ink)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]">
           {t.nameTh}
         </h2>
-        <div className="mt-1 flex items-center gap-2 text-xs font-mono text-text-secondary/55">
+        <div className="mt-1 flex items-center gap-2 text-[length:var(--type-caption)] font-mono text-[color:var(--color-graphite)]/55">
           <span>{t.nameEn}</span>
           <span aria-hidden>·</span>
           <span>{t.era}</span>
         </div>
-        <p className="mt-2.5 text-xs">
-          <span className="text-text-secondary">สำนักคิด </span>
+        <p className="mt-2.5 text-[length:var(--type-caption)]">
+          <span className="text-[color:var(--color-graphite)]">สำนักคิด </span>
           <span
-            className="font-medium transition-colors group-hover:text-accent/80"
+            className="font-medium transition-colors group-hover:text-[color:var(--color-bronze-dark)]/80"
             style={{ color: meta.accent }}
           >
             {t.schoolNameTh}
@@ -44,7 +44,7 @@ const ThinkerCard = memo(function ThinkerCard({ t }: { t: ThinkerWithSchool }) {
         </p>
         {t.quote ? (
           <blockquote
-            className="mt-4 rounded-r-sm border-l-2 pl-3 text-sm italic leading-ds-body-sm text-text-secondary/80 line-clamp-3"
+            className="mt-4 rounded-r-sm border-l-2 pl-3 text-[length:var(--type-body-sm)] italic leading-ds-body-sm text-[color:var(--color-graphite)]/80 line-clamp-3"
             style={{
               borderLeftColor: `color-mix(in srgb, ${meta.accent} 50%, transparent)`,
               background: `linear-gradient(90deg, color-mix(in srgb, ${meta.accent} 6%, transparent) 0%, transparent 100%)`,
@@ -58,28 +58,28 @@ const ThinkerCard = memo(function ThinkerCard({ t }: { t: ThinkerWithSchool }) {
             {t.masterpieces.slice(0, 2).map((m) => (
               <span
                 key={m}
-                className="inline-flex items-center gap-1 rounded-full bg-text-heading/[0.04] px-2.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary/70 border border-border/15"
+                className="inline-flex items-center gap-1 rounded-full bg-[var(--color-ink)]/[0.04] px-2.5 py-0.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/70 border border-[var(--color-line)]/15"
               >
                 {m}
               </span>
             ))}
             {t.masterpieces.length > 2 ? (
-              <span className="inline-flex items-center rounded-full bg-text-heading/[0.04] px-2 py-0.5 text-[length:var(--type-micro)] text-text-secondary font-mono">
+              <span className="inline-flex items-center rounded-full bg-[var(--color-ink)]/[0.04] px-2 py-0.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)] font-mono">
                 +{t.masterpieces.length - 2}
               </span>
             ) : null}
           </div>
         ) : null}
       </div>
-      <div className="mt-6 flex items-center justify-between border-t border-border/15 pt-4">
+      <div className="mt-6 flex items-center justify-between border-t border-[var(--color-line)]/15 pt-4">
         <span
-          className="flex items-center gap-1 text-xs font-semibold group-hover:gap-2"
+          className="flex items-center gap-1 text-[length:var(--type-caption)] font-semibold group-hover:gap-2"
           style={{ color: meta.accent }}
         >
           ดูข้อมูลนักคิด
           <ArrowRightIcon className="ds-icon ds-icon-sm" />
         </span>
-        <span className="text-[length:var(--type-micro)] font-mono text-text-secondary">นักคิด</span>
+        <span className="text-[length:var(--type-micro)] font-mono text-[color:var(--color-graphite)]">นักคิด</span>
       </div>
     </Link>
   );
@@ -165,12 +165,12 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
         type="button"
         disabled={!has}
         onClick={() => { setLetter(on ? null : ch); setPage(1); }}
-        className={`flex h-7 min-w-7 items-center justify-center rounded px-1 text-xs transition-colors ${
+        className={`flex h-7 min-w-7 items-center justify-center rounded px-1 text-[length:var(--type-caption)] transition-colors ${
           on
-            ? "bg-accent/15 text-accent"
+            ? "bg-[var(--color-bronze-dark)]/15 text-[color:var(--color-bronze-dark)]"
             : has
-              ? "text-text-secondary hover:bg-text-heading/5 hover:text-accent"
-              : "cursor-default text-text-secondary/20"
+              ? "text-[color:var(--color-graphite)] hover:bg-[var(--color-ink)]/5 hover:text-[color:var(--color-bronze-dark)]"
+              : "cursor-default text-[color:var(--color-graphite)]/20"
         }`}
       >
         {ch}
@@ -188,29 +188,29 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
         ].map((st) => (
           <div
             key={st.l}
-            className="flex items-baseline gap-2 rounded-lg border border-text-heading/12 bg-bg-card/40 px-4 py-2.5"
+            className="flex items-baseline gap-2 rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/40 px-4 py-2.5"
           >
-            <span className="font-serif text-2xl font-bold text-accent">{st.n}</span>
-            <span className="text-xs text-text-secondary/60">{st.l}</span>
+            <span className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-bronze-dark)]">{st.n}</span>
+            <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60">{st.l}</span>
           </div>
         ))}
       </div>
 
-      <div className="flex items-center gap-3 rounded-md border border-text-heading/12 bg-bg-card/60 px-4 py-3 focus-within:border-accent/40">
-        <SearchIcon className="ds-icon text-accent" />
+      <div className="flex items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-4 py-3 focus-within:border-[var(--color-bronze-dark)]/40">
+        <SearchIcon className="ds-icon text-[color:var(--color-bronze-dark)]" />
         <input
           value={query}
           onChange={(e) => startTransition(() => { setQuery(e.target.value); setPage(1); })}
             placeholder="ค้นหาชื่อนักคิด คำพูด ผลงาน หรือสำนักคิด..."
           aria-label="ค้นหา"
-          className="w-full bg-transparent text-base text-text-heading placeholder:text-text-secondary/55 focus-visible:ring-2 focus-visible:ring-accent/30 focus:outline-none"
+          className="w-full bg-transparent text-[length:var(--type-body)] text-[color:var(--color-ink)] placeholder:text-[color:var(--color-graphite)]/55 focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/30 focus:outline-none"
         />
         {query ? (
           <button
             type="button"
             onClick={() => setQuery("")}
             aria-label="ล้างคำค้น"
-            className="text-text-secondary/60 transition-colors hover:text-text-heading"
+            className="text-[color:var(--color-graphite)]/60 transition-colors hover:text-[color:var(--color-ink)]"
           >
             <CloseIcon className="ds-icon" />
           </button>
@@ -218,14 +218,14 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
       </div>
 
       <div className="flex flex-wrap items-center gap-2">
-        <span className="text-xs text-text-secondary/70 mr-2">ศาสตร์วิชา:</span>
+        <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/70 mr-2">ศาสตร์วิชา:</span>
         <button
           type="button"
           onClick={() => { setSelectedField("all"); setPage(1); }}
-          className={`inline-flex items-center rounded-full text-[length:var(--type-micro)] font-semibold leading-ds-heading bg-accent/10 text-accent px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
+          className={`inline-flex items-center rounded-full text-[length:var(--type-micro)] font-semibold leading-ds-heading bg-[var(--color-bronze-dark)]/10 text-[color:var(--color-bronze-dark)] px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
              selectedField === "all"
-               ? "border border-accent/40 bg-accent/15 text-accent font-semibold"
-               : "border border-transparent bg-text-heading/5 text-text-secondary/70 hover:text-text-body"
+               ? "border border-[var(--color-bronze-dark)]/40 bg-[var(--color-bronze-dark)]/15 text-[color:var(--color-bronze-dark)] font-semibold"
+               : "border border-transparent bg-[var(--color-ink)]/5 text-[color:var(--color-graphite)]/70 hover:text-[color:var(--color-ink)]"
            }`}
         >
           ทั้งหมด
@@ -243,10 +243,10 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
                 backgroundColor: on ? `${meta.accent}24` : undefined,
                 color: on ? meta.accent : undefined,
               }}
-              className={`inline-flex items-center rounded-full text-[length:var(--type-micro)] font-semibold leading-ds-heading bg-accent/10 text-accent px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
+              className={`inline-flex items-center rounded-full text-[length:var(--type-micro)] font-semibold leading-ds-heading bg-[var(--color-bronze-dark)]/10 text-[color:var(--color-bronze-dark)] px-3 py-1.5 cursor-pointer transition-colors duration-200 ${
                  on
                    ? "border font-semibold"
-                   : "border border-transparent bg-text-heading/5 text-text-secondary/70 hover:text-text-body"
+                   : "border border-transparent bg-[var(--color-ink)]/5 text-[color:var(--color-graphite)]/70 hover:text-[color:var(--color-ink)]"
                }`}
             >
               {meta.label}
@@ -255,24 +255,24 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
         })}
       </div>
 
-      <div className="flex flex-wrap items-center gap-1 border-t border-border/20 pt-4">
+      <div className="flex flex-wrap items-center gap-1 border-t border-[var(--color-line)]/20 pt-4">
         <button
           type="button"
           onClick={() => { setLetter(null); setPage(1); }}
-          className={`mr-1 rounded px-2.5 py-1 text-xs transition-colors ${
+          className={`mr-1 rounded px-2.5 py-1 text-[length:var(--type-caption)] transition-colors ${
             letter === null
-              ? "bg-accent/15 text-accent"
-              : "text-text-secondary hover:text-accent"
+              ? "bg-[var(--color-bronze-dark)]/15 text-[color:var(--color-bronze-dark)]"
+              : "text-[color:var(--color-graphite)] hover:text-[color:var(--color-bronze-dark)]"
           }`}
         >
           อักษรทั้งหมด
         </button>
         {THAI_LETTERS.map((ch) => letterBtn(ch))}
-        <span className="mx-1 h-4 w-px bg-text-heading/8" />
+        <span className="mx-1 h-4 w-px bg-[var(--color-ink)]/8" />
         {EN_LETTERS.map((ch) => letterBtn(ch))}
       </div>
 
-      <div className="flex items-center justify-between text-xs text-text-secondary/60">
+      <div className="flex items-center justify-between text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60">
         <p>พบทั้งหมด {filtered.length} นักคิด</p>
         {totalPages > 1 && (
           <p>หน้า {safePage} จาก {totalPages}</p>
@@ -281,7 +281,7 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
 
       <div>
         {filtered.length === 0 ? (
-          <p className="rounded-md border border-text-heading/10 bg-bg-card/40 p-8 text-center text-sm text-text-secondary/60">
+          <p className="rounded-[var(--radius-md)] border border-[var(--color-ink)]/10 bg-[var(--color-white)]/40 p-8 text-center text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
             ไม่พบนักคิดที่ตรงกับคำค้นหาหรือตัวกรอง
           </p>
         ) : (
@@ -299,19 +299,19 @@ export function ThinkersHub({ thinkers }: { thinkers: ThinkerWithSchool[] }) {
             type="button"
             disabled={safePage === 1}
             onClick={() => { setPage((p) => Math.max(1, p - 1)); window.scrollTo({ top: 0, behavior: "smooth" }); }}
-            className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
+            className="flex items-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line)]/30 bg-[var(--color-white)]/40 px-3 py-2 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] hover:border-[var(--color-bronze-dark)]/40 hover:text-[color:var(--color-bronze-dark)] disabled:opacity-30 disabled:hover:border-[var(--color-line)]/30 disabled:hover:text-[color:var(--color-ink)]"
           >
             <ArrowRightIcon className="ds-icon ds-icon-sm" style={{ transform: "rotate(180deg)" }} />
             ก่อนหน้า
           </button>
-          <span className="text-sm text-text-secondary/60">
+          <span className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
             {safePage} / {totalPages}
           </span>
           <button
             type="button"
             disabled={safePage === totalPages}
             onClick={() => { setPage((p) => Math.min(totalPages, p + 1)); window.scrollTo({ top: 0, behavior: "smooth" }); }}
-            className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
+            className="flex items-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line)]/30 bg-[var(--color-white)]/40 px-3 py-2 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] hover:border-[var(--color-bronze-dark)]/40 hover:text-[color:var(--color-bronze-dark)] disabled:opacity-30 disabled:hover:border-[var(--color-line)]/30 disabled:hover:text-[color:var(--color-ink)]"
           >
             ถัดไป
             <ArrowRightIcon className="ds-icon ds-icon-sm" />

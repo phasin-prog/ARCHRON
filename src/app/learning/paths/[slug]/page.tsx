@@ -9,6 +9,13 @@ import {
 import { Breadcrumb } from "@/components/breadcrumb";
 import { ArrowRightIcon } from "@/components/icons";
 
+const DIFFICULTY_LABEL: Record<string, string> = {
+  beginner: "ผู้เริ่มต้น",
+  intermediate: "ระดับกลาง",
+  advanced: "อ่านลึก",
+  "source-note": "บันทึกอ้างอิง",
+};
+
 export function generateStaticParams() {
   return getPublishedLearningPaths().map((p) => ({ slug: p.slug }));
 }
@@ -41,7 +48,7 @@ export default async function LearningPathDetailPage({
     .filter((c): c is NonNullable<typeof c> => Boolean(c));
 
   return (
-    <main className="tpl-content py-10 space-y-8">
+    <main className="mx-auto max-w-[var(--container-main)] px-5 py-10 sm:px-8 lg:px-12">
       <Breadcrumb
         items={[
           { label: "หน้าแรก", href: "/" },
@@ -50,54 +57,86 @@ export default async function LearningPathDetailPage({
         ]}
       />
 
-      <header className="rounded-2xl border border-border bg-bg-card p-6 sm:p-8">
-        <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
-          Learning Path · ~{path.estimatedHours} ชั่วโมง
-        </span>
-        <h1 className="mt-3 font-heading text-3xl font-bold text-text-heading">
+      <header className="mt-4 border-b border-[var(--color-line)] pb-6">
+        <p className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
+          Learning Path
+        </p>
+        <h1 className="ds-balance mt-2 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)]">
           {path.title}
         </h1>
-        <p className="mt-3 text-base text-text-body">{path.description}</p>
-
-        <div className="mt-6">
-          <h2 className="font-heading text-base font-semibold text-text-heading">
-            วัตถุประสงค์การเรียนรู้ (Learning Objectives)
-          </h2>
-          <ul className="mt-2 space-y-1.5 text-sm text-text-body">
-            {path.objectives.map((obj) => (
-              <li key={obj}>• {obj}</li>
-            ))}
-          </ul>
-        </div>
+        <p className="mt-4 max-w-[var(--container-longform)] font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-graphite)]">
+          {path.description}
+        </p>
+        <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-[length:var(--type-caption)]">
+          <div className="flex items-baseline gap-2">
+            <dt className="text-[color:var(--color-graphite)]">ระดับ</dt>
+            <dd className="font-medium text-[color:var(--color-ink)]">
+              {DIFFICULTY_LABEL[path.difficulty] ?? path.difficulty}
+            </dd>
+          </div>
+          <div className="flex items-baseline gap-2">
+            <dt className="text-[color:var(--color-graphite)]">เวลาเรียนประมาณ</dt>
+            <dd className="ds-num font-medium text-[color:var(--color-ink)]">{path.estimatedHours} ชั่วโมง</dd>
+          </div>
+          <div className="flex items-baseline gap-2">
+            <dt className="text-[color:var(--color-graphite)]">หลักสูตรในเส้นทาง</dt>
+            <dd className="ds-num font-medium text-[color:var(--color-ink)]">{courses.length}</dd>
+          </div>
+        </dl>
       </header>
 
-      <section>
-        <h2 className="font-heading text-xl font-semibold text-text-heading">
-          ลำดับหลักสูตรในเส้นทางนี้
-        </h2>
-        <div className="mt-4 space-y-4">
-          {courses.map((course, idx) => (
-            <Link
-              key={course.slug}
-              href={`/learning/courses/${course.slug}`}
-              className="group flex flex-col justify-between gap-4 rounded-2xl border border-border bg-bg-card p-6 transition-colors hover:border-accent/40 hover:bg-bg-elevated sm:flex-row sm:items-center"
-            >
-              <div>
-                <span className="text-xs font-medium text-accent">
-                  หลักสูตรที่ {idx + 1} · {course.estimatedMinutes} นาที
-                </span>
-                <h3 className="mt-1 font-serif text-xl font-semibold text-text-heading group-hover:text-accent">
-                  {course.title}
-                </h3>
-                <p className="mt-1.5 text-sm text-text-secondary">{course.description}</p>
-              </div>
-              <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-accent px-4 py-2 text-sm font-medium text-text-inverse">
-                เริ่มเรียน <ArrowRightIcon className="ds-icon ds-icon-sm" />
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <div className="mt-10 space-y-10">
+        <section>
+          <h2 className="font-serif text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
+            วัตถุประสงค์การเรียนรู้
+          </h2>
+          <ul className="mt-4 space-y-3 font-serif text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-ink)]">
+            {path.objectives.map((obj) => (
+              <li key={obj} className="flex items-start gap-3">
+                <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
+                <span>{obj}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="border-t border-[var(--color-line)] pt-8">
+          <h2 className="font-serif text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
+            ลำดับหลักสูตรในเส้นทางนี้
+          </h2>
+          <ol className="mt-5 space-y-3">
+            {courses.map((course, idx) => (
+              <li key={course.slug}>
+                <Link
+                  href={`/learning/courses/${course.slug}`}
+                  className="group flex min-h-[44px] flex-col justify-between gap-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 transition-colors duration-150 hover:border-[var(--color-bronze)] sm:flex-row sm:items-center"
+                >
+                  <div className="flex items-start gap-4">
+                    <span className="ds-num mt-0.5 shrink-0 text-[length:var(--type-h4)] font-semibold text-[color:var(--color-bronze-dark)]/70">
+                      {String(idx + 1).padStart(2, "0")}
+                    </span>
+                    <div>
+                      <p className="text-[length:var(--type-caption)] text-[color:var(--color-bronze-dark)]">
+                        หลักสูตร · {course.estimatedMinutes} นาที
+                      </p>
+                      <h3 className="mt-1 font-serif text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
+                        {course.title}
+                      </h3>
+                      <p className="mt-1.5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
+                        {course.description}
+                      </p>
+                    </div>
+                  </div>
+                  <span className="inline-flex shrink-0 items-center gap-1.5 self-start text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)] sm:self-auto">
+                    เปิดหลักสูตร
+                    <ArrowRightIcon className="ds-icon ds-icon-sm" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </section>
+      </div>
     </main>
   );
 }

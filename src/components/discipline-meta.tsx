@@ -39,24 +39,24 @@ export type DisciplineMeta = {
 };
 
 export const DISCIPLINE_META: Record<DisciplineKey, DisciplineMeta> = {
-  psychology: { Icon: PsychologyIcon, accent: "var(--color-concept)", label: "จิตวิทยา" },
-  philosophy: { Icon: PhilosophyIcon, accent: "var(--color-premium)", label: "ปรัชญา" },
-  anthropology: { Icon: AnthropologyIcon, accent: "var(--color-quote)", label: "มานุษยวิทยา" },
-  history: { Icon: HistoryIcon, accent: "var(--color-timeline)", label: "ประวัติศาสตร์" },
-  language: { Icon: LanguageIcon, accent: "var(--color-quote)", label: "ภาษาและการตีความ" },
-  mythology: { Icon: MythologyIcon, accent: "var(--color-timeline)", label: "ตำนาน" },
-  religion: { Icon: ReligionIcon, accent: "var(--color-premium)", label: "ศาสนา" },
-  science: { Icon: ScienceIcon, accent: "var(--color-thinker)", label: "วิทยาศาสตร์" },
-  symbol: { Icon: SymbolismIcon, accent: "var(--color-symbol)", label: "สัญลักษณ์" },
-  art: { Icon: ArtIcon, accent: "var(--color-book)", label: "ศิลปะ" },
-  "ai-future": { Icon: AIFutureIcon, accent: "var(--color-info)", label: "ปัญญาประดิษฐ์และอนาคต" },
-  civilization: { Icon: CivilizationIcon, accent: "var(--color-timeline)", label: "อารยธรรม" },
+  psychology: { Icon: PsychologyIcon, accent: "var(--color-domain-psychology)", label: "จิตวิทยา" },
+  philosophy: { Icon: PhilosophyIcon, accent: "var(--color-domain-philosophy)", label: "ปรัชญา" },
+  anthropology: { Icon: AnthropologyIcon, accent: "var(--color-domain-anthropology)", label: "มานุษยวิทยา" },
+  history: { Icon: HistoryIcon, accent: "var(--color-domain-history)", label: "ประวัติศาสตร์" },
+  language: { Icon: LanguageIcon, accent: "var(--color-domain-linguistics)", label: "ภาษาและการตีความ" },
+  mythology: { Icon: MythologyIcon, accent: "var(--color-domain-mythology)", label: "ตำนาน" },
+  religion: { Icon: ReligionIcon, accent: "var(--color-domain-religion)", label: "ศาสนา" },
+  science: { Icon: ScienceIcon, accent: "var(--color-domain-neuroscience)", label: "วิทยาศาสตร์" },
+  symbol: { Icon: SymbolismIcon, accent: "var(--color-domain-mythology)", label: "สัญลักษณ์" },
+  art: { Icon: ArtIcon, accent: "var(--color-domain-history)", label: "ศิลปะ" },
+  "ai-future": { Icon: AIFutureIcon, accent: "var(--color-domain-ai)", label: "ปัญญาประดิษฐ์และอนาคต" },
+  civilization: { Icon: CivilizationIcon, accent: "var(--color-domain-history)", label: "อารยธรรม" },
 };
 
 // ดีฟอลต์เมื่อไม่ระบุศาสตร์ - โทน Mercurius (สำนักคิด)
 export const DEFAULT_DISCIPLINE: DisciplineMeta = {
   Icon: PhilosophyIcon,
-  accent: "var(--color-quote)",
+  accent: "var(--color-domain-anthropology)",
   label: "สำนักคิด",
 };
 

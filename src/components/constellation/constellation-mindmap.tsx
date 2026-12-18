@@ -15,13 +15,13 @@ import { ArrowRightIcon, SearchIcon } from "@/components/icons";
 
 // ARCHRON Color Cosmology - สีเส้นความสัมพันธ์ตามสถานะการสืบค้น
 const RELATION_COLOR: Record<RelationType, string> = {
-  prerequisite: "var(--color-premium)",
-  "part-of": "var(--color-premium)",
-  "source-of": "var(--color-quote)",
-  "influenced-by": "var(--color-concept)",
-  "contrasts-with": "var(--color-article)",
-  "used-in": "var(--color-concept)",
-  related: "var(--color-text-secondary)",
+  prerequisite: "var(--color-bronze)",
+  "part-of": "var(--color-bronze)",
+  "source-of": "var(--color-domain-anthropology)",
+  "influenced-by": "var(--color-domain-psychology)",
+  "contrasts-with": "var(--color-bronze-dark)",
+  "used-in": "var(--color-domain-psychology)",
+  related: "var(--color-graphite)",
 };
 
 type Neighbor = { id: string; relation: RelationType; soft?: boolean };
@@ -108,7 +108,7 @@ export function ConstellationMindmap({
           type="button"
           onClick={back}
           disabled={history.length === 0}
-          className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-md border border-text-heading/12 px-3 py-2 text-sm text-text-secondary transition-colors hover:border-accent/40 hover:text-text-heading disabled:cursor-default disabled:opacity-35"
+          className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 px-3 py-2 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)] transition-colors hover:border-[var(--color-bronze-dark)]/40 hover:text-[color:var(--color-ink)] disabled:cursor-default disabled:opacity-35"
         >
           <ArrowRightIcon className="ds-icon ds-icon-sm" style={{ transform: 'rotate(180deg)' }} />
           ย้อนกลับ
@@ -118,15 +118,15 @@ export function ConstellationMindmap({
             e.preventDefault();
             runSearch(query);
           }}
-          className="flex min-h-[44px] flex-1 items-center gap-2 rounded-lg border border-text-heading/12 bg-bg-card/60 px-3 py-2 focus-within:border-accent/40 focus-within:ring-1 focus-within:ring-accent/20 transition-colors"
+          className="flex min-h-[44px] flex-1 items-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-3 py-2 focus-within:border-[var(--color-bronze-dark)]/40 focus-within:ring-1 focus-within:ring-[var(--color-bronze-dark)]/20 transition-colors"
         >
-          <SearchIcon className="ds-icon ds-icon-sm text-accent" />
+          <SearchIcon className="ds-icon ds-icon-sm text-[color:var(--color-bronze-dark)]" />
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="ค้นหาแนวคิดเพื่อตั้งเป็นศูนย์กลาง..."
             aria-label="ค้นหาแนวคิดเพื่อตั้งเป็นศูนย์กลาง"
-            className="w-full bg-transparent text-sm text-text-heading placeholder:text-text-secondary/50 focus-visible:outline-none"
+            className="w-full bg-transparent text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] placeholder:text-[color:var(--color-graphite)]/50 focus-visible:outline-none"
           />
         </form>
       </div>
@@ -175,20 +175,20 @@ export function ConstellationMindmap({
           className="group flex min-h-[44px] min-w-[44px] flex-col items-center justify-center"
         >
           <span
-            className="flex h-24 w-24 items-center justify-center rounded-full border-2 bg-bg/85 backdrop-blur"
+            className="flex h-24 w-24 items-center justify-center rounded-full border-2 bg-[var(--color-paper)]/85 "
             style={{
               borderColor: NODE_TYPE_COLOR[focusNode.nodeType],
               boxShadow: focusNode.isHub ? "0 0 0 4px rgba(212,175,55,0.15)" : undefined,
             }}
           >
-            <span className="px-2 text-center font-serif text-sm leading-ds-h3 text-text-heading">
+            <span className="px-2 text-center font-serif text-[length:var(--type-body-sm)] leading-ds-h3 text-[color:var(--color-ink)]">
               {focusNode.label}
             </span>
           </span>
           {focusNode.thaiTitle ? (
-            <span className="mt-1.5 text-[length:var(--type-micro)] text-text-secondary/70">{focusNode.thaiTitle}</span>
+            <span className="mt-1.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/70">{focusNode.thaiTitle}</span>
           ) : null}
-          <span className="mt-2 inline-flex items-center gap-1 text-[length:var(--type-micro)] text-accent opacity-80 transition-opacity group-hover:opacity-100">
+          <span className="mt-2 inline-flex items-center gap-1 text-[length:var(--type-micro)] text-[color:var(--color-bronze-dark)] opacity-80 transition-opacity group-hover:opacity-100">
             เปิดหน้าเต็ม
             <ArrowRightIcon className="ds-icon ds-icon-xs" />
           </span>
@@ -217,19 +217,19 @@ export function ConstellationMindmap({
                 onClick={() => goTo(p.id)}
                 onMouseEnter={() => setHover(p.id)}
                 onMouseLeave={() => setHover(null)}
-                className="flex min-h-[44px] min-w-[44px] max-w-[160px] flex-col items-center justify-center gap-1 rounded-md border border-text-heading/10 bg-bg-card/85 px-3 py-2 text-center backdrop-blur transition-colors hover:border-accent/50 hover:bg-bg-card"
+                className="flex min-h-[44px] min-w-[44px] max-w-[160px] flex-col items-center justify-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-ink)]/10 bg-[var(--color-white)]/85 px-3 py-2 text-center  transition-colors hover:border-[var(--color-bronze-dark)]/50 hover:bg-[var(--color-white)]"
               >
                 <span className="flex items-center gap-1.5">
                   <span
                     className="h-2 w-2 shrink-0 rounded-full"
                     style={{ backgroundColor: NODE_TYPE_COLOR[n.nodeType] }}
                   />
-                  <span className="font-serif text-sm text-text-heading">{n.label}</span>
+                  <span className="font-serif text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]">{n.label}</span>
                 </span>
                 {n.thaiTitle ? (
-                  <span className="text-[length:var(--type-micro)] text-text-secondary/70">{n.thaiTitle}</span>
+                  <span className="text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/70">{n.thaiTitle}</span>
                 ) : null}
-                <span className="text-[length:var(--type-micro)] text-text-secondary/55">
+                <span className="text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/55">
                   {RELATION_LABEL[p.relation]}
                 </span>
               </button>
@@ -239,48 +239,48 @@ export function ConstellationMindmap({
         })}
 
         {neighbors.length === 0 ? (
-          <p className="absolute left-1/2 top-[64%] w-full -translate-x-1/2 text-center text-sm text-text-secondary/55">
+          <p className="absolute left-1/2 top-[64%] w-full -translate-x-1/2 text-center text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/55">
             แนวคิดนี้ยังไม่มีความเชื่อมโยงในระบบ - ลองค้นหาแนวคิดอื่น
           </p>
         ) : null}
 
         {copied ? (
-          <div className="pointer-events-none absolute bottom-3 left-1/2 z-30 -translate-x-1/2 rounded-md bg-accent px-3 py-1 text-xs font-medium text-text-inverse">
+          <div className="pointer-events-none absolute bottom-3 left-1/2 z-30 -translate-x-1/2 rounded-[var(--radius-md)] bg-[var(--color-bronze-dark)] px-3 py-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-paper)]">
             คัดลอกลิงก์แล้ว
           </div>
         ) : null}
       </div>
 
       {/* Detail / legend */}
-      <div className="mx-auto mt-6 max-w-[900px] rounded-md border border-border/40 bg-bg-card/40 p-5">
+      <div className="mx-auto mt-6 max-w-[900px] rounded-[var(--radius-md)] border border-[var(--color-line)]/40 bg-[var(--color-white)]/40 p-5">
         <div className="flex items-center gap-2">
           <span
             className="h-3 w-3 rounded-full"
             style={{ backgroundColor: NODE_TYPE_COLOR[focusNode.nodeType] }}
           />
-          <span className="font-serif text-lg text-text-heading">
+          <span className="font-serif text-[length:var(--type-body-lg)] text-[color:var(--color-ink)]">
             {focusNode.label}
           </span>
           {focusNode.thaiTitle ? (
-            <span className="text-sm text-text-secondary/70">{focusNode.thaiTitle}</span>
+            <span className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/70">{focusNode.thaiTitle}</span>
           ) : null}
-          <span className="text-xs text-text-secondary/55">
+          <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/55">
             {[NODE_TYPE_LABEL[focusNode.nodeType], focusNode.framework].filter(Boolean).join(" · ")}
           </span>
         </div>
         {focusNode.description ? (
-          <p className="mt-2 text-sm leading-ds-body text-text-body">{focusNode.description}</p>
+          <p className="mt-2 text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]">{focusNode.description}</p>
         ) : null}
-        <p className="mt-3 text-xs text-text-secondary/55">
+        <p className="mt-3 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/55">
           เชื่อมโยง {neighbors.length} แนวคิด · คลิกแนวคิดรอบ ๆ เพื่อย้ายศูนย์กลาง ·{" "}
-          <Link href={`/concepts/${focusNode.id}`} className="text-accent hover:underline">
+          <Link href={`/concepts/${focusNode.id}`} className="text-[color:var(--color-bronze-dark)] hover:underline">
             เปิดหน้าเต็ม →
           </Link>
         </p>
         {relationsPresent.length > 0 ? (
-          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-text-heading/10 pt-3">
+          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-[var(--color-ink)]/10 pt-3">
             {relationsPresent.map((r) => (
-              <span key={r} className="flex items-center gap-1.5 text-[length:var(--type-micro)] text-text-secondary/60">
+              <span key={r} className="flex items-center gap-1.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/60">
                 <span className="h-2 w-4 rounded-full" style={{ backgroundColor: RELATION_COLOR[r] }} />
                 {RELATION_LABEL[r]}
               </span>

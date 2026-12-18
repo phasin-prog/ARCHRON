@@ -109,10 +109,10 @@ export function ContentCard({
       <div>
         <div className="mb-3 flex items-center justify-between gap-2">
           <span className="ds-num ds-icon-label rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-0.5 text-[length:var(--type-micro)] font-medium leading-ds-caption text-[color:var(--color-graphite)]">
-            <Icon className="ds-icon ds-icon-xs text-[var(--color-bronze-dark)]" />
+            <Icon className="ds-icon ds-icon-xs text-[color:var(--color-bronze-dark)]" />
             {typeLabel}
           </span>
-          <ArrowRightIcon className="ds-icon ds-icon-sm text-[var(--color-stone)] transition-colors group-hover:text-[var(--color-bronze-dark)]" />
+          <ArrowRightIcon className="ds-icon ds-icon-sm text-[color:var(--color-stone)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]" />
         </div>
 
         <h3 className="ds-balance font-serif text-[length:var(--type-body-lg)] font-semibold leading-ds-h3 text-[color:var(--color-ink)] break-words group-hover:text-[color:var(--color-bronze-dark)]">

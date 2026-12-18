@@ -18,13 +18,13 @@ export default function FlashcardsPage() {
         ]}
       />
       <header>
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
+        <p className="text-[length:var(--type-caption)] font-medium uppercase tracking-[0.2em] text-[color:var(--color-bronze-dark)]">
           Retrieval Practice & Spaced Repetition
         </p>
-        <h1 className="mt-2 font-heading text-3xl font-bold text-text-heading">
+        <h1 className="mt-2 font-serif text-[length:var(--type-h1)] font-semibold text-[color:var(--color-ink)]">
           แฟลชการ์ดทบทวนความรู้
         </h1>
-        <p className="mt-2 text-sm text-text-secondary">
+        <p className="mt-2 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">
           ข้อมูลการ์ดและประวัติการทบทวนจะถูกบันทึกไว้บนอุปกรณ์ของคุณโดยอัตโนมัติ
         </p>
       </header>

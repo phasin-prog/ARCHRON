@@ -82,7 +82,7 @@ function renderHeadingWithAnchor(Tag: "h1" | "h2" | "h3" | "h4" | "h5" | "h6", c
         <a
           href={`#${id}`}
           aria-label="ลิงก์มายังหัวข้อนี้"
-          className="anchor-link ml-2 inline-block font-sans font-normal text-accent opacity-0 transition-opacity group-hover:opacity-100 no-underline"
+          className="anchor-link ml-2 inline-block font-sans font-normal text-[color:var(--color-bronze-dark)] opacity-0 transition-opacity group-hover:opacity-100 no-underline"
         >
           #
         </a>
@@ -183,17 +183,17 @@ export type CalloutType = "NOTE" | "IMPORTANT" | "TIP" | "WARNING" | "CAUTION";
 
 function getCalloutStyling(type: CalloutType) {
   switch (type) {
-    case "NOTE": return { border: "border-l-4 border-accent", bg: "bg-accent/5", icon: "info", title: "ข้อสังเกต / บันทึกความรู้ (NOTE)", titleColor: "text-accent" };
-    case "IMPORTANT": return { border: "border-l-4 border-purple-500", bg: "bg-purple-500/5", icon: "priority_high", title: "สาระสำคัญ (IMPORTANT)", titleColor: "text-purple-600 dark:text-purple-400" };
-    case "TIP": return { border: "border-l-4 border-emerald-500", bg: "bg-emerald-500/5", icon: "lightbulb", title: "คำแนะนำและการประยุกต์ใช้ (TIP)", titleColor: "text-emerald-600 dark:text-emerald-400" };
-    case "WARNING": return { border: "border-l-4 border-amber-500", bg: "bg-amber-500/5", icon: "warning", title: "ข้อควรระวัง / ข้อจำกัดทฤษฎี (WARNING)", titleColor: "text-amber-600 dark:text-amber-400" };
-    case "CAUTION": return { border: "border-l-4 border-red-500", bg: "bg-red-500/5", icon: "dangerous", title: "คำเตือนความเสี่ยง (CAUTION)", titleColor: "text-red-600 dark:text-red-400" };
+    case "NOTE": return { border: "border-l-2 border-[var(--color-bronze-dark)]", bg: "bg-[var(--color-bronze-dark)]/5", icon: "info", title: "ข้อสังเกต / บันทึกความรู้ (NOTE)", titleColor: "text-[color:var(--color-bronze-dark)]" };
+    case "IMPORTANT": return { border: "border-l-2 border-[var(--color-info)]", bg: "bg-[var(--color-info)]/5", icon: "priority_high", title: "สาระสำคัญ (IMPORTANT)", titleColor: "text-[color:var(--color-info)] " };
+    case "TIP": return { border: "border-l-2 border-[var(--color-success)]", bg: "bg-[var(--color-success)]/5", icon: "lightbulb", title: "คำแนะนำและการประยุกต์ใช้ (TIP)", titleColor: "text-[color:var(--color-success)] " };
+    case "WARNING": return { border: "border-l-2 border-[var(--color-warning)]", bg: "bg-[var(--color-warning)]/5", icon: "warning", title: "ข้อควรระวัง / ข้อจำกัดทฤษฎี (WARNING)", titleColor: "text-[color:var(--color-bronze-dark)] " };
+    case "CAUTION": return { border: "border-l-2 border-[var(--color-danger)]", bg: "bg-[var(--color-danger)]/5", icon: "dangerous", title: "คำเตือนความเสี่ยง (CAUTION)", titleColor: "text-[color:var(--color-danger)] " };
   }
 }
 
 export function CalloutBox({ type, children }: { type: CalloutType; children: ReactNode }) {
   const styling = getCalloutStyling(type);
-  return <aside className={`my-6 rounded-r-xl ${styling.border} ${styling.bg} p-4 shadow-xs transition-all sm:p-5`}><div className="mb-2 flex items-center gap-2 font-sans text-sm font-bold tracking-wide"><span className="flex h-5 w-5 items-center justify-center rounded-full bg-current/10">{resolveIconElement(styling.icon, { className: `h-3.5 w-3.5 ${styling.titleColor}` })}</span><span className={styling.titleColor}>{styling.title}</span></div><div className="font-serif text-sm leading-ds-body-sm text-text-body/90 [&>p]:mb-2 [&>p:last-child]:mb-0">{children}</div></aside>;
+  return <aside className={`my-6 rounded-r-[var(--radius-lg)] ${styling.border} ${styling.bg} p-4  transition-all sm:p-5`}><div className="mb-2 flex items-center gap-2 font-sans text-[length:var(--type-body-sm)] font-semibold tracking-wide"><span className="flex h-5 w-5 items-center justify-center rounded-full bg-current/10">{resolveIconElement(styling.icon, { className: `h-3.5 w-3.5 ${styling.titleColor}` })}</span><span className={styling.titleColor}>{styling.title}</span></div><div className="font-serif text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)]/90 [&>p]:mb-2 [&>p:last-child]:mb-0">{children}</div></aside>;
 }
 
 function renderBlockquote({ children, ...props }: React.ComponentPropsWithoutRef<"blockquote">) {
@@ -211,7 +211,7 @@ function renderBlockquote({ children, ...props }: React.ComponentPropsWithoutRef
       }
     }
   }
-  return <blockquote className="my-6 border-l-2 border-premium/50 bg-premium/5 py-3 pl-4 pr-3 font-serif italic leading-ds-body-sm text-text-body/90" {...props}>{children}</blockquote>;
+  return <blockquote className="my-6 border-l-2 border-[var(--color-bronze)]/50 bg-[var(--color-bronze)]/5 py-3 pl-4 pr-3 font-serif italic leading-ds-body-sm text-[color:var(--color-ink)]/90" {...props}>{children}</blockquote>;
 }
 
 type SemanticBlockName = "ThinkerCard" | "DefinitionBlock" | "BookPreview" | "SymbolCard" | "InteractiveTimeline" | "CitationNote";

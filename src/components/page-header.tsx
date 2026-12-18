@@ -14,11 +14,11 @@ export function PageHeader({ kicker, title, lead, breadcrumb }: PageHeaderProps)
         <Breadcrumb items={breadcrumb} className="mb-6" />
       ) : null}
       {kicker ? (
-        <p className="text-xs font-semibold tracking-[0.18em] text-accent uppercase transition-colors duration-700">{kicker}</p>
+        <p className="text-[length:var(--type-caption)] font-semibold tracking-[0.18em] text-[color:var(--color-bronze-dark)] uppercase transition-colors duration-700">{kicker}</p>
       ) : null}
-      <h1 className="mt-4 font-serif text-3xl text-text-heading md:text-4xl">{title}</h1>
+      <h1 className="mt-4 font-serif text-[length:var(--type-h1)] text-[color:var(--color-ink)] md:text-[length:var(--type-h1)]">{title}</h1>
       {lead ? (
-        <p className="mt-5 max-w-2xl text-base leading-ds-body text-text-body">
+        <p className="mt-5 max-w-2xl text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-ink)]">
           {lead}
         </p>
       ) : null}

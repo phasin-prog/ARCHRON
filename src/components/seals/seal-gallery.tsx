@@ -44,10 +44,10 @@ export function SealGallery({ earnedSealIds = [], onSelectSeal }: SealGalleryPro
               key={f}
               type="button"
               onClick={() => setFilter(f)}
-              className={`rounded-lg px-3 py-1.5 text-sm transition-colors ${
+              className={`rounded-[var(--radius-md)] px-3 py-1.5 text-[length:var(--type-body-sm)] transition-colors ${
                 filter === f
-                  ? "bg-accent text-text-inverse"
-                  : "border border-border text-text-secondary hover:border-accent hover:text-accent"
+                  ? "bg-[var(--color-bronze-dark)] text-[color:var(--color-paper)]"
+                  : "border border-[var(--color-line)] text-[color:var(--color-graphite)] hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)]"
               }`}
             >
               {f === "all" ? "ทั้งหมด" : f === "earned" ? "ที่ได้รับ" : "ที่ยังล็อก"}
@@ -60,10 +60,10 @@ export function SealGallery({ earnedSealIds = [], onSelectSeal }: SealGalleryPro
               key={s}
               type="button"
               onClick={() => setSort(s)}
-              className={`rounded-lg px-3 py-1.5 text-sm transition-colors ${
+              className={`rounded-[var(--radius-md)] px-3 py-1.5 text-[length:var(--type-body-sm)] transition-colors ${
                 sort === s
-                  ? "bg-accent text-text-inverse"
-                  : "border border-border text-text-secondary hover:border-accent hover:text-accent"
+                  ? "bg-[var(--color-bronze-dark)] text-[color:var(--color-paper)]"
+                  : "border border-[var(--color-line)] text-[color:var(--color-graphite)] hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)]"
               }`}
             >
               {s === "level" ? "ตามระดับ" : "ตามตัวอักษร"}
@@ -80,13 +80,13 @@ export function SealGallery({ earnedSealIds = [], onSelectSeal }: SealGalleryPro
               key={seal.id}
               type="button"
               onClick={() => onSelectSeal?.(seal)}
-              className="flex flex-col items-center gap-3 rounded-lg border border-border bg-bg-card p-4 transition-colors hover:border-accent/30 hover:bg-bg-elevated"
+              className="flex flex-col items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] p-4 transition-colors hover:border-[var(--color-bronze-dark)]/30 hover:bg-[var(--color-paper)]"
               style={{
                 animation: `seal-stagger 300ms ease-out ${index * 50}ms both`,
               }}
             >
               <SealIcon seal={seal} size={64} isLocked={isLocked} />
-              <span className="font-ui text-xs text-text-secondary text-center">
+              <span className="font-sans text-[length:var(--type-caption)] text-[color:var(--color-graphite)] text-center">
                 {seal.nameThai}
               </span>
             </button>

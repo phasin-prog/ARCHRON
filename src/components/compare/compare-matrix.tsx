@@ -51,7 +51,7 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
   }, [libraryEntries, searchFilter]);
 
   const renderColumn = (item?: ContentEntry, sideLabel?: string, onSelect?: (slug: string) => void, currentSlug?: string) => {
-    if (!item) return <div className="p-8 text-center text-text-secondary">กรุณาเลือกมโนทัศน์หรือบทความเพื่อเปรียบเทียบ</div>;
+    if (!item) return <div className="p-8 text-center text-[color:var(--color-graphite)]">กรุณาเลือกมโนทัศน์หรือบทความเพื่อเปรียบเทียบ</div>;
 
     const discKey = frameworkToDiscipline(item.framework);
     const meta = disciplineMeta(discKey);
@@ -66,15 +66,15 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
         />
 
         {/* ตัวเลือกเปลี่ยนหัวข้อ */}
-        <div className="border-b border-text-heading/10 pb-4">
-          <label htmlFor={`compare-select-${currentSlug}`} className="block text-sm font-medium text-text-secondary/80 mb-2">
+        <div className="border-b border-[var(--color-ink)]/10 pb-4">
+          <label htmlFor={`compare-select-${currentSlug}`} className="block text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80 mb-2">
             {sideLabel}
           </label>
           <select
             id={`compare-select-${currentSlug}`}
             value={currentSlug}
             onChange={(e) => onSelect?.(e.target.value)}
-            className="w-full rounded-md border border-text-heading/20 bg-bg-card px-3 py-2 text-sm text-text-heading outline-none focus:border-accent"
+            className="w-full rounded-[var(--radius-md)] border border-[var(--color-ink)]/20 bg-[var(--color-white)] px-3 py-2 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] outline-none focus:border-[var(--color-bronze-dark)]"
           >
             {libraryEntries.map((e) => (
               <option key={e.slug} value={e.slug}>
@@ -86,52 +86,52 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
 
         {/* ข้อมูลประจำตัว Identity */}
         <div className="space-y-2">
-          <span className="text-sm font-medium text-text-secondary/80" style={{ color: meta.accent }}>
+          <span className="text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80" style={{ color: meta.accent }}>
             {item.framework ?? item.contentType}
           </span>
-          <h2 className="font-serif text-2xl text-text-heading">{item.title}</h2>
-          {item.subtitle && <p className="text-sm text-text-secondary">{item.subtitle}</p>}
+          <h2 className="font-serif text-[length:var(--type-h3)] text-[color:var(--color-ink)]">{item.title}</h2>
+          {item.subtitle && <p className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">{item.subtitle}</p>}
         </div>
 
         {/* ตารางเปรียบเทียบบริบท Context & Relationship */}
-        <dl className="grid grid-cols-1 gap-4 rounded-lg bg-bg-card/40 p-4 text-xs">
+        <dl className="grid grid-cols-1 gap-4 rounded-[var(--radius-md)] bg-[var(--color-white)]/40 p-4 text-[length:var(--type-caption)]">
           <div>
-            <dt className="flex items-center gap-1.5 font-semibold text-text-secondary">
+            <dt className="flex items-center gap-1.5 font-semibold text-[color:var(--color-graphite)]">
               <span style={{ color: meta.accent }}>
                 <PersonIcon className="ds-icon ds-icon-sm" />
               </span>
               นักคิดหลัก
             </dt>
-            <dd className="mt-1 text-text-heading">{item.mainThinkers?.join(", ") || "ไม่ระบุเฉพาะเจาะจง"}</dd>
+            <dd className="mt-1 text-[color:var(--color-ink)]">{item.mainThinkers?.join(", ") || "ไม่ระบุเฉพาะเจาะจง"}</dd>
           </div>
 
           <div>
-            <dt className="flex items-center gap-1.5 font-semibold text-text-secondary">
+            <dt className="flex items-center gap-1.5 font-semibold text-[color:var(--color-graphite)]">
               <span style={{ color: meta.accent }}>
                 <SchoolIcon className="ds-icon ds-icon-sm" />
               </span>
               สำนักคิด / กรอบแนวคิด
             </dt>
-            <dd className="mt-1 text-text-heading">{item.school ?? item.framework ?? "ทั่วไป"}</dd>
+            <dd className="mt-1 text-[color:var(--color-ink)]">{item.school ?? item.framework ?? "ทั่วไป"}</dd>
           </div>
 
           <div>
-            <dt className="font-semibold text-text-secondary">ระดับการอ่าน</dt>
-            <dd className="mt-1 uppercase text-accent">{item.difficulty}</dd>
+            <dt className="font-semibold text-[color:var(--color-graphite)]">ระดับการอ่าน</dt>
+            <dd className="mt-1 uppercase text-[color:var(--color-bronze-dark)]">{item.difficulty}</dd>
           </div>
         </dl>
 
         {/* เนื้อหาข้อความสรุป */}
-        <div className="space-y-2 text-sm leading-ds-body-sm text-text-body">
-          <h3 className="text-sm font-medium text-text-secondary/80">คำอธิบายโดยย่อ</h3>
+        <div className="space-y-2 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)]">
+          <h3 className="text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">คำอธิบายโดยย่อ</h3>
           <p className="line-clamp-6">{item.visualExplanation ?? item.technicalMeaning ?? "อ่านฉบับเต็มเพื่อดูรายละเอียดของรายการนี้"}</p>
         </div>
 
         {/* ปุ่มไปหน้าอ่านฉบับเต็ม */}
-        <div className="pt-4 border-t border-text-heading/10">
+        <div className="pt-4 border-t border-[var(--color-ink)]/10">
           <Link
             href={href}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2.5 text-sm font-semibold text-accent transition-colors hover:bg-accent/20"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-bronze-dark)]/40 bg-[var(--color-bronze-dark)]/10 px-4 py-2.5 text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-bronze-dark)] transition-colors hover:bg-[var(--color-bronze-dark)]/20"
           >
             อ่านฉบับเต็ม
             <ArrowRightIcon className="ds-icon ds-icon-sm" />
@@ -144,10 +144,10 @@ export function CompareMatrix({ entries }: { entries: ContentEntry[] }) {
   return (
     <div className="space-y-8">
       {/* ส่วนกรองคำค้นหาในเมนูเปรียบเทียบ */}
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between rounded-xl bg-bg-card/30 p-4 border border-text-heading/10">
-        <div className="text-sm text-text-heading">
-          <span className="font-serif text-base text-accent">เปรียบเทียบรายการในคลัง</span>
-          <p className="text-xs text-text-secondary mt-0.5">เลือกสองรายการเพื่อดูข้อมูลที่เหมือนและต่างกัน</p>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between rounded-[var(--radius-lg)] bg-[var(--color-white)]/30 p-4 border border-[var(--color-ink)]/10">
+        <div className="text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]">
+          <span className="font-serif text-[length:var(--type-body)] text-[color:var(--color-bronze-dark)]">เปรียบเทียบรายการในคลัง</span>
+          <p className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)] mt-0.5">เลือกสองรายการเพื่อดูข้อมูลที่เหมือนและต่างกัน</p>
         </div>
       </div>
 

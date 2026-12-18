@@ -74,7 +74,7 @@ export function ConceptPopup() {
   return createPortal(
     <div
       ref={ref}
-      className="pointer-events-none fixed z-[var(--z-popup)] max-w-sm rounded-2xl border border-accent/50 bg-bg-card/90 p-5 shadow-[0_20px_50px_rgba(0,0,0,0.8)] backdrop-blur-md transition-[opacity,transform] duration-300"
+      className="pointer-events-none fixed z-[var(--z-popup)] max-w-sm rounded-[var(--radius-lg)] border border-[var(--color-bronze-dark)]/50 bg-[var(--color-white)] p-5   transition-[opacity,transform] duration-300"
       style={{
         left: 0,
         top: 0,
@@ -82,15 +82,15 @@ export function ConceptPopup() {
         transform: p.visible ? "scale(1)" : "scale(0.95) translateY(8px)",
       }}
     >
-      <div className="mb-2.5 flex items-center justify-between gap-3 border-b border-accent/20 pb-2">
+      <div className="mb-2.5 flex items-center justify-between gap-3 border-b border-[var(--color-bronze-dark)]/20 pb-2">
         <div className="flex items-center gap-2">
-          <span className="h-2 w-2 animate-pulse rounded-full bg-accent" />
-          <span className="font-sans text-[length:var(--type-micro)] font-bold uppercase tracking-[0.2em] text-accent">
+          <span className="h-2 w-2 animate-pulse rounded-full bg-[var(--color-bronze-dark)]" />
+          <span className="font-sans text-[length:var(--type-micro)] font-semibold uppercase tracking-[0.2em] text-[color:var(--color-bronze-dark)]">
             {p.tag}
           </span>
         </div>
       </div>
-      <p className="font-body text-sm leading-ds-body text-text-heading">
+      <p className="font-serif text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]">
         {p.text}
       </p>
     </div>,

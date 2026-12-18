@@ -79,8 +79,8 @@ export function ThemeSwitcher({ className = "" }: { className?: string }) {
         title="เลือกโทนสี"
         className={`flex h-9 w-9 items-center justify-center rounded-[var(--radius-md)] border transition-colors cursor-pointer ${
           open
-            ? "border-[var(--color-bronze-dark)] bg-[var(--color-white)] text-[var(--color-ink)]"
-            : "border-transparent text-[var(--color-graphite)] hover:border-[var(--color-line)] hover:bg-[var(--color-white)] hover:text-[var(--color-ink)]"
+            ? "border-[var(--color-bronze-dark)] bg-[var(--color-white)] text-[color:var(--color-ink)]"
+            : "border-transparent text-[color:var(--color-graphite)] hover:border-[var(--color-line)] hover:bg-[var(--color-white)] hover:text-[color:var(--color-ink)]"
         }`}
       >
         <ThemePaletteIcon className="ds-icon ds-icon-sm" />
@@ -111,7 +111,7 @@ export function ThemeSwitcher({ className = "" }: { className?: string }) {
                 backgroundColor: t.bg,
                 borderColor: isActive ? t.accent : t.border,
               }}
-              className={`flex h-10 w-8 flex-col justify-center gap-1.5 rounded-[3px] border px-1.5 transition-colors cursor-pointer ${
+              className={`flex h-10 w-8 flex-col justify-center gap-1.5 rounded-[var(--radius-md)] border px-1.5 transition-colors cursor-pointer ${
                 isActive ? "ring-1 ring-[var(--color-bronze-dark)]" : "hover:opacity-90"
               }`}
             >

@@ -19,7 +19,7 @@ export default function HomePage() {
   const disciplines = getAllDisciplines().slice(0, 6);
 
   return (
-    <main className="bg-[var(--color-paper)] text-[var(--color-ink)]">
+    <main className="bg-[var(--color-paper)] text-[color:var(--color-ink)]">
       {/* 1. Editorial Hero + Direct 4-Theme Switcher */}
       <section className="border-b border-[var(--color-line)] py-14 sm:py-20">
         <div className="mx-auto max-w-[var(--container-main)] px-5 sm:px-8 lg:px-12">
@@ -138,7 +138,7 @@ export default function HomePage() {
                   {d.thaiTitle}
                 </h3>
               </div>
-              <SchoolIcon className="ds-icon ds-icon-sm shrink-0 text-[var(--color-stone)] group-hover:text-[var(--color-bronze-dark)]" />
+              <SchoolIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-stone)] group-hover:text-[color:var(--color-bronze-dark)]" />
             </Link>
           ))}
         </div>

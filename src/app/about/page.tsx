@@ -78,15 +78,15 @@ export default function AboutPage() {
         ))}
       </section>
 
-      <section className="rounded-2xl border border-border bg-bg-card p-6 sm:p-8 space-y-3">
-        <h2 className="font-heading text-xl font-semibold text-text-heading">
+      <section className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 sm:p-8 space-y-3">
+        <h2 className="font-serif text-[length:var(--type-h4)] font-semibold text-[color:var(--color-ink)]">
           ความเป็นส่วนตัวและการจัดเก็บข้อมูล (Privacy & Local Storage)
         </h2>
-        <p className="text-sm leading-ds-body text-text-body">
+        <p className="text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]">
           ในรุ่นปัจจุบัน (Static-first / No-API) ข้อมูลส่วนบุคคลของคุณ ได้แก่ บุ๊กมาร์ก บันทึกส่วนตัว
           แฟลชการ์ด ความก้าวหน้าบทเรียน และการตั้งค่าการอ่าน จะถูกเก็บไว้ในเบราว์เซอร์ของอุปกรณ์นี้เท่านั้น
           ไม่มีการส่งข้อมูลส่วนตัวเหล่านั้นไปยังเซิร์ฟเวอร์ภายนอก และคุณสามารถส่งออกหรือลบข้อมูลทั้งหมดได้ทุกเมื่อที่หน้า{" "}
-          <Link href="/my-learning" className="text-accent underline">
+          <Link href="/my-learning" className="text-[color:var(--color-bronze-dark)] underline">
             การเรียนของฉัน
           </Link>
           .

@@ -35,7 +35,7 @@ export default function LibraryPage() {
       </header>
 
       <nav aria-label="สำรวจคลังความรู้เพิ่มเติม" className="mb-8">
-        <h2 className="text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+        <h2 className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
           สำรวจคลังความรู้
         </h2>
         <ul className="mt-3 flex flex-wrap gap-2">

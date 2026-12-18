@@ -79,11 +79,11 @@ export function ReadingToc({ containerId = "reading-article" }: { containerId?: 
   };
 
   return (
-    <nav aria-label="สารบัญในหน้านี้" className="text-sm">
+    <nav aria-label="สารบัญในหน้านี้" className="text-[length:var(--type-body-sm)]">
       <button
         type="button"
         onClick={() => setCollapsed((v) => !v)}
-        className="mb-3 flex w-full items-center justify-between text-left text-[length:var(--type-micro)] tracking-[0.05em] text-text-secondary transition-colors hover:text-text-heading"
+        className="mb-3 flex w-full items-center justify-between text-left text-[length:var(--type-micro)] tracking-[0.05em] text-[color:var(--color-graphite)] transition-colors hover:text-[color:var(--color-ink)]"
         aria-expanded={!collapsed}
         aria-controls="reading-toc-list"
       >
@@ -97,7 +97,7 @@ export function ReadingToc({ containerId = "reading-article" }: { containerId?: 
         className={`grid transition-all duration-300 ${collapsed ? "grid-rows-[0fr]" : "grid-rows-[1fr]"}`}
       >
         <div className="overflow-hidden">
-          <ul className="space-y-1 border-l border-text-heading/10">
+          <ul className="space-y-1 border-l border-[var(--color-ink)]/10">
             {items.map((it) => (
               <li key={it.id} className={it.level === 3 ? "pl-3" : ""}>
                 <a
@@ -105,8 +105,8 @@ export function ReadingToc({ containerId = "reading-article" }: { containerId?: 
                   onClick={(e) => handleClick(e, it.id)}
                   className={`-ml-px block border-l-2 py-1 pl-3 leading-ds-caption transition-colors ${
                     active === it.id
-                      ? "border-accent text-accent"
-                      : "border-transparent text-text-secondary hover:text-text-body"
+                      ? "border-[var(--color-bronze-dark)] text-[color:var(--color-bronze-dark)]"
+                      : "border-transparent text-[color:var(--color-graphite)] hover:text-[color:var(--color-ink)]"
                   }`}
                 >
                   {it.text}

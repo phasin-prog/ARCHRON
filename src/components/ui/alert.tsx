@@ -13,22 +13,22 @@ const ALERT_STYLES: Record<
 > = {
   info: {
     border: "border-[var(--color-info)]/40 bg-[var(--color-info)]/5",
-    labelColor: "text-[var(--color-info)]",
+    labelColor: "text-[color:var(--color-info)]",
     defaultTitle: "ข้อมูล",
   },
   success: {
     border: "border-[var(--color-success)]/40 bg-[var(--color-success)]/5",
-    labelColor: "text-[var(--color-success)]",
+    labelColor: "text-[color:var(--color-success)]",
     defaultTitle: "สำเร็จ",
   },
   warning: {
     border: "border-[var(--color-warning)]/40 bg-[var(--color-warning)]/5",
-    labelColor: "text-[var(--color-warning)]",
+    labelColor: "text-[color:var(--color-warning)]",
     defaultTitle: "คำเตือน",
   },
   danger: {
     border: "border-[var(--color-danger)]/40 bg-[var(--color-danger)]/5",
-    labelColor: "text-[var(--color-danger)]",
+    labelColor: "text-[color:var(--color-danger)]",
     defaultTitle: "ข้อผิดพลาด",
   },
 };

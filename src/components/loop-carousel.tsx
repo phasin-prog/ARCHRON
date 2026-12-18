@@ -102,7 +102,7 @@ export function LoopCarousel({
   };
 
   const btn =
-    "flex h-11 w-11 items-center justify-center rounded-full border border-border/40 text-text-secondary transition-all hover:border-accent/45 hover:text-text-heading focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none";
+    "flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-line)]/40 text-[color:var(--color-graphite)] transition-all hover:border-[var(--color-bronze-dark)]/45 hover:text-[color:var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)] focus-visible:outline-none";
 
   return (
     <div>

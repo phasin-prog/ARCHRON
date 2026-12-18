@@ -31,7 +31,7 @@ export function CollapsibleSidebar({
           type="button"
           onClick={toggle}
           aria-label={isLeft ? "เปิดสารบัญ" : "เปิดแผนที่ความเชื่อมโยง"}
-          className={`mt-10 flex h-10 w-10 items-center justify-center rounded-full border border-accent/20 bg-bg-card/90 text-accent/70 shadow-sm backdrop-blur transition-colors hover:bg-bg-card hover:text-accent hover:border-accent/40 ${
+          className={`mt-10 flex h-10 w-10 items-center justify-center rounded-full border border-[var(--color-bronze-dark)]/20 bg-[var(--color-white)] text-[color:var(--color-bronze-dark)]/70   transition-colors hover:bg-[var(--color-white)] hover:text-[color:var(--color-bronze-dark)] hover:border-[var(--color-bronze-dark)]/40 ${
             isLeft ? "ml-0" : "mr-0"
           }`}
         >
@@ -47,11 +47,11 @@ export function CollapsibleSidebar({
             type="button"
             onClick={toggle}
             aria-label={isLeft ? "ปิดสารบัญ" : "ปิดแผนที่ความเชื่อมโยง"}
-            className={`absolute top-2 z-20 flex h-7 w-7 items-center justify-center rounded-full border border-accent/15 bg-bg-card/90 text-accent/50 opacity-0 shadow-sm backdrop-blur transition-all duration-200 hover:text-accent hover:border-accent/40 group-hover:opacity-100 ${
+            className={`absolute top-2 z-20 flex h-7 w-7 items-center justify-center rounded-full border border-[var(--color-bronze-dark)]/15 bg-[var(--color-white)] text-[color:var(--color-bronze-dark)]/50 opacity-0   transition-all duration-200 hover:text-[color:var(--color-bronze-dark)] hover:border-[var(--color-bronze-dark)]/40 group-hover:opacity-100 ${
               isLeft ? "-right-1" : "-left-1"
             }`}
           >
-            <CloseIcon className="h-3 w-3" />
+            <CloseIcon className="ds-icon ds-icon-xs" />
           </button>
           {children}
         </div>

@@ -35,28 +35,28 @@ export function SealNotification({ seal, onClose, onView }: SealNotificationProp
         animation: "seal-notif-in 300ms ease-out both",
       }}
     >
-      <div className="flex items-center gap-4 rounded-xl border border-border bg-bg-card px-6 py-4 shadow-lg">
+      <div className="flex items-center gap-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] px-6 py-4 ">
         <SealIcon seal={seal} size={40} />
         <div className="flex flex-col">
-          <span className="text-sm font-medium text-text-secondary/80">
+          <span className="text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
             ได้รับตราประทับวิชาการ
           </span>
-          <span className="font-heading text-sm font-semibold text-text-heading">
+          <span className="font-serif text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-ink)]">
             {seal.nameThai} - {seal.name}
           </span>
-          <span className="text-xs text-text-secondary">{seal.requirement}</span>
+          <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">{seal.requirement}</span>
         </div>
         <button
           type="button"
           onClick={onView}
-          className="ml-4 rounded-lg border border-border px-3 py-1.5 text-xs text-text-heading transition-colors hover:border-accent hover:text-accent"
+          className="ml-4 rounded-[var(--radius-md)] border border-[var(--color-line)] px-3 py-1.5 text-[length:var(--type-caption)] text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)]"
         >
           ดูตรา
         </button>
         <button
           type="button"
           onClick={onClose}
-          className="ml-2 inline-flex h-11 w-11 items-center justify-center text-text-secondary hover:text-text-heading"
+          className="ml-2 inline-flex h-11 w-11 items-center justify-center text-[color:var(--color-graphite)] hover:text-[color:var(--color-ink)]"
           aria-label="ปิด"
         >
           <CloseIcon className="ds-icon ds-icon-sm" />

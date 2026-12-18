@@ -9,7 +9,7 @@ type SkeletonCardProps = {
 export function SkeletonCard({ className = "" }: SkeletonCardProps) {
   return (
     <div
-      className={`rounded-md border border-border/20 bg-surface-1/50 p-6 ${className}`}
+      className={`rounded-[var(--radius-md)] border border-[var(--color-line)]/20 bg-surface-1/50 p-6 ${className}`}
       aria-hidden="true"
     >
       <div className="mb-3 h-3 w-16 skeleton-shimmer rounded" />
@@ -108,7 +108,7 @@ export function SkeletonHomeHero() {
         <div className="mx-auto h-12 w-64 skeleton-shimmer rounded" />
         <div className="mx-auto h-5 w-full max-w-80 skeleton-shimmer rounded" />
         <div className="mx-auto h-5 w-56 skeleton-shimmer rounded" />
-        <div className="mx-auto mt-8 h-12 w-full max-w-md skeleton-shimmer rounded-lg" />
+        <div className="mx-auto mt-8 h-12 w-full max-w-md skeleton-shimmer rounded-[var(--radius-md)]" />
       </div>
     </section>
   );
@@ -119,7 +119,7 @@ export function SkeletonAccordion({ count = 5 }: { count?: number }) {
   return (
     <div className="space-y-3" aria-hidden="true">
       {Array.from({ length: count }).map((_, i) => (
-        <div key={i} className="rounded-lg border border-border/20 p-4">
+        <div key={i} className="rounded-[var(--radius-md)] border border-[var(--color-line)]/20 p-4">
           <div className="h-5 w-3/4 skeleton-shimmer rounded" />
         </div>
       ))}
@@ -134,7 +134,7 @@ export function RecentlyViewedSkeleton() {
       <div className="h-6 w-48 skeleton-shimmer rounded mb-4" />
       <div className="flex gap-4 overflow-hidden">
         {Array.from({ length: 3 }).map((_, i) => (
-          <div key={i} className="min-w-[240px] h-32 rounded-xl bg-surface-1 skeleton-shimmer" />
+          <div key={i} className="min-w-[240px] h-32 rounded-[var(--radius-lg)] bg-surface-1 skeleton-shimmer" />
         ))}
       </div>
     </section>
@@ -150,7 +150,7 @@ export function SkeletonIconGrid({ count = 24 }: { count?: number }) {
       aria-label="กำลังโหลดไอคอน"
     >
       {Array.from({ length: count }).map((_, i) => (
-        <div key={i} className="flex flex-col items-center gap-2 rounded-lg border border-border/20 p-4">
+        <div key={i} className="flex flex-col items-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)]/20 p-4">
           <div className="h-10 w-10 skeleton-shimmer rounded" />
           <div className="h-3 w-16 skeleton-shimmer rounded" />
         </div>

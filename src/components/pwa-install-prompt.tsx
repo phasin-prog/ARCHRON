@@ -58,7 +58,7 @@ export function PwaInstallPrompt() {
     <div
       role="dialog"
       aria-label="ติดตั้ง ARCHRON เป็นแอป"
-      className="fixed inset-x-4 bottom-[calc(64px+env(safe-area-inset-bottom,0px))] z-40 mx-auto flex max-w-sm items-center gap-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-3 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.25)] lg:hidden print:hidden"
+      className="fixed inset-x-4 bottom-[calc(64px+env(safe-area-inset-bottom,0px))] z-40 mx-auto flex max-w-sm items-center gap-3 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-3  lg:hidden print:hidden"
     >
       <ArchronMark className="ds-icon ds-icon-lg shrink-0" />
       <div className="min-w-0 flex-1">

@@ -142,7 +142,7 @@ export const ContextMenu = memo(function ContextMenu({
               ref={menuRef}
               role="menu"
               aria-label="เมนูลัด"
-              className="menu-in fixed z-overlay min-w-48 overflow-hidden rounded-lg border border-accent/20 bg-bg-card/95 py-1.5 shadow-[0_16px_40px_-12px_rgba(0,0,0,0.7)] backdrop-blur"
+              className="menu-in fixed z-[var(--z-overlay)] min-w-48 overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-bronze-dark)]/20 bg-[var(--color-white)] py-1.5  "
               style={{ left: pos.x, top: pos.y }}
               onClick={(e) => e.stopPropagation()}
             >
@@ -155,10 +155,10 @@ export const ContextMenu = memo(function ContextMenu({
                     it.onSelect();
                     close();
                   }}
-                  className="flex w-full items-center gap-2.5 px-4 py-3 text-left text-sm text-text-heading transition-colors hover:bg-accent/12 hover:text-accent focus:bg-accent/12 focus:text-accent focus:outline-none"
+                  className="flex w-full items-center gap-2.5 px-4 py-3 text-left text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] transition-colors hover:bg-[var(--color-bronze-dark)]/12 hover:text-[color:var(--color-bronze-dark)] focus:bg-[var(--color-bronze-dark)]/12 focus:text-[color:var(--color-bronze-dark)] focus:outline-none"
                 >
                   {it.icon ? (
-                    <SymbolIcon className="ds-icon ds-icon-sm shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
+                    <SymbolIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-bronze-dark)]" aria-hidden="true" />
                   ) : null}
                   {it.label}
                 </button>

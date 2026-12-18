@@ -15,21 +15,21 @@ export default function Error({
 
   return (
     <div className="tpl-reference py-24 text-center">
-      <h2 className="font-heading text-2xl font-semibold text-text-heading">
+      <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)]">
         เกิดข้อผิดพลาด
       </h2>
-      <p className="mt-4 text-sm leading-ds-body text-text-secondary">
+      <p className="mt-4 text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-graphite)]">
         {error.message || "ไม่สามารถโหลดเนื้อหาได้ กรุณาลองใหม่อีกครั้ง"}
       </p>
       {error.digest && (
-        <p className="mt-2 font-mono text-xs text-text-secondary/50">
+        <p className="mt-2 font-mono text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/50">
           Error ID: {error.digest}
         </p>
       )}
       <button
         type="button"
         onClick={reset}
-        className="mt-8 rounded-lg border border-border bg-bg-card px-6 py-3 text-sm text-text-heading transition-colors hover:border-accent hover:text-accent"
+        className="mt-8 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-6 py-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)]"
       >
         ลองใหม่
       </button>

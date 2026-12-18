@@ -5,7 +5,7 @@ import { findLessonBySlug, getPublishedCourses } from "@/lib/content/core/loader
 import { Breadcrumb } from "@/components/breadcrumb";
 import { MarkdownRenderer } from "@/components/reading/markdown-renderer";
 import { LessonInteractive } from "@/components/learning/lesson-interactive";
-import { ArrowRightIcon } from "@/components/icons";
+import { ArrowLeftIcon, ArrowRightIcon } from "@/components/icons";
 import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
 export function generateStaticParams() {
@@ -48,7 +48,7 @@ export default async function LessonDetailPage({
   const { course, moduleTitle, lesson, prevSlug, nextSlug } = found;
 
   return (
-    <main className="tpl-content py-10 space-y-8">
+    <main className="mx-auto max-w-[var(--container-main)] px-5 py-10 sm:px-8 lg:px-12">
       <Breadcrumb
         items={[
           { label: "หน้าแรก", href: "/" },
@@ -58,72 +58,88 @@ export default async function LessonDetailPage({
         ]}
       />
 
-      <header className="rounded-2xl border border-border bg-bg-card p-6 sm:p-8">
-        <p className="text-xs font-medium text-accent">
-          {moduleTitle} · ~{lesson.estimatedMinutes} นาที
-        </p>
-        <h1 className="mt-2 font-heading text-2xl font-bold text-text-heading sm:text-3xl">
-          {lesson.title}
-        </h1>
-        <p className="mt-2 text-sm text-text-secondary sm:text-base">{lesson.summary}</p>
-      </header>
+      <div className="mx-auto max-w-[var(--container-longform)]">
+        <header className="mt-4 border-b border-[var(--color-line)] pb-6">
+          <p className="text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
+            {moduleTitle} · ประมาณ {lesson.estimatedMinutes} นาที
+          </p>
+          <h1 className="ds-balance mt-2 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)]">
+            {lesson.title}
+          </h1>
+          <p className="mt-4 font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-graphite)]">
+            {lesson.summary}
+          </p>
+        </header>
 
-      <article className="rounded-2xl border border-border bg-bg-card p-6 sm:p-8">
-        <div className="prose-archron max-w-[720px] mx-auto">
+        <article className="mt-8 md-body">
           <MarkdownRenderer content={lesson.bodyMarkdown} />
+        </article>
+
+        {lesson.references.length > 0 ? (
+          <section className="mt-10 border-t border-[var(--color-line)] pt-6">
+            <h2 className="font-serif text-[length:var(--type-body-lg)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
+              แหล่งอ้างอิงประกอบบทเรียน
+            </h2>
+            <ol className="mt-4 space-y-2.5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
+              {lesson.references.map((ref, i) => (
+                <li key={i} className="flex gap-2.5">
+                  <span className="ds-num shrink-0 font-medium text-[color:var(--color-bronze-dark)]">
+                    {i + 1}.
+                  </span>
+                  <span>
+                    {ref.author ? `${ref.author} - ` : ""}
+                    <span className="text-[color:var(--color-ink)]">{ref.title}</span>
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ) : null}
+
+        <div className="mt-10">
+          <LessonInteractive
+            lessonSlug={lesson.slug}
+            courseSlug={course.slug}
+            exercises={lesson.exercises}
+          />
         </div>
-      </article>
 
-      {lesson.references.length > 0 && (
-        <section className="rounded-2xl border border-border bg-bg-card p-6">
-          <h2 className="font-heading text-lg font-semibold text-text-heading">
-            แหล่งอ้างอิงประกอบบทเรียน
-          </h2>
-          <ul className="mt-3 space-y-1.5 text-sm text-text-secondary">
-            {lesson.references.map((ref, i) => (
-              <li key={i}>
-                • {ref.author ? `${ref.author} - ` : ""}
-                <span className="text-text-heading">{ref.title}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+        {/* Previous / Next Lesson Navigation */}
+        <nav
+          aria-label="นำทางระหว่างบทเรียน"
+          className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--color-line)] pt-6"
+        >
+          {prevSlug ? (
+            <Link
+              href={`/learning/lessons/${prevSlug}`}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-4 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze)]"
+            >
+              <ArrowLeftIcon className="ds-icon ds-icon-sm" />
+              บทเรียนก่อนหน้า
+            </Link>
+          ) : (
+            <Link
+              href={`/learning/courses/${course.slug}`}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-4 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)] transition-colors hover:border-[var(--color-bronze)] hover:text-[color:var(--color-ink)]"
+            >
+              <ArrowLeftIcon className="ds-icon ds-icon-sm" />
+              กลับสู่ภาพรวมหลักสูตร
+            </Link>
+          )}
 
-      <LessonInteractive
-        lessonSlug={lesson.slug}
-        courseSlug={course.slug}
-        exercises={lesson.exercises}
-      />
+          {nextSlug ? (
+            <Link
+              href={`/learning/lessons/${nextSlug}`}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-4 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)]"
+            >
+              บทเรียนถัดไป
+              <ArrowRightIcon className="ds-icon ds-icon-sm" />
+            </Link>
+          ) : null}
+        </nav>
+      </div>
 
-      {/* Previous / Next Lesson Navigation */}
-      <nav className="flex flex-wrap items-center justify-between gap-4 border-t border-border pt-6">
-        {prevSlug ? (
-          <Link
-            href={`/learning/lessons/${prevSlug}`}
-            className="rounded-full border border-border px-5 py-2 text-sm text-text-heading hover:border-accent hover:text-accent"
-          >
-            ← บทเรียนก่อนหน้า
-          </Link>
-        ) : (
-          <Link
-            href={`/learning/courses/${course.slug}`}
-            className="rounded-full border border-border px-5 py-2 text-sm text-text-secondary hover:text-accent"
-          >
-            ← กลับสู่ภาพรวมหลักสูตร
-          </Link>
-        )}
-
-        {nextSlug && (
-          <Link
-            href={`/learning/lessons/${nextSlug}`}
-            className="inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2 text-sm font-medium text-text-inverse"
-          >
-            บทเรียนถัดไป <ArrowRightIcon className="ds-icon ds-icon-sm" />
-          </Link>
-        )}
-      </nav>
-      <OpticalFocusEngine containerSelector=".prose-archron" />
+      <OpticalFocusEngine containerSelector=".md-body" />
     </main>
   );
 }

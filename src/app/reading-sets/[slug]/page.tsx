@@ -10,6 +10,7 @@ import { generatePageMetadata } from "@/lib/content/seo/metadata";
 import { articleLd, breadcrumbLd, organizationLd } from "@/lib/content/seo/structured-data";
 import { contentEntryHref } from "@/lib/content/routing";
 import type { DiscriminatedEntry } from "@/types/content";
+import { Breadcrumb } from "@/components/breadcrumb";
 import { ArrowRightIcon, ClockIcon } from "@/components/icons";
 import { OpticalFocusEngine } from "@/components/reading/optical-focus-engine";
 
@@ -55,6 +56,12 @@ export default async function ReadingSetDetailPage({
 
   const diffMeta = difficultyMeta(set.difficulty ?? "beginner");
   const estimatedMinutes = calculateReadingSetEstimatedMinutes(set);
+  const difficultyLabel =
+    set.difficulty === "beginner"
+      ? "ระดับเริ่มต้น"
+      : set.difficulty === "intermediate"
+        ? "ระดับกลาง"
+        : "ระดับสูง";
 
   const ldJson = {
     "@context": "https://schema.org",
@@ -62,7 +69,7 @@ export default async function ReadingSetDetailPage({
       organizationLd(),
       breadcrumbLd([
         { name: "หน้าแรก", href: "/" },
-        { name: "ซีรีส์", href: "/reading-sets" },
+        { name: "คลังความรู้", href: "/library" },
         { name: set.title, href: `/reading-sets/${set.slug}` },
       ]),
       articleLd(set as DiscriminatedEntry),
@@ -72,151 +79,131 @@ export default async function ReadingSetDetailPage({
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
-      <main className="atmo-dictionary pb-24">
-      {/* Breadcrumb */}
-      <nav aria-label="เส้นทางนำทาง" className="tpl-reading pt-20 text-xs text-text-secondary">
-        <ol className="flex items-center gap-1.5">
-          <li>
-            <Link href="/" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">
-              หน้าแรก
-            </Link>
-          </li>
-          <li aria-hidden className="text-text-secondary/30">
-            <ArrowRightIcon className="ds-icon ds-icon-sm" />
-          </li>
-          <li>
-            <Link href="/reading-sets" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">
-              ซีรีส์
-            </Link>
-          </li>
-          <li aria-hidden className="text-text-secondary/30">
-            <ArrowRightIcon className="ds-icon ds-icon-sm" />
-          </li>
-          <li className="px-2 py-1.5 text-text-body truncate max-w-[200px]">{set.title}</li>
-        </ol>
-      </nav>
+      <main className="mx-auto max-w-[var(--container-longform)] px-5 pb-24 pt-10 sm:px-8">
+        <Breadcrumb
+          items={[
+            { label: "หน้าแรก", href: "/" },
+            { label: "คลังความรู้", href: "/library" },
+            { label: set.title },
+          ]}
+        />
 
-      {/* Header */}
-      <header className="tpl-reading pb-8 pt-8">
-        <div className="flex flex-wrap items-center gap-2">
-          {set.framework && (
-            <span className="text-sm font-medium text-text-secondary/80">
-              {set.framework}
+        <header className="mt-4 border-b border-[var(--color-line)] pb-6">
+          <div className="flex flex-wrap items-center gap-3">
+            {set.framework ? (
+              <span className="text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)]">
+                {set.framework}
+              </span>
+            ) : null}
+            <span
+              className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[length:var(--type-caption)] font-medium"
+              style={{
+                color: diffMeta.accent,
+                backgroundColor: `${diffMeta.accent}14`,
+                borderColor: `${diffMeta.accent}33`,
+                borderWidth: "1px",
+              }}
+            >
+              {difficultyLabel}
             </span>
-          )}
-          <span
-            className="rounded-full px-2 py-0.5 text-sm font-medium text-text-secondary/80 flex items-center gap-1"
-            style={{
-              color: diffMeta.accent,
-              backgroundColor: `${diffMeta.accent}14`,
-              borderColor: `${diffMeta.accent}33`,
-              borderWidth: "1px",
-            }}
-          >
-            {set.difficulty === "beginner"
-              ? "ระดับเริ่มต้น"
-              : set.difficulty === "intermediate"
-                ? "ระดับกลาง"
-                : "ระดับสูง"}
-          </span>
-          <span className="flex items-center gap-1 text-[length:var(--type-micro)] text-text-secondary">
-            <ClockIcon className="h-3 w-3" />
-            ~{estimatedMinutes} นาที
-          </span>
-        </div>
+            <span className="inline-flex items-center gap-1.5 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
+              <ClockIcon className="ds-icon ds-icon-xs" />
+              ประมาณ {estimatedMinutes} นาที
+            </span>
+          </div>
 
-        <h1 className="mt-4 font-serif text-3xl text-text-heading md:text-4xl">
-          {set.title}
-        </h1>
+          <h1 className="ds-balance mt-3 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)]">
+            {set.title}
+          </h1>
 
-        {set.shortDescription && (
-          <p className="mt-4 text-base leading-ds-body text-text-body/85">
-            {set.shortDescription}
-          </p>
-        )}
-      </header>
+          {set.shortDescription ? (
+            <p className="mt-4 font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-graphite)]">
+              {set.shortDescription}
+            </p>
+          ) : null}
+        </header>
 
-      {/* Steps Timeline */}
-      <section className="tpl-reading pb-10">
-        <div className="rounded-xl border border-border/20 bg-text-heading/[0.02] p-6">
-          <h2 className="text-sm font-medium text-text-secondary/80 mb-5">
-            เส้นทางการเรียนรู้ ({set.steps.length} ขั้นตอน)
-          </h2>
+        {/* Reading path - connected sequence with one continuous spine */}
+        <section className="mt-8" aria-label="เส้นทางการอ่าน">
+          <div className="flex items-baseline justify-between border-b border-[var(--color-line)] pb-3">
+            <h2 className="font-serif text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
+              เส้นทางการอ่าน
+            </h2>
+            <span className="ds-num text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
+              {set.steps.length} ขั้นตอน
+            </span>
+          </div>
 
-          <ol className="relative space-y-0">
+          <ol className="mt-5 space-y-0">
             {set.steps.map((step, idx) => {
               const isLast = idx === set.steps.length - 1;
               const href = contentEntryHref({ contentType: step.type, slug: step.slug });
 
               return (
-                <li key={step.slug} className="relative flex gap-4 pb-6 last:pb-0">
-                  {!isLast && (
-                    <div className="absolute left-[15px] top-[32px] bottom-0 w-px bg-border/25" />
-                  )}
+                <li key={step.slug} className="relative flex gap-4 pb-5 last:pb-0">
+                  {!isLast ? (
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-[15px] top-[34px] bottom-0 w-px bg-[var(--color-line)]"
+                    />
+                  ) : null}
 
-                  <div className="relative z-10 flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-full border border-accent/30 bg-bg text-[length:var(--type-micro)] font-bold text-accent font-mono">
+                  <span
+                    aria-hidden="true"
+                    className="ds-num relative z-10 flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-full border border-[var(--color-bronze)]/50 bg-[var(--color-paper)] font-mono text-[length:var(--type-micro)] font-semibold text-[color:var(--color-bronze-dark)]"
+                  >
                     {idx + 1}
-                  </div>
+                  </span>
 
-                  <div className="flex-1 min-w-0 pt-0.5">
-                    <Link
-                      href={href}
-                      className="group block rounded-lg border border-transparent px-3 py-3 -mx-3 -my-3 transition-colors hover:border-accent/25 hover:bg-text-heading/[0.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
-                    >
-                      <div className="flex items-center gap-2">
-                        <span className="text-sm font-medium text-text-secondary/80">
-                          {STEP_TYPE_LABEL[step.type]}
-                        </span>
-                      </div>
-                      <h3 className="mt-1 font-serif text-lg text-text-heading group-hover:text-accent transition-colors">
-                        {step.title}
-                      </h3>
-                      <span className="mt-1 inline-flex items-center gap-1 text-xs text-accent/70 opacity-0 group-hover:opacity-100 transition-opacity">
-                        เข้าสู่หน้าอ่าน
-                        <ArrowRightIcon className="ds-icon ds-icon-xs" />
+                  <Link
+                    href={href}
+                    className="group -my-2 flex min-h-[44px] flex-1 items-center rounded-[var(--radius-md)] px-3 py-2 transition-colors duration-150 hover:bg-[var(--color-white)]"
+                  >
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)]">
+                        {STEP_TYPE_LABEL[step.type] ?? step.type}
                       </span>
-                    </Link>
-                  </div>
+                      <span className="mt-0.5 block font-serif text-[length:var(--type-body-lg)] font-medium leading-ds-h4 text-[color:var(--color-ink)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]">
+                        {step.title}
+                      </span>
+                    </span>
+                    <ArrowRightIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-graphite)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]" />
+                  </Link>
                 </li>
               );
             })}
           </ol>
-        </div>
-      </section>
+        </section>
 
-      {/* Body Markdown */}
-      {set.bodyMarkdown && (
-        <section className="tpl-reading pb-10">
-          <div className="markdown-body prose prose-invert max-w-none text-sm text-text-body/80 leading-ds-body-sm">
-            <ReactMarkdown remarkPlugins={[remarkGfm]}>
-              {set.bodyMarkdown}
-            </ReactMarkdown>
+        {set.bodyMarkdown ? (
+          <section className="mt-10 border-t border-[var(--color-line)] pt-8">
+            <div className="md-body">
+              <ReactMarkdown remarkPlugins={[remarkGfm]}>{set.bodyMarkdown}</ReactMarkdown>
+            </div>
+          </section>
+        ) : null}
+
+        <section className="mt-10 border-t border-[var(--color-line)] pt-8">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <p className="font-serif text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-graphite)]">
+              เริ่มต้นเส้นทางนี้ได้เลย - เลือกขั้นตอนแรกเพื่อเริ่มเรียนรู้
+            </p>
+            {set.steps.length > 0 ? (
+              <Link
+                href={contentEntryHref({
+                  contentType: set.steps[0].type,
+                  slug: set.steps[0].slug,
+                })}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-ink)] px-5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-paper)] transition-colors hover:bg-[var(--color-graphite)]"
+              >
+                เริ่มขั้นตอนที่ 1
+                <ArrowRightIcon className="ds-icon ds-icon-sm" />
+              </Link>
+            ) : null}
           </div>
         </section>
-      )}
-
-      {/* CTA */}
-      <section className="tpl-reading">
-        <div className="rounded-xl border border-accent/20 bg-accent/[0.04] p-6 text-center">
-          <p className="text-sm text-text-body/80">
-            เริ่มต้นเส้นทางนี้ได้เลย - เลือกขั้นตอนแรกเพื่อเริ่มเรียนรู้
-          </p>
-          {set.steps.length > 0 && (
-            <Link
-              href={contentEntryHref({
-                contentType: set.steps[0].type,
-                slug: set.steps[0].slug,
-              })}
-              className="mt-4 inline-flex items-center gap-2 rounded-lg bg-accent/90 px-5 py-2.5 text-sm font-semibold text-bg transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
-            >
-              เริ่มขั้นตอนที่ 1
-              <ArrowRightIcon className="ds-icon ds-icon-xs" />
-            </Link>
-          )}
-        </div>
-      </section>
-    </main>
-    <OpticalFocusEngine containerSelector="main" />
+      </main>
+      <OpticalFocusEngine containerSelector="main" />
     </>
   );
 }

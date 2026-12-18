@@ -18,7 +18,7 @@ import { ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 export function CardCarousel({
   children,
   ariaLabel = "แถวการ์ดเลื่อนแนวนอน",
-  fadeFrom = "var(--color-bg)",
+  fadeFrom = "var(--color-paper)",
 }: {
   children: ReactNode;
   ariaLabel?: string;
@@ -128,7 +128,7 @@ export function CardCarousel({
           onClick={() => scrollByDir(-1)}
           disabled={atStart}
           aria-label="เลื่อนซ้าย"
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-border/40 text-text-secondary transition-all hover:border-accent/45 hover:text-text-heading disabled:opacity-30 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
+          className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-line)]/40 text-[color:var(--color-graphite)] transition-all hover:border-[var(--color-bronze-dark)]/45 hover:text-[color:var(--color-ink)] disabled:opacity-30 focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)] focus-visible:outline-none"
         >
           <ChevronLeftIcon className="ds-icon" />
         </button>
@@ -137,7 +137,7 @@ export function CardCarousel({
           onClick={() => scrollByDir(1)}
           disabled={atEnd}
           aria-label="เลื่อนขวา"
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-border/40 text-text-secondary transition-all hover:border-accent/45 hover:text-text-heading disabled:opacity-30 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
+          className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-line)]/40 text-[color:var(--color-graphite)] transition-all hover:border-[var(--color-bronze-dark)]/45 hover:text-[color:var(--color-ink)] disabled:opacity-30 focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)] focus-visible:outline-none"
         >
           <ChevronRightIcon className="ds-icon" />
         </button>
@@ -176,8 +176,8 @@ export function CardCarousel({
       </div>
 
       {/* แถบความคืบหน้า */}
-      <div className="mt-2 h-[3px] overflow-hidden rounded-full bg-border/20">
-        <div ref={barRef} className="h-full rounded-full bg-accent/70" style={{ width: "30%" }} />
+      <div className="mt-2 h-[3px] overflow-hidden rounded-full bg-[var(--color-line)]/20">
+        <div ref={barRef} className="h-full rounded-full bg-[var(--color-bronze-dark)]/70" style={{ width: "30%" }} />
       </div>
     </div>
   );

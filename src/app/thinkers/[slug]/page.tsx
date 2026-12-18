@@ -133,22 +133,22 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
       <main className="atmo-biography px-4 sm:px-6 pb-24 pt-10">
       <div className="tpl-reference">
-        <nav aria-label="เส้นทางนำทาง" className="text-xs text-text-secondary">
+        <nav aria-label="เส้นทางนำทาง" className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
           <ol className="flex flex-wrap items-center gap-1">
             <li className="inline-flex items-center gap-0.5">
-              <Link href="/" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">หน้าแรก</Link>
+              <Link href="/" className="rounded px-2 py-1.5 transition-colors hover:text-[color:var(--color-bronze-dark)] focus-visible:ring-1 focus-visible:ring-[var(--color-bronze-dark)]/60 focus-visible:outline-none">หน้าแรก</Link>
               <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </li>
             <li className="inline-flex items-center gap-0.5">
-              <Link href="/thinkers" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">นักปราชญ์</Link>
+              <Link href="/thinkers" className="rounded px-2 py-1.5 transition-colors hover:text-[color:var(--color-bronze-dark)] focus-visible:ring-1 focus-visible:ring-[var(--color-bronze-dark)]/60 focus-visible:outline-none">นักปราชญ์</Link>
               <ArrowRightIcon className="ds-icon ds-icon-sm" />
             </li>
-            <li className="px-2 py-1.5 text-text-body" aria-current="page">{t.nameTh}</li>
+            <li className="px-2 py-1.5 text-[color:var(--color-ink)]" aria-current="page">{t.nameTh}</li>
           </ol>
         </nav>
 
         <header
-          className="mt-8 rounded-md border border-border/40 bg-bg-card/20 p-8 relative overflow-hidden"
+          className="mt-8 rounded-[var(--radius-md)] border border-[var(--color-line)]/40 bg-[var(--color-white)]/20 p-8 relative overflow-hidden"
           style={{ "--discipline-accent": meta.accent } as CSSProperties}
         >
           <div
@@ -158,29 +158,29 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
           />
 
           <div className="relative z-10">
-            <span className="text-xs font-semibold tracking-wider text-accent/80 block mb-1">
+            <span className="text-[length:var(--type-caption)] font-semibold tracking-wider text-[color:var(--color-bronze-dark)]/80 block mb-1">
               นักปราชญ์ / ผู้สร้างสรรค์แนวคิด
             </span>
-            <h1 className="font-serif text-3xl font-bold text-text-heading md:text-4xl">
+            <h1 className="font-serif text-[length:var(--type-h1)] font-semibold text-[color:var(--color-ink)] md:text-[length:var(--type-h1)]">
               {t.nameTh}
             </h1>
-            <p className="mt-1 text-sm text-text-secondary/60">
+            <p className="mt-1 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
               {t.nameEn} · {t.era} · สังกัดสำนัก{" "}
-              <span className="text-text-body">
+              <span className="text-[color:var(--color-ink)]">
                 {s.nameTh} ({s.nameEn})
               </span>
             </p>
           </div>
 
           {t.quote && (
-            <blockquote className="mt-8 border-l border-accent/50 pl-5 font-serif text-lg italic leading-ds-body-sm text-accent">
+            <blockquote className="mt-8 border-l border-[var(--color-bronze-dark)]/50 pl-5 font-serif text-[length:var(--type-body-lg)] italic leading-ds-body-sm text-[color:var(--color-bronze-dark)]">
               &ldquo;{t.quote}&rdquo;
             </blockquote>
           )}
         </header>
 
         <section className="mt-12">
-          <h2 className="font-serif text-2xl font-semibold text-text-heading border-b border-border/20 pb-3">
+          <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)] border-b border-[var(--color-line)]/20 pb-3">
             ประวัติและชีวิตเบื้องต้น
           </h2>
           {bioContent ? (
@@ -191,12 +191,12 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
                 </ReactMarkdown>
               </div>
             ) : (
-              <p className="mt-6 text-base leading-ds-body text-text-body whitespace-pre-line">
+              <p className="mt-6 text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-ink)] whitespace-pre-line">
                 {bioContent}
               </p>
             )
           ) : (
-            <p className="mt-6 text-base leading-ds-body text-text-body whitespace-pre-line">
+            <p className="mt-6 text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-ink)] whitespace-pre-line">
               - ไม่มีข้อมูลประวัติชีวิตเพิ่มเติมในขณะนี้ -
             </p>
           )}
@@ -204,23 +204,23 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
 
         {t.relationships && (
           <section className="mt-12">
-            <h2 className="font-serif text-2xl font-semibold text-text-heading border-b border-border/20 pb-3">
+            <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)] border-b border-[var(--color-line)]/20 pb-3">
               ความสัมพันธ์และอิทธิพลทางความคิด
             </h2>
-            <p className="mt-6 text-base leading-ds-body text-text-body whitespace-pre-line">
+            <p className="mt-6 text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-ink)] whitespace-pre-line">
               {t.relationships}
             </p>
           </section>
         )}
 
         <section className="mt-12">
-          <h2 className="font-serif text-2xl font-semibold text-text-heading border-b border-border/20 pb-3">
+          <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)] border-b border-[var(--color-line)]/20 pb-3">
             ผลงานและเอกสารวิชาการสำคัญ
           </h2>
           <div className="archron-panel mt-6 p-6">
             <ul className="space-y-3">
               {t.masterpieces.map((m) => (
-                <li key={m} className="flex items-start gap-2.5 text-sm leading-ds-body-sm text-text-body">
+                <li key={m} className="flex items-start gap-2.5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)]">
                   {m}
                 </li>
               ))}
@@ -230,26 +230,26 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
 
         {t.timeline && t.timeline.length > 0 && (
           <section className="mt-12">
-            <h2 className="font-serif text-2xl font-semibold text-text-heading border-b border-border/20 pb-3">
+            <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)] border-b border-[var(--color-line)]/20 pb-3">
               เส้นเวลาชีวิต
             </h2>
             <div className="mt-6 relative">
-              <div className="absolute left-4 top-0 bottom-0 w-px bg-border/30" />
+              <div className="absolute left-4 top-0 bottom-0 w-px bg-[var(--color-line)]/30" />
               
               <div className="space-y-6">
                 {t.timeline.map((event, idx) => (
                   <div key={idx} className="relative pl-10">
-                    <div className="absolute left-2.5 top-1.5 h-3 w-3 rounded-full border-2 border-accent bg-bg" />
+                    <div className="absolute left-2.5 top-1.5 h-3 w-3 rounded-full border-2 border-[var(--color-bronze-dark)] bg-[var(--color-paper)]" />
                     
                     <div className="archron-panel p-4">
-                      <span className="text-xs font-semibold text-accent/80">
+                      <span className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]/80">
                         {event.year}
                       </span>
-                      <h3 className="mt-1 font-serif text-base font-medium text-text-heading">
+                      <h3 className="mt-1 font-serif text-[length:var(--type-body)] font-medium text-[color:var(--color-ink)]">
                         {event.title}
                       </h3>
                       {event.description && (
-                        <p className="mt-2 text-sm text-text-secondary/70 leading-ds-body">
+                        <p className="mt-2 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/70 leading-ds-body">
                           {event.description}
                         </p>
                       )}
@@ -278,7 +278,7 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
           
           return (
             <section className="mt-12">
-              <h2 className="font-serif text-2xl font-semibold text-text-heading border-b border-border/20 pb-3">
+              <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)] border-b border-[var(--color-line)]/20 pb-3">
                 นักคิดที่เกี่ยวข้อง
               </h2>
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -288,15 +288,15 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
                     <Link
                       key={other.nameEn}
                       href={`/thinkers/${otherSlug}`}
-                      className="archron-card p-4 transition-all hover:border-accent/45"
+                      className="archron-card p-4 transition-all hover:border-[var(--color-bronze-dark)]/45"
                     >
-                      <h3 className="font-serif text-base font-medium text-text-heading hover:text-accent">
+                      <h3 className="font-serif text-[length:var(--type-body)] font-medium text-[color:var(--color-ink)] hover:text-[color:var(--color-bronze-dark)]">
                         {other.nameTh}
                       </h3>
-                      <p className="mt-0.5 text-xs text-text-secondary/55">
+                      <p className="mt-0.5 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/55">
                         {other.nameEn} · {other.era}
                       </p>
-                      <p className="mt-1 text-[length:var(--type-micro)] text-accent/70">
+                      <p className="mt-1 text-[length:var(--type-micro)] text-[color:var(--color-bronze-dark)]/70">
                         สังกัด {other.schoolNameTh}
                       </p>
                     </Link>
@@ -308,11 +308,11 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
         })()}
 
         <section className="mt-16">
-          <h2 className="font-serif text-2xl font-semibold text-text-heading border-b border-border/20 pb-3">
+          <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)] border-b border-[var(--color-line)]/20 pb-3">
             งานเขียนและแนวคิดที่เกี่ยวข้องในระบบ
           </h2>
           {relatedEntries.length === 0 ? (
-            <p className="mt-6 rounded-md border border-text-heading/10 bg-bg-card/20 p-8 text-center text-sm text-text-secondary/60">
+            <p className="mt-6 rounded-[var(--radius-md)] border border-[var(--color-ink)]/10 bg-[var(--color-white)]/20 p-8 text-center text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
               ยังไม่มีงานเขียนหรือคำอธิบายคำศัพท์วิชาการในคลังสำหรับ {t.nameTh}
             </p>
           ) : (
@@ -321,16 +321,16 @@ export default async function ThinkerDetailPage({ params }: PageProps) {
                 <Link
                   key={e.slug}
                   href={e.contentType === "article" ? `/articles/${e.slug}` : `/concepts/${e.slug}`}
-                  className="flex items-center justify-between rounded-md border border-border/30 bg-bg-card/20 p-5 transition-colors hover:bg-bg-card/50 hover:border-accent/25"
+                  className="flex items-center justify-between rounded-[var(--radius-md)] border border-[var(--color-line)]/30 bg-[var(--color-white)]/20 p-5 transition-colors hover:bg-[var(--color-white)]/50 hover:border-[var(--color-bronze-dark)]/25"
                 >
                   <div>
-                    <span className="inline-flex rounded-full bg-accent/10 px-2 py-0.5 text-[length:var(--type-micro)] font-semibold text-accent mb-1">
+                    <span className="inline-flex rounded-full bg-[var(--color-bronze-dark)]/10 px-2 py-0.5 text-[length:var(--type-micro)] font-semibold text-[color:var(--color-bronze-dark)] mb-1">
                       {e.contentType === "article" ? "บทความ" : "คลังแนวคิด"}
                     </span>
-                    <h3 className="font-serif text-base text-text-heading hover:text-accent">
+                    <h3 className="font-serif text-[length:var(--type-body)] text-[color:var(--color-ink)] hover:text-[color:var(--color-bronze-dark)]">
                       {e.title}
                     </h3>
-                    <p className="mt-1 text-xs text-text-secondary/60 line-clamp-1">
+                    <p className="mt-1 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60 line-clamp-1">
                       {e.shortDescription}
                     </p>
                   </div>

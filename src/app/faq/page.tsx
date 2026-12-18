@@ -26,9 +26,9 @@ export default function FaqPage() {
       <section className="tpl-reference">
         <Accordion items={items} />
 
-        <p className="mt-8 text-sm text-text-secondary/60">
+        <p className="mt-8 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
           มีคำถามอื่นเพิ่มเติม?{" "}
-          <Link href="/support" className="text-accent hover:underline">
+          <Link href="/support" className="text-[color:var(--color-bronze-dark)] hover:underline">
             ติดต่อหรือสนับสนุนโครงการ
           </Link>
         </p>

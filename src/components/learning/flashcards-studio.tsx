@@ -88,27 +88,27 @@ export function FlashcardsStudio() {
   };
 
   if (!loaded) {
-    return <div className="h-64 animate-pulse rounded-2xl bg-bg-card" />;
+    return <div className="h-64 animate-pulse rounded-[var(--radius-lg)] bg-[var(--color-white)]" />;
   }
 
   return (
     <div className="space-y-8">
       {/* Status & Create Toggle */}
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-border bg-bg-card p-5">
-        <div className="flex flex-wrap gap-6 text-sm">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5">
+        <div className="flex flex-wrap gap-6 text-[length:var(--type-body-sm)]">
           <div>
-            <span className="text-text-secondary">ถึงกำหนดทบทวน: </span>
-            <span className="font-semibold text-accent">{dueCards.length} ใบ</span>
+            <span className="text-[color:var(--color-graphite)]">ถึงกำหนดทบทวน: </span>
+            <span className="font-semibold text-[color:var(--color-bronze-dark)]">{dueCards.length} ใบ</span>
           </div>
           <div>
-            <span className="text-text-secondary">แฟลชการ์ดทั้งหมด: </span>
-            <span className="font-semibold text-text-heading">{cards.length} ใบ</span>
+            <span className="text-[color:var(--color-graphite)]">แฟลชการ์ดทั้งหมด: </span>
+            <span className="font-semibold text-[color:var(--color-ink)]">{cards.length} ใบ</span>
           </div>
         </div>
         <button
           type="button"
           onClick={() => setShowCreator((v) => !v)}
-          className="rounded-full border border-accent/40 px-4 py-2 text-xs font-medium text-accent hover:bg-accent/10"
+          className="rounded-full border border-[var(--color-bronze-dark)]/40 px-4 py-2 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)] hover:bg-[var(--color-bronze-dark)]/10"
         >
           {showCreator ? "ปิดฟอร์มสร้างการ์ด" : "+ สร้างแฟลชการ์ดใหม่"}
         </button>
@@ -118,9 +118,9 @@ export function FlashcardsStudio() {
       {showCreator && (
         <form
           onSubmit={handleCreate}
-          className="rounded-2xl border border-border bg-bg-card p-6 space-y-4"
+          className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 space-y-4"
         >
-          <h2 className="font-heading text-lg font-semibold text-text-heading">
+          <h2 className="font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)]">
             สร้างแฟลชการ์ดใหม่
           </h2>
           <div>
@@ -172,20 +172,20 @@ export function FlashcardsStudio() {
 
       {/* Active Review Card */}
       {current ? (
-        <div className="rounded-2xl border border-border bg-bg-card p-6 sm:p-10 text-center space-y-6">
-          <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
+        <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 sm:p-10 text-center space-y-6">
+          <span className="inline-block rounded-full bg-[var(--color-bronze-dark)]/10 px-3 py-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
             {flipped ? "คำตอบ (Back)" : "คำถาม (Front)"}
           </span>
 
           <div className="min-h-[120px] flex flex-col items-center justify-center">
-            <p className="font-serif text-xl font-semibold text-text-heading sm:text-2xl">
+            <p className="font-serif text-[length:var(--type-h4)] font-semibold text-[color:var(--color-ink)] sm:text-[length:var(--type-h3)]">
               {flipped ? current.back : current.front}
             </p>
             {flipped && current.explanation && (
-              <p className="mt-3 max-w-xl text-sm text-text-secondary">{current.explanation}</p>
+              <p className="mt-3 max-w-xl text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">{current.explanation}</p>
             )}
             {flipped && current.source && (
-              <p className="mt-2 text-xs text-accent">อ้างอิง: {current.source}</p>
+              <p className="mt-2 text-[length:var(--type-caption)] text-[color:var(--color-bronze-dark)]">อ้างอิง: {current.source}</p>
             )}
           </div>
 
@@ -193,13 +193,13 @@ export function FlashcardsStudio() {
             <button
               type="button"
               onClick={() => setFlipped(true)}
-              className="rounded-full bg-accent px-8 py-3 text-sm font-semibold text-text-inverse"
+              className="rounded-full bg-[var(--color-bronze-dark)] px-8 py-3 text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-paper)]"
             >
               แสดงคำตอบ (Reveal Answer)
             </button>
           ) : (
             <div className="space-y-3">
-              <p className="text-xs text-text-secondary">
+              <p className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
                 ประเมินความจำของคุณเพื่อจัดตารางทบทวนครั้งถัดไป:
               </p>
               <div className="flex flex-wrap justify-center gap-2.5">
@@ -236,11 +236,11 @@ export function FlashcardsStudio() {
           )}
         </div>
       ) : (
-        <div className="rounded-2xl border border-border bg-bg-card p-10 text-center">
-          <p className="font-serif text-xl font-semibold text-text-heading">
+        <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-10 text-center">
+          <p className="font-serif text-[length:var(--type-h4)] font-semibold text-[color:var(--color-ink)]">
             ทบทวนครบทั้งหมดสำหรับวันนี้แล้ว!
           </p>
-          <p className="mt-2 text-sm text-text-secondary">
+          <p className="mt-2 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">
             ระบบจะแจ้งเตือนรายการที่ถึงกำหนดทบทวนอีกครั้งตามรอบ Spaced Repetition หรือคุณสามารถสร้างการ์ดเพิ่มได้
           </p>
         </div>
@@ -248,20 +248,20 @@ export function FlashcardsStudio() {
 
       {/* Deck List */}
       <section className="space-y-3">
-        <h2 className="font-heading text-lg font-semibold text-text-heading">
+        <h2 className="font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)]">
           คลังแฟลชการ์ดทั้งหมด ({cards.length})
         </h2>
         <div className="grid gap-3 sm:grid-cols-2">
           {cards.map((c) => (
             <div
               key={c.id}
-              className="flex flex-col justify-between rounded-xl border border-border bg-bg-card p-4"
+              className="flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-4"
             >
               <div>
-                <p className="font-serif text-sm font-semibold text-text-heading">{c.front}</p>
-                <p className="mt-1 text-xs text-text-secondary line-clamp-2">{c.back}</p>
+                <p className="font-serif text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-ink)]">{c.front}</p>
+                <p className="mt-1 text-[length:var(--type-caption)] text-[color:var(--color-graphite)] line-clamp-2">{c.back}</p>
               </div>
-              <div className="mt-3 flex items-center justify-between text-[length:var(--type-micro)] text-text-secondary">
+              <div className="mt-3 flex items-center justify-between text-[length:var(--type-micro)] text-[color:var(--color-graphite)]">
                 <span>
                   ทบทวนถัดไป: {new Date(c.nextReviewDate).toLocaleDateString("th-TH")}
                 </span>

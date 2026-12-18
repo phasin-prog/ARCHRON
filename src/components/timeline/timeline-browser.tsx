@@ -110,7 +110,7 @@ export function TimelineBrowser() {
   return (
     <div className="space-y-10">
       {/* ตัวคัดกรองยุคสมัย */}
-      <div className="flex flex-wrap items-center gap-2 border-b border-text-heading/10 pb-4">
+      <div className="flex flex-wrap items-center gap-2 border-b border-[var(--color-ink)]/10 pb-4">
         {[
             { id: "all", label: "ทุกยุคที่แสดง" },
             { id: "ancient", label: "ยุคโบราณและคลาสสิก" },
@@ -121,10 +121,10 @@ export function TimelineBrowser() {
           <button
             key={era.id}
             onClick={() => setSelectedEra(era.id as EraFilter)}
-            className={`rounded-lg px-4 py-2 text-xs font-medium transition-all ${
+            className={`rounded-[var(--radius-md)] px-4 py-2 text-[length:var(--type-caption)] font-medium transition-all ${
               selectedEra === era.id
-                ? "bg-accent/20 text-accent border border-accent/50 shadow-sm"
-                : "bg-bg-card/40 text-text-secondary hover:bg-bg-card hover:text-text-heading border border-transparent"
+                ? "bg-[var(--color-bronze-dark)]/20 text-[color:var(--color-bronze-dark)] border border-[var(--color-bronze-dark)]/50 "
+                : "bg-[var(--color-white)]/40 text-[color:var(--color-graphite)] hover:bg-[var(--color-white)] hover:text-[color:var(--color-ink)] border border-transparent"
             }`}
           >
             {era.label}
@@ -133,41 +133,41 @@ export function TimelineBrowser() {
       </div>
 
       {/* ลำดับเส้นเวลา Timeline UI */}
-      <div className="relative border-l-2 border-accent/30 ml-4 sm:ml-8 pl-6 sm:pl-10 space-y-12">
+      <div className="relative border-l-2 border-[var(--color-bronze-dark)]/30 ml-4 sm:ml-8 pl-6 sm:pl-10 space-y-12">
         {filteredEvents.map((ev, idx) => (
           <div key={idx} className="relative group">
             {/* จุดมาร์กเกอร์บนเส้นเวลา */}
-            <span className="absolute -left-[31px] sm:-left-[47px] top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-bg border-2 border-accent group-hover:scale-125 transition-transform" />
+            <span className="absolute -left-[31px] sm:-left-[47px] top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-[var(--color-paper)] border-2 border-[var(--color-bronze-dark)] group-hover:scale-125 transition-transform" />
 
-            <div className="archron-card p-6 transition-all duration-300 hover:border-accent/50 hover:-translate-y-0.5 space-y-3">
-              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-accent font-mono">
-                <span className="flex items-center gap-1.5 bg-accent/10 px-2.5 py-1 rounded border border-accent/30">
+            <div className="archron-card p-6 transition-all duration-300 hover:border-[var(--color-bronze-dark)]/50 hover:-translate-y-0.5 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[length:var(--type-caption)] text-[color:var(--color-bronze-dark)] font-mono">
+                <span className="flex items-center gap-1.5 bg-[var(--color-bronze-dark)]/10 px-2.5 py-1 rounded border border-[var(--color-bronze-dark)]/30">
                   <CalendarIcon className="ds-icon ds-icon-xs" />
                   {ev.year}
                 </span>
-                <span className="text-sm font-medium text-text-secondary/80">
+                <span className="text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
                   {ev.school}
                 </span>
               </div>
 
-              <h3 className="font-serif text-xl text-text-heading group-hover:text-accent transition-colors">
+              <h3 className="font-serif text-[length:var(--type-h4)] text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)] transition-colors">
                 {ev.title}
               </h3>
 
-              <p className="text-sm text-text-body/90 leading-ds-body">
+              <p className="text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]/90 leading-ds-body">
                 {ev.description}
               </p>
 
               {ev.thinker && (
-                <div className="pt-2 flex items-center justify-between border-t border-text-heading/10 text-xs text-text-secondary">
+                <div className="pt-2 flex items-center justify-between border-t border-[var(--color-ink)]/10 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
                   <span className="inline-flex items-center gap-1.5">
-                    <PersonIcon className="ds-icon ds-icon-xs text-accent" />
+                    <PersonIcon className="ds-icon ds-icon-xs text-[color:var(--color-bronze-dark)]" />
                     {ev.thinker}
                   </span>
                   {ev.slug && (
                     <Link
                       href={ev.type === "concept" ? `/concepts/${ev.slug}` : `/articles/${ev.slug}`}
-                      className="inline-flex items-center gap-1 text-accent hover:underline"
+                      className="inline-flex items-center gap-1 text-[color:var(--color-bronze-dark)] hover:underline"
                     >
                       ศึกษามโนทัศน์นี้
                       <ArrowRightIcon className="ds-icon ds-icon-xs" />

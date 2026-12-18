@@ -35,7 +35,7 @@ export default async function CourseDetailPage({
   const totalLessons = course.modules.reduce((acc, m) => acc + m.lessons.length, 0);
 
   return (
-    <main className="tpl-content py-10 space-y-8">
+    <main className="mx-auto max-w-[var(--container-main)] px-5 py-10 sm:px-8 lg:px-12">
       <Breadcrumb
         items={[
           { label: "หน้าแรก", href: "/" },
@@ -44,63 +44,94 @@ export default async function CourseDetailPage({
         ]}
       />
 
-      <header className="rounded-2xl border border-border bg-bg-card p-6 sm:p-8">
-        <div className="flex flex-wrap items-center gap-2 text-xs text-text-secondary">
-          <span className="rounded-full bg-accent/10 px-3 py-1 font-medium text-accent">
-            Course
-          </span>
-          <span>• {course.modules.length} หน่วยการเรียน</span>
-          <span>• {totalLessons} บทเรียน</span>
-          <span>• ~{course.estimatedMinutes} นาที</span>
-        </div>
-        <h1 className="mt-3 font-heading text-3xl font-bold text-text-heading">
+      <header className="mt-4 border-b border-[var(--color-line)] pb-6">
+        <p className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
+          Course
+        </p>
+        <h1 className="ds-balance mt-2 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)]">
           {course.title}
         </h1>
-        <p className="mt-3 text-base text-text-body">{course.description}</p>
-
-        <div className="mt-6">
-          <h2 className="font-heading text-base font-semibold text-text-heading">
-            สิ่งที่ผู้เรียนจะได้รับ (Learning Objectives)
-          </h2>
-          <ul className="mt-2 space-y-1.5 text-sm text-text-body">
-            {course.objectives.map((obj) => (
-              <li key={obj}>• {obj}</li>
-            ))}
-          </ul>
-        </div>
+        <p className="mt-4 max-w-[var(--container-longform)] font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-graphite)]">
+          {course.description}
+        </p>
+        <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-[length:var(--type-caption)]">
+          <div className="flex items-baseline gap-2">
+            <dt className="text-[color:var(--color-graphite)]">หน่วยการเรียน</dt>
+            <dd className="ds-num font-medium text-[color:var(--color-ink)]">{course.modules.length}</dd>
+          </div>
+          <div className="flex items-baseline gap-2">
+            <dt className="text-[color:var(--color-graphite)]">บทเรียน</dt>
+            <dd className="ds-num font-medium text-[color:var(--color-ink)]">{totalLessons}</dd>
+          </div>
+          <div className="flex items-baseline gap-2">
+            <dt className="text-[color:var(--color-graphite)]">เวลาเรียนประมาณ</dt>
+            <dd className="ds-num font-medium text-[color:var(--color-ink)]">{course.estimatedMinutes} นาที</dd>
+          </div>
+        </dl>
       </header>
 
-      <section className="space-y-5">
-        <h2 className="font-heading text-xl font-semibold text-text-heading">
-          โครงสร้างบทเรียน (Modules & Lessons)
-        </h2>
-        {course.modules.map((mod) => (
-          <div key={mod.id} className="rounded-2xl border border-border bg-bg-card p-6">
-            <h3 className="font-serif text-lg font-semibold text-text-heading">{mod.title}</h3>
-            <p className="mt-1 text-sm text-text-secondary">{mod.description}</p>
-            <div className="mt-4 space-y-2.5">
-              {mod.lessons.map((lesson, idx) => (
-                <Link
-                  key={lesson.slug}
-                  href={`/learning/lessons/${lesson.slug}`}
-                  className="group flex items-center justify-between rounded-xl border border-border/70 bg-bg p-4 transition-colors hover:border-accent/40 hover:bg-bg-elevated"
-                >
-                  <div>
-                    <p className="text-xs text-accent">
-                      บทเรียนที่ {idx + 1} · {lesson.estimatedMinutes} นาที
-                      {lesson.exercises.length > 0 && ` · ${lesson.exercises.length} แบบฝึกหัด`}
-                    </p>
-                    <p className="mt-0.5 font-serif text-base font-medium text-text-heading group-hover:text-accent">
-                      {lesson.title}
-                    </p>
-                  </div>
-                  <ArrowRightIcon className="ds-icon ds-icon-sm text-text-secondary group-hover:text-accent" />
-                </Link>
-              ))}
-            </div>
+      <div className="mt-10 space-y-10">
+        <section>
+          <h2 className="font-serif text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
+            สิ่งที่ผู้เรียนจะได้รับ
+          </h2>
+          <ul className="mt-4 space-y-3 font-serif text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-ink)]">
+            {course.objectives.map((obj) => (
+              <li key={obj} className="flex items-start gap-3">
+                <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
+                <span>{obj}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="border-t border-[var(--color-line)] pt-8">
+          <h2 className="font-serif text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]">
+            โครงสร้างบทเรียน
+          </h2>
+          <div className="mt-6 space-y-8">
+            {course.modules.map((mod, modIdx) => (
+              <section key={mod.id} aria-labelledby={`module-${mod.id}`}>
+                <div className="flex items-baseline gap-3">
+                  <span className="ds-num text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
+                    {String(modIdx + 1).padStart(2, "0")}
+                  </span>
+                  <h3
+                    id={`module-${mod.id}`}
+                    className="font-serif text-[length:var(--type-body-lg)] font-semibold leading-ds-h4 text-[color:var(--color-ink)]"
+                  >
+                    {mod.title}
+                  </h3>
+                </div>
+                <p className="mt-1 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]">
+                  {mod.description}
+                </p>
+                <ul className="mt-4 space-y-2.5">
+                  {mod.lessons.map((lesson, idx) => (
+                    <li key={lesson.slug}>
+                      <Link
+                        href={`/learning/lessons/${lesson.slug}`}
+                        className="group flex min-h-[44px] items-center justify-between gap-4 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-4 py-3 transition-colors duration-150 hover:border-[var(--color-bronze)]"
+                      >
+                        <div>
+                          <p className="text-[length:var(--type-caption)] text-[color:var(--color-bronze-dark)]">
+                            บทเรียนที่ {idx + 1} · {lesson.estimatedMinutes} นาที
+                            {lesson.exercises.length > 0 ? ` · ${lesson.exercises.length} แบบฝึกหัด` : ""}
+                          </p>
+                          <p className="mt-0.5 font-serif text-[length:var(--type-body)] font-medium leading-ds-h4 text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
+                            {lesson.title}
+                          </p>
+                        </div>
+                        <ArrowRightIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-graphite)] group-hover:text-[color:var(--color-bronze-dark)]" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </div>
-        ))}
-      </section>
+        </section>
+      </div>
     </main>
   );
 }

@@ -28,7 +28,7 @@ export function EmptyState({
         .join(" ")}
     >
       {icon ? (
-        <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-full border border-[var(--color-line)] text-[var(--color-stone)]">
+        <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-full border border-[var(--color-line)] text-[color:var(--color-stone)]">
           {icon}
         </div>
       ) : null}

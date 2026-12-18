@@ -1,70 +1,5 @@
 import type { Metadata } from "next";
-import {
-  ArchronMark,
-  ArchronLogomark,
-  ConceptIcon,
-  PersonIcon,
-  BookIcon,
-  SchoolIcon,
-  SymbolIcon,
-  TermIcon,
-  SourceIcon,
-  PathIcon,
-  SearchIcon,
-  MenuIcon,
-  ArrowRightIcon,
-  KnowledgeHubIcon,
-  ManifestoIcon,
-  QuoteIcon,
-  ExternalLinkIcon,
-  HelpIcon,
-  HeartIcon,
-  CloseIcon,
-  LoginIcon,
-  EditIcon,
-  LogoutIcon,
-  PsychologyIcon,
-  PhilosophyIcon,
-  AnthropologyIcon,
-  HistoryIcon,
-  LanguageIcon,
-  MythologyIcon,
-  ReligionIcon,
-  ScienceIcon,
-  SymbolismIcon,
-  ArtIcon,
-  AIFutureIcon,
-  CivilizationIcon,
-  VisualMeaningIcon,
-  ScholarIcon,
-  RealExampleIcon,
-  SourceRefIcon,
-  RootIcon,
-  AuthorPenIcon,
-  CalendarIcon,
-  ClockIcon,
-  SynthesisIcon,
-  GridIcon,
-  CollectionIcon,
-  NotificationIcon,
-  PropositionOrbitIcon,
-  EtymologyRootIcon,
-  PolysemySplitIcon,
-  ParadigmCollisionIcon,
-  AvoidRenderingIcon,
-  DialecticalOppositeIcon,
-  SocraticGateIcon,
-  FsrsLoopIcon,
-  CalibrationCurveIcon,
-  MicroLabIcon,
-  UncertaintyBandIcon,
-  LocalVaultIcon,
-  OfflineReadyIcon,
-  ZeroApiShieldIcon,
-  NeuroscienceIcon,
-  PrimarySourceIcon,
-  RewindIcon,
-} from "@/components/icons";
+import * as IconSet from "@/components/icons";
 import { IconBox } from "@/components/icon-box";
 
 export const metadata: Metadata = {
@@ -72,126 +7,116 @@ export const metadata: Metadata = {
   description: "ชุดไอคอน SVG ทั้งหมดของ ARCHRON",
 };
 
-const ALL_ICONS: { name: string; component: React.ComponentType<{ className?: string }> }[] = [
-  { name: "ArchronMark", component: ArchronMark },
-  { name: "ArchronLogomark", component: ArchronLogomark },
-  { name: "ConceptIcon", component: ConceptIcon },
-  { name: "PersonIcon", component: PersonIcon },
-  { name: "BookIcon", component: BookIcon },
-  { name: "SchoolIcon", component: SchoolIcon },
-  { name: "SymbolIcon", component: SymbolIcon },
-  { name: "TermIcon", component: TermIcon },
-  { name: "SourceIcon", component: SourceIcon },
-  { name: "PathIcon", component: PathIcon },
-  { name: "SearchIcon", component: SearchIcon },
-  { name: "MenuIcon", component: MenuIcon },
-  { name: "ArrowRightIcon", component: ArrowRightIcon },
-  { name: "KnowledgeHubIcon", component: KnowledgeHubIcon },
-  { name: "ManifestoIcon", component: ManifestoIcon },
-  { name: "QuoteIcon", component: QuoteIcon },
-  { name: "ExternalLinkIcon", component: ExternalLinkIcon },
-  { name: "HelpIcon", component: HelpIcon },
-  { name: "HeartIcon", component: HeartIcon },
-  { name: "CloseIcon", component: CloseIcon },
-  { name: "LoginIcon", component: LoginIcon },
-  { name: "EditIcon", component: EditIcon },
-  { name: "LogoutIcon", component: LogoutIcon },
-  { name: "PsychologyIcon", component: PsychologyIcon },
-  { name: "PhilosophyIcon", component: PhilosophyIcon },
-  { name: "AnthropologyIcon", component: AnthropologyIcon },
-  { name: "HistoryIcon", component: HistoryIcon },
-  { name: "LanguageIcon", component: LanguageIcon },
-  { name: "MythologyIcon", component: MythologyIcon },
-  { name: "ReligionIcon", component: ReligionIcon },
-  { name: "ScienceIcon", component: ScienceIcon },
-  { name: "SymbolismIcon", component: SymbolismIcon },
-  { name: "ArtIcon", component: ArtIcon },
-  { name: "AIFutureIcon", component: AIFutureIcon },
-  { name: "CivilizationIcon", component: CivilizationIcon },
-  { name: "VisualMeaningIcon", component: VisualMeaningIcon },
-  { name: "ScholarIcon", component: ScholarIcon },
-  { name: "RealExampleIcon", component: RealExampleIcon },
-  { name: "SourceRefIcon", component: SourceRefIcon },
-  { name: "RootIcon", component: RootIcon },
-  { name: "AuthorPenIcon", component: AuthorPenIcon },
-  { name: "CalendarIcon", component: CalendarIcon },
-  { name: "ClockIcon", component: ClockIcon },
-  { name: "SynthesisIcon", component: SynthesisIcon },
-  { name: "GridIcon", component: GridIcon },
-  { name: "CollectionIcon", component: CollectionIcon },
-  { name: "NotificationIcon", component: NotificationIcon },
-  { name: "PropositionOrbitIcon", component: PropositionOrbitIcon },
-  { name: "EtymologyRootIcon", component: EtymologyRootIcon },
-  { name: "PolysemySplitIcon", component: PolysemySplitIcon },
-  { name: "ParadigmCollisionIcon", component: ParadigmCollisionIcon },
-  { name: "AvoidRenderingIcon", component: AvoidRenderingIcon },
-  { name: "DialecticalOppositeIcon", component: DialecticalOppositeIcon },
-  { name: "SocraticGateIcon", component: SocraticGateIcon },
-  { name: "FsrsLoopIcon", component: FsrsLoopIcon },
-  { name: "CalibrationCurveIcon", component: CalibrationCurveIcon },
-  { name: "MicroLabIcon", component: MicroLabIcon },
-  { name: "UncertaintyBandIcon", component: UncertaintyBandIcon },
-  { name: "LocalVaultIcon", component: LocalVaultIcon },
-  { name: "OfflineReadyIcon", component: OfflineReadyIcon },
-  { name: "ZeroApiShieldIcon", component: ZeroApiShieldIcon },
-  { name: "NeuroscienceIcon", component: NeuroscienceIcon },
-  { name: "PrimarySourceIcon", component: PrimarySourceIcon },
-  { name: "HistoryIcon", component: HistoryIcon },
-  { name: "RewindIcon", component: RewindIcon },
-];
+type IconComponent = React.ComponentType<{ className?: string }>;
+
+const ALL_ICONS: { name: string; component: IconComponent }[] = Object.entries(IconSet)
+  .filter(([, value]) => typeof value === "function")
+  .map(([name, component]) => ({ name, component: component as IconComponent }))
+  .sort((a, b) => a.name.localeCompare(b.name));
 
 const CATEGORIES: { label: string; names: string[] }[] = [
   {
     label: "Knowledge Objects",
-    names: ["ConceptIcon", "PersonIcon", "BookIcon", "SchoolIcon", "SymbolIcon", "CollectionIcon", "PathIcon", "TermIcon"],
+    names: [
+      "ConceptIcon", "PersonIcon", "BookIcon", "SchoolIcon", "SymbolIcon",
+      "CollectionIcon", "PathIcon", "TermIcon", "SourceIcon", "SourceRefIcon",
+      "PrimarySourceIcon", "SecondarySourceIcon", "InterpretationIcon", "SourcesIcon",
+      "LibraryIcon", "ReadingSetIcon", "ReadingSetBadgeIcon", "KnowledgeHubIcon",
+    ],
   },
   {
     label: "Domains",
-    names: ["PsychologyIcon", "PhilosophyIcon", "AnthropologyIcon", "HistoryIcon", "LanguageIcon", "MythologyIcon", "ReligionIcon", "ScienceIcon", "SymbolismIcon", "ArtIcon", "AIFutureIcon", "CivilizationIcon"],
+    names: [
+      "PsychologyIcon", "PhilosophyIcon", "AnthropologyIcon", "HistoryIcon",
+      "LanguageIcon", "MythologyIcon", "ReligionIcon", "ScienceIcon",
+      "SymbolismIcon", "ArtIcon", "AIFutureIcon", "CivilizationIcon", "NeuroscienceIcon",
+    ],
   },
   {
     label: "Actions",
-    names: ["SearchIcon", "MenuIcon", "ArrowRightIcon", "CloseIcon", "LoginIcon", "EditIcon", "LogoutIcon", "ExternalLinkIcon", "HeartIcon", "HelpIcon", "NotificationIcon", "GridIcon", "SynthesisIcon"],
+    names: [
+      "SearchIcon", "MenuIcon", "CloseIcon", "SettingsIcon", "FilterIcon", "SortIcon",
+      "ArrowRightIcon", "ArrowLeftIcon", "ArrowUpIcon", "ChevronDownIcon",
+      "ChevronLeftIcon", "ChevronRightIcon", "ExternalLinkIcon", "LoginIcon", "LogoutIcon",
+      "EditIcon", "CopyIcon", "ShareIcon", "PrinterIcon", "BookmarkIcon", "BookmarkActiveIcon",
+      "HeartIcon", "HelpIcon", "NotificationIcon", "VolumeIcon", "ThemePaletteIcon",
+      "CheckIcon", "WarningIcon", "ErrorIcon", "InfoIcon", "MoreIcon", "HomeIcon", "ProfileIcon",
+    ],
   },
   {
     label: "Brand & Meta",
-    names: ["ArchronMark", "ArchronLogomark", "KnowledgeHubIcon", "ManifestoIcon", "QuoteIcon", "SourceIcon", "SourceRefIcon", "ScholarIcon", "RealExampleIcon", "RootIcon", "AuthorPenIcon", "VisualMeaningIcon", "CalendarIcon", "ClockIcon"],
+    names: [
+      "ArchronMark", "ArchronLogomark", "ManifestoIcon", "QuoteIcon", "ScholarIcon",
+      "RealExampleIcon", "RootIcon", "AuthorPenIcon", "VisualMeaningIcon", "EyeIcon",
+      "CalendarIcon", "ClockIcon", "RewindIcon", "GridIcon", "CollectionIcon",
+      "ExplorerIcon", "DiscoverIcon", "GlobeIcon", "TrendingUpIcon", "ShuffleIcon",
+      "LinkIcon", "SynthesisIcon", "PreambleIcon", "WhyExistIcon", "WhatStudyIcon",
+      "WhatBelieveIcon", "OurMethodIcon", "WhatRejectIcon", "WhatOfferIcon",
+      "OurResponsibilityIcon", "OurLegacyIcon", "ClosingDeclIcon",
+    ],
   },
   {
     label: "Vol.10 Academy, Psychometrics & Vault",
-    names: ["PropositionOrbitIcon", "PrimarySourceIcon", "EtymologyRootIcon", "PolysemySplitIcon", "ParadigmCollisionIcon", "AvoidRenderingIcon", "DialecticalOppositeIcon", "SocraticGateIcon", "FsrsLoopIcon", "CalibrationCurveIcon", "MicroLabIcon", "UncertaintyBandIcon", "LocalVaultIcon", "OfflineReadyIcon", "ZeroApiShieldIcon", "NeuroscienceIcon", "HistoryIcon"],
+    names: [
+      "PropositionOrbitIcon", "EtymologyRootIcon", "PolysemySplitIcon",
+      "ParadigmCollisionIcon", "AvoidRenderingIcon", "DialecticalOppositeIcon",
+      "SocraticGateIcon", "FsrsLoopIcon", "CalibrationCurveIcon", "MicroLabIcon",
+      "UncertaintyBandIcon", "LocalVaultIcon", "OfflineReadyIcon", "ZeroApiShieldIcon",
+      "LockIcon", "LevelBadgeIcon", "AchievementBadgeIcon", "SourceBadgeIcon",
+      "LanternBadgeIcon", "LanternIcon",
+    ],
   },
 ];
+
+const CATEGORIZED = new Set(CATEGORIES.flatMap((c) => c.names));
+const EXTRA_ICONS = ALL_ICONS.filter((icon) => !CATEGORIZED.has(icon.name));
+
+function IconGrid({ icons }: { icons: { name: string; component: IconComponent }[] }) {
+  return (
+    <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+      {icons.map(({ name, component: Icon }) => (
+        <div
+          key={name}
+          className="flex flex-col items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] p-4"
+        >
+          <IconBox icon={<Icon className="ds-icon ds-icon-lg" />} size="sm" />
+          <span className="font-sans text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
+            {name}
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export default function IconsPage() {
   return (
     <main className="tpl-reference py-16">
-      <h1 className="font-heading text-3xl text-text-heading">ชุดไอคอน ARCHRON</h1>
-      <p className="mt-2 text-sm text-text-secondary">
-        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว - Archival Engraving Stroke-First ตาม Volume 10: currentColor, stroke หลัก 1.5 (ชดเชยตามขนาดแสดงผล), 24×24 viewBox, keyline 20×20
+      <h1 className="font-serif text-[length:var(--type-h1)] text-[color:var(--color-ink)]">ชุดไอคอน ARCHRON</h1>
+      <p className="mt-2 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">
+        ไอคอน SVG ทั้งหมด {ALL_ICONS.length} ตัว - Archival Engraving Stroke-First ตาม Volume 10: currentColor,
+        stroke หลัก 1.5 (ชดเชยตามขนาดแสดงผล), 24×24 viewBox, keyline 20×20
       </p>
 
-      {CATEGORIES.map((cat) => (
-        <section key={cat.label} className="mt-12">
-          <h2 className="font-heading text-xl text-text-heading">{cat.label}</h2>
-          <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            {cat.names.map((name) => {
-              const icon = ALL_ICONS.find((i) => i.name === name);
-              if (!icon) return null;
-              const Icon = icon.component;
-              return (
-                <div
-                  key={name}
-                  className="flex flex-col items-center gap-3 rounded-lg border border-border bg-bg-card p-4"
-                >
-                  <IconBox icon={<Icon className="h-6 w-6" />} size="sm" />
-                  <span className="font-ui text-xs text-text-secondary">{name}</span>
-                </div>
-              );
-            })}
-          </div>
+      {CATEGORIES.map((cat) => {
+        const icons = cat.names
+          .map((name) => ALL_ICONS.find((icon) => icon.name === name))
+          .filter((icon): icon is { name: string; component: IconComponent } => Boolean(icon));
+        if (icons.length === 0) return null;
+        return (
+          <section key={cat.label} className="mt-12">
+            <h2 className="font-serif text-[length:var(--type-h4)] text-[color:var(--color-ink)]">{cat.label}</h2>
+            <IconGrid icons={icons} />
+          </section>
+        );
+      })}
+
+      {EXTRA_ICONS.length > 0 ? (
+        <section className="mt-12">
+          <h2 className="font-serif text-[length:var(--type-h4)] text-[color:var(--color-ink)]">เพิ่มเติม</h2>
+          <IconGrid icons={EXTRA_ICONS} />
         </section>
-      ))}
+      ) : null}
     </main>
   );
 }

@@ -77,7 +77,7 @@ export function Modal({ open, onClose, title, children, footer, className = "" }
   return createPortal(
     <div
       ref={containerRef}
-      className={`fixed inset-0 z-[var(--z-overlay)] overflow-y-auto bg-black/45 p-4 sm:p-6 transition-[opacity,visibility] duration-250 ${
+      className={`fixed inset-0 z-[var(--z-overlay)] overflow-y-auto bg-[var(--color-ink)]/45 p-4 sm:p-6 transition-[opacity,visibility] duration-250 ${
         open ? "opacity-100 visible" : "opacity-0 invisible"
       }`}
       onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}
@@ -92,18 +92,18 @@ export function Modal({ open, onClose, title, children, footer, className = "" }
         <div
           ref={cardRef}
           tabIndex={-1}
-          className={`flex max-h-[calc(100vh-3rem)] w-[min(95%,540px)] flex-col rounded-[0.85rem] bg-bg-card shadow-[0_20px_60px_rgba(0,0,0,0.18)] overflow-hidden transition-[transform,opacity] duration-250 focus-visible:outline-none ${
+          className={`flex max-h-[calc(100vh-3rem)] w-[min(95%,540px)] flex-col rounded-[var(--radius-lg)] bg-[var(--color-white)]  overflow-hidden transition-[transform,opacity] duration-250 focus-visible:outline-none ${
             open ? "translate-y-0 scale-100 opacity-100" : "translate-y-5 scale-[.96] opacity-0"
           } ${className}`}
           onClick={(e) => e.stopPropagation()}
         >
           {title && (
-            <div className="flex shrink-0 items-center justify-between px-6 py-4 sm:px-7 sm:py-[22px] border-b border-border/60 bg-bg-card">
-              <h2 id={titleId} className="font-heading text-lg sm:text-[length:var(--type-h3)] text-text-heading">{title}</h2>
+            <div className="flex shrink-0 items-center justify-between px-6 py-4 sm:px-7 sm:py-[22px] border-b border-[var(--color-line)]/60 bg-[var(--color-white)]">
+              <h2 id={titleId} className="font-serif text-[length:var(--type-body-lg)] sm:text-[length:var(--type-h3)] text-[color:var(--color-ink)]">{title}</h2>
               <button
                 type="button"
                 onClick={onClose}
-                className="flex size-[44px] shrink-0 items-center justify-center rounded-[10px] border-none bg-bg-elevated text-text-secondary transition-colors hover:bg-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="flex size-[44px] shrink-0 items-center justify-center rounded-[var(--radius-md)] border-none bg-[var(--color-paper)] text-[color:var(--color-graphite)] transition-colors hover:bg-[var(--color-line)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]"
                 aria-label="ปิด"
               >
                 <CloseIcon className="ds-icon ds-icon-sm" />
@@ -111,12 +111,12 @@ export function Modal({ open, onClose, title, children, footer, className = "" }
             </div>
           )}
 
-          <div className="flex-1 overflow-y-auto px-6 py-5 sm:px-7 sm:py-[28px] text-text-body leading-ds-body overscroll-contain">
+          <div className="flex-1 overflow-y-auto px-6 py-5 sm:px-7 sm:py-[28px] text-[color:var(--color-ink)] leading-ds-body overscroll-contain">
             {children}
           </div>
 
           {footer && (
-            <div className="flex shrink-0 items-center justify-end gap-3 px-6 py-4 sm:px-7 sm:py-[22px] border-t border-border/60 bg-bg-card">
+            <div className="flex shrink-0 items-center justify-end gap-3 px-6 py-4 sm:px-7 sm:py-[22px] border-t border-[var(--color-line)]/60 bg-[var(--color-white)]">
               {footer}
             </div>
           )}

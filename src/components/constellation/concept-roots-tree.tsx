@@ -142,31 +142,31 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
     return (
       <div className="space-y-6">
         <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
-          <p className="text-sm text-text-secondary">
-            เลือก <strong className="text-text-heading">ตระกูลแนวคิดหลัก</strong> ด้านล่างเพื่อเปิดดูแผนผังสายตระกูลและรากที่มา
+          <p className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">
+            เลือก <strong className="text-[color:var(--color-ink)]">ตระกูลแนวคิดหลัก</strong> ด้านล่างเพื่อเปิดดูแผนผังสายตระกูลและรากที่มา
           </p>
           <div className="relative w-full sm:w-72">
-            <SearchIcon className="pointer-events-none absolute left-3 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-text-secondary" />
+            <SearchIcon className="pointer-events-none absolute left-3 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-[color:var(--color-graphite)]" />
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="ค้นหาตระกูลหรือรากแนวคิด..."
               aria-label="ค้นหาตระกูลแนวคิด"
-              className="w-full rounded-full border border-border bg-bg-card py-2 pl-9 pr-4 text-xs text-text-heading placeholder:text-text-secondary focus:border-accent focus:outline-none"
+              className="w-full rounded-full border border-[var(--color-line)] bg-[var(--color-white)] py-2 pl-9 pr-4 text-[length:var(--type-caption)] text-[color:var(--color-ink)] placeholder:text-[color:var(--color-graphite)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
             />
           </div>
         </div>
 
         {filteredFamilies.length === 0 ? (
-          <div className="rounded-2xl border border-border bg-bg-card p-10 text-center">
-            <p className="font-serif text-base font-medium text-text-heading">
+          <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-10 text-center">
+            <p className="font-serif text-[length:var(--type-body)] font-medium text-[color:var(--color-ink)]">
               ไม่พบตระกูลแนวคิดที่ตรงกับคำค้นหา
             </p>
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="mt-4 rounded-full bg-accent px-4 py-2 text-xs font-medium text-text-inverse"
+              className="mt-4 rounded-full bg-[var(--color-bronze-dark)] px-4 py-2 text-[length:var(--type-caption)] font-medium text-[color:var(--color-paper)]"
             >
               แสดงตระกูลทั้งหมด
             </button>
@@ -180,25 +180,25 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                   key={fam.id}
                   type="button"
                   onClick={() => openFamily(fam)}
-                  className="group flex flex-col justify-between rounded-2xl border border-border bg-bg-card p-6 text-left transition-all hover:-translate-y-0.5 hover:border-premium/60 hover:bg-bg-elevated hover:shadow-md"
+                  className="group flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 text-left transition-all hover:-translate-y-0.5 hover:border-[var(--color-bronze)]/60 hover:bg-[var(--color-paper)] "
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span className="rounded-full bg-premium/15 px-2.5 py-0.5 text-[length:var(--type-micro)] font-semibold uppercase tracking-wider text-premium">
+                      <span className="rounded-full bg-[var(--color-bronze)]/15 px-2.5 py-0.5 text-[length:var(--type-micro)] font-semibold text-[color:var(--color-bronze-dark)]">
                         Origin Root
                       </span>
-                      <span className="text-xs text-text-secondary">
+                      <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
                         {totalNodes} แนวคิดในสาย
                       </span>
                     </div>
 
-                    <h2 className="mt-4 font-serif text-2xl font-bold text-text-heading group-hover:text-accent">
+                    <h2 className="mt-4 font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
                       {fam.root.title}
                     </h2>
-                    <p className="mt-1 text-xs font-medium text-accent">{fam.root.thai}</p>
-                    <p className="mt-1 text-xs text-text-secondary">{fam.name}</p>
+                    <p className="mt-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">{fam.root.thai}</p>
+                    <p className="mt-1 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">{fam.name}</p>
 
-                    <p className="mt-3 line-clamp-2 text-sm leading-ds-body text-text-body">
+                    <p className="mt-3 line-clamp-2 text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]">
                       {fam.root.desc}
                     </p>
 
@@ -206,7 +206,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                       {fam.branches.map((br) => (
                         <span
                           key={br.slug}
-                          className="rounded-full border border-border bg-bg px-2.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary"
+                          className="rounded-full border border-[var(--color-line)] bg-[var(--color-paper)] px-2.5 py-0.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]"
                         >
                           {br.title}
                         </span>
@@ -214,11 +214,11 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                     </div>
                   </div>
 
-                  <div className="mt-5 flex items-center justify-between border-t border-border/60 pt-4 text-xs">
-                    <span className="text-text-secondary truncate max-w-[60%]">
+                  <div className="mt-5 flex items-center justify-between border-t border-[var(--color-line)]/60 pt-4 text-[length:var(--type-caption)]">
+                    <span className="text-[color:var(--color-graphite)] truncate max-w-[60%]">
                       {fam.founder.label}
                     </span>
-                    <span className="inline-flex items-center gap-1 font-semibold text-accent">
+                    <span className="inline-flex items-center gap-1 font-semibold text-[color:var(--color-bronze-dark)]">
                       ดูสายตระกูล <ArrowRightIcon className="ds-icon ds-icon-xs" />
                     </span>
                   </div>
@@ -240,11 +240,11 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
           <button
             type="button"
             onClick={backToHub}
-            className="inline-flex items-center gap-1.5 rounded-full border border-border bg-bg-card px-3.5 py-1.5 text-xs font-medium text-text-heading transition-colors hover:border-accent hover:text-accent"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[var(--color-line)] bg-[var(--color-white)] px-3.5 py-1.5 text-[length:var(--type-caption)] font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)]"
           >
             ← กลับไปเลือกตระกูลทั้งหมด
           </button>
-          <span className="text-xs text-text-secondary hidden sm:inline">|</span>
+          <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)] hidden sm:inline">|</span>
           <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="สลับตระกูลแนวคิด">
             {CONCEPT_FAMILIES.map((f) => {
               const active = f.id === family.id;
@@ -255,10 +255,10 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                   role="tab"
                   aria-selected={active}
                   onClick={() => openFamily(f)}
-                  className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                  className={`rounded-full border px-3 py-1.5 text-[length:var(--type-caption)] font-medium transition-colors ${
                     active
-                      ? "border-premium bg-premium/15 text-text-heading"
-                      : "border-border bg-bg-card text-text-secondary hover:border-accent/40 hover:text-text-heading"
+                      ? "border-[var(--color-bronze)] bg-[var(--color-bronze)]/15 text-[color:var(--color-ink)]"
+                      : "border-[var(--color-line)] bg-[var(--color-white)] text-[color:var(--color-graphite)] hover:border-[var(--color-bronze-dark)]/40 hover:text-[color:var(--color-ink)]"
                   }`}
                 >
                   {f.root.title}
@@ -269,23 +269,23 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
         </div>
 
         <div className="relative w-full sm:w-60">
-          <SearchIcon className="pointer-events-none absolute left-3 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-text-secondary" />
+          <SearchIcon className="pointer-events-none absolute left-3 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-[color:var(--color-graphite)]" />
           <input
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="ค้นหาในสายตระกูล..."
             aria-label="ค้นหาแนวคิดในตระกูล"
-            className="w-full rounded-full border border-border bg-bg-card py-1.5 pl-9 pr-4 text-xs text-text-heading placeholder:text-text-secondary focus:border-accent focus:outline-none"
+            className="w-full rounded-full border border-[var(--color-line)] bg-[var(--color-white)] py-1.5 pl-9 pr-4 text-[length:var(--type-caption)] text-[color:var(--color-ink)] placeholder:text-[color:var(--color-graphite)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
           />
         </div>
       </div>
 
       {/* Main Split: 3-Tier Lineage Tree + Side Inspector */}
       <div className="grid gap-6 lg:grid-cols-12">
-        <div className="lg:col-span-8 rounded-2xl border border-border bg-bg-card p-5 sm:p-6 space-y-6">
+        <div className="lg:col-span-8 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 sm:p-6 space-y-6">
           {/* Founder & Source Header */}
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border/60 pb-3 text-xs">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--color-line)]/60 pb-3 text-[length:var(--type-caption)]">
             <div className="flex flex-wrap items-center gap-2">
               {family.founder.href ? (
                 <Link
@@ -303,7 +303,7 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                 ตำราหลัก: {family.sourceBook.label}
               </span>
             </div>
-            <span className="text-text-secondary">สายตระกูล 3 ระดับ</span>
+            <span className="text-[color:var(--color-graphite)]">สายตระกูล 3 ระดับ</span>
           </div>
 
           {/* Tier 1: Origin Root */}
@@ -311,26 +311,26 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
             <button
               type="button"
               onClick={() => setSelectedSlug(family.root.slug)}
-              className={`w-full max-w-md rounded-xl border-2 p-4 text-center transition-all ${
+              className={`w-full max-w-md rounded-[var(--radius-lg)] border-2 p-4 text-center transition-all ${
                 selectedSlug === family.root.slug
-                  ? "border-premium bg-premium/10 shadow-sm"
-                  : "border-premium/40 bg-bg hover:border-premium"
-              } ${isMatch(family.root.title + family.root.thai) ? "ring-2 ring-accent" : ""}`}
+                  ? "border-[var(--color-bronze)] bg-[var(--color-bronze)]/10 "
+                  : "border-[var(--color-bronze)]/40 bg-[var(--color-paper)] hover:border-[var(--color-bronze)]"
+              } ${isMatch(family.root.title + family.root.thai) ? "ring-2 ring-[var(--color-bronze-dark)]" : ""}`}
             >
-              <span className="text-xs font-semibold uppercase tracking-wider text-premium">
+              <span className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
                 1. รากแนวคิดต้นทาง (Origin Root)
               </span>
-              <div className="mt-1 font-serif text-lg font-bold text-text-heading">
+              <div className="mt-1 font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)]">
                 {family.root.title}
               </div>
-              <div className="text-xs text-text-secondary">{family.root.thai}</div>
+              <div className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">{family.root.thai}</div>
             </button>
 
             <svg viewBox="0 0 400 36" className="h-8 w-full max-w-md" aria-hidden="true">
-              <line x1="200" y1="0" x2="200" y2="16" stroke="var(--color-premium)" strokeWidth="1.5" />
-              <line x1="100" y1="16" x2="300" y2="16" stroke="var(--color-accent)" strokeWidth="1.5" />
-              <line x1="100" y1="16" x2="100" y2="36" stroke="var(--color-accent)" strokeWidth="1.5" />
-              <line x1="300" y1="16" x2="300" y2="36" stroke="var(--color-accent)" strokeWidth="1.5" />
+              <line x1="200" y1="0" x2="200" y2="16" stroke="var(--color-bronze)" strokeWidth="1.5" />
+              <line x1="100" y1="16" x2="300" y2="16" stroke="var(--color-bronze-dark)" strokeWidth="1.5" />
+              <line x1="100" y1="16" x2="100" y2="36" stroke="var(--color-bronze-dark)" strokeWidth="1.5" />
+              <line x1="300" y1="16" x2="300" y2="36" stroke="var(--color-bronze-dark)" strokeWidth="1.5" />
             </svg>
           </div>
 
@@ -341,31 +341,31 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
               return (
                 <div
                   key={br.slug}
-                  className="rounded-xl border border-border bg-bg p-4 space-y-3"
+                  className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-paper)] p-4 space-y-3"
                 >
                   <button
                     type="button"
                     onClick={() => setSelectedSlug(br.slug)}
-                    className={`w-full rounded-lg border p-3 text-left transition-all ${
+                    className={`w-full rounded-[var(--radius-md)] border p-3 text-left transition-all ${
                       brSel
-                        ? "border-accent bg-accent/10"
-                        : "border-border bg-bg-card hover:border-accent/50"
-                    } ${isMatch(br.title + br.thai) ? "ring-2 ring-accent" : ""}`}
+                        ? "border-[var(--color-bronze-dark)] bg-[var(--color-bronze-dark)]/10"
+                        : "border-[var(--color-line)] bg-[var(--color-white)] hover:border-[var(--color-bronze-dark)]/50"
+                    } ${isMatch(br.title + br.thai) ? "ring-2 ring-[var(--color-bronze-dark)]" : ""}`}
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-semibold text-accent">2. แขนงหลัก</span>
-                      <span className="text-xs text-text-secondary">
+                      <span className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">2. แขนงหลัก</span>
+                      <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
                         {br.children.length} แนวคิดสืบสาน
                       </span>
                     </div>
-                    <div className="mt-1 font-serif text-base font-bold text-text-heading">
+                    <div className="mt-1 font-serif text-[length:var(--type-body)] font-semibold text-[color:var(--color-ink)]">
                       {br.title}
                     </div>
-                    <div className="text-xs text-text-secondary">{br.thai}</div>
+                    <div className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">{br.thai}</div>
                   </button>
 
                   {/* Tier 3 Children */}
-                  <div className="space-y-2 border-l-2 border-accent/30 pl-3">
+                  <div className="space-y-2 border-l-2 border-[var(--color-bronze-dark)]/30 pl-3">
                     {br.children.map((ch) => {
                       const chSel = selectedSlug === ch.slug;
                       return (
@@ -373,16 +373,16 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
                           key={ch.slug}
                           type="button"
                           onClick={() => setSelectedSlug(ch.slug)}
-                          className={`w-full rounded-lg border p-2.5 text-left transition-all ${
+                          className={`w-full rounded-[var(--radius-md)] border p-2.5 text-left transition-all ${
                             chSel
-                              ? "border-accent bg-accent/10"
-                              : "border-border bg-bg-card hover:border-accent/50"
-                          } ${isMatch(ch.title + ch.thai) ? "ring-2 ring-accent" : ""}`}
+                              ? "border-[var(--color-bronze-dark)] bg-[var(--color-bronze-dark)]/10"
+                              : "border-[var(--color-line)] bg-[var(--color-white)] hover:border-[var(--color-bronze-dark)]/50"
+                          } ${isMatch(ch.title + ch.thai) ? "ring-2 ring-[var(--color-bronze-dark)]" : ""}`}
                         >
-                          <div className="font-serif text-sm font-semibold text-text-heading">
+                          <div className="font-serif text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-ink)]">
                             {ch.title}
                           </div>
-                          <div className="text-xs text-text-secondary">{ch.thai}</div>
+                          <div className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">{ch.thai}</div>
                         </button>
                       );
                     })}
@@ -394,34 +394,34 @@ export function ConceptRootsTree({ initialFocus }: { initialFocus?: string }) {
         </div>
 
         {/* Side Inspector Card */}
-        <aside className="lg:col-span-4 rounded-2xl border border-border bg-bg-card p-6 flex flex-col justify-between space-y-5">
+        <aside className="lg:col-span-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 flex flex-col justify-between space-y-5">
           <div className="space-y-4">
-            <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
+            <span className="inline-block rounded-full bg-[var(--color-bronze-dark)]/10 px-3 py-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
               {activeDetail.badge}
             </span>
             <div>
-              <h2 className="font-serif text-2xl font-bold text-text-heading">
+              <h2 className="font-serif text-[length:var(--type-h3)] font-semibold text-[color:var(--color-ink)]">
                 {activeDetail.title}
               </h2>
-              <p className="mt-0.5 text-sm font-medium text-accent">{activeDetail.thai}</p>
+              <p className="mt-0.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-bronze-dark)]">{activeDetail.thai}</p>
             </div>
-            <div className="rounded-xl bg-bg-elevated p-3.5 space-y-1.5 text-xs">
+            <div className="rounded-[var(--radius-lg)] bg-[var(--color-paper)] p-3.5 space-y-1.5 text-[length:var(--type-caption)]">
               <div>
-                <strong className="text-text-heading">สายตระกูล: </strong>
-                <span className="text-text-secondary">{activeDetail.lineage}</span>
+                <strong className="text-[color:var(--color-ink)]">สายตระกูล: </strong>
+                <span className="text-[color:var(--color-graphite)]">{activeDetail.lineage}</span>
               </div>
               <div>
-                <strong className="text-text-heading">รากศัพท์ / ที่มา: </strong>
-                <span className="text-text-secondary">{activeDetail.etymology}</span>
+                <strong className="text-[color:var(--color-ink)]">รากศัพท์ / ที่มา: </strong>
+                <span className="text-[color:var(--color-graphite)]">{activeDetail.etymology}</span>
               </div>
             </div>
-            <p className="text-sm leading-ds-body text-text-body">{activeDetail.desc}</p>
+            <p className="text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]">{activeDetail.desc}</p>
           </div>
 
-          <div className="border-t border-border pt-4">
+          <div className="border-t border-[var(--color-line)] pt-4">
             <Link
               href={activeDetail.href}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-text-inverse transition-opacity hover:opacity-95"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--color-bronze-dark)] px-5 py-2.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-paper)] transition-opacity hover:opacity-95"
             >
               เปิดอ่านเนื้อหาฉบับเต็ม
               <ArrowRightIcon className="ds-icon ds-icon-sm" />

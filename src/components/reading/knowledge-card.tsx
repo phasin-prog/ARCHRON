@@ -31,7 +31,7 @@ const DIFFICULTY_LABEL: Record<string, string> = { beginner:"ผู้เริ�
 function Chip({ children, icon }: { children: ReactNode; icon?: string }) {
   const Icon = icon ? CHIP_ICONS[icon] : undefined;
   return (
-    <span className="ds-icon-label rounded-full border px-3 py-1 text-xs font-medium leading-ds-caption"
+    <span className="ds-icon-label rounded-full border px-3 py-1 text-[length:var(--type-caption)] font-medium leading-ds-caption"
       style={{ borderColor:"color-mix(in srgb, var(--accent) 35%, transparent)", color:"var(--accent)", backgroundColor:"color-mix(in srgb, var(--accent) 10%, transparent)" }}>
       {Icon ? <Icon className="ds-icon ds-icon-xs" /> : icon ? <span aria-hidden="true">{icon[0]?.toUpperCase()}</span> : null}
       {children}
@@ -41,7 +41,7 @@ function Chip({ children, icon }: { children: ReactNode; icon?: string }) {
 
 function MetaRow({ label, value }: { label: string; value: ReactNode }) {
   if (value === null || value === undefined || value === "") return null;
-  return (<div className="flex flex-col gap-0.5"><dt className="text-[length:var(--type-micro)] leading-ds-caption text-text-secondary">{label}</dt><dd className="text-sm leading-ds-body-sm text-text-heading">{value}</dd></div>);
+  return (<div className="flex flex-col gap-0.5"><dt className="text-[length:var(--type-micro)] leading-ds-caption text-[color:var(--color-graphite)]">{label}</dt><dd className="text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)]">{value}</dd></div>);
 }
 
 function ThinkerLinks({ names }: { names: string[] }) {
@@ -50,8 +50,8 @@ function ThinkerLinks({ names }: { names: string[] }) {
       {names.map((t, i) => {
         const slug = t.toLowerCase().replace(/\s+/g, "-");
         return (
-          <span key={t}>{i > 0 ? <span className="text-text-secondary"> · </span> : null}
-            <Link href={`/thinkers/${slug}`} className="text-text-heading underline-offset-2 hover:text-accent hover:underline">{t}</Link>
+          <span key={t}>{i > 0 ? <span className="text-[color:var(--color-graphite)]"> · </span> : null}
+            <Link href={`/thinkers/${slug}`} className="text-[color:var(--color-ink)] underline-offset-2 hover:text-[color:var(--color-bronze-dark)] hover:underline">{t}</Link>
           </span>
         );
       })}
@@ -65,9 +65,9 @@ function RelatedSummary({ entry }: { entry: ContentEntry }) {
   if (related.length === 0) return null;
   return (
     <span className="flex flex-wrap items-baseline gap-x-1">
-      {related.map((rc, i) => (<span key={rc.conceptSlug}>{i > 0 ? <span className="text-text-secondary">, </span> : null}
-        <Link href={`/concepts/${rc.conceptSlug}`} className="text-text-heading underline-offset-2 hover:text-accent hover:underline">{conceptTitle(rc.conceptSlug)}</Link></span>))}
-      {overflow > 0 ? <span className="text-text-secondary"> +{overflow}</span> : null}
+      {related.map((rc, i) => (<span key={rc.conceptSlug}>{i > 0 ? <span className="text-[color:var(--color-graphite)]">, </span> : null}
+        <Link href={`/concepts/${rc.conceptSlug}`} className="text-[color:var(--color-ink)] underline-offset-2 hover:text-[color:var(--color-bronze-dark)] hover:underline">{conceptTitle(rc.conceptSlug)}</Link></span>))}
+      {overflow > 0 ? <span className="text-[color:var(--color-graphite)]"> +{overflow}</span> : null}
     </span>
   );
 }
@@ -82,8 +82,8 @@ function ThemeChips({ entry }: { entry: ContentEntry }) {
 
 function HeroSection({ entry }: { entry: ContentEntry }) {
   const title = entry.mainTerm ?? entry.title;
-  return (<header className="scroll-reveal"><h1 className="font-serif text-fluid-h2 font-semibold text-text-heading">{title}</h1>
-    {entry.shortDescription ? <p className="mt-4 text-base leading-ds-body text-text-body">{entry.shortDescription}</p> : null}</header>);
+  return (<header className="scroll-reveal"><h1 className="font-serif text-fluid-h2 font-semibold text-[color:var(--color-ink)]">{title}</h1>
+    {entry.shortDescription ? <p className="mt-4 text-[length:var(--type-body)] leading-ds-body text-[color:var(--color-ink)]">{entry.shortDescription}</p> : null}</header>);
 }
 
 function IdentitySection({ entry }: { entry: ContentEntry }) {
@@ -177,10 +177,10 @@ function AcademicSection({ entry }: { entry: ContentEntry }) {
   return (
     <div className="scroll-reveal space-y-2.5">
       {valid.map((o, i) => (
-        <div key={i} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm">
+        <div key={i} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-[length:var(--type-body-sm)]">
           {o.language ? (<span className="rounded border px-1.5 py-0.5 text-[length:var(--type-micro)] font-medium" style={{ borderColor:"color-mix(in srgb, var(--accent) 35%, transparent)", color:"var(--accent)" }}>{o.language}</span>) : null}
-          {o.original ? <span className="font-serif text-text-heading">{o.original}</span> : null}
-          {o.meaning ? <span className="text-text-secondary">- {o.meaning}</span> : null}
+          {o.original ? <span className="font-serif text-[color:var(--color-ink)]">{o.original}</span> : null}
+          {o.meaning ? <span className="text-[color:var(--color-graphite)]">- {o.meaning}</span> : null}
         </div>
       ))}
     </div>
@@ -197,8 +197,8 @@ function PublicationSection({ entry, readingTime }: { entry: ContentEntry; readi
   if (showAuthor) parts.push(`โดย ${entry.author}`);
   if (parts.length === 0) return null;
   return (
-    <footer className="scroll-reveal flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-border/20 pt-4 text-xs text-text-secondary">
-      {parts.map((p, i) => (<span key={i} className="flex items-center gap-x-3">{i > 0 ? <span className="text-text-secondary" aria-hidden="true">·</span> : null}{p}</span>))}
+    <footer className="scroll-reveal flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[var(--color-line)]/20 pt-4 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
+      {parts.map((p, i) => (<span key={i} className="flex items-center gap-x-3">{i > 0 ? <span className="text-[color:var(--color-graphite)]" aria-hidden="true">·</span> : null}{p}</span>))}
     </footer>
   );
 }

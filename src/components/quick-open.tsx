@@ -153,7 +153,7 @@ export function QuickOpen() {
     const parts = text.split(new RegExp(`(${escapeRegex(term)})`, "gi"));
     return parts.map((part, i) =>
       part.toLowerCase() === term.toLowerCase() ? (
-        <mark key={i} className="rounded-sm bg-accent/30 text-text-heading">
+        <mark key={i} className="rounded-sm bg-[var(--color-bronze-dark)]/30 text-[color:var(--color-ink)]">
           {part}
         </mark>
       ) : (
@@ -163,19 +163,19 @@ export function QuickOpen() {
   };
 
   return createPortal(
-    <div className="fixed inset-0 z-toast flex items-start justify-center pt-[15vh]">
+    <div className="fixed inset-0 z-[var(--z-toast)] flex items-start justify-center pt-[15vh]">
       {/* Backdrop */}
       <div
-        className="absolute inset-0 bg-black/60 backdrop-blur-sm"
+        className="absolute inset-0 bg-[var(--color-ink)]/60 "
         onClick={() => setOpen(false)}
         aria-hidden="true"
       />
 
       {/* Dialog */}
-      <div className="relative z-10 w-full max-w-xl rounded-xl border border-accent/15 bg-bg-card shadow-[0_20px_60px_-20px_rgba(0,0,0,0.7)]">
+      <div className="relative z-10 w-full max-w-xl rounded-[var(--radius-lg)] border border-[var(--color-bronze-dark)]/15 bg-[var(--color-white)] ">
         {/* Search input */}
-        <div className="flex items-center gap-3 border-b border-accent/10 px-4 py-3">
-          <SearchIcon className="ds-icon text-accent/70" />
+        <div className="flex items-center gap-3 border-b border-[var(--color-bronze-dark)]/10 px-4 py-3">
+          <SearchIcon className="ds-icon text-[color:var(--color-bronze-dark)]/70" />
           <input
             ref={inputRef}
             type="text"
@@ -183,14 +183,14 @@ export function QuickOpen() {
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleKeyDown}
             placeholder="ค้นหาแนวคิด บทความ หรือหน้า..."
-            className="flex-1 border-none bg-transparent text-base text-text-heading placeholder:text-text-secondary/50 focus-visible:outline-none"
+            className="flex-1 border-none bg-transparent text-[length:var(--type-body)] text-[color:var(--color-ink)] placeholder:text-[color:var(--color-graphite)]/50 focus-visible:outline-none"
             aria-label="ค้นหาแบบเร็ว"
             role="combobox"
             aria-expanded={matched.length > 0}
             aria-controls="quick-open-listbox"
             aria-autocomplete="list"
           />
-          <kbd className="hidden rounded border border-border/40 px-1.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary/60 sm:inline">
+          <kbd className="hidden rounded border border-[var(--color-line)]/40 px-1.5 py-0.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/60 sm:inline">
             ESC
           </kbd>
         </div>
@@ -212,33 +212,33 @@ export function QuickOpen() {
                   onMouseEnter={() => setSelectedIndex(i)}
                   className={`flex w-full items-center gap-3 px-4 py-2.5 text-left transition-colors ${
                     i === selectedIndex
-                      ? "bg-accent/10"
-                      : "hover:bg-bg-card"
+                      ? "bg-[var(--color-bronze-dark)]/10"
+                      : "hover:bg-[var(--color-white)]"
                   }`}
                 >
                   {item.external ? (
-                    <ExternalLinkIcon className="ds-icon ds-icon-sm shrink-0 text-text-secondary/60" />
+                    <ExternalLinkIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-graphite)]/60" />
                   ) : (
-                    <SourceIcon className="ds-icon ds-icon-sm shrink-0 text-text-secondary/60" />
+                    <SourceIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-graphite)]/60" />
                   )}
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2">
-                      <span className="truncate text-sm font-medium text-text-heading">
+                      <span className="truncate text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-ink)]">
                         {highlight(item.thaiTitle || item.title)}
                       </span>
                       {item.badge ? (
-                        <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/50">
+                        <span className="shrink-0 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/50">
                           {item.badge}
                         </span>
                       ) : null}
                     </div>
                     {item.description ? (
-                      <p className="mt-0.5 truncate text-xs text-text-secondary/60">
+                      <p className="mt-0.5 truncate text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60">
                         {highlight(item.description)}
                       </p>
                     ) : null}
                   </div>
-                  <span className="shrink-0 text-[length:var(--type-micro)] text-text-secondary/45">
+                  <span className="shrink-0 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/45">
                     {item.external ? "ภายนอก" : "ไป →"}
                   </span>
                 </button>
@@ -246,14 +246,14 @@ export function QuickOpen() {
             ))}
           </ul>
         ) : (
-          <div className="px-4 py-8 text-center text-sm text-text-secondary/60">
+          <div className="px-4 py-8 text-center text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
             {query.trim() ? (
               <>
                 ไม่พบผลลัพธ์สำหรับ &ldquo;{query.trim()}&rdquo;
                 <br />
-                <span className="text-xs">
+                <span className="text-[length:var(--type-caption)]">
                   ลองค้นหาแบบละเอียดที่{" "}
-                  <a href="/search" className="text-accent hover:underline">
+                  <a href="/search" className="text-[color:var(--color-bronze-dark)] hover:underline">
                     หน้าค้นหา
                   </a>
                 </span>
@@ -265,15 +265,15 @@ export function QuickOpen() {
         )}
 
         {/* Footer hint */}
-        <div className="flex items-center justify-between border-t border-accent/10 px-4 py-2 text-[length:var(--type-micro)] text-text-secondary/45">
+        <div className="flex items-center justify-between border-t border-[var(--color-bronze-dark)]/10 px-4 py-2 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]/45">
           <span>
-            <kbd className="mr-1 rounded border border-border/40 px-1 py-0.5">↑↓</kbd>
+            <kbd className="mr-1 rounded border border-[var(--color-line)]/40 px-1 py-0.5">↑↓</kbd>
             นำทาง{" "}
-            <kbd className="ml-1 rounded border border-border/40 px-1 py-0.5">↵</kbd>
+            <kbd className="ml-1 rounded border border-[var(--color-line)]/40 px-1 py-0.5">↵</kbd>
             เลือก
           </span>
           <span>
-            <kbd className="rounded border border-border/40 px-1 py-0.5">Esc</kbd>
+            <kbd className="rounded border border-[var(--color-line)]/40 px-1 py-0.5">Esc</kbd>
             ปิด
           </span>
         </div>

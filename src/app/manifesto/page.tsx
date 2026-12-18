@@ -52,19 +52,19 @@ function Movement({
   return (
     <section className="scroll-reveal">
       <div className="mb-6 flex items-center gap-4">
-        <span className="flex h-11 w-11 flex-none items-center justify-center rounded-full border border-accent/25 bg-accent/[0.06] text-accent">
+        <span className="flex h-11 w-11 flex-none items-center justify-center rounded-full border border-[var(--color-bronze-dark)]/25 bg-[var(--color-bronze-dark)]/[0.06] text-[color:var(--color-bronze-dark)]">
           {icon}
         </span>
         <div className="flex flex-col gap-1.5">
-          <span className="text-xs font-semibold uppercase tracking-[0.18em] text-accent/70">
+          <span className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]/70">
             {kicker}
           </span>
-          <h2 className="font-heading text-2xl font-semibold leading-ds-heading text-text-heading md:text-3xl">
+          <h2 className="font-serif text-[length:var(--type-h3)] font-semibold leading-ds-heading text-[color:var(--color-ink)] md:text-[length:var(--type-h1)]">
             {title}
           </h2>
         </div>
       </div>
-      <div className="space-y-5 text-base leading-ds-body-sm text-text-body">{children}</div>
+      <div className="space-y-5 text-[length:var(--type-body)] leading-ds-body-sm text-[color:var(--color-ink)]">{children}</div>
     </section>
   );
 }
@@ -77,14 +77,14 @@ export default async function ManifestoPage() {
       <main className="min-h-screen py-24">
         <div className="mx-auto max-w-prose px-6">
           <div className="mb-16 text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+            <p className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
               ARCHRON · เจตนารมณ์
             </p>
-            <h1 className="mt-5 font-heading text-4xl font-bold leading-ds-h1 text-text-heading md:text-5xl">
+            <h1 className="mt-5 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)] md:text-[length:var(--type-display)]">
               {dbManifesto.title}
             </h1>
           </div>
-          <div className="text-base leading-ds-body-sm text-text-body">
+          <div className="text-[length:var(--type-body)] leading-ds-body-sm text-[color:var(--color-ink)]">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>
               {dbManifesto.bodyMarkdown}
             </ReactMarkdown>
@@ -99,23 +99,23 @@ export default async function ManifestoPage() {
     <main className="min-h-screen py-24">
       <div className="mx-auto max-w-prose px-6">
         <div className="mb-16 text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+          <p className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
             ARCHRON · เจตนารมณ์
           </p>
-          <h1 className="mt-5 font-heading text-4xl font-bold leading-ds-h1 text-text-heading md:text-5xl">
+          <h1 className="mt-5 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)] md:text-[length:var(--type-display)]">
             ปฏิญญาก่อตั้ง ARCHRON
           </h1>
-          <p className="mt-4 font-heading text-base italic tracking-[0.05em] text-accent/70">
+          <p className="mt-4 font-serif text-[length:var(--type-body)] italic text-[color:var(--color-bronze-dark)]/70">
             สำนักศึกษามนุษย์
           </p>
         </div>
 
         <div className="space-y-20">
           <Movement kicker="บทนำ" title="อารัมภบท" icon={icons.preamble}>
-            <p className="font-heading text-xl leading-ds-body text-text-heading md:text-2xl">
+            <p className="font-serif text-[length:var(--type-h4)] leading-ds-body text-[color:var(--color-ink)] md:text-[length:var(--type-h3)]">
               มนุษย์ได้สร้างอารยธรรมขึ้นจากคำถาม
             </p>
-            <div className="border-l-2 border-accent/30 pl-6 font-heading text-lg leading-ds-body-sm text-text-heading">
+            <div className="border-l-2 border-[var(--color-bronze-dark)]/30 pl-6 font-serif text-[length:var(--type-body-lg)] leading-ds-body-sm text-[color:var(--color-ink)]">
               <p>ก่อนที่เราจะมีวิทยาศาสตร์ เรามีตำนาน</p>
               <p>ก่อนที่เราจะมีปรัชญา เรามีสัญลักษณ์</p>
               <p>ก่อนที่เราจะมีจิตวิทยา เรามีความฝัน</p>
@@ -141,12 +141,12 @@ export default async function ManifestoPage() {
           </Movement>
 
           <Movement kicker="ขอบเขตการศึกษา" title="เราศึกษาอะไร" icon={icons.study}>
-            <p className="text-text-secondary">
+            <p className="text-[color:var(--color-graphite)]">
               ARCHRON ไม่ได้ศึกษาจิตวิทยาเพียงอย่างเดียว ไม่ได้ศึกษาปรัชญาเพียงอย่างเดียว
               ไม่ได้ศึกษาศาสนา ประวัติศาสตร์ ภาษาศาสตร์ หรือมานุษยวิทยาเพียงอย่างเดียว
             </p>
-            <p className="font-heading text-3xl font-semibold leading-ds-body-sm text-text-heading md:text-4xl">
-              เราศึกษา <span className="text-accent">มนุษย์</span>
+            <p className="font-serif text-[length:var(--type-h1)] font-semibold leading-ds-body-sm text-[color:var(--color-ink)] md:text-[length:var(--type-h1)]">
+              เราศึกษา <span className="text-[color:var(--color-bronze-dark)]">มนุษย์</span>
             </p>
             <p>และทุกศาสตร์ที่เกิดจากความพยายามของมนุษย์ในการเข้าใจตนเอง</p>
           </Movement>
@@ -157,7 +157,7 @@ export default async function ManifestoPage() {
               เรามองทุกระบบความคิด ทุกศาสนา ทุกอารยธรรม ทุกภาษา ทุกตำนาน ทุกทฤษฎี
               ในฐานะความพยายามของมนุษย์ที่จะเข้าใจความเป็นมนุษย์
             </p>
-            <blockquote className="border-l-2 border-accent/40 bg-bg-card py-5 pl-6 pr-5 font-heading text-xl leading-ds-body-sm text-text-heading">
+            <blockquote className="border-l-2 border-[var(--color-bronze-dark)]/40 bg-[var(--color-white)] py-5 pl-6 pr-5 font-serif text-[length:var(--type-h4)] leading-ds-body-sm text-[color:var(--color-ink)]">
               ไม่มีระบบใดสมบูรณ์ แต่ไม่มีระบบใดไร้คุณค่า
             </blockquote>
           </Movement>
@@ -179,7 +179,7 @@ export default async function ManifestoPage() {
                 "การลดทอนมนุษย์ให้เหลือเพียงสูตรเดียว",
               ].map((x) => (
                 <li key={x} className="flex gap-3">
-                  <span className="select-none text-accent">-</span>
+                  <span className="select-none text-[color:var(--color-bronze-dark)]">-</span>
                   <span>เราปฏิเสธ{x}</span>
                 </li>
               ))}
@@ -199,7 +199,7 @@ export default async function ManifestoPage() {
               เพราะความรู้ที่ไม่ยอมรับการตรวจสอบ ย่อมกลายเป็นความเชื่อ
               และความเชื่อที่ไม่ยอมรับการวิพากษ์ ย่อมกลายเป็นลัทธิ
             </p>
-            <blockquote className="border-l-2 border-accent/40 bg-bg-card py-5 pl-6 pr-5 font-heading text-xl leading-ds-body-sm text-text-heading">
+            <blockquote className="border-l-2 border-[var(--color-bronze-dark)]/40 bg-[var(--color-white)] py-5 pl-6 pr-5 font-serif text-[length:var(--type-h4)] leading-ds-body-sm text-[color:var(--color-ink)]">
               ARCHRON จะไม่กลายเป็นลัทธิ แม้แต่ลัทธิของตัวเอง
             </blockquote>
           </Movement>
@@ -221,22 +221,22 @@ export default async function ManifestoPage() {
           </Movement>
 
           <section className="scroll-reveal text-center">
-            <span className="mx-auto mb-6 flex h-11 w-11 items-center justify-center rounded-full border border-accent/25 bg-accent/[0.06] text-accent">
+            <span className="mx-auto mb-6 flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-bronze-dark)]/25 bg-[var(--color-bronze-dark)]/[0.06] text-[color:var(--color-bronze-dark)]">
               {icons.closing}
             </span>
-            <span className="mb-6 block text-xs font-semibold uppercase tracking-[0.18em] text-accent/70">
+            <span className="mb-6 block text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]/70">
               ถ้อยแถลงปิดท้าย
             </span>
-            <div className="space-y-2 font-heading text-2xl font-medium leading-ds-body-sm text-text-heading md:text-3xl">
+            <div className="space-y-2 font-serif text-[length:var(--type-h3)] font-medium leading-ds-body-sm text-[color:var(--color-ink)] md:text-[length:var(--type-h1)]">
               <p>ARCHRON ไม่ใช่ปลายทาง</p>
               <p>แต่เป็นคำชวนให้ตั้งคำถาม</p>
-              <p className="text-text-secondary">ไม่ใช่เพื่อให้เชื่อ หากเพื่อให้ค้นคว้า</p>
-              <p className="text-text-secondary">ไม่ใช่เพื่อรับความแน่นอน หากเพื่อฝึกทำความเข้าใจ</p>
+              <p className="text-[color:var(--color-graphite)]">ไม่ใช่เพื่อให้เชื่อ หากเพื่อให้ค้นคว้า</p>
+              <p className="text-[color:var(--color-graphite)]">ไม่ใช่เพื่อรับความแน่นอน หากเพื่อฝึกทำความเข้าใจ</p>
             </div>
-            <p className="mt-10 font-heading text-lg italic tracking-[0.04em] text-accent">
+            <p className="mt-10 font-serif text-[length:var(--type-body-lg)] italic tracking-[0.04em] text-[color:var(--color-bronze-dark)]">
               การค้นคว้ายังดำเนินต่อไป
             </p>
-            <div className="mx-auto mt-10 h-px w-16 bg-accent/30" />
+            <div className="mx-auto mt-10 h-px w-16 bg-[var(--color-bronze-dark)]/30" />
           </section>
         </div>
       </div>

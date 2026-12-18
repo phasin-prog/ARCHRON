@@ -98,8 +98,8 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
       {/* แท่งค้นหาและตัวกรอง */}
       <div className="grid gap-4 sm:grid-cols-[2fr_1fr]">
         {/* ค้นหา */}
-        <div className="flex items-center gap-3 rounded-lg border border-text-heading/12 bg-bg-card/60 px-4 py-2.5 focus-within:border-accent/40 focus-within:ring-1 focus-within:ring-accent/20 transition-colors">
-          <SearchIcon className="ds-icon text-accent" />
+        <div className="flex items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-4 py-2.5 focus-within:border-[var(--color-bronze-dark)]/40 focus-within:ring-1 focus-within:ring-[var(--color-bronze-dark)]/20 transition-colors">
+          <SearchIcon className="ds-icon text-[color:var(--color-bronze-dark)]" />
           <input
             value={query}
             onChange={(e) => {
@@ -108,7 +108,7 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
             }}
             placeholder="ค้นหาชื่อแนวคิด คำแปล หรือคำอธิบายย่อ..."
             aria-label="ค้นหาแนวคิด"
-            className="w-full bg-transparent text-sm text-text-heading focus-visible:outline-none placeholder:text-text-secondary/50"
+            className="w-full bg-transparent text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus-visible:outline-none placeholder:text-[color:var(--color-graphite)]/50"
           />
           {query ? (
             <button
@@ -118,9 +118,9 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
                 setPage(1);
               }}
               aria-label="ล้างคำค้น"
-              className="rounded-md p-1 text-text-secondary hover:text-accent hover:bg-bg-card focus-visible:ring-2 focus-visible:ring-accent/40 focus-visible:outline-none"
+              className="rounded-[var(--radius-md)] p-1 text-[color:var(--color-graphite)] hover:text-[color:var(--color-bronze-dark)] hover:bg-[var(--color-white)] focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/40 focus-visible:outline-none"
             >
-              <CloseIcon className="h-4.5 w-4.5" />
+              <CloseIcon className="ds-icon ds-icon-sm" />
             </button>
           ) : null}
         </div>
@@ -133,7 +133,7 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
             setPage(1);
           }}
           aria-label="กรองตามประเภท"
-          className="rounded-lg border border-text-heading/12 bg-bg-card/60 px-3 py-2.5 text-sm text-text-heading focus-visible:ring-2 focus-visible:ring-accent/30 focus-visible:outline-none focus:border-accent/45 transition-colors"
+          className="rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-3 py-2.5 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/30 focus-visible:outline-none focus:border-[var(--color-bronze-dark)]/45 transition-colors"
         >
           <option value="all">ประเภททั้งหมด</option>
           {(Object.keys(NODE_LABEL) as NodeType[]).map((t) => (
@@ -145,7 +145,7 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
       </div>
 
       {/* สถิติตัวกรองปัจจุบัน */}
-      <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-text-secondary/60 border-b border-border/10 pb-4">
+      <div className="flex flex-wrap items-center justify-between gap-3 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60 border-b border-[var(--color-line)]/10 pb-4">
         <p>
           แสดง {filtered.length} รายการ (มีเนื้อหาแล้ว {realConcepts.length} · โครงร่าง {stubConcepts.length})
         </p>
@@ -155,9 +155,9 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
             setShowStubs((prev) => !prev);
             setPage(1);
           }}
-          className="flex items-center gap-1.5 rounded border border-border/30 bg-bg-card/40 px-2.5 py-1 transition-colors hover:border-accent/40 hover:text-accent"
+          className="flex items-center gap-1.5 rounded border border-[var(--color-line)]/30 bg-[var(--color-white)]/40 px-2.5 py-1 transition-colors hover:border-[var(--color-bronze-dark)]/40 hover:text-[color:var(--color-bronze-dark)]"
         >
-          <EyeIcon className="ds-icon ds-icon-sm shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
+          <EyeIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-bronze-dark)]" aria-hidden="true" />
           {showStubs ? "ซ่อนโครงร่างรอเขียน" : "แสดงโครงร่างรอเขียน"}
         </button>
       </div>
@@ -165,12 +165,12 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
       {/* ส่วนที่ 1: รายการที่มีเนื้อหาแล้ว (เผยแพร่แล้ว) */}
       {(paginatedReal.length > 0 || realConcepts.length === 0) && (
         <div className="space-y-4">
-          <h2 className="font-serif text-lg font-semibold text-accent flex items-center gap-2">
-            <CheckIcon className="ds-icon ds-icon-sm shrink-0 text-accent stroke-[1.75]" aria-hidden="true" />
+          <h2 className="font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-bronze-dark)] flex items-center gap-2">
+            <CheckIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-bronze-dark)]" aria-hidden="true" />
             ชิ้นความรู้ที่เรียบเรียงแล้ว ({realConcepts.length})
           </h2>
           {realConcepts.length === 0 ? (
-            <p className="rounded-md border border-text-heading/10 bg-bg-card/20 p-8 text-center text-sm text-text-secondary/50">
+            <p className="rounded-[var(--radius-md)] border border-[var(--color-ink)]/10 bg-[var(--color-white)]/20 p-8 text-center text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/50">
               ยังไม่มีชิ้นความรู้ในกลุ่มนี้ที่ได้รับการเผยแพร่ (ค้นหาในกลุ่มโครงร่างเพิ่มเติมด้านล่าง)
             </p>
           ) : paginatedReal.length > 0 ? (
@@ -185,9 +185,9 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
 
       {/* ส่วนที่ 2: โครงร่างรอเขียน (Stubs) */}
       {showStubs && paginatedStubs.length > 0 && (
-        <div className="mt-12 space-y-4 border-t border-border/20 pt-8">
-          <h2 className="font-serif text-lg font-semibold text-text-secondary flex items-center gap-2">
-            <ClockIcon className="ds-icon ds-icon-sm shrink-0 text-text-secondary stroke-[1.75]" aria-hidden="true" />
+        <div className="mt-12 space-y-4 border-t border-[var(--color-line)]/20 pt-8">
+          <h2 className="font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-graphite)] flex items-center gap-2">
+            <ClockIcon className="ds-icon ds-icon-sm shrink-0 text-[color:var(--color-graphite)]" aria-hidden="true" />
             โครงร่างและบันทึกความรู้ย่อ ({stubConcepts.length})
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -200,23 +200,23 @@ export function ConceptsBrowser({ concepts, publishedSlugs }: ConceptsBrowserPro
 
       {/* ควบคุมปุ่มเปลี่ยนหน้า (Pagination Controls) */}
       {totalPages > 1 && (
-        <div className="mt-10 flex items-center justify-center gap-4 border-t border-border/10 pt-6 text-sm">
+        <div className="mt-10 flex items-center justify-center gap-4 border-t border-[var(--color-line)]/10 pt-6 text-[length:var(--type-body-sm)]">
           <button
             type="button"
             disabled={page === 1}
             onClick={() => setPage((p) => Math.max(1, p - 1))}
-            className="rounded-lg border border-border/40 bg-bg-card/60 px-4 py-2 font-medium text-text-heading transition-colors hover:border-accent hover:text-accent disabled:pointer-events-none disabled:opacity-40"
+            className="rounded-[var(--radius-md)] border border-[var(--color-line)]/40 bg-[var(--color-white)]/60 px-4 py-2 font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)] disabled:pointer-events-none disabled:opacity-40"
           >
             ก่อนหน้า
           </button>
-          <span className="text-text-secondary">
-            หน้า <strong className="font-semibold text-text-heading">{page}</strong> จาก {totalPages}
+          <span className="text-[color:var(--color-graphite)]">
+            หน้า <strong className="font-semibold text-[color:var(--color-ink)]">{page}</strong> จาก {totalPages}
           </span>
           <button
             type="button"
             disabled={page === totalPages}
             onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-            className="rounded-lg border border-border/40 bg-bg-card/60 px-4 py-2 font-medium text-text-heading transition-colors hover:border-accent hover:text-accent disabled:pointer-events-none disabled:opacity-40"
+            className="rounded-[var(--radius-md)] border border-[var(--color-line)]/40 bg-[var(--color-white)]/60 px-4 py-2 font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)] disabled:pointer-events-none disabled:opacity-40"
           >
             ถัดไป
           </button>

@@ -21,7 +21,7 @@ export function TimelineConstellation({
             left: "24px",
             right: "24px",
             height: "1px",
-            background: "linear-gradient(90deg, transparent, var(--border-tint, var(--color-border)), transparent)",
+            background: "linear-gradient(90deg, transparent, var(--color-line), transparent)",
           }}
         />
         <div className="relative z-10 flex w-full justify-between">
@@ -41,32 +41,32 @@ export function TimelineConstellation({
                   width: "16px",
                   height: "16px",
                   borderRadius: "50%",
-                  background: "var(--bg-canvas, var(--color-bg))",
-                  border: "3px solid var(--domain-base, var(--active-accent, var(--color-accent)))",
+                  background: "var(--color-paper)",
+                  border: "3px solid var(--color-bronze-dark)",
                   transition: "all 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
-                  boxShadow: "0 0 0 1px color-mix(in srgb, var(--domain-base, var(--active-accent, var(--color-accent))) 20%, transparent)",
+                  boxShadow: "0 0 0 1px color-mix(in srgb, var(--color-bronze) 20%, transparent)",
                 }}
               />
               {/* Year badge */}
               <span
-                className="pointer-events-none absolute left-1/2 whitespace-nowrap rounded px-2 py-0.5 font-mono text-[length:var(--type-micro)] font-bold"
+                className="pointer-events-none absolute left-1/2 whitespace-nowrap rounded px-2 py-0.5 font-mono text-[length:var(--type-micro)] font-semibold"
                 style={{
                   top: "-32px",
                   transform: "translateX(-50%)",
-                  color: "var(--domain-on-tint, var(--color-accent))",
-                  background: "var(--domain-tint, color-mix(in srgb, var(--active-accent, var(--color-accent)) 15%, var(--color-bg-card)))",
-                  border: "1px solid var(--domain-base, var(--active-accent, var(--color-accent)))",
+                  color: "var(--color-bronze-dark)",
+                  background: "color-mix(in srgb, var(--color-bronze) 15%, var(--color-white))",
+                  border: "1px solid var(--color-bronze-dark)",
                 }}
               >
                 {ev.year}
               </span>
               {/* Label */}
               <span
-                className="pointer-events-none absolute left-1/2 whitespace-nowrap text-center font-heading text-[length:var(--type-caption)] font-bold transition-colors duration-300 group-hover:text-[var(--active-accent,var(--color-accent))]"
+                className="pointer-events-none absolute left-1/2 whitespace-nowrap text-center font-serif text-[length:var(--type-caption)] font-semibold transition-colors duration-300 group-hover:text-[color:var(--color-bronze-dark)]"
                 style={{
                   top: "24px",
                   transform: "translateX(-50%)",
-                  color: "var(--color-text-heading)",
+                  color: "var(--color-ink)",
                 }}
               >
                 {ev.label}

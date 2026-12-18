@@ -182,7 +182,7 @@ export function LexiconBrowser({ terms }: { terms: CanonicalLexiconTerm[] }) {
 
               {t.contextual_variants && t.contextual_variants.length > 0 ? (
                 <div className="mt-3 border-t border-[var(--color-line)] pt-3">
-                  <h3 className="flex items-center gap-1.5 text-[length:var(--type-micro)] font-semibold uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
+                  <h3 className="flex items-center gap-1.5 text-[length:var(--type-micro)] font-semibold text-[color:var(--color-bronze-dark)]">
                     <PolysemySplitIcon className="ds-icon ds-icon-xs" />
                     ความหมายต่างบริบท (Polysemy)
                   </h3>
@@ -246,14 +246,14 @@ export function LexiconBrowser({ terms }: { terms: CanonicalLexiconTerm[] }) {
       {/* Paradigm Collision Drawer (Bible Vol.03 + Vol.09 Interactive UX) */}
       {drawerTerm && drawerTerm.paradigm_collision ? (
         <div
-          className="fixed inset-0 z-[70] flex justify-end bg-black/45"
+          className="fixed inset-0 z-[70] flex justify-end bg-[var(--color-ink)]/45"
           role="dialog"
           aria-modal="true"
           aria-label={`เส้นแบ่งกระบวนทัศน์: ${drawerTerm.lemma}`}
           onClick={() => setDrawerTerm(null)}
         >
           <div
-            className="flex h-full w-full max-w-lg flex-col overflow-y-auto border-l border-[var(--color-line)] bg-[var(--color-white)] p-6 shadow-xl"
+            className="flex h-full w-full max-w-lg flex-col overflow-y-auto border-l border-[var(--color-line)] bg-[var(--color-white)] p-6 "
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-3 border-b border-[var(--color-line)] pb-4">
@@ -278,7 +278,7 @@ export function LexiconBrowser({ terms }: { terms: CanonicalLexiconTerm[] }) {
 
             <div className="mt-5 space-y-5">
               <div className="rounded-[var(--radius-md)] border border-[var(--color-bronze)]/50 bg-[var(--color-paper)] p-4">
-                <p className="text-[length:var(--type-micro)] font-semibold uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
+                <p className="text-[length:var(--type-micro)] font-semibold text-[color:var(--color-bronze-dark)]">
                   กฎเส้นแบ่งกระบวนทัศน์ (Boundary Rule)
                 </p>
                 <p className="mt-2 font-serif text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)]">

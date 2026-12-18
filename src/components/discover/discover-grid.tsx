@@ -17,7 +17,7 @@ import {
 } from "@/components/icons";
 
 function DiscoverCatIcon({ icon }: { icon: string }) {
-  const className = "h-4 w-4 shrink-0 stroke-[1.75]";
+  const className = "ds-icon ds-icon-sm shrink-0";
   if (icon === "auto_stories") return <BookIcon className={className} aria-hidden="true" />;
   if (icon === "menu_book") return <BookIcon className={className} aria-hidden="true" />;
   if (icon === "bolt") return <ConceptIcon className={className} aria-hidden="true" />;
@@ -43,12 +43,12 @@ const CATEGORY_CONFIG: Record<
   DiscoverCategory,
   { label: string; icon: string; color: string }
 > = {
-  all: { label: "ทั้งหมด", icon: "apps", color: "var(--color-accent)" },
-  articles: { label: "บทความ", icon: "article", color: "var(--color-accent)" },
-  concepts: { label: "แนวคิด", icon: "psychology", color: "var(--color-concept)" },
-  thinkers: { label: "นักคิด", icon: "person", color: "var(--color-thinker)" },
-  books: { label: "หนังสือ", icon: "book", color: "var(--color-accent)" },
-  timeline: { label: "เส้นเวลา", icon: "timeline", color: "var(--color-accent)" },
+  all: { label: "ทั้งหมด", icon: "apps", color: "var(--color-bronze-dark)" },
+  articles: { label: "บทความ", icon: "article", color: "var(--color-bronze-dark)" },
+  concepts: { label: "แนวคิด", icon: "psychology", color: "var(--color-domain-psychology)" },
+  thinkers: { label: "นักคิด", icon: "person", color: "var(--color-domain-linguistics)" },
+  books: { label: "หนังสือ", icon: "book", color: "var(--color-bronze-dark)" },
+  timeline: { label: "เส้นเวลา", icon: "timeline", color: "var(--color-bronze-dark)" },
 };
 
 const DIFFICULTY_LABEL: Record<string, string> = {
@@ -60,9 +60,9 @@ const DIFFICULTY_LABEL: Record<string, string> = {
 
 const DIFFICULTY_COLOR: Record<string, string> = {
   beginner: "var(--color-success)",
-  intermediate: "var(--color-accent)",
-  advanced: "var(--color-error)",
-  "source-note": "var(--color-text-secondary)",
+  intermediate: "var(--color-bronze-dark)",
+  advanced: "var(--color-danger)",
+  "source-note": "var(--color-graphite)",
 };
 
 export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
@@ -181,7 +181,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
       {/* Search Bar */}
       <div className="mb-8">
         <div className="relative">
-          <SearchIcon className="absolute left-3 top-1/2 -translate-y-1/2 ds-icon ds-icon-sm text-text-secondary stroke-[1.75]" aria-hidden="true" />
+          <SearchIcon className="ds-icon ds-icon-sm absolute left-3 top-1/2 -translate-y-1/2 text-[color:var(--color-graphite)]" aria-hidden="true" />
           <input
             type="text"
             placeholder="ค้นหาบทความ แนวคิด นักคิด..."
@@ -191,7 +191,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
               setQuery(e.target.value);
               setPage(1);
             }}
-            className="w-full rounded-lg border border-border bg-bg-card py-3 pl-10 pr-4 text-sm text-text-heading placeholder-muted transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+            className="w-full rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] py-3 pl-10 pr-4 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] placeholder-muted transition-colors focus:border-[var(--color-bronze-dark)] focus:outline-none focus:ring-2 focus:ring-[var(--color-bronze-dark)]/20"
           />
         </div>
       </div>
@@ -207,10 +207,10 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                 setCategory(cat);
                 setPage(1);
               }}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
+              className={`inline-flex items-center gap-1.5 rounded-[var(--radius-md)] px-3 py-1.5 text-[length:var(--type-body-sm)] font-medium transition-colors ${
                 category === cat
-                  ? "bg-accent/15 text-accent"
-                  : "text-text-secondary hover:bg-bg-card hover:text-text-heading"
+                  ? "bg-[var(--color-bronze-dark)]/15 text-[color:var(--color-bronze-dark)]"
+                  : "text-[color:var(--color-graphite)] hover:bg-[var(--color-white)] hover:text-[color:var(--color-ink)]"
               }`}
             >
               <DiscoverCatIcon icon={config.icon} />
@@ -221,7 +221,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
       </div>
 
       {/* Results Count */}
-      <div className="mb-4 text-xs text-text-secondary">
+      <div className="mb-4 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
         {category === "all" && (
           <span>
             {totalEntriesCount + totalConceptCount + totalThinkerCount} รายการ
@@ -232,7 +232,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
         {category === "thinkers" && <span>{totalThinkerCount} นักคิด</span>}
         {category === "books" && <span>{totalEntriesCount} หนังสือ</span>}
         {category === "timeline" && (
-          <Link href="/timeline" className="text-accent hover:underline">
+          <Link href="/timeline" className="text-[color:var(--color-bronze-dark)] hover:underline">
             ไปที่เส้นเวลา →
           </Link>
         )}
@@ -243,7 +243,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
         paginatedEntries.length > 0 && (
           <div className="mb-12">
             {category === "all" && (
-              <h3 className="mb-4 font-serif text-lg font-semibold text-text-heading">
+              <h3 className="mb-4 font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)]">
                 รายการล่าสุด
               </h3>
             )}
@@ -252,10 +252,10 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                 <Link
                   key={entry.slug}
                   href={contentEntryHref(entry)}
-                  className="group rounded-lg border border-border bg-bg-card p-4 transition-colors hover:border-accent/30 hover:bg-bg-elevated"
+                  className="group rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] p-4 transition-colors hover:border-[var(--color-bronze-dark)]/30 hover:bg-[var(--color-paper)]"
                 >
                   <div className="mb-2 flex items-center gap-2">
-                    <span className="text-xs text-text-secondary">{entry.framework}</span>
+                    <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">{entry.framework}</span>
                     {entry.difficulty && (
                       <span
                         className="rounded px-1.5 py-0.5 text-[length:var(--type-micro)] font-medium"
@@ -268,10 +268,10 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                       </span>
                     )}
                   </div>
-                  <h4 className="mb-1 font-serif text-sm font-semibold text-text-heading transition-colors group-hover:text-accent">
+                  <h4 className="mb-1 font-serif text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-ink)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]">
                     {entry.title}
                   </h4>
-                  <p className="line-clamp-2 text-xs text-text-secondary">
+                  <p className="line-clamp-2 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
                     {entry.shortDescription || entry.subtitle}
                   </p>
                   {entry.tags && entry.tags.length > 0 && (
@@ -279,7 +279,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                       {entry.tags.slice(0, 3).map((tag) => (
                         <span
                           key={tag}
-                          className="rounded bg-bg-elevated px-1.5 py-0.5 text-[length:var(--type-micro)] text-text-secondary"
+                          className="rounded bg-[var(--color-paper)] px-1.5 py-0.5 text-[length:var(--type-micro)] text-[color:var(--color-graphite)]"
                         >
                           {tag}
                         </span>
@@ -297,7 +297,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
         paginatedConcepts.length > 0 && (
           <div className="mb-12">
             {category === "all" && (
-              <h3 className="mb-4 font-serif text-lg font-semibold text-text-heading">
+              <h3 className="mb-4 font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)]">
                 คลังแนวคิด
               </h3>
             )}
@@ -306,7 +306,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                 <Link
                   key={concept.slug}
                   href={registryNodeHref(concept.nodeType, concept.slug)}
-                  className="rounded-lg border border-border bg-bg-card p-3 transition-colors hover:border-concept/30 hover:bg-bg-elevated"
+                  className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] p-3 transition-colors hover:border-concept/30 hover:bg-[var(--color-paper)]"
                 >
                   <div className="mb-1 flex items-center gap-2">
                     <span
@@ -314,13 +314,13 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                       style={{
                         backgroundColor:
                           concept.nodeType === "concept"
-                            ? "var(--color-concept)"
+                            ? "var(--color-domain-psychology)"
                             : concept.nodeType === "person"
-                              ? "var(--color-thinker)"
-                              : "var(--color-accent)",
+                              ? "var(--color-domain-linguistics)"
+                              : "var(--color-bronze-dark)",
                       }}
                     />
-                    <span className="text-[length:var(--type-micro)] text-text-secondary">
+                    <span className="text-[length:var(--type-micro)] text-[color:var(--color-graphite)]">
                       {concept.nodeType === "concept"
                         ? "แนวคิด"
                         : concept.nodeType === "person"
@@ -330,11 +330,11 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                             : concept.nodeType}
                     </span>
                   </div>
-                  <h4 className="text-sm font-semibold text-text-heading">
+                  <h4 className="text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-ink)]">
                     {concept.thaiTitle || concept.title}
                   </h4>
                   {concept.description && (
-                    <p className="mt-1 line-clamp-2 text-xs text-text-secondary">
+                    <p className="mt-1 line-clamp-2 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
                       {concept.description}
                     </p>
                   )}
@@ -349,7 +349,7 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
         paginatedThinkers.length > 0 && (
           <div className="mb-12">
             {category === "all" && (
-              <h3 className="mb-4 font-serif text-lg font-semibold text-text-heading">
+              <h3 className="mb-4 font-serif text-[length:var(--type-body-lg)] font-semibold text-[color:var(--color-ink)]">
                 นักปราชญ์
               </h3>
             )}
@@ -358,14 +358,14 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                 <Link
                   key={thinker.slug}
                   href={registryNodeHref(thinker.nodeType, thinker.slug)}
-                  className="rounded-lg border border-border bg-bg-card p-3 transition-colors hover:border-thinker/30 hover:bg-bg-elevated"
+                  className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] p-3 transition-colors hover:border-thinker/30 hover:bg-[var(--color-paper)]"
                 >
-                  <h4 className="text-sm font-semibold text-text-heading">
+                  <h4 className="text-[length:var(--type-body-sm)] font-semibold text-[color:var(--color-ink)]">
                     {thinker.thaiTitle || thinker.title}
                   </h4>
-                  <p className="text-xs text-text-secondary">{thinker.title}</p>
+                  <p className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">{thinker.title}</p>
                   {thinker.framework && (
-                    <p className="mt-1 text-[length:var(--type-micro)] text-accent">
+                    <p className="mt-1 text-[length:var(--type-micro)] text-[color:var(--color-bronze-dark)]">
                       {thinker.framework}
                     </p>
                   )}
@@ -388,23 +388,23 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
                   : 0;
           if (totalPages <= 1) return null;
           return (
-            <div className="mt-10 flex items-center justify-center gap-4 border-t border-border/10 pt-6 text-sm">
+            <div className="mt-10 flex items-center justify-center gap-4 border-t border-[var(--color-line)]/10 pt-6 text-[length:var(--type-body-sm)]">
               <button
                 type="button"
                 disabled={page === 1}
                 onClick={() => setPage((p) => Math.max(1, p - 1))}
-                className="rounded-lg border border-border/40 bg-bg-card/60 px-4 py-2 font-medium text-text-heading transition-colors hover:border-accent hover:text-accent disabled:pointer-events-none disabled:opacity-40"
+                className="rounded-[var(--radius-md)] border border-[var(--color-line)]/40 bg-[var(--color-white)]/60 px-4 py-2 font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)] disabled:pointer-events-none disabled:opacity-40"
               >
                 ก่อนหน้า
               </button>
-              <span className="text-text-secondary">
-                หน้า <strong className="font-semibold text-text-heading">{page}</strong> จาก {totalPages}
+              <span className="text-[color:var(--color-graphite)]">
+                หน้า <strong className="font-semibold text-[color:var(--color-ink)]">{page}</strong> จาก {totalPages}
               </span>
               <button
                 type="button"
                 disabled={page === totalPages}
                 onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                className="rounded-lg border border-border/40 bg-bg-card/60 px-4 py-2 font-medium text-text-heading transition-colors hover:border-accent hover:text-accent disabled:pointer-events-none disabled:opacity-40"
+                className="rounded-[var(--radius-md)] border border-[var(--color-line)]/40 bg-[var(--color-white)]/60 px-4 py-2 font-medium text-[color:var(--color-ink)] transition-colors hover:border-[var(--color-bronze-dark)] hover:text-[color:var(--color-bronze-dark)] disabled:pointer-events-none disabled:opacity-40"
               >
                 ถัดไป
               </button>
@@ -419,8 +419,8 @@ export function DiscoverGrid({ entries, concepts }: DiscoverGridProps) {
         paginatedThinkers.length === 0 &&
         category !== "timeline" && (
           <div className="py-12 text-center">
-            <SearchIcon className="mx-auto mb-4 h-9 w-9 text-text-secondary/50 stroke-[1.5]" aria-hidden="true" />
-            <p className="text-sm text-text-secondary">
+            <SearchIcon className="ds-icon ds-icon-lg mx-auto mb-4 text-[color:var(--color-graphite)]/50" aria-hidden="true" />
+            <p className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]">
               ไม่พบเนื้อหาที่ตรงกับคำค้นหา
             </p>
           </div>

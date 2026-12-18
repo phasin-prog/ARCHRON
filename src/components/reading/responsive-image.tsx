@@ -15,11 +15,11 @@ export function ResponsiveImage({ src, alt, title, className = "", ...props }: I
         title={title}
         loading="lazy"
         decoding="async"
-        className={`max-h-[600px] max-w-full rounded-xl border border-border/70 bg-bg-card object-contain shadow-md transition-all hover:shadow-lg ${className}`}
+        className={`max-h-[600px] max-w-full rounded-[var(--radius-lg)] border border-[var(--color-line)]/70 bg-[var(--color-white)] object-contain  transition-all  ${className}`}
         {...props}
       />
       {captionText && (
-        <figcaption className="mt-2.5 max-w-2xl text-center text-xs italic leading-ds-body-sm text-text-secondary">
+        <figcaption className="mt-2.5 max-w-2xl text-center text-[length:var(--type-caption)] italic leading-ds-body-sm text-[color:var(--color-graphite)]">
           {captionText}
         </figcaption>
       )}

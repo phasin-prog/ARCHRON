@@ -250,7 +250,7 @@ export function ReadingExperienceSuite({
       {/* Resume Reading Toast */}
       {resumePct !== null && (
         <div className="ds-num fixed bottom-[calc(116px+env(safe-area-inset-bottom,0px))] lg:bottom-16 left-1/2 z-40 flex -translate-x-1/2 items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-bronze)] bg-[var(--color-white)] px-4 py-2 text-[length:var(--type-caption)]">
-          <span className="text-[var(--color-ink)]">อ่านค้างไว้ที่ {resumePct}%</span>
+          <span className="text-[color:var(--color-ink)]">อ่านค้างไว้ที่ {resumePct}%</span>
           <button
             type="button"
             onClick={() => {
@@ -258,14 +258,14 @@ export function ReadingExperienceSuite({
               window.scrollTo({ top: (docHeight * resumePct) / 100, behavior: "smooth" });
               setResumePct(null);
             }}
-            className="font-semibold text-[var(--color-bronze-dark)] hover:underline cursor-pointer"
+            className="font-semibold text-[color:var(--color-bronze-dark)] hover:underline cursor-pointer"
           >
             อ่านต่อ
           </button>
           <button
             type="button"
             onClick={() => setResumePct(null)}
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[var(--radius-sm)] text-[var(--color-stone)] hover:text-[var(--color-ink)] cursor-pointer"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[var(--radius-sm)] text-[color:var(--color-stone)] hover:text-[color:var(--color-ink)] cursor-pointer"
             aria-label="ปิดการแจ้งเตือน"
           >
             <CloseIcon className="ds-icon ds-icon-sm" />
@@ -437,9 +437,9 @@ export function ReadingExperienceSuite({
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-3 text-xs">
+          <div className="grid grid-cols-2 gap-3 text-[length:var(--type-caption)]">
             <label className="space-y-1">
-              <span className="text-text-secondary">ขนาดตัวอักษร: {prefs.fontSize}px</span>
+              <span className="text-[color:var(--color-graphite)]">ขนาดตัวอักษร: {prefs.fontSize}px</span>
               <input
                 type="range"
                 min={14}
@@ -450,7 +450,7 @@ export function ReadingExperienceSuite({
               />
             </label>
             <label className="space-y-1">
-              <span className="text-text-secondary">ระยะบรรทัด: {prefs.lineHeight}</span>
+              <span className="text-[color:var(--color-graphite)]">ระยะบรรทัด: {prefs.lineHeight}</span>
               <input
                 type="range"
                 min={1.4}
@@ -462,7 +462,7 @@ export function ReadingExperienceSuite({
               />
             </label>
             <label className="space-y-1">
-              <span className="text-text-secondary">ความกว้าง: {prefs.width}px</span>
+              <span className="text-[color:var(--color-graphite)]">ความกว้าง: {prefs.width}px</span>
               <input
                 type="range"
                 min={600}
@@ -474,11 +474,11 @@ export function ReadingExperienceSuite({
               />
             </label>
             <label className="space-y-1">
-              <span className="text-text-secondary">ฟอนต์</span>
+              <span className="text-[color:var(--color-graphite)]">ฟอนต์</span>
               <select
                 value={prefs.fontFamily}
                 onChange={(e) => updatePref("fontFamily", e.target.value as ReadingFontFamily)}
-                className="w-full rounded-lg border border-border bg-bg px-2 py-1"
+                className="w-full rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] px-2 py-1"
               >
                 <option value="serif">Serif (มาตรฐาน)</option>
                 <option value="sans">Sans (อ่านง่าย)</option>
@@ -486,7 +486,7 @@ export function ReadingExperienceSuite({
             </label>
           </div>
 
-          <div className="flex flex-wrap gap-3 text-xs pt-1">
+          <div className="flex flex-wrap gap-3 text-[length:var(--type-caption)] pt-1">
             <label className="flex items-center gap-1.5 cursor-pointer">
               <input
                 type="checkbox"
@@ -573,16 +573,16 @@ export function ReadingExperienceSuite({
               {notes.map((n) => (
                 <div key={n.id} className="rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-paper)] p-3 text-[length:var(--type-caption)]">
                   <div className="flex justify-between">
-                    <span className="font-semibold text-[var(--color-ink)]">{n.title}</span>
+                    <span className="font-semibold text-[color:var(--color-ink)]">{n.title}</span>
                     <button
                       type="button"
                       onClick={() => handleDeleteNote(n.id)}
-                      className="text-[var(--color-danger)] hover:underline cursor-pointer"
+                      className="text-[color:var(--color-danger)] hover:underline cursor-pointer"
                     >
                       ลบ
                     </button>
                   </div>
-                  <p className="mt-1 text-[var(--color-graphite)]">{n.body}</p>
+                  <p className="mt-1 text-[color:var(--color-graphite)]">{n.body}</p>
                 </div>
               ))}
             </div>

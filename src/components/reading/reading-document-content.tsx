@@ -16,13 +16,13 @@ function SectionH3({
   children: ReactNode;
 }) {
   return (
-    <h2 className="flex items-center gap-3 font-serif text-fluid-h3 text-text-heading">
+    <h2 className="flex items-center gap-3 font-serif text-fluid-h3 text-[color:var(--color-ink)]">
       <span
-        className="flex h-9 w-9 flex-none items-center justify-center rounded-lg border"
+        className="flex h-9 w-9 flex-none items-center justify-center rounded-[var(--radius-md)] border"
         style={{
-          color: "var(--accent)",
-          borderColor: "color-mix(in srgb, var(--accent) 30%, transparent)",
-          backgroundColor: "color-mix(in srgb, var(--accent) 9%, transparent)",
+          color: "var(--color-bronze-dark)",
+          borderColor: "color-mix(in srgb, var(--color-bronze) 30%, transparent)",
+          backgroundColor: "color-mix(in srgb, var(--color-bronze) 9%, transparent)",
         }}
       >
         <Icon className="h-5 w-5" />

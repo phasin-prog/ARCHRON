@@ -33,7 +33,7 @@ const ArticleCard = memo(function ArticleCard({ entry }: { entry: ContentEntry }
   return (
     <div className="relative">
       <div
-        className="pointer-events-none absolute -inset-5 rounded-3xl opacity-0 blur-3xl transition-opacity duration-700 group-hover:opacity-100"
+        className="pointer-events-none absolute -inset-5 rounded-[var(--radius-lg)] opacity-0 blur-3xl transition-opacity duration-700 group-hover:opacity-100"
         style={{
           background: `radial-gradient(ellipse at 50% 35%, ${meta.accent}1e, transparent 70%)`,
         }}
@@ -53,7 +53,7 @@ const ArticleCard = memo(function ArticleCard({ entry }: { entry: ContentEntry }
         <div className="relative z-surface">
           <div className="mb-4 flex items-center justify-between gap-2">
             <span
-              className="inline-flex items-center gap-1.5 rounded-full px-3 py-0.5 text-xs font-semibold tracking-wide border"
+              className="inline-flex items-center gap-1.5 rounded-full px-3 py-0.5 text-[length:var(--type-caption)] font-semibold tracking-wide border"
               style={{
                 backgroundColor: `${meta.accent}14`,
                 borderColor: `${meta.accent}33`,
@@ -62,23 +62,23 @@ const ArticleCard = memo(function ArticleCard({ entry }: { entry: ContentEntry }
             >
               {entry.framework ?? meta.label}
             </span>
-            <span className="flex items-center gap-1 text-xs font-medium text-text-secondary/65">
+            <span className="flex items-center gap-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite)]/65">
               <ClockIcon className="ds-icon ds-icon-xs" />
               {readMin} นาที
             </span>
           </div>
-          <h2 className="font-serif text-2xl font-medium leading-ds-heading tracking-tight text-text-heading transition-colors duration-200 group-hover:text-[var(--card-accent)]">
+          <h2 className="font-serif text-[length:var(--type-h3)] font-medium leading-ds-heading tracking-tight text-[color:var(--color-ink)] transition-colors duration-200 group-hover:text-[var(--card-accent)]">
             {entry.title}
           </h2>
           {entry.shortDescription ? (
-            <p className="mt-3 text-sm leading-ds-body text-text-secondary line-clamp-3">
+            <p className="mt-3 text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-graphite)] line-clamp-3">
               {entry.shortDescription}
             </p>
           ) : null}
         </div>
-        <div className="relative z-surface mt-6 pt-4 border-t border-border/40 flex items-center justify-between text-xs font-semibold text-text-secondary transition-colors group-hover:text-[var(--card-accent)]">
+        <div className="relative z-surface mt-6 pt-4 border-t border-[var(--color-line)]/40 flex items-center justify-between text-[length:var(--type-caption)] font-semibold text-[color:var(--color-graphite)] transition-colors group-hover:text-[var(--card-accent)]">
           <span>อ่านบทความ</span>
-          <span className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-border/40 transition-all duration-300 group-hover:border-[var(--card-accent)]/40 group-hover:bg-[var(--card-accent)]/10 group-hover:translate-x-0.5">
+          <span className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-[var(--color-line)]/40 transition-all duration-300 group-hover:border-[var(--card-accent)]/40 group-hover:bg-[var(--card-accent)]/10 group-hover:translate-x-0.5">
             <ArrowRightIcon className="ds-icon ds-icon-xs" />
           </span>
         </div>
@@ -155,8 +155,8 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
   return (
     <div className="space-y-6">
       <div className="grid gap-4 md:grid-cols-[2fr_1fr_1fr_1fr]">
-        <div className="flex items-center gap-3 rounded-md border border-text-heading/12 bg-bg-card/60 px-4 py-2.5 focus-within:border-accent/45">
-          <SearchIcon className="ds-icon text-accent" />
+        <div className="flex items-center gap-3 rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-4 py-2.5 focus-within:border-[var(--color-bronze-dark)]/45">
+          <SearchIcon className="ds-icon text-[color:var(--color-bronze-dark)]" />
           <input
             value={query}
             onChange={(e) => {
@@ -165,11 +165,11 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
             }}
             placeholder="ค้นหาบทความ..."
             aria-label="ค้นหาบทความ"
-            className="w-full bg-transparent text-sm text-text-heading outline-none focus-visible:ring-2 focus-visible:ring-accent/30 placeholder:text-text-secondary/50"
+            className="w-full bg-transparent text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/30 placeholder:text-[color:var(--color-graphite)]/50"
           />
           {query ? (
-            <button type="button" onClick={() => setQuery("")} aria-label="ล้างคำค้น" className="text-text-secondary hover:text-accent">
-              <CloseIcon className="h-4.5 w-4.5" />
+            <button type="button" onClick={() => setQuery("")} aria-label="ล้างคำค้น" className="text-[color:var(--color-graphite)] hover:text-[color:var(--color-bronze-dark)]">
+              <CloseIcon className="ds-icon ds-icon-sm" />
             </button>
           ) : null}
         </div>
@@ -181,7 +181,7 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
             setPage(1);
           }}
           aria-label="กรองตามศาสตร์วิชา"
-          className="rounded-md border border-text-heading/12 bg-bg-card/60 px-3 py-2.5 text-sm text-text-heading outline-none focus-visible:ring-2 focus-visible:ring-accent/30 focus:border-accent/45"
+          className="rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-3 py-2.5 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/30 focus:border-[var(--color-bronze-dark)]/45"
         >
           <option value="all">ศาสตร์วิชาทั้งหมด</option>
           {frameworks.map((f) => (
@@ -198,7 +198,7 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
             setPage(1);
           }}
           aria-label="กรองตามแท็ก"
-          className="rounded-md border border-text-heading/12 bg-bg-card/60 px-3 py-2.5 text-sm text-text-heading outline-none focus-visible:ring-2 focus-visible:ring-accent/30 focus:border-accent/45"
+          className="rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-3 py-2.5 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/30 focus:border-[var(--color-bronze-dark)]/45"
         >
           <option value="all">แท็กทั้งหมด</option>
           {tags.map((t) => (
@@ -212,14 +212,14 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
           value={sortBy}
           onChange={(e) => setSortBy(e.target.value as any)}
           aria-label="จัดเรียงลำดับ"
-          className="rounded-md border border-text-heading/12 bg-bg-card/60 px-3 py-2.5 text-sm text-text-heading outline-none focus-visible:ring-2 focus-visible:ring-accent/30 focus:border-accent/45"
+          className="rounded-[var(--radius-md)] border border-[var(--color-ink)]/12 bg-[var(--color-white)]/60 px-3 py-2.5 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)]/30 focus:border-[var(--color-bronze-dark)]/45"
         >
           <option value="latest">เรียงล่าสุด</option>
           <option value="title">เรียงตามชื่อเรื่อง (ก-ฮ)</option>
         </select>
       </div>
 
-      <div className="flex items-center justify-between text-xs text-text-secondary/60">
+      <div className="flex items-center justify-between text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60">
         <p>พบทั้งหมด {filtered.length} บทความ</p>
         {totalPages > 1 && (
           <p>
@@ -229,7 +229,7 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
       </div>
 
       {paginated.length === 0 ? (
-        <div className="rounded-md border border-text-heading/10 bg-bg-card/30 p-12 text-center text-text-secondary/60">
+        <div className="rounded-[var(--radius-md)] border border-[var(--color-ink)]/10 bg-[var(--color-white)]/30 p-12 text-center text-[color:var(--color-graphite)]/60">
           ไม่พบบทความที่ตรงกับการค้นหาหรือตัวกรองที่เลือก
         </div>
       ) : (
@@ -246,19 +246,19 @@ export function ArticlesBrowser({ articles }: { articles: ContentEntry[] }) {
             type="button"
             disabled={page === 1}
             onClick={() => setPage((p) => Math.max(1, p - 1))}
-            className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
+            className="flex items-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line)]/30 bg-[var(--color-white)]/40 px-3 py-2 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] hover:border-[var(--color-bronze-dark)]/40 hover:text-[color:var(--color-bronze-dark)] disabled:opacity-30 disabled:hover:border-[var(--color-line)]/30 disabled:hover:text-[color:var(--color-ink)]"
           >
             <ArrowRightIcon className="ds-icon ds-icon-sm" style={{ transform: 'rotate(180deg)' }} />
             ก่อนหน้า
           </button>
-          <span className="text-sm text-text-secondary/60">
+          <span className="text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)]/60">
             {page} / {totalPages}
           </span>
           <button
             type="button"
             disabled={page === totalPages}
             onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-            className="flex items-center gap-1 rounded-md border border-border/30 bg-bg-card/40 px-3 py-2 text-sm text-text-body hover:border-accent/40 hover:text-accent disabled:opacity-30 disabled:hover:border-border/30 disabled:hover:text-text-body"
+            className="flex items-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line)]/30 bg-[var(--color-white)]/40 px-3 py-2 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] hover:border-[var(--color-bronze-dark)]/40 hover:text-[color:var(--color-bronze-dark)] disabled:opacity-30 disabled:hover:border-[var(--color-line)]/30 disabled:hover:text-[color:var(--color-ink)]"
           >
             ถัดไป
             <ArrowRightIcon className="ds-icon ds-icon-sm" />

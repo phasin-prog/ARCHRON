@@ -49,7 +49,7 @@ export function Modal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-[560px] rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 text-[var(--color-ink)]">
+      <div className="w-full max-w-[560px] rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 text-[color:var(--color-ink)]">
         <div className="flex items-start justify-between gap-4 border-b border-[var(--color-line)] pb-3">
           <div>
             {eyebrow ? (
@@ -65,7 +65,7 @@ export function Modal({
             type="button"
             onClick={onClose}
             aria-label="ปิดหน้าต่าง"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] text-[var(--color-graphite)] hover:text-[var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)] cursor-pointer"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-line)] text-[color:var(--color-graphite)] hover:text-[color:var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)] cursor-pointer"
           >
             <CloseIcon className="ds-icon ds-icon-sm" />
           </button>

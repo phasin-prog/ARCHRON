@@ -17,15 +17,15 @@ export interface ButtonProps
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary:
-    "bg-[var(--color-ink)] text-[var(--color-paper)] border border-transparent hover:bg-[var(--color-graphite)]",
+    "bg-[var(--color-ink)] text-[color:var(--color-paper)] border border-transparent hover:bg-[var(--color-graphite)]",
   secondary:
-    "bg-[var(--color-paper)] text-[var(--color-ink)] border border-[var(--color-line)] hover:border-[var(--color-bronze)]",
+    "bg-[var(--color-paper)] text-[color:var(--color-ink)] border border-[var(--color-line)] hover:border-[var(--color-bronze)]",
   outline:
-    "bg-transparent text-[var(--color-bronze-dark)] border border-[var(--color-bronze)] hover:bg-[var(--color-paper)]",
+    "bg-transparent text-[color:var(--color-bronze-dark)] border border-[var(--color-bronze)] hover:bg-[var(--color-paper)]",
   ghost:
-    "bg-transparent text-[var(--color-graphite)] border border-transparent hover:bg-[var(--color-paper)] hover:text-[var(--color-ink)]",
+    "bg-transparent text-[color:var(--color-graphite)] border border-transparent hover:bg-[var(--color-paper)] hover:text-[color:var(--color-ink)]",
   destructive:
-    "bg-[var(--color-danger)] text-[var(--color-white)] border border-transparent hover:opacity-90",
+    "bg-[var(--color-danger)] text-[color:var(--color-white)] border border-transparent hover:opacity-90",
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {
@@ -59,7 +59,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
           "ds-num inline-flex items-center justify-center gap-2 rounded-[var(--radius-md)] font-medium",
           "transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)]",
           "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]",
-          "disabled:cursor-not-allowed disabled:bg-[var(--color-paper)] disabled:text-[var(--color-disabled)] disabled:border-[var(--color-line)]",
+          "disabled:cursor-not-allowed disabled:bg-[var(--color-paper)] disabled:text-[color:var(--color-disabled)] disabled:border-[var(--color-line)]",
           VARIANT_CLASSES[variant],
           SIZE_CLASSES[size],
           className,

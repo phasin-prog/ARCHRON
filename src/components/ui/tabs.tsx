@@ -48,8 +48,8 @@ export function Tabs({ items, defaultTabId, className = "" }: TabsProps) {
                 "ds-num pb-2.5 border-b-2 transition-colors duration-[var(--duration-fast)] cursor-pointer",
                 "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze-dark)]",
                 isActive
-                  ? "border-[var(--color-bronze-dark)] font-medium text-[var(--color-ink)]"
-                  : "border-transparent text-[var(--color-stone)] hover:text-[var(--color-ink)]",
+                  ? "border-[var(--color-bronze-dark)] font-medium text-[color:var(--color-ink)]"
+                  : "border-transparent text-[color:var(--color-stone)] hover:text-[color:var(--color-ink)]",
               ].join(" ")}
             >
               {item.label}

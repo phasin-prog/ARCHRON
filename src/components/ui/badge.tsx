@@ -14,17 +14,17 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
 
 const BADGE_CLASSES: Record<BadgeVariant, string> = {
   default:
-    "border-[var(--color-line)] bg-[var(--color-paper)] text-[var(--color-graphite)]",
+    "border-[var(--color-line)] bg-[var(--color-paper)] text-[color:var(--color-graphite)]",
   featured:
-    "border-[var(--color-bronze)] bg-transparent text-[var(--color-bronze-dark)]",
+    "border-[var(--color-bronze)] bg-transparent text-[color:var(--color-bronze-dark)]",
   success:
-    "border-[var(--color-success)] bg-transparent text-[var(--color-success)]",
+    "border-[var(--color-success)] bg-transparent text-[color:var(--color-success)]",
   warning:
-    "border-[var(--color-warning)] bg-transparent text-[var(--color-warning)]",
+    "border-[var(--color-warning)] bg-transparent text-[color:var(--color-warning)]",
   danger:
-    "border-[var(--color-danger)] bg-transparent text-[var(--color-danger)]",
+    "border-[var(--color-danger)] bg-transparent text-[color:var(--color-danger)]",
   info:
-    "border-[var(--color-info)] bg-transparent text-[var(--color-info)]",
+    "border-[var(--color-info)] bg-transparent text-[color:var(--color-info)]",
 };
 
 /**

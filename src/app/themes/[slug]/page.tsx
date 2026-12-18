@@ -51,7 +51,7 @@ export default async function ThemePage({
       organizationLd(),
       breadcrumbLd([
         { name: "หน้าแรก", href: "/" },
-        { name: "แก่นเรื่อง", href: "/themes" },
+        { name: "คลังความรู้", href: "/library" },
         { name: theme.label, href: `/themes/${theme.key}` },
       ]),
     ],
@@ -61,32 +61,30 @@ export default async function ThemePage({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
       <main className="tpl-reference pb-24 pt-10">
-        <nav aria-label="เส้นทางนำทาง" className="flex flex-wrap items-center gap-1 text-xs text-text-secondary">
-          <Link href="/" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">หน้าแรก</Link>
+        <nav aria-label="เส้นทางนำทาง" className="flex flex-wrap items-center gap-1 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
+          <Link href="/" className="inline-flex min-h-[44px] items-center rounded-[var(--radius-md)] px-2 transition-colors hover:text-[color:var(--color-bronze-dark)] focus-visible:ring-1 focus-visible:ring-[var(--color-bronze-dark)]/60 focus-visible:outline-none">หน้าแรก</Link>
           <ArrowRightIcon className="ds-icon ds-icon-sm" />
-          <Link href="/themes" className="rounded px-2 py-1.5 transition-colors hover:text-accent focus-visible:ring-1 focus-visible:ring-accent/60 focus-visible:outline-none">แก่นเรื่อง</Link>
+          <Link href="/library" className="inline-flex min-h-[44px] items-center rounded-[var(--radius-md)] px-2 transition-colors hover:text-[color:var(--color-bronze-dark)] focus-visible:ring-1 focus-visible:ring-[var(--color-bronze-dark)]/60 focus-visible:outline-none">คลังความรู้</Link>
           <ArrowRightIcon className="ds-icon ds-icon-sm" />
-          <span className="px-2 py-1.5 text-text-body">{theme.label}</span>
+          <span className="px-2 py-1.5 text-[color:var(--color-ink)]">{theme.label}</span>
         </nav>
 
-        <header className="scroll-reveal mt-6">
-          <span
-            className="inline-block h-1 w-12 rounded-full"
-            style={{ backgroundColor: theme.accent }}
-            aria-hidden="true"
-          />
-          <h1 className="mt-4 font-serif text-4xl font-bold md:text-5xl" style={{ color: theme.accent }}>
+        <header className="scroll-reveal mt-4 border-b border-[var(--color-line)] pb-6">
+          <p className="ds-num text-[length:var(--type-caption)] font-medium uppercase tracking-[0.06em] text-[color:var(--color-bronze-dark)]">
+            Theme
+          </p>
+          <h1 className="ds-balance mt-2 font-serif text-[length:var(--type-h1)] font-semibold leading-ds-h1 text-[color:var(--color-ink)]">
             {theme.label}
           </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-ds-body text-text-body">
+          <p className="mt-4 max-w-[var(--container-longform)] font-serif text-[length:var(--type-body-lg)] leading-ds-body-lg text-[color:var(--color-graphite)]">
             {theme.description}
           </p>
-          <p className="mt-3 text-sm text-text-secondary">
+          <p className="ds-num mt-3 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
             รวม {matched.length} รายการที่พูดถึงแก่นเรื่องนี้ ข้ามศาสตร์
           </p>
         </header>
 
-        <section className="scroll-reveal stagger-1 mt-10">
+        <section className="scroll-reveal mt-8">
           {matched.length === 0 ? (
             <EmptyState
               icon="category"
@@ -101,7 +99,7 @@ export default async function ThemePage({
                   <Link
                     key={e.slug}
                     href={entryHref(e.contentType, e.slug)}
-                    className="archron-card group p-6"
+                    className="archron-card group flex min-h-[44px] flex-col p-6"
                   >
                     <span
                       className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[length:var(--type-micro)] font-medium"
@@ -109,11 +107,11 @@ export default async function ThemePage({
                     >
                       {meta.label}
                     </span>
-                    <h2 className="mt-2 font-serif text-xl text-text-heading group-hover:text-accent">
+                    <h2 className="mt-2 font-serif text-[length:var(--type-h4)] text-[color:var(--color-ink)] group-hover:text-[color:var(--color-bronze-dark)]">
                       {e.mainTerm ?? e.title}
                     </h2>
                     {e.shortDescription ? (
-                      <p className="mt-2 text-sm leading-ds-body text-text-body">
+                      <p className="mt-2 text-[length:var(--type-body-sm)] leading-ds-body text-[color:var(--color-ink)]">
                         {e.shortDescription}
                       </p>
                     ) : null}
@@ -125,8 +123,11 @@ export default async function ThemePage({
         </section>
 
         <div className="mt-12">
-          <Link href="/themes" className="text-sm text-accent hover:underline">
-            ← แก่นเรื่องทั้งหมด
+          <Link
+            href="/library"
+            className="inline-flex min-h-[44px] items-center gap-1.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-bronze-dark)] hover:underline"
+          >
+            กลับคลังความรู้
           </Link>
         </div>
     </main>

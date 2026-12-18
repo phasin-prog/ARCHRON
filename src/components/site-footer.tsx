@@ -12,7 +12,7 @@ import { EXPLORE_LINKS, PRIMARY_HUBS, PROJECT_LINKS } from "@/lib/navigation/sit
 
 export function SiteFooter() {
   const linkClass =
-    "inline-flex items-center gap-2 text-sm text-[var(--color-graphite)] transition-colors hover:text-[var(--color-ink)]";
+    "inline-flex items-center gap-2 text-[length:var(--type-body-sm)] text-[color:var(--color-graphite)] transition-colors hover:text-[color:var(--color-ink)]";
 
   return (
     <footer
@@ -23,7 +23,7 @@ export function SiteFooter() {
         {/* Brand */}
         <div className="md:col-span-6">
           <h6 className="mb-3 flex items-center gap-1.5 text-[length:var(--type-caption)] font-medium leading-ds-caption text-[color:var(--color-stone)]">
-            <ArchronLogomark className="h-5 w-5 shrink-0" />
+            <ArchronLogomark className="ds-icon ds-icon-md shrink-0" />
             <span className="font-wordmark tracking-[0.18em] text-[color:var(--color-ink)]">
               ARCHRON PROTOKALIA
             </span>
@@ -35,7 +35,7 @@ export function SiteFooter() {
 
         {/* 6 Hubs */}
         <div className="md:col-span-3">
-          <h6 className="mb-3 flex items-center gap-1.5 text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+          <h6 className="mb-3 flex items-center gap-1.5 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
             <ExplorerIcon className="ds-icon ds-icon-xs" />
             6 ศูนย์กลางความรู้
           </h6>
@@ -48,7 +48,7 @@ export function SiteFooter() {
               </li>
             ))}
           </ul>
-          <h6 className="mt-5 mb-3 text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+          <h6 className="mt-5 mb-3 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
             สำรวจเพิ่มเติม
           </h6>
           <ul className="space-y-2">
@@ -64,7 +64,7 @@ export function SiteFooter() {
 
         {/* Governance & About */}
         <div className="md:col-span-3">
-          <h6 className="mb-3 flex items-center gap-1.5 text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+          <h6 className="mb-3 flex items-center gap-1.5 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
             <ManifestoIcon className="ds-icon ds-icon-xs" />
             ธรรมาภิบาลและโครงการ
           </h6>

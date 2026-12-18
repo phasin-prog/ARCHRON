@@ -7,7 +7,7 @@ import {
   ArrowUpIcon,
   ChevronDownIcon,
   CloseIcon,
-  FilterIcon,
+  SettingsIcon,
 } from "@/components/icons";
 
 interface OpticalFocusEngineProps {
@@ -517,9 +517,9 @@ export function OpticalFocusEngine({
       {enabled && showReticle && (
         <div
           aria-hidden="true"
-          className="pointer-events-none fixed inset-x-0 top-[42vh] z-30 border-t border-dashed border-[var(--color-accent,#5F8DCE)]/50"
+          className="pointer-events-none fixed inset-x-0 top-[42vh] z-30 border-t border-dashed border-[var(--color-bronze-dark,#76613F)]/50"
         >
-          <span className="absolute -top-3 left-3 rounded border border-[var(--color-accent,#5F8DCE)]/40 bg-[var(--color-bg,#FAF8F5)] px-1.5 py-0.5 font-mono text-[length:var(--type-micro)] text-[var(--color-accent,#5F8DCE)]">
+          <span className="absolute -top-3 left-3 rounded border border-[var(--color-bronze-dark,#76613F)]/40 bg-[var(--color-paper,#F7F6F2)] px-1.5 py-0.5 font-mono text-[length:var(--type-micro)] text-[color:var(--color-bronze-dark,#76613F)]">
             42% Reticle
           </span>
         </div>
@@ -532,7 +532,7 @@ export function OpticalFocusEngine({
           className="pointer-events-none fixed inset-0 z-20"
           style={{
             background:
-              "linear-gradient(to bottom, color-mix(in srgb, var(--color-bg, #FAF8F5) 85%, transparent) 0%, transparent 24%, transparent 62%, color-mix(in srgb, var(--color-bg, #FAF8F5) 85%, transparent) 100%)",
+              "linear-gradient(to bottom, color-mix(in srgb, var(--color-paper, #F7F6F2) 85%, transparent) 0%, transparent 24%, transparent 62%, color-mix(in srgb, var(--color-paper, #F7F6F2) 85%, transparent) 100%)",
           }}
         />
       )}
@@ -544,26 +544,26 @@ export function OpticalFocusEngine({
         className="fixed right-3 bottom-[calc(64px+env(safe-area-inset-bottom,0px))] z-40 flex flex-col items-end gap-2 lg:right-6 lg:bottom-6 print:hidden"
       >
         {hudOpen && (
-          <div className="w-[min(92vw,320px)] rounded-2xl border border-[var(--color-border,#E5E2DC)] bg-[var(--color-bg-card,#FFFFFF)]/95 p-4 text-[var(--color-text-heading,#1A1815)] shadow-xl backdrop-blur-md">
-            <div className="flex items-center justify-between border-b border-[var(--color-border,#E5E2DC)] pb-2.5">
-              <span className="text-xs font-semibold tracking-wide uppercase">
+          <div className="w-[min(92vw,320px)] rounded-[var(--radius-lg)] border border-[var(--color-line,#E4E1D9)] bg-[var(--color-white,#FFFFFF)] p-4 text-[color:var(--color-ink,#20201E)]  ">
+            <div className="flex items-center justify-between border-b border-[var(--color-line,#E4E1D9)] pb-2.5">
+              <span className="text-[length:var(--type-caption)] font-semibold tracking-wide uppercase">
                 1 Par 1 Focus · Lab HUD
               </span>
               <button
                 type="button"
                 onClick={() => setHudOpen(false)}
                 aria-label="พับหน้าต่าง Lab HUD"
-                className="min-h-[32px] min-w-[32px] rounded-md px-2 text-xs text-[var(--color-text-secondary,#8A8780)] hover:bg-[var(--color-bg-elevated,#F5F3F0)] cursor-pointer"
+                className="min-h-[32px] min-w-[32px] rounded-[var(--radius-md)] px-2 text-[length:var(--type-caption)] text-[color:var(--color-graphite,#454541)] hover:bg-[var(--color-paper,#EFECE5)] cursor-pointer"
               >
                 ปิด
               </button>
             </div>
 
-            <div className="mt-3 space-y-3 text-xs">
+            <div className="mt-3 space-y-3 text-[length:var(--type-caption)]">
               <label className="flex items-center justify-between gap-3 cursor-pointer">
                 <span>
                   <span className="block font-medium">เปิดโหมดโฟกัส (F)</span>
-                  <span className="block text-[var(--color-text-secondary,#8A8780)]">
+                  <span className="block text-[color:var(--color-graphite,#454541)]">
                     ชัดเฉพาะย่อหน้าตรงระดับสายตา
                   </span>
                 </span>
@@ -571,14 +571,14 @@ export function OpticalFocusEngine({
                   type="checkbox"
                   checked={enabled}
                   onChange={(e) => setEnabled(e.target.checked)}
-                  className="h-4 w-4 accent-[var(--color-accent,#5F8DCE)] cursor-pointer"
+                  className="h-4 w-4 accent-[var(--color-bronze-dark,#76613F)] cursor-pointer"
                 />
               </label>
 
               <div>
                 <div className="flex items-center justify-between mb-1">
                   <span className="font-medium">ความเบลอสูงสุด (Max Blur)</span>
-                  <span className="font-mono text-[var(--color-text-secondary,#8A8780)]">
+                  <span className="font-mono text-[color:var(--color-graphite,#454541)]">
                     {maxBlur.toFixed(1)}px
                   </span>
                 </div>
@@ -589,7 +589,7 @@ export function OpticalFocusEngine({
                   step={0.5}
                   value={maxBlur}
                   onChange={(e) => setMaxBlur(parseFloat(e.target.value))}
-                  className="w-full accent-[var(--color-accent,#5F8DCE)] cursor-pointer"
+                  className="w-full accent-[var(--color-bronze-dark,#76613F)] cursor-pointer"
                 />
               </div>
 
@@ -599,7 +599,7 @@ export function OpticalFocusEngine({
                   type="checkbox"
                   checked={showReticle}
                   onChange={(e) => setShowReticle(e.target.checked)}
-                  className="h-4 w-4 accent-[var(--color-accent,#5F8DCE)] cursor-pointer"
+                  className="h-4 w-4 accent-[var(--color-bronze-dark,#76613F)] cursor-pointer"
                 />
               </label>
 
@@ -609,7 +609,7 @@ export function OpticalFocusEngine({
                   type="checkbox"
                   checked={laserEnabled}
                   onChange={(e) => setLaserEnabled(e.target.checked)}
-                  className="h-4 w-4 accent-[var(--color-accent,#5F8DCE)] cursor-pointer"
+                  className="h-4 w-4 accent-[var(--color-bronze-dark,#76613F)] cursor-pointer"
                 />
               </label>
 
@@ -619,29 +619,29 @@ export function OpticalFocusEngine({
                   type="checkbox"
                   checked={vignetteEnabled}
                   onChange={(e) => setVignetteEnabled(e.target.checked)}
-                  className="h-4 w-4 accent-[var(--color-accent,#5F8DCE)] cursor-pointer"
+                  className="h-4 w-4 accent-[var(--color-bronze-dark,#76613F)] cursor-pointer"
                 />
               </label>
 
               {enabled && totalBlocks > 0 && (
-                <div className="flex items-center justify-between gap-2 rounded-lg bg-[var(--color-bg-elevated,#F5F3F0)] p-2">
+                <div className="flex items-center justify-between gap-2 rounded-[var(--radius-md)] bg-[var(--color-paper,#EFECE5)] p-2">
                   <button
                     type="button"
                     onClick={() => focusBlockAt(activeIndex - 1, 0)}
                     disabled={activeIndex <= 0}
-                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-md border border-[var(--color-border,#E5E2DC)] bg-[var(--color-bg-card,#FFFFFF)] px-2 text-xs font-medium disabled:opacity-40"
+                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line,#E4E1D9)] bg-[var(--color-white,#FFFFFF)] px-2 text-[length:var(--type-caption)] font-medium disabled:opacity-40"
                   >
                     <ArrowUpIcon className="ds-icon ds-icon-xs" />
                     ย่อหน้าก่อน
                   </button>
-                  <span className="font-mono text-xs px-1">
+                  <span className="font-mono text-[length:var(--type-caption)] px-1">
                     {activeIndex + 1}/{totalBlocks}
                   </span>
                   <button
                     type="button"
                     onClick={() => focusBlockAt(activeIndex + 1, 0)}
                     disabled={activeIndex >= totalBlocks - 1}
-                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-md border border-[var(--color-border,#E5E2DC)] bg-[var(--color-bg-card,#FFFFFF)] px-2 text-xs font-medium disabled:opacity-40"
+                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line,#E4E1D9)] bg-[var(--color-white,#FFFFFF)] px-2 text-[length:var(--type-caption)] font-medium disabled:opacity-40"
                   >
                     ย่อหน้าถัดไป
                     <ChevronDownIcon className="ds-icon ds-icon-xs" />
@@ -650,22 +650,22 @@ export function OpticalFocusEngine({
               )}
 
               {enabled && laserEnabled && sentenceCount > 1 && (
-                <div className="flex items-center justify-between gap-2 rounded-lg bg-[var(--color-bg-elevated,#F5F3F0)] p-2">
+                <div className="flex items-center justify-between gap-2 rounded-[var(--radius-md)] bg-[var(--color-paper,#EFECE5)] p-2">
                   <button
                     type="button"
                     onClick={() => stepSentence(-1)}
-                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-md border border-[var(--color-border,#E5E2DC)] bg-[var(--color-bg-card,#FFFFFF)] px-2 text-xs font-medium"
+                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line,#E4E1D9)] bg-[var(--color-white,#FFFFFF)] px-2 text-[length:var(--type-caption)] font-medium"
                   >
                     <ArrowLeftIcon className="ds-icon ds-icon-xs" />
                     ประโยคก่อน
                   </button>
-                  <span className="font-mono text-xs px-1">
+                  <span className="font-mono text-[length:var(--type-caption)] px-1">
                     {activeSentenceIndex + 1}/{sentenceCount}
                   </span>
                   <button
                     type="button"
                     onClick={() => stepSentence(1)}
-                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-md border border-[var(--color-border,#E5E2DC)] bg-[var(--color-bg-card,#FFFFFF)] px-2 text-xs font-medium"
+                    className="inline-flex min-h-[36px] flex-1 cursor-pointer items-center justify-center gap-1 rounded-[var(--radius-md)] border border-[var(--color-line,#E4E1D9)] bg-[var(--color-white,#FFFFFF)] px-2 text-[length:var(--type-caption)] font-medium"
                   >
                     ประโยคถัดไป
                     <ArrowRightIcon className="ds-icon ds-icon-xs" />
@@ -673,7 +673,7 @@ export function OpticalFocusEngine({
                 </div>
               )}
 
-              <div className="flex items-center justify-between border-t border-[var(--color-border,#E5E2DC)] pt-2 font-mono text-xs text-[var(--color-text-secondary,#8A8780)]">
+              <div className="flex items-center justify-between border-t border-[var(--color-line,#E4E1D9)] pt-2 font-mono text-[length:var(--type-caption)] text-[color:var(--color-graphite,#454541)]">
                 <span>{isVelocityLift ? "Auto-Lift" : enabled ? "DoF Active" : "Standby"}</span>
                 <span>{velocity} px/s</span>
               </div>
@@ -682,15 +682,15 @@ export function OpticalFocusEngine({
         )}
 
         {/* Primary ON/OFF Toggle + HUD Expander */}
-        <div className="flex items-center gap-1 rounded-full border border-[var(--color-border,#E5E2DC)] bg-[var(--color-bg-card,#FFFFFF)]/95 p-1 shadow-lg backdrop-blur-md">
+        <div className="flex items-center gap-1 rounded-full border border-[var(--color-line,#E4E1D9)] bg-[var(--color-white,#FFFFFF)] p-1  ">
           <button
             type="button"
             onClick={() => setEnabled((prev) => !prev)}
             aria-pressed={enabled}
-            className={`min-h-[38px] rounded-full px-3.5 text-xs font-semibold transition-colors cursor-pointer ${
+            className={`min-h-[38px] rounded-full px-3.5 text-[length:var(--type-caption)] font-semibold transition-colors cursor-pointer ${
               enabled
-                ? "bg-[var(--color-accent,#5F8DCE)] text-white"
-                : "text-[var(--color-text-heading,#1A1815)] hover:bg-[var(--color-bg-elevated,#F5F3F0)]"
+                ? "bg-[var(--color-bronze-dark,#76613F)] text-[color:var(--color-paper)]"
+                : "text-[color:var(--color-ink,#20201E)] hover:bg-[var(--color-paper,#EFECE5)]"
             }`}
           >
             {enabled ? "โฟกัสอ่าน: เปิด" : "โฟกัสอ่าน"}
@@ -700,12 +700,12 @@ export function OpticalFocusEngine({
             onClick={() => setHudOpen((prev) => !prev)}
             aria-expanded={hudOpen}
             aria-label="ตั้งค่า Lab HUD"
-            className="flex min-h-[38px] min-w-[38px] cursor-pointer items-center justify-center rounded-full px-2.5 text-xs font-medium text-[var(--color-text-secondary,#8A8780)] hover:bg-[var(--color-bg-elevated,#F5F3F0)] hover:text-[var(--color-text-heading,#1A1815)]"
+            className="flex min-h-[38px] min-w-[38px] cursor-pointer items-center justify-center rounded-full px-2.5 text-[length:var(--type-caption)] font-medium text-[color:var(--color-graphite,#454541)] hover:bg-[var(--color-paper,#EFECE5)] hover:text-[color:var(--color-ink,#20201E)]"
           >
             {hudOpen ? (
               <CloseIcon className="ds-icon ds-icon-sm" />
             ) : (
-              <FilterIcon className="ds-icon ds-icon-sm" />
+              <SettingsIcon className="ds-icon ds-icon-sm" />
             )}
           </button>
         </div>

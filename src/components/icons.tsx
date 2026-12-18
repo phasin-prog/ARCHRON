@@ -68,6 +68,7 @@ export const CopyIcon = define(<>{<path d="M8.5 15.5h-4A1.5 1.5 0 0 1 3 14V5a1.5
 export const ShareIcon = define(<>{DOT(6, 12, 2.4)}{DOT(17.5, 5.5, 2.4)}{DOT(17.5, 18.5, 2.4)}{<path d="m8.2 10.8 7-4M8.2 13.2l7 4" />}</>);
 export const PrinterIcon = define(<path d="M6.5 9V3.5h11V9M6.5 18H4A1.5 1.5 0 0 1 2.5 16.5v-5A1.5 1.5 0 0 1 4 10h16a1.5 1.5 0 0 1 1.5 1.5v5A1.5 1.5 0 0 1 20 18h-2.5M6.5 14.5h11v6h-11z" />);
 export const FilterIcon = define(<path d="M4 5h16l-6.3 7.2v5.6L10.3 19.5v-7.3z" />);
+export const SettingsIcon = define(<>{<path d="M4 7h7M15 7h5M4 12h3M11 12h9M4 17h9M17 17h3" />}{C(13, 7, 2)}{C(9, 12, 2)}{C(15, 17, 2)}</>);
 export const SortIcon = define(<path d="M4 6.5h9M4 12h6M4 17.5h3M17.5 4.5v14M14.5 15.5l3 3 3-3" />);
 export const BookmarkIcon = define(<path d="M7 3.5h10V21l-5-3.6L7 21z" />);
 export const BookmarkActiveIcon = define(<path d="M7 3.5h10V21l-5-3.6L7 21z" fill="currentColor" />);
@@ -90,9 +91,9 @@ export const CollectionIcon = define(<path d="m12 3.5 8.5 4.5L12 12.5 3.5 8zM4.5
 // ── Tier 3 · Knowledge Objects ──
 export const ConceptIcon = define(<>{<path d="m12 3 6.9 4v10L12 21l-6.9-4V7z" />}{<path d="M5.1 7 12 12l6.9-5M12 12v9" />}</>);
 export const BookIcon = define(<path d="M3.5 6.8C6 5.4 9 5.4 12 7v12.6C9 18 6 18 3.5 19.4zM20.5 6.8C18 5.4 15 5.4 12 7v12.6c3-1.6 6-1.6 8.5-.2z" />);
-export const ReadingSetIcon = define(<path d="M7 3h10a1 1 0 0 1 1 1v17l-6-3.8L6 21V4a1 1 0 0 1 1-1Z" />);
+export const ReadingSetIcon = define(<>{<path d="M5.5 3.5h13v17h-13z" />}{<path d="M8.5 3.5v17" />}{<path d="M13 3.5v6l1.75-1.3L16.5 9.5v-6" />}</>);
 export const ReadingSetBadgeIcon = define(<path d="M5.5 3.5h13v17h-13zM8.5 8h7M8.5 11.5h5" />);
-export const SynthesisIcon = define(<>{<path d="M12 4 20 19H4z" />}{C(12, 14.5, 2.1)}</>);
+export const SynthesisIcon = define(<>{C(9.2, 12, 5.6)}{C(14.8, 12, 5.6)}{DOT(12, 12, 1.3)}</>);
 export const PersonIcon = define(<>{C(12, 7.5, 3.3)}{<path d="M6.2 20.5v-2.1c0-2.9 2.6-4.9 5.8-4.9s5.8 2 5.8 4.9v2.1M4 20.5h16" />}</>);
 export const SchoolIcon = define(<path d="M12 3.5 21 8.5H3zM5 11.5h14M6.5 11.5V18M10.4 11.5V18M13.6 11.5V18M17.5 11.5V18M3.5 20.5h17" />);
 export const SymbolIcon = define(<>{<path d="m12 3 8.5 9L12 21l-8.5-9z" />}{C(12, 12, 2.6)}</>);
@@ -182,14 +183,14 @@ export function ArchronMark({ className = "ds-icon ds-icon-md", style }: IconPro
   );
 }
 
-export function ArchronLogomark({ className = "h-7 w-7", style }: IconProps) {
+export function ArchronLogomark({ className = "ds-icon ds-icon-lg", style }: IconProps) {
   return (
     <Image
       src="/archron-logo.jpg"
       alt="ARCHRON Logo"
       width={36}
       height={36}
-      className={`${className} rounded-[2px] object-cover`}
+      className={`${className} rounded-[var(--radius-sm)] object-cover`}
       style={style}
     />
   );

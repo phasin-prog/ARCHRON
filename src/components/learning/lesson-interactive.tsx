@@ -84,10 +84,10 @@ export function LessonInteractive({
       {exercises.length > 0 && (
         <section className="space-y-5">
           <div>
-            <h2 className="font-heading text-xl font-semibold text-text-heading">
+            <h2 className="font-serif text-[length:var(--type-h4)] font-semibold text-[color:var(--color-ink)]">
               แบบฝึกหัดและตรวจสอบความเข้าใจ
             </h2>
-            <p className="mt-1 text-xs text-text-secondary">
+            <p className="mt-1 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
               หมายเหตุ: การทำแบบฝึกหัดผ่านมีไว้เพื่อทบทวนความเข้าใจ ไม่ได้เป็นเครื่องรับรองความเชี่ยวชาญในศาสตร์นั้น
             </p>
           </div>
@@ -96,15 +96,15 @@ export function LessonInteractive({
             const selected = answers[ex.id] ?? [];
             const res = results[ex.id];
             return (
-              <div key={ex.id} className="rounded-2xl border border-border bg-bg-card p-6 space-y-4">
+              <div key={ex.id} className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 space-y-4">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent">
+                  <span className="rounded-full bg-[var(--color-bronze-dark)]/10 px-2.5 py-0.5 text-[length:var(--type-caption)] font-medium text-[color:var(--color-bronze-dark)]">
                     {CATEGORY_BADGE[ex.category] ?? ex.category}
                   </span>
-                  <span className="text-xs text-text-secondary">ข้อที่ {idx + 1}</span>
+                  <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">ข้อที่ {idx + 1}</span>
                 </div>
 
-                <p className="font-serif text-base font-medium text-text-heading">{ex.prompt}</p>
+                <p className="font-serif text-[length:var(--type-body)] font-medium text-[color:var(--color-ink)]">{ex.prompt}</p>
 
                 {ex.options && ex.options.length > 0 ? (
                   <div className="space-y-2">
@@ -115,15 +115,15 @@ export function LessonInteractive({
                           key={opt}
                           type="button"
                           onClick={() => handleSelect(ex, opt)}
-                          className={`flex w-full items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm transition-colors ${
+                          className={`flex w-full items-center gap-3 rounded-[var(--radius-lg)] border px-4 py-3 text-left text-[length:var(--type-body-sm)] transition-colors ${
                             checked
-                              ? "border-accent bg-accent/10 text-text-heading font-medium"
-                              : "border-border bg-bg text-text-body hover:border-accent/40"
+                              ? "border-[var(--color-bronze-dark)] bg-[var(--color-bronze-dark)]/10 text-[color:var(--color-ink)] font-medium"
+                              : "border-[var(--color-line)] bg-[var(--color-paper)] text-[color:var(--color-ink)] hover:border-[var(--color-bronze-dark)]/40"
                           }`}
                         >
                           <span
                             className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full border ${
-                              checked ? "border-accent bg-accent" : "border-text-secondary/50"
+                              checked ? "border-[var(--color-bronze-dark)] bg-[var(--color-bronze-dark)]" : "border-[var(--color-graphite)]/50"
                             }`}
                           />
                           <span>{opt}</span>
@@ -137,7 +137,7 @@ export function LessonInteractive({
                     value={selected[0] ?? ""}
                     onChange={(e) => setAnswers((prev) => ({ ...prev, [ex.id]: [e.target.value] }))}
                     placeholder="พิมพ์คำตอบหรือบันทึกความคิดของคุณ..."
-                    className="w-full rounded-xl border border-border bg-bg p-3 text-sm text-text-heading focus:border-accent focus:outline-none"
+                    className="w-full rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-paper)] p-3 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)] focus:border-[var(--color-bronze-dark)] focus:outline-none"
                   />
                 )}
 
@@ -146,7 +146,7 @@ export function LessonInteractive({
                     type="button"
                     onClick={() => handleCheck(ex)}
                     disabled={selected.length === 0 || selected.every((s) => !s.trim())}
-                    className="rounded-full bg-accent px-5 py-2 text-xs font-semibold text-text-inverse disabled:opacity-40"
+                    className="rounded-full bg-[var(--color-bronze-dark)] px-5 py-2 text-[length:var(--type-caption)] font-semibold text-[color:var(--color-paper)] disabled:opacity-40"
                   >
                     {ex.type === "reflection" || ex.type === "short-answer"
                       ? "บันทึกคำตอบ"
@@ -162,7 +162,7 @@ export function LessonInteractive({
                           return copy;
                         });
                       }}
-                      className="text-xs text-text-secondary hover:text-accent"
+                      className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)] hover:text-[color:var(--color-bronze-dark)]"
                     >
                       ทำซ้ำ
                     </button>
@@ -184,7 +184,7 @@ export function LessonInteractive({
                         {res.isCorrect ? "ถูกต้อง" : "ยังไม่ตรงกับเฉลย"}
                       </p>
                     )}
-                    <p className="mt-1 text-text-body">{res.explanation}</p>
+                    <p className="mt-1 text-[color:var(--color-ink)]">{res.explanation}</p>
                   </div>
                 )}
               </div>
@@ -194,12 +194,12 @@ export function LessonInteractive({
       )}
 
       {/* Mark as Complete */}
-      <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-border bg-bg-card p-6 sm:flex-row sm:items-center">
+      <div className="flex flex-col items-start justify-between gap-4 rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-6 sm:flex-row sm:items-center">
         <div>
-          <p className="font-serif text-base font-semibold text-text-heading">
+          <p className="font-serif text-[length:var(--type-body)] font-semibold text-[color:var(--color-ink)]">
             สถานะบทเรียน: {status === "completed" ? "เรียนจบแล้ว (Completed)" : "กำลังศึกษา (In Progress)"}
           </p>
-          <p className="mt-1 text-xs text-text-secondary">
+          <p className="mt-1 text-[length:var(--type-caption)] text-[color:var(--color-graphite)]">
             ความก้าวหน้าจะถูกบันทึกไว้ในเบราว์เซอร์ของอุปกรณ์นี้
           </p>
         </div>

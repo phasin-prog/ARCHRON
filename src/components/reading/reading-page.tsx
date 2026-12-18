@@ -108,7 +108,7 @@ function SectionH3({
 }) {
   return (
     <h2 className={`flex items-center gap-2.5 border-b border-[var(--color-line)] pb-2.5 text-[length:var(--type-h4)] font-semibold leading-ds-h4 text-[color:var(--color-ink)] ${className}`}>
-      <Icon className="ds-icon shrink-0 text-[var(--color-bronze-dark)]" />
+      <Icon className="ds-icon shrink-0 text-[color:var(--color-bronze-dark)]" />
       <span>{children}</span>
     </h2>
   );
@@ -118,16 +118,16 @@ function SectionH3({
 function MetaCard({ entry, readingTime }: { entry: ContentEntry; readingTime: string }) {
   const rootText =
     entry.roots?.etymology ?? entry.languageRoot ?? entry.roots?.historicalUsage ?? null;
-  const accentIcon = { color: "var(--accent)" };
+  const accentIcon = { color: "var(--color-bronze-dark)" };
 
   return (
     <div className="archron-panel relative mt-8 overflow-hidden p-5 sm:p-6 border-t-2"
-      style={{ borderTopColor: "var(--accent)" }}
+      style={{ borderTopColor: "var(--color-bronze)" }}
     >
       <dl className="grid gap-x-6 gap-y-5 sm:grid-cols-2">
         {entry.mainThinkers && entry.mainThinkers.length > 0 ? (
           <div className="sm:col-span-2">
-            <dt className="flex items-center gap-1.5 text-sm font-medium text-text-secondary/80">
+            <dt className="flex items-center gap-1.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
               <span style={accentIcon}><PersonIcon className="ds-icon ds-icon-sm" /></span>
               นักคิดหลัก
             </dt>
@@ -138,7 +138,7 @@ function MetaCard({ entry, readingTime }: { entry: ContentEntry; readingTime: st
                   <Link
                     key={t}
                     href={`/thinkers/${thinkerSlug}`}
-                    className="inline-flex items-center gap-1 rounded-full border border-accent/25 bg-accent/10 px-2.5 py-0.5 text-xs text-accent transition-colors hover:bg-accent/20"
+                    className="inline-flex items-center gap-1 rounded-full border border-[var(--color-bronze-dark)]/25 bg-[var(--color-bronze-dark)]/10 px-2.5 py-0.5 text-[length:var(--type-caption)] text-[color:var(--color-bronze-dark)] transition-colors hover:bg-[var(--color-bronze-dark)]/20"
                   >
                     {t}
                   </Link>
@@ -150,48 +150,48 @@ function MetaCard({ entry, readingTime }: { entry: ContentEntry; readingTime: st
 
         {entry.school || entry.framework ? (
           <div>
-            <dt className="flex items-center gap-1.5 text-sm font-medium text-text-secondary/80">
+            <dt className="flex items-center gap-1.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
               <span style={accentIcon}><SchoolIcon className="ds-icon ds-icon-sm" /></span>
               สำนักคิด
             </dt>
-            <dd className="mt-1 text-sm text-text-heading">{entry.school ?? entry.framework}</dd>
+            <dd className="mt-1 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]">{entry.school ?? entry.framework}</dd>
           </div>
         ) : null}
 
         {rootText ? (
           <div>
-            <dt className="flex items-center gap-1.5 text-sm font-medium text-text-secondary/80">
+            <dt className="flex items-center gap-1.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
               <span style={accentIcon}><RootIcon className="ds-icon ds-icon-sm" /></span>
               รากแนวคิด
             </dt>
-            <dd className="mt-1 text-sm leading-ds-body-sm text-text-heading">{rootText}</dd>
+            <dd className="mt-1 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)]">{rootText}</dd>
           </div>
         ) : null}
 
         <div>
-          <dt className="flex items-center gap-1.5 text-sm font-medium text-text-secondary/80">
+          <dt className="flex items-center gap-1.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
             <span style={accentIcon}><AuthorPenIcon className="ds-icon ds-icon-sm" /></span>
             ผู้เขียน
           </dt>
-          <dd className="mt-1 text-sm text-text-heading">{entry.author ?? "Archron · Admin"}</dd>
+          <dd className="mt-1 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]">{entry.author ?? "Archron · Admin"}</dd>
         </div>
 
         {entry.publishedAt ? (
           <div>
-            <dt className="flex items-center gap-1.5 text-sm font-medium text-text-secondary/80">
+            <dt className="flex items-center gap-1.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
               <span style={accentIcon}><CalendarIcon className="ds-icon ds-icon-sm" /></span>
               เผยแพร่
             </dt>
-            <dd className="mt-1 text-sm text-text-heading">{entry.publishedAt}</dd>
+            <dd className="mt-1 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]">{entry.publishedAt}</dd>
           </div>
         ) : null}
 
         <div>
-          <dt className="flex items-center gap-1.5 text-sm font-medium text-text-secondary/80">
+          <dt className="flex items-center gap-1.5 text-[length:var(--type-body-sm)] font-medium text-[color:var(--color-graphite)]/80">
             <span style={accentIcon}><ClockIcon className="ds-icon ds-icon-sm" /></span>
             แก้ไขล่าสุด
           </dt>
-          <dd className="mt-1 text-sm text-text-heading">
+          <dd className="mt-1 text-[length:var(--type-body-sm)] text-[color:var(--color-ink)]">
             {entry.updatedAt ? `${entry.updatedAt} · ` : ""}อ่าน ~ {readingTime}
           </dd>
         </div>
@@ -245,20 +245,20 @@ export async function ReadingPage({
           {/* Breadcrumb + Font Size */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <nav aria-label="เส้นทางนำทาง" className="flex w-full flex-wrap items-center gap-x-1 gap-y-0.5 text-[length:var(--type-caption)] text-[color:var(--color-stone)] sm:w-auto">
-            <Link href="/" className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[var(--color-ink)]">หน้าแรก</Link>
+            <Link href="/" className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[color:var(--color-ink)]">หน้าแรก</Link>
             <span className="flex items-center gap-1">
-              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-[var(--color-stone)]" />
-              <Link href="/library" className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[var(--color-ink)]">คลังความรู้</Link>
+              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-[color:var(--color-stone)]" />
+              <Link href="/library" className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[color:var(--color-ink)]">คลังความรู้</Link>
             </span>
             <span className="flex items-center gap-1">
-              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-[var(--color-stone)]" />
-              <Link href={`/${section}`} className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[var(--color-ink)]">
+              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-[color:var(--color-stone)]" />
+              <Link href={`/${section}`} className="rounded-[var(--radius-sm)] px-1.5 py-1 transition-colors hover:text-[color:var(--color-ink)]">
                 {SECTION_LABEL[section]}
               </Link>
             </span>
             <span className="flex min-w-0 items-center gap-1">
-              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-[var(--color-stone)]" />
-              <span className="truncate rounded-[var(--radius-sm)] px-1.5 py-1 text-[var(--color-ink)] max-w-[16rem] sm:max-w-[24rem]">{entry.mainTerm ?? entry.title}</span>
+              <ArrowRightIcon className="ds-icon ds-icon-xs shrink-0 text-[color:var(--color-stone)]" />
+              <span className="truncate rounded-[var(--radius-sm)] px-1.5 py-1 text-[color:var(--color-ink)] max-w-[16rem] sm:max-w-[24rem]">{entry.mainTerm ?? entry.title}</span>
             </span>
           </nav>
           <FontSizeControl />
@@ -282,7 +282,7 @@ export async function ReadingPage({
                 entry.framework ? `กรอบทฤษฎี: ${entry.framework}` : null,
                 entry.originalTerm ? `ชื่อเรียกอื่น: ${entry.originalTerm}` : null
               ].filter(Boolean).join(" - ")}
-              {entry.ipa ? <span className="text-[var(--color-stone)]"> ({entry.ipa})</span> : null}
+              {entry.ipa ? <span className="text-[color:var(--color-stone)]"> ({entry.ipa})</span> : null}
             </p>
           ) : null}
 
@@ -341,19 +341,19 @@ export async function ReadingPage({
               {entry.roots.etymology ? (
                 <li className="flex gap-3">
                   <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
-                  <span><span className="text-[var(--color-stone)]">รากศัพท์: </span>{entry.roots.etymology}</span>
+                  <span><span className="text-[color:var(--color-stone)]">รากศัพท์: </span>{entry.roots.etymology}</span>
                 </li>
               ) : null}
               {entry.roots.historicalUsage ? (
                 <li className="flex gap-3">
                   <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
-                  <span><span className="text-[var(--color-stone)]">การใช้ในอดีต: </span>{entry.roots.historicalUsage}</span>
+                  <span><span className="text-[color:var(--color-stone)]">การใช้ในอดีต: </span>{entry.roots.historicalUsage}</span>
                 </li>
               ) : null}
               {entry.roots.meaningShift ? (
                 <li className="flex gap-3">
                   <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-bronze)]" aria-hidden="true" />
-                  <span><span className="text-[var(--color-stone)]">การเปลี่ยนความหมาย: </span>{entry.roots.meaningShift}</span>
+                  <span><span className="text-[color:var(--color-stone)]">การเปลี่ยนความหมาย: </span>{entry.roots.meaningShift}</span>
                 </li>
               ) : null}
             </ul>
@@ -373,7 +373,7 @@ export async function ReadingPage({
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <Link
                       href={`/lexicon#term-${term.id}`}
-                      className="font-serif text-[length:var(--type-body)] font-semibold text-[var(--color-ink)] transition-colors hover:text-[var(--color-bronze-dark)]"
+                      className="font-serif text-[length:var(--type-body)] font-semibold text-[color:var(--color-ink)] transition-colors hover:text-[color:var(--color-bronze-dark)]"
                     >
                       {term.lemma}
                     </Link>
@@ -405,14 +405,14 @@ export async function ReadingPage({
                   id={`ref-${i + 1}`}
                   className="reference-item text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]"
                 >
-                  <span className="ds-num mr-2 font-medium text-[var(--color-bronze-dark)]">{i + 1}.</span>
+                  <span className="ds-num mr-2 font-medium text-[color:var(--color-bronze-dark)]">{i + 1}.</span>
                   <span className="ds-num mr-1.5 text-[length:var(--type-caption)] text-[color:var(--color-stone)]">
                     [{SOURCE_TYPE_LABEL[s.sourceType] ?? s.sourceType}]
                   </span>
-                  <span className="text-[var(--color-ink)]">{[s.author, s.title].filter(Boolean).join(", ")}</span>
-                  {s.year ? <span className="ds-num text-[var(--color-stone)]"> ({s.year})</span> : null}
+                  <span className="text-[color:var(--color-ink)]">{[s.author, s.title].filter(Boolean).join(", ")}</span>
+                  {s.year ? <span className="ds-num text-[color:var(--color-stone)]"> ({s.year})</span> : null}
                   {s.relatedClaim ? (
-                    <span className="mt-1 block text-[var(--color-stone)]">รองรับ: {s.relatedClaim}</span>
+                    <span className="mt-1 block text-[color:var(--color-stone)]">รองรับ: {s.relatedClaim}</span>
                   ) : null}
                 </li>
               ))}
@@ -493,14 +493,14 @@ export async function ReadingPage({
                 <span className="flex items-center gap-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-stone)]">
                   <ArrowRightIcon className="ds-icon ds-icon-xs rotate-180" /> ก่อนหน้า
                 </span>
-                <span className="font-serif text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-bronze-dark)]">
+                <span className="font-serif text-[color:var(--color-ink)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]">
                   {("mainTerm" in prevEntry ? prevEntry.mainTerm : undefined) ?? prevEntry.title}
                 </span>
               </Link>
             ) : null}
           </div>
           <div className="justify-self-center text-center">
-            <Link href={`/${section}`} className="text-[var(--color-stone)] transition-colors hover:text-[var(--color-ink)]">
+            <Link href={`/${section}`} className="text-[color:var(--color-stone)] transition-colors hover:text-[color:var(--color-ink)]">
               กลับหน้าหลัก
             </Link>
           </div>
@@ -510,7 +510,7 @@ export async function ReadingPage({
                 <span className="flex items-center justify-end gap-1 text-[length:var(--type-caption)] font-medium text-[color:var(--color-stone)]">
                   ถัดไป <ArrowRightIcon className="ds-icon ds-icon-xs" />
                 </span>
-                <span className="font-serif text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-bronze-dark)]">
+                <span className="font-serif text-[color:var(--color-ink)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]">
                   {("mainTerm" in nextEntry ? nextEntry.mainTerm : undefined) ?? nextEntry.title}
                 </span>
               </Link>

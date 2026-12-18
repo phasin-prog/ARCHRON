@@ -64,10 +64,10 @@ export function ReadingDock({ slug }: { slug: string }) {
           aria-label={a.label}
           className="group relative flex items-center justify-end"
         >
-          <span className="pointer-events-none absolute right-14 translate-x-2 whitespace-nowrap rounded-md border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5 text-sm leading-ds-body-sm text-[var(--color-ink)] opacity-0 transition duration-[var(--duration-fast)] group-hover:translate-x-0 group-hover:opacity-100" aria-live="polite" aria-atomic="true">
+          <span className="pointer-events-none absolute right-14 translate-x-2 whitespace-nowrap rounded-[var(--radius-md)] border border-[var(--color-line)] bg-[var(--color-white)] px-3 py-1.5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-ink)] opacity-0 transition duration-[var(--duration-fast)] group-hover:translate-x-0 group-hover:opacity-100" aria-live="polite" aria-atomic="true">
             {a.label}
           </span>
-          <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-line)] bg-[var(--color-white)] text-[var(--color-bronze-dark)] transition-colors duration-[var(--duration-fast)] group-hover:border-[var(--color-bronze)]">
+          <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-line)] bg-[var(--color-white)] text-[color:var(--color-bronze-dark)] transition-colors duration-[var(--duration-fast)] group-hover:border-[var(--color-bronze)]">
             {a.key === "copy" ? (
               copied ? <CheckIcon /> : <LinkIcon />
             ) : a.key === "map" ? (

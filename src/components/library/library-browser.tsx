@@ -181,7 +181,7 @@ export function LibraryBrowser({
       {/* 11-Series Curriculum Category Shelf */}
       <section aria-label="หมวดชุดวิชา 11 ซีรีส์" className="space-y-3">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 className="text-[length:var(--type-caption)] font-semibold uppercase tracking-[0.08em] text-[color:var(--color-bronze-dark)]">
+          <h2 className="text-[length:var(--type-caption)] font-semibold text-[color:var(--color-bronze-dark)]">
             หมวดชุดวิชาหลัก 11 ซีรีส์ ({CURRICULUM_SERIES.length} ชุด · 220 บท)
           </h2>
           {activeSeriesMeta ? (
@@ -247,7 +247,7 @@ export function LibraryBrowser({
       {/* Filter Bar */}
       <div className="rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-[var(--color-white)] p-5 space-y-4">
         <div className="relative">
-          <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-[var(--color-stone)]" />
+          <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 ds-icon ds-icon-sm -translate-y-1/2 text-[color:var(--color-stone)]" />
           <input
             type="search"
             value={query}
@@ -378,7 +378,7 @@ export function LibraryBrowser({
             <button
               type="button"
               onClick={resetFilters}
-              className="font-medium text-[var(--color-bronze-dark)] hover:underline"
+              className="font-medium text-[color:var(--color-bronze-dark)] hover:underline"
             >
               ล้างตัวกรองทั้งหมด
             </button>
@@ -456,7 +456,7 @@ export function LibraryBrowser({
                   </div>
                   <div className="ds-num mt-4 flex items-center justify-between border-t border-[var(--color-line)] pt-3 text-[length:var(--type-caption)] text-[color:var(--color-stone)]">
                     <span>{entry.readingTime ? `${entry.readingTime} นาที` : "อ่านเนื้อหา"}</span>
-                    <span className="inline-flex items-center gap-1 font-medium text-[var(--color-bronze-dark)]">
+                    <span className="inline-flex items-center gap-1 font-medium text-[color:var(--color-bronze-dark)]">
                       เปิดอ่าน <ArrowRightIcon className="ds-icon ds-icon-xs" />
                     </span>
                   </div>

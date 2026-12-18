@@ -19,9 +19,9 @@ const MAX_ITEMS = 3;
 
 // meta ต่อหมวด - ไอคอนเส้น + สี cosmology + ป้าย
 const SECTION_META: Record<Section, { label: string; accent: string; Icon: ComponentType<{ className?: string }> }> = {
-  articles: { label: "บทความ", accent: "var(--color-premium)", Icon: BookIcon },
-  concepts: { label: "คลังแนวคิด", accent: "var(--color-concept)", Icon: ConceptIcon },
-  books: { label: "หนังสือ", accent: "var(--color-premium)", Icon: BookIcon },
+  articles: { label: "บทความ", accent: "var(--color-bronze)", Icon: BookIcon },
+  concepts: { label: "คลังแนวคิด", accent: "var(--color-domain-psychology)", Icon: ConceptIcon },
+  books: { label: "หนังสือ", accent: "var(--color-bronze)", Icon: BookIcon },
 };
 
 // อ่านรายการที่ดูล่าสุดจาก localStorage
@@ -67,11 +67,11 @@ export function RecentlyViewed() {
   return (
     <section className="scroll-reveal tpl-content py-16">
       <div className="mb-8 flex items-center gap-3">
-        <span className="text-accent/70">
+        <span className="text-[color:var(--color-bronze-dark)]/70">
           <ClockIcon className="ds-icon ds-icon-sm" />
         </span>
-        <h2 className="font-serif text-xl text-text-heading">อ่านต่อ</h2>
-        <span className="text-xs text-text-secondary/50">- ล่าสุดที่คุณเปิดอ่าน</span>
+        <h2 className="font-serif text-[length:var(--type-h4)] text-[color:var(--color-ink)]">อ่านต่อ</h2>
+        <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/50">- ล่าสุดที่คุณเปิดอ่าน</span>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -82,7 +82,7 @@ export function RecentlyViewed() {
             <Link
               key={item.slug}
               href={`/${item.section}/${item.slug}`}
-              className="group relative flex flex-col gap-3 overflow-hidden rounded-2xl border border-border/25 bg-text-heading/[0.02] p-[18px] transition-all duration-300 hover:-translate-y-1 hover:border-accent/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none"
+              className="group relative flex flex-col gap-3 overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-line)]/25 bg-[var(--color-ink)]/[0.02] p-[18px] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-bronze-dark)]/40 focus-visible:ring-2 focus-visible:ring-[var(--color-bronze-dark)] focus-visible:outline-none"
             >
               {/* แถบ accent บน - ขึ้นตอน hover */}
               <span
@@ -92,7 +92,7 @@ export function RecentlyViewed() {
               />
               <div className="flex items-center gap-2.5">
                 <span
-                  className="flex h-9 w-9 items-center justify-center rounded-[9px] border"
+                  className="flex h-9 w-9 items-center justify-center rounded-[var(--radius-md)] border"
                   style={{
                     color: meta.accent,
                     borderColor: `color-mix(in srgb, ${meta.accent} 30%, transparent)`,
@@ -101,19 +101,19 @@ export function RecentlyViewed() {
                 >
                   <Icon className="h-[18px] w-[18px]" />
                 </span>
-                <span className="font-mono text-xs uppercase tracking-[0.14em]" style={{ color: meta.accent }}>
+                <span className="font-mono text-[length:var(--type-caption)] uppercase tracking-[0.14em]" style={{ color: meta.accent }}>
                   {meta.label}
                 </span>
               </div>
 
-              <span className="font-serif text-xl leading-ds-caption text-text-heading transition-colors group-hover:text-accent">
+              <span className="font-serif text-[length:var(--type-h4)] leading-ds-caption text-[color:var(--color-ink)] transition-colors group-hover:text-[color:var(--color-bronze-dark)]">
                 {item.title}
               </span>
 
-              <div className="mt-auto flex items-center justify-between border-t border-border/20 pt-3">
-                <span className="text-xs text-text-secondary/60">{timeAgo(item.timestamp)}</span>
+              <div className="mt-auto flex items-center justify-between border-t border-[var(--color-line)]/20 pt-3">
+                <span className="text-[length:var(--type-caption)] text-[color:var(--color-graphite)]/60">{timeAgo(item.timestamp)}</span>
                 <span
-                  className="inline-flex items-center gap-1 font-mono text-xs transition-all group-hover:gap-2"
+                  className="inline-flex items-center gap-1 font-mono text-[length:var(--type-caption)] transition-all group-hover:gap-2"
                   style={{ color: meta.accent }}
                 >
                   อ่านต่อ

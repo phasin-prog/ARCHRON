@@ -22,21 +22,21 @@ export function Accordion({
   };
 
   return (
-    <div className="divide-y divide-ink/[0.07] overflow-hidden rounded-md border border-border/50">
+    <div className="divide-y divide-ink/[0.07] overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-line)]/50">
       {items.map((it) => {
         const isOpen = open.has(it.id);
         return (
-          <div key={it.id} className="bg-bg-card/40">
+          <div key={it.id} className="bg-[var(--color-white)]/40">
             <button
               type="button"
               onClick={() => toggle(it.id)}
               aria-expanded={isOpen}
               aria-controls={`accordion-content-${it.id}`}
-              className="flex w-full items-center justify-between gap-4 p-5 text-left transition-colors hover:bg-bg-card/70"
+              className="flex w-full items-center justify-between gap-4 p-5 text-left transition-colors hover:bg-[var(--color-white)]/70"
             >
-              <span className="font-serif text-lg leading-ds-caption text-text-heading">{it.title}</span>
+              <span className="font-serif text-[length:var(--type-body-lg)] leading-ds-caption text-[color:var(--color-ink)]">{it.title}</span>
               <span
-                className={`shrink-0 text-text-secondary/60 transition-transform duration-300 inline-flex items-center justify-center w-5 h-5 text-lg ${
+                className={`shrink-0 text-[color:var(--color-graphite)]/60 transition-transform duration-300 inline-flex items-center justify-center w-5 h-5 text-[length:var(--type-body-lg)] ${
                   isOpen ? "rotate-180" : ""
                 }`}
                 aria-hidden="true"
@@ -51,7 +51,7 @@ export function Accordion({
               }`}
             >
               <div className="overflow-hidden">
-                <div className="px-5 pb-5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-text-secondary/80">
+                <div className="px-5 pb-5 text-[length:var(--type-body-sm)] leading-ds-body-sm text-[color:var(--color-graphite)]/80">
                   {it.content}
                 </div>
               </div>
